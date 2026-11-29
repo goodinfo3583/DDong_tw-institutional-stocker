@@ -651,17 +651,17 @@
     "change": -1.0986178672009537
   },
   {
-    "code": "3046",
-    "name": "建碁",
-    "market": "TWSE",
-    "three_inst_ratio": 3.163183228108021,
-    "change": -1.0900000000000003
-  },
-  {
     "code": "00986A",
     "name": "主動台新龍頭成長",
     "market": "TWSE",
     "three_inst_ratio": 1.38,
+    "change": -1.0900000000000003
+  },
+  {
+    "code": "3046",
+    "name": "建碁",
+    "market": "TWSE",
+    "three_inst_ratio": 3.163183228108021,
     "change": -1.0900000000000003
   },
   {
@@ -728,17 +728,17 @@
     "change": -1.0199999999999996
   },
   {
-    "code": "2820",
-    "name": "華票",
-    "market": "TWSE",
-    "three_inst_ratio": 10.000678501221184,
-    "change": -1.0099999999999998
-  },
-  {
     "code": "6799",
     "name": "來頡",
     "market": "TWSE",
     "three_inst_ratio": 8.605899203048057,
+    "change": -1.0099999999999998
+  },
+  {
+    "code": "2820",
+    "name": "華票",
+    "market": "TWSE",
+    "three_inst_ratio": 10.000678501221184,
     "change": -1.0099999999999998
   },
   {
@@ -882,17 +882,17 @@
     "change": -0.8499999999999999
   },
   {
-    "code": "1718",
-    "name": "中纖",
-    "market": "TWSE",
-    "three_inst_ratio": 5.29,
-    "change": -0.8499999999999996
-  },
-  {
     "code": "2461",
     "name": "光群雷",
     "market": "TWSE",
     "three_inst_ratio": 9.330002627513727,
+    "change": -0.8499999999999996
+  },
+  {
+    "code": "1718",
+    "name": "中纖",
+    "market": "TWSE",
+    "three_inst_ratio": 5.29,
     "change": -0.8499999999999996
   },
   {
@@ -1372,6 +1372,13 @@
     "change": -0.5200000000000005
   },
   {
+    "code": "2538",
+    "name": "基泰",
+    "market": "TWSE",
+    "three_inst_ratio": 6.99,
+    "change": -0.5199999999999996
+  },
+  {
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
@@ -1383,13 +1390,6 @@
     "name": "錸德",
     "market": "TWSE",
     "three_inst_ratio": 12.17,
-    "change": -0.5199999999999996
-  },
-  {
-    "code": "2538",
-    "name": "基泰",
-    "market": "TWSE",
-    "three_inst_ratio": 6.99,
     "change": -0.5199999999999996
   },
   {
