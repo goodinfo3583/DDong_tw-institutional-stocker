@@ -119,17 +119,17 @@
     "change": -1.2699999999999996
   },
   {
-    "code": "3701",
-    "name": "大眾控",
-    "market": "TWSE",
-    "three_inst_ratio": 6.7191548258329306,
-    "change": -1.25
-  },
-  {
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
     "three_inst_ratio": 13.82230075049436,
+    "change": -1.25
+  },
+  {
+    "code": "3701",
+    "name": "大眾控",
+    "market": "TWSE",
+    "three_inst_ratio": 6.7191548258329306,
     "change": -1.25
   },
   {
@@ -231,17 +231,17 @@
     "change": -0.9304251673560664
   },
   {
-    "code": "7765",
-    "name": "中華資安",
-    "market": "TWSE",
-    "three_inst_ratio": 2.874665568693002,
-    "change": -0.8999999999999999
-  },
-  {
     "code": "00693U",
     "name": "期街口S&P黃豆",
     "market": "TWSE",
     "three_inst_ratio": 0.75,
+    "change": -0.8999999999999999
+  },
+  {
+    "code": "7765",
+    "name": "中華資安",
+    "market": "TWSE",
+    "three_inst_ratio": 2.874665568693002,
     "change": -0.8999999999999999
   },
   {
@@ -462,17 +462,17 @@
     "change": -0.5914367927369426
   },
   {
-    "code": "1528",
-    "name": "恩德",
-    "market": "TWSE",
-    "three_inst_ratio": 6.858954691085083,
-    "change": -0.5899999999999999
-  },
-  {
     "code": "1312",
     "name": "國喬",
     "market": "TWSE",
     "three_inst_ratio": 3.96,
+    "change": -0.5899999999999999
+  },
+  {
+    "code": "1528",
+    "name": "恩德",
+    "market": "TWSE",
+    "three_inst_ratio": 6.858954691085083,
     "change": -0.5899999999999999
   },
   {
@@ -665,17 +665,17 @@
     "change": -0.4600000000000004
   },
   {
-    "code": "00907",
-    "name": "永豐優息存股",
-    "market": "TWSE",
-    "three_inst_ratio": 0.7,
-    "change": -0.45999999999999996
-  },
-  {
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
     "three_inst_ratio": 6.513393930568384,
+    "change": -0.45999999999999996
+  },
+  {
+    "code": "00907",
+    "name": "永豐優息存股",
+    "market": "TWSE",
+    "three_inst_ratio": 0.7,
     "change": -0.45999999999999996
   },
   {
@@ -819,17 +819,17 @@
     "change": -0.39153239294986086
   },
   {
-    "code": "4771",
-    "name": "望隼",
-    "market": "TWSE",
-    "three_inst_ratio": 9.03,
-    "change": -0.39000000000000057
-  },
-  {
     "code": "3673",
     "name": "TPK-KY",
     "market": "TWSE",
     "three_inst_ratio": 35.03706784788757,
+    "change": -0.39000000000000057
+  },
+  {
+    "code": "4771",
+    "name": "望隼",
+    "market": "TWSE",
+    "three_inst_ratio": 9.03,
     "change": -0.39000000000000057
   },
   {
@@ -931,17 +931,17 @@
     "change": -0.3500000000000014
   },
   {
-    "code": "00943",
-    "name": "兆豐電子高息等權",
-    "market": "TWSE",
-    "three_inst_ratio": 0.75,
-    "change": -0.3500000000000001
-  },
-  {
     "code": "00700",
     "name": "富邦恒生國企",
     "market": "TWSE",
     "three_inst_ratio": 1.49,
+    "change": -0.3500000000000001
+  },
+  {
+    "code": "00943",
+    "name": "兆豐電子高息等權",
+    "market": "TWSE",
+    "three_inst_ratio": 0.75,
     "change": -0.3500000000000001
   },
   {
@@ -1022,13 +1022,6 @@
     "change": -0.3183927216485998
   },
   {
-    "code": "00665L",
-    "name": "富邦恒生國企正2",
-    "market": "TWSE",
-    "three_inst_ratio": 1.01,
-    "change": -0.31000000000000005
-  },
-  {
     "code": "6614",
     "name": "資拓宏宇",
     "market": "TWSE",
@@ -1036,17 +1029,24 @@
     "change": -0.31000000000000005
   },
   {
-    "code": "00650L",
-    "name": "復華香港正2",
+    "code": "00665L",
+    "name": "富邦恒生國企正2",
     "market": "TWSE",
-    "three_inst_ratio": 0.44,
-    "change": -0.31
+    "three_inst_ratio": 1.01,
+    "change": -0.31000000000000005
   },
   {
     "code": "00717",
     "name": "富邦美國特別股",
     "market": "TWSE",
     "three_inst_ratio": 0.3,
+    "change": -0.31
+  },
+  {
+    "code": "00650L",
+    "name": "復華香港正2",
+    "market": "TWSE",
+    "three_inst_ratio": 0.44,
     "change": -0.31
   },
   {
@@ -1092,17 +1092,17 @@
     "change": -0.29432857886177877
   },
   {
-    "code": "1909",
-    "name": "榮成",
-    "market": "TWSE",
-    "three_inst_ratio": 7.406263111179774,
-    "change": -0.28999999999999915
-  },
-  {
     "code": "6438",
     "name": "迅得",
     "market": "TWSE",
     "three_inst_ratio": 7.713360410528022,
+    "change": -0.28999999999999915
+  },
+  {
+    "code": "1909",
+    "name": "榮成",
+    "market": "TWSE",
+    "three_inst_ratio": 7.406263111179774,
     "change": -0.28999999999999915
   },
   {
@@ -1281,13 +1281,6 @@
     "change": -0.24493998012825102
   },
   {
-    "code": "4562",
-    "name": "穎漢",
-    "market": "TWSE",
-    "three_inst_ratio": 1.82,
-    "change": -0.24
-  },
-  {
     "code": "00668",
     "name": "國泰美國道瓊",
     "market": "TWSE",
@@ -1295,17 +1288,24 @@
     "change": -0.24
   },
   {
-    "code": "2069",
-    "name": "運錩",
+    "code": "4562",
+    "name": "穎漢",
     "market": "TWSE",
-    "three_inst_ratio": 5.694207063592459,
-    "change": -0.23999999999999932
+    "three_inst_ratio": 1.82,
+    "change": -0.24
   },
   {
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
     "three_inst_ratio": 5.170816571080326,
+    "change": -0.23999999999999932
+  },
+  {
+    "code": "2069",
+    "name": "運錩",
+    "market": "TWSE",
+    "three_inst_ratio": 5.694207063592459,
     "change": -0.23999999999999932
   },
   {

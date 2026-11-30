@@ -161,17 +161,17 @@
     "change": 3.7797169526845797
   },
   {
-    "code": "00657",
-    "name": "國泰日經225",
-    "market": "TWSE",
-    "three_inst_ratio": 11.14,
-    "change": 3.74
-  },
-  {
     "code": "6108",
     "name": "競國",
     "market": "TWSE",
     "three_inst_ratio": 15.310017476371671,
+    "change": 3.74
+  },
+  {
+    "code": "00657",
+    "name": "國泰日經225",
+    "market": "TWSE",
+    "three_inst_ratio": 11.14,
     "change": 3.74
   },
   {
@@ -945,17 +945,17 @@
     "change": 1.1579610436067398
   },
   {
-    "code": "3694",
-    "name": "海華",
-    "market": "TWSE",
-    "three_inst_ratio": 2.07710890107107,
-    "change": 1.1500000000000004
-  },
-  {
     "code": "2471",
     "name": "資通",
     "market": "TWSE",
     "three_inst_ratio": 6.610010581139458,
+    "change": 1.1500000000000004
+  },
+  {
+    "code": "3694",
+    "name": "海華",
+    "market": "TWSE",
+    "three_inst_ratio": 2.07710890107107,
     "change": 1.1500000000000004
   },
   {
@@ -1169,13 +1169,6 @@
     "change": 0.9200000000000002
   },
   {
-    "code": "6443",
-    "name": "元晶",
-    "market": "TWSE",
-    "three_inst_ratio": 10.65,
-    "change": 0.9199999999999999
-  },
-  {
     "code": "00956",
     "name": "中信日經高股息",
     "market": "TWSE",
@@ -1187,6 +1180,13 @@
     "name": "所羅門",
     "market": "TWSE",
     "three_inst_ratio": 5.1313519543811985,
+    "change": 0.9199999999999999
+  },
+  {
+    "code": "6443",
+    "name": "元晶",
+    "market": "TWSE",
+    "three_inst_ratio": 10.65,
     "change": 0.9199999999999999
   },
   {

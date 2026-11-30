@@ -805,17 +805,17 @@
     "change": -2.0199999999999996
   },
   {
-    "code": "9934",
-    "name": "成霖",
-    "market": "TWSE",
-    "three_inst_ratio": 12.53,
-    "change": -2.01
-  },
-  {
     "code": "3130",
     "name": "一零四",
     "market": "TWSE",
     "three_inst_ratio": 13.15218049031807,
+    "change": -2.01
+  },
+  {
+    "code": "9934",
+    "name": "成霖",
+    "market": "TWSE",
+    "three_inst_ratio": 12.53,
     "change": -2.01
   },
   {
@@ -1351,17 +1351,17 @@
     "change": -1.2351418445391715
   },
   {
-    "code": "2913",
-    "name": "農林",
-    "market": "TWSE",
-    "three_inst_ratio": 4.45,
-    "change": -1.21
-  },
-  {
     "code": "9136",
     "name": "巨騰-DR",
     "market": "TWSE",
     "three_inst_ratio": 2.64,
+    "change": -1.21
+  },
+  {
+    "code": "2913",
+    "name": "農林",
+    "market": "TWSE",
+    "three_inst_ratio": 4.45,
     "change": -1.21
   },
   {
@@ -1379,13 +1379,6 @@
     "change": -1.2074828452682453
   },
   {
-    "code": "6695",
-    "name": "芯鼎",
-    "market": "TWSE",
-    "three_inst_ratio": 2.2,
-    "change": -1.19
-  },
-  {
     "code": "5531",
     "name": "鄉林",
     "market": "TWSE",
@@ -1393,10 +1386,17 @@
     "change": -1.19
   },
   {
-    "code": "2506",
-    "name": "太設",
+    "code": "6695",
+    "name": "芯鼎",
     "market": "TWSE",
-    "three_inst_ratio": 3.74,
+    "three_inst_ratio": 2.2,
+    "change": -1.19
+  },
+  {
+    "code": "2342",
+    "name": "茂矽",
+    "market": "TWSE",
+    "three_inst_ratio": 3.08,
     "change": -1.1799999999999997
   }
 ]
