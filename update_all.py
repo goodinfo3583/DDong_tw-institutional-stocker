@@ -1,5 +1,38 @@
 # -*- coding: utf-8 -*-
+"""Update & export Taiwan institutional (三大法人) holdings data.
+
+功能重點：
+- 自動抓 TWSE/TPEX 三大法人日交易 + 外資持股；
+- 以 inst_baseline.csv 為基準點，校正投信 / 自營商持股；
+- 計算三大法人持股比重；
+- 計算多視窗變化：5 / 20 / 60 / 120 日；
+- 輸出 ranking JSON + 每檔股票時序 JSON。
+"""
+import csv
+import json
+import math
+import os
 import time
+from datetime import date, datetime, timedelta
+from io import StringIO
+from typing import Optional
+from zoneinfo import ZoneInfo
+
+import pandas as pd
+import requests
+
+from utils_columns import find_col_any, normalize_columns
+
+DATA_DIR = "data"
+DOCS_DIR = os.path.join("docs", "data")
+TIMESERIES_DIR = os.path.join(DOCS_DIR, "timeseries")
+INST_BASELINE_PATH = os.path.join(DATA_DIR, "inst_baseline.csv")
+
+WINDOWS = [5, 20, 60, 120]
+FLOW_COLUMNS = ["date", "code", "name", "foreign_net", "trust_net", "dealer_net", "market"]
+FOREIGN_COLUMNS = ["date", "code", "name", "market", "total_shares", "foreign_shares", "foreign_ratio"]
+INIT_FETCH_DAYS = 60
+BACKFILL_LOOKBACK_DAYS = 120
 
 HTTP_HEADERS = {
     "User-Agent": (
@@ -9,6 +42,13 @@ HTTP_HEADERS = {
     ),
     "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
 }
+
+
+# ---------- generic helpers ----------
+
+def ensure_dirs():
+    for p in (DATA_DIR, DOCS_DIR, TIMESERIES_DIR):
+        os.makedirs(p, exist_ok=True)
 
 
 def http_get_with_retry(
@@ -35,58 +75,6 @@ def http_get_with_retry(
     raise last_err
 
 
-def get_target_trade_date() -> date:
-    """台北時間 16:30 後抓當天，16:30 前抓昨天；週末往前推到週五。"""
-    now = datetime.now(ZoneInfo("Asia/Taipei"))
-    target = now.date()
-    if now.hour < 16 or (now.hour == 16 and now.minute < 30):
-        target -= timedelta(days=1)
-    while is_weekend(target):
-        target -= timedelta(days=1)
-    return target
-
-
-"""Update & export Taiwan institutional (三大法人) holdings data.
-
-功能重點：
-- 自動抓 TWSE/TPEX 三大法人日交易 + 外資持股；
-- 以 inst_baseline.csv 為基準點，校正投信 / 自營商持股；
-- 計算三大法人持股比重；
-- 計算多視窗變化：5 / 20 / 60 / 120 日；
-- 輸出 ranking JSON + 每檔股票時序 JSON。
-"""
-import json
-import os
-import csv
-from io import StringIO
-from datetime import datetime, timedelta, date
-from zoneinfo import ZoneInfo
-from typing import Optional
-import math
-import requests
-import pandas as pd
-
-from utils_columns import find_col_any, normalize_columns
-
-DATA_DIR = "data"
-DOCS_DIR = os.path.join("docs", "data")
-TIMESERIES_DIR = os.path.join(DOCS_DIR, "timeseries")
-INST_BASELINE_PATH = os.path.join(DATA_DIR, "inst_baseline.csv")
-
-WINDOWS = [5, 20, 60, 120]
-FLOW_COLUMNS = ["date", "code", "name", "foreign_net", "trust_net", "dealer_net", "market"]
-FOREIGN_COLUMNS = ["date", "code", "name", "market", "total_shares", "foreign_shares", "foreign_ratio"]
-INIT_FETCH_DAYS = 60
-BACKFILL_LOOKBACK_DAYS = 120
-
-
-# ---------- generic helpers ----------
-
-def ensure_dirs():
-    for p in (DATA_DIR, DOCS_DIR, TIMESERIES_DIR):
-        os.makedirs(p, exist_ok=True)
-
-
 def get_taipei_today() -> date:
     tz = ZoneInfo("Asia/Taipei")
     return datetime.now(tz).date()
@@ -97,9 +85,11 @@ def is_weekend(d: date) -> bool:
 
 
 def get_target_trade_date() -> date:
-    """用台北時間的「昨天」，週末往前推到最近一個平日。"""
-    today = get_taipei_today()
-    target = today - timedelta(days=1)
+    """台北時間 16:30 後抓當天，16:30 前抓昨天；週末往前推到週五。"""
+    now = datetime.now(ZoneInfo("Asia/Taipei"))
+    target = now.date()
+    if now.hour < 16 or (now.hour == 16 and now.minute < 30):
+        target -= timedelta(days=1)
     while is_weekend(target):
         target -= timedelta(days=1)
     return target
@@ -435,6 +425,8 @@ def fetch_twse_t86(trade_date: date) -> pd.DataFrame:
     return out[FLOW_COLUMNS]
 
 
+# ---------- TWSE: MI_QFIIS (foreign holdings) ----------
+
 def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     """外資及陸資投資持股統計 (MI_QFIIS) for TWSE."""
     datestr = trade_date.strftime("%Y%m%d")
@@ -485,6 +477,15 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     out["market"] = "TWSE"
     return out[FOREIGN_COLUMNS]
 
+
+# ---------- TPEX helpers ----------
+
+def roc_date(d: date) -> str:
+    y = d.year - 1911
+    return f"{y:03d}/{d.month:02d}/{d.day:02d}"
+
+
+# ---------- TPEX: 三大法人 daily flows ----------
 
 def fetch_tpex_flows(trade_date: date) -> pd.DataFrame:
     """上櫃股票三大法人買賣明細."""
@@ -553,6 +554,8 @@ def fetch_tpex_flows(trade_date: date) -> pd.DataFrame:
     return out[FLOW_COLUMNS]
 
 
+# ---------- TPEX: 外資持股比例 (QFII) ----------
+
 def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     """僑外資及陸資持股統計 (上櫃)."""
     url = "https://www.tpex.org.tw/web/stock/3insti/qfii/qfii_result.php"
@@ -600,142 +603,6 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     out["foreign_ratio"] = numeric_series(df.loc[mask, foreign_ratio_col], to_float=True)
     out["date"] = trade_date
     out["market"] = "TPEX"
-    return out[FOREIGN_COLUMNS]
-
-
-# ---------- TPEX helpers ----------
-
-def roc_date(d: date) -> str:
-    y = d.year - 1911
-    return f"{y:03d}/{d.month:02d}/{d.day:02d}"
-
-
-# ---------- TPEX: 三大法人 daily flows ----------
-
-def fetch_tpex_flows(trade_date: date) -> pd.DataFrame:
-    """上櫃股票三大法人買賣明細."""
-    roc = roc_date(trade_date)
-    url = "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php"
-    params = {
-        "d": roc,
-        "l": "zh-tw",
-        "o": "htm",
-        "s": "0",
-        "se": "EW",
-        "t": "D",
-    }
-    resp = requests.get(url, params=params, timeout=20)
-    resp.encoding = "utf-8"
-    try:
-        df = read_first_html_table(resp.text)
-    except Exception:
-        # fallback: 某些頁面結構可直接被 read_html 讀出
-        tables = pd.read_html(StringIO(resp.text))
-        if not tables:
-            return empty_flows_df()
-        df = tables[0]
-
-    df = normalize_columns(df)
-    if df.empty or len(df.columns) == 0:
-        return empty_flows_df()
-
-    code_col = find_col_any(df, ["代號"])
-    name_col = find_col_any(df, ["名稱"])
-
-    col_foreign_ex_net = find_col_any(
-        df,
-        [
-            "外資及陸資(不含外資自營商)買賣超股數",
-            "外資及陸資買賣超股數(不含外資自營商)",
-            "外資及陸資買賣超股數",
-        ],
-    )
-    col_foreign_self_net = find_col_any(df, ["外資自營商買賣超股數"])
-    col_trust_net = find_col_any(df, ["投信買賣超股數"])
-    col_dealer_net = find_col_any(
-        df,
-        [
-            "自營商買賣超股數合計",
-            "自營商買賣超股數",
-        ],
-    )
-
-    df["code"] = df[code_col].astype(str).str.strip().str.zfill(4)
-    df["name"] = df[name_col].astype(str).str.strip()
-
-    foreign_ex = numeric_series(df[col_foreign_ex_net])
-    foreign_self = numeric_series(df[col_foreign_self_net])
-    trust_net = numeric_series(df[col_trust_net])
-    dealer_net = numeric_series(df[col_dealer_net])
-
-    out = pd.DataFrame(
-        {
-            "date": trade_date,
-            "code": df["code"],
-            "name": df["name"],
-            "foreign_net": (foreign_ex + foreign_self),
-            "trust_net": trust_net,
-            "dealer_net": dealer_net,
-            "market": "TPEX",
-        }
-    )
-
-    mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
-    out = out[mask]
-    return out[FLOW_COLUMNS]
-
-
-# ---------- TPEX: 外資持股比例 (QFII) ----------
-
-def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
-    """僑外資及陸資持股統計 (上櫃)."""
-    url = "https://www.tpex.org.tw/web/stock/3insti/qfii/qfii_result.php"
-    params = {
-        "d": roc_date(trade_date),
-        "l": "zh-tw",
-        "o": "data",
-    }
-    resp = requests.get(url, params=params, timeout=20)
-    resp.encoding = "utf-8"
-    try:
-        df = read_csv_table_with_header(resp.text)
-        if df.empty:
-            df = pd.read_csv(
-                StringIO(resp.text),
-                engine="python",
-                on_bad_lines="skip",
-            )
-    except Exception:
-        return empty_foreign_df()
-
-    df = df.dropna(how="all", axis=0)
-    df = df.dropna(how="all", axis=1)
-    df = normalize_columns(df)
-    if df.empty or len(df.columns) == 0:
-        return empty_foreign_df()
-
-    code_col = find_col_any(df, ["證券代號", "代號"])
-    name_col = find_col_any(df, ["證券名稱", "名稱"])
-    shares_col = find_col_any(df, ["發行股數"])
-    foreign_shares_col = find_col_any(df, ["僑外資及陸資持有股數"])
-    foreign_ratio_col = find_col_any(df, ["僑外資及陸資持股比率"])
-
-    out = pd.DataFrame()
-    out["code"] = df[code_col].astype(str).str.strip().str.zfill(4)
-    out["name"] = df[name_col].astype(str).str.strip()
-
-    mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
-    out = out[mask]
-
-    if out.empty:
-        return empty_foreign_df()
-
-    out["total_shares"] = numeric_series(df.loc[mask, shares_col])
-    out["foreign_shares"] = numeric_series(df.loc[mask, foreign_shares_col])
-    out["foreign_ratio"] = numeric_series(df.loc[mask, foreign_ratio_col], to_float=True)
-    out["date"] = trade_date
-    out["market"] = "TPEX"
-
     return out[FOREIGN_COLUMNS]
 
 
@@ -920,16 +787,16 @@ def build_estimated_holdings(
     merged["dealer_ratio_est"] = 0.0
 
     merged.loc[valid, "trust_ratio_est"] = (
-            merged.loc[valid, "trust_shares_est"].astype(float) / denom[valid] * 100.0
+        merged.loc[valid, "trust_shares_est"].astype(float) / denom[valid] * 100.0
     )
     merged.loc[valid, "dealer_ratio_est"] = (
-            merged.loc[valid, "dealer_shares_est"].astype(float) / denom[valid] * 100.0
+        merged.loc[valid, "dealer_shares_est"].astype(float) / denom[valid] * 100.0
     )
 
     merged["foreign_ratio"] = merged["foreign_ratio"].fillna(0.0)
 
     merged["three_inst_ratio_est"] = (
-            merged["foreign_ratio"] + merged["trust_ratio_est"] + merged["dealer_ratio_est"]
+        merged["foreign_ratio"] + merged["trust_ratio_est"] + merged["dealer_ratio_est"]
     )
     return merged
 
@@ -974,7 +841,6 @@ def export_change_rankings(
         return
     latest = merged[merged["date"] == latest_date].copy()
 
-    import json
     os.makedirs(out_dir, exist_ok=True)
 
     for w in windows:
@@ -1013,6 +879,7 @@ def export_change_rankings(
             json.dump(up_json, f, ensure_ascii=False, indent=2)
         with open(down_path, "w", encoding="utf-8") as f:
             json.dump(down_json, f, ensure_ascii=False, indent=2)
+
 
 def clean_float(val, default: float = 0.0) -> float:
     """把 NaN / inf / 非數字 清成 safe float，避免寫出非法 JSON。"""
