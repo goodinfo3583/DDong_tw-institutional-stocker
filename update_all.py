@@ -1,4 +1,51 @@
 # -*- coding: utf-8 -*-
+import time
+
+HTTP_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+}
+
+
+def http_get_with_retry(
+    url: str,
+    params: dict,
+    timeout: int = 40,
+    retries: int = 3,
+    pause: float = 1.5,
+) -> requests.Response:
+    """帶 User-Agent、節流與指數退避重試的 GET 請求。"""
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            time.sleep(pause)
+            resp = requests.get(
+                url, params=params, headers=HTTP_HEADERS, timeout=timeout
+            )
+            resp.raise_for_status()
+            return resp
+        except requests.RequestException as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(3.0 * attempt)
+    raise last_err
+
+
+def get_target_trade_date() -> date:
+    """台北時間 16:30 後抓當天，16:30 前抓昨天；週末往前推到週五。"""
+    now = datetime.now(ZoneInfo("Asia/Taipei"))
+    target = now.date()
+    if now.hour < 16 or (now.hour == 16 and now.minute < 30):
+        target -= timedelta(days=1)
+    while is_weekend(target):
+        target -= timedelta(days=1)
+    return target
+
+
 """Update & export Taiwan institutional (三大法人) holdings data.
 
 功能重點：
@@ -169,6 +216,43 @@ def read_csv_table_with_header(text: str) -> pd.DataFrame:
     return pd.DataFrame(body, columns=header)
 
 
+def _safe_span(val) -> int:
+    try:
+        n = int(val)
+        return n if n >= 1 else 1
+    except (TypeError, ValueError):
+        return 1
+
+
+def _expand_html_rows(trs) -> list[list[str]]:
+    """展開 HTML 表格列（正確處理 colspan / rowspan）。"""
+    grid: list[list[Optional[str]]] = []
+    for r_idx, tr in enumerate(trs):
+        while len(grid) <= r_idx:
+            grid.append([])
+        c_idx = 0
+        for cell in tr.find_all(["th", "td"]):
+            while c_idx < len(grid[r_idx]) and grid[r_idx][c_idx] is not None:
+                c_idx += 1
+            text = cell.get_text(" ", strip=True)
+            rowspan = _safe_span(cell.get("rowspan"))
+            colspan = _safe_span(cell.get("colspan"))
+            for dr in range(rowspan):
+                while len(grid) <= r_idx + dr:
+                    grid.append([])
+                row = grid[r_idx + dr]
+                while len(row) < c_idx + colspan:
+                    row.append(None)
+                for dc in range(colspan):
+                    row[c_idx + dc] = text
+            c_idx += colspan
+    width = max((len(r) for r in grid), default=0)
+    return [
+        [(v or "").strip() for v in r] + [""] * (width - len(r))
+        for r in grid
+    ]
+
+
 def read_first_html_table(text: str) -> pd.DataFrame:
     from bs4 import BeautifulSoup
 
@@ -177,39 +261,64 @@ def read_first_html_table(text: str) -> pd.DataFrame:
     if table is None:
         return pd.DataFrame()
 
-    rows: list[list[str]] = []
-    for tr in table.find_all("tr"):
-        cells = tr.find_all(["th", "td"])
-        if not cells:
-            continue
-        rows.append([cell.get_text(" ", strip=True) for cell in cells])
+    thead = table.find("thead")
+    tbody = table.find("tbody")
 
-    if not rows:
-        return pd.DataFrame()
+    if thead is not None:
+        raw_header_rows = _expand_html_rows(thead.find_all("tr"))
+        if not raw_header_rows:
+            return pd.DataFrame()
+        start_idx = 0
+        for idx, row in enumerate(raw_header_rows):
+            joined = "".join(row)
+            if ("代號" in joined) or ("證券代號" in joined):
+                start_idx = idx
+                break
+        header_rows = raw_header_rows[start_idx:]
+        body_rows = _expand_html_rows(tbody.find_all("tr")) if tbody is not None else []
+    else:
+        all_rows = _expand_html_rows(table.find_all("tr"))
+        if not all_rows:
+            return pd.DataFrame()
+        header_idx = 0
+        for idx, row in enumerate(all_rows[:20]):
+            joined = "".join(row)
+            if (("代號" in joined) or ("證券代號" in joined)) and (
+                ("名稱" in joined) or ("證券名稱" in joined)
+            ):
+                header_idx = idx
+                break
+        header_rows = [all_rows[header_idx]]
+        next_idx = header_idx + 1
+        if next_idx < len(all_rows):
+            next_joined = "".join(all_rows[next_idx])
+            if ("買進" in next_joined) or ("買賣超" in next_joined):
+                header_rows.append(all_rows[next_idx])
+                next_idx += 1
+        body_rows = all_rows[next_idx:]
 
-    header_idx = 0
-    for idx, row in enumerate(rows[:20]):
-        joined = "".join(row)
-        has_code = ("代號" in joined) or ("證券代號" in joined)
-        has_name = ("名稱" in joined) or ("證券名稱" in joined)
-        if has_code and has_name:
-            header_idx = idx
-            break
-
-    header = [str(x).strip() for x in rows[header_idx]]
-    width = len(header)
+    width = max((len(r) for r in header_rows), default=0)
     if width == 0:
         return pd.DataFrame()
 
+    header: list[str] = []
+    for col_i in range(width):
+        parts: list[str] = []
+        for r in header_rows:
+            val = r[col_i].strip() if col_i < len(r) else ""
+            if val and (not parts or parts[-1] != val):
+                parts.append(val)
+        header.append("".join(parts))
+
     body: list[list[str]] = []
-    for row in rows[header_idx + 1:]:
+    for row in body_rows:
         if not any(str(x).strip() for x in row):
             continue
         if len(row) < width:
             row = row + [""] * (width - len(row))
         elif len(row) > width:
             row = row[:width]
-        body.append([str(x).strip() for x in row])
+        body.append(row)
 
     return pd.DataFrame(body, columns=header)
 
@@ -257,21 +366,23 @@ def calc_fetch_dates(
 # ---------- TWSE: T86 (daily flows) ----------
 
 def fetch_twse_t86(trade_date: date) -> pd.DataFrame:
-    """三大法人買賣超統計資訊 (T86) for TWSE.
-
-    注意：/fund/T86 是 Big5 編碼，必須用 cp950 解碼，否則欄位會是亂碼。
-    """
+    """三大法人買賣超統計資訊 (T86) for TWSE."""
     datestr = trade_date.strftime("%Y%m%d")
-    url = "https://www.twse.com.tw/fund/T86"
+    url = "https://www.twse.com.tw/rwd/zh/fund/T86"
     params = {
         "response": "csv",
         "date": datestr,
         "selectType": "ALLBUT0999",
     }
-    resp = requests.get(url, params=params, timeout=20)
-
+    resp = http_get_with_retry(url, params=params)
     csv_text = resp.content.decode("cp950", errors="ignore")
-    df = pd.read_csv(StringIO(csv_text), header=1)
+    if "證券代號" not in csv_text:
+        return empty_flows_df()
+
+    try:
+        df = pd.read_csv(StringIO(csv_text), header=1)
+    except Exception:
+        df = read_csv_table_with_header(csv_text)
 
     df = df.dropna(how="all", axis=0)
     df = df.dropna(how="all", axis=1)
@@ -282,7 +393,6 @@ def fetch_twse_t86(trade_date: date) -> pd.DataFrame:
 
     code_col = find_col_any(df, ["證券代號"])
     name_col = find_col_any(df, ["證券名稱"])
-
     col_foreign_ex_net = find_col_any(
         df,
         [
@@ -295,10 +405,8 @@ def fetch_twse_t86(trade_date: date) -> pd.DataFrame:
     col_trust_net = find_col_any(df, ["投信買賣超股數"])
     col_dealer_net = find_col_any(
         df,
-        [
-            "自營商買賣超股數合計",
-            "自營商買賣超股數",
-        ],
+        ["自營商買賣超股數合計", "自營商買賣超股數"],
+        exclude=["外資", "自行買賣", "避險"],
     )
 
     df["code"] = df[code_col].astype(str).str.replace("=", "").str.replace('"', "")
@@ -327,13 +435,8 @@ def fetch_twse_t86(trade_date: date) -> pd.DataFrame:
     return out[FLOW_COLUMNS]
 
 
-# ---------- TWSE: MI_QFIIS (foreign holdings) ----------
-
 def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
-    """外資及陸資投資持股統計 (MI_QFIIS) for TWSE.
-
-    若當日查無資料或格式異常，直接回傳空 DataFrame，避免後續 find_col_any 崩潰。
-    """
+    """外資及陸資投資持股統計 (MI_QFIIS) for TWSE."""
     datestr = trade_date.strftime("%Y%m%d")
     url = "https://www.twse.com.tw/rwd/zh/fund/MI_QFIIS"
     params = {
@@ -341,10 +444,10 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
         "date": datestr,
         "selectType": "ALLBUT0999",
     }
-    resp = requests.get(url, params=params, timeout=20)
-
-    # TWSE MI_QFIIS is Big5/CP950 encoded, not UTF-8
+    resp = http_get_with_retry(url, params=params)
     csv_text = resp.content.decode("cp950", errors="ignore")
+    if "證券代號" not in csv_text:
+        return empty_foreign_df()
 
     try:
         df = pd.read_csv(StringIO(csv_text), header=1)
@@ -365,12 +468,13 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     foreign_ratio_col = find_col_any(df, ["全體外資及陸資持股比率"])
 
     out = pd.DataFrame()
-    out["code"] = df[code_col].astype(str).str.replace("=", "").str.replace('"', "").str.strip().str.zfill(4)
+    out["code"] = (
+        df[code_col].astype(str).str.replace("=", "").str.replace('"', "").str.strip().str.zfill(4)
+    )
     out["name"] = df[name_col].astype(str).str.strip()
 
     mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
     out = out[mask]
-
     if out.empty:
         return empty_foreign_df()
 
@@ -379,7 +483,123 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     out["foreign_ratio"] = numeric_series(df.loc[mask, foreign_ratio_col], to_float=True)
     out["date"] = trade_date
     out["market"] = "TWSE"
+    return out[FOREIGN_COLUMNS]
 
+
+def fetch_tpex_flows(trade_date: date) -> pd.DataFrame:
+    """上櫃股票三大法人買賣明細."""
+    roc = roc_date(trade_date)
+    url = "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php"
+    params = {
+        "d": roc,
+        "l": "zh-tw",
+        "o": "htm",
+        "s": "0",
+        "se": "EW",
+        "t": "D",
+    }
+    resp = http_get_with_retry(url, params=params)
+    resp.encoding = "utf-8"
+
+    df = read_first_html_table(resp.text)
+    df = normalize_columns(df)
+    if df.empty or len(df.columns) == 0:
+        return empty_flows_df()
+
+    code_col = find_col_any(df, ["代號", "證券代號"])
+    name_col = find_col_any(df, ["名稱", "證券名稱"])
+    col_foreign_ex_net = find_col_any(
+        df,
+        [
+            "外資及陸資(不含外資自營商)買賣超股數",
+            "外資及陸資(不含外資自營商)買賣超",
+            "外資及陸資買賣超股數(不含外資自營商)",
+            "外資及陸資買賣超股數",
+            "外資及陸資買賣超",
+        ],
+    )
+    col_foreign_self_net = find_col_any(
+        df, ["外資自營商買賣超股數", "外資自營商買賣超"]
+    )
+    col_trust_net = find_col_any(df, ["投信買賣超股數", "投信買賣超"])
+    col_dealer_net = find_col_any(
+        df,
+        ["自營商買賣超股數合計", "自營商買賣超股數", "自營商買賣超"],
+        exclude=["外資", "自行買賣", "避險"],
+    )
+
+    df["code"] = df[code_col].astype(str).str.strip().str.zfill(4)
+    df["name"] = df[name_col].astype(str).str.strip()
+
+    foreign_ex = numeric_series(df[col_foreign_ex_net])
+    foreign_self = numeric_series(df[col_foreign_self_net])
+    trust_net = numeric_series(df[col_trust_net])
+    dealer_net = numeric_series(df[col_dealer_net])
+
+    out = pd.DataFrame(
+        {
+            "date": trade_date,
+            "code": df["code"],
+            "name": df["name"],
+            "foreign_net": (foreign_ex + foreign_self),
+            "trust_net": trust_net,
+            "dealer_net": dealer_net,
+            "market": "TPEX",
+        }
+    )
+
+    mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
+    out = out[mask]
+    return out[FLOW_COLUMNS]
+
+
+def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
+    """僑外資及陸資持股統計 (上櫃)."""
+    url = "https://www.tpex.org.tw/web/stock/3insti/qfii/qfii_result.php"
+    params = {
+        "d": roc_date(trade_date),
+        "l": "zh-tw",
+        "o": "data",
+    }
+    resp = http_get_with_retry(url, params=params)
+    resp.encoding = "utf-8"
+    try:
+        df = read_csv_table_with_header(resp.text)
+        if df.empty:
+            df = pd.read_csv(
+                StringIO(resp.text),
+                engine="python",
+                on_bad_lines="skip",
+            )
+    except Exception:
+        return empty_foreign_df()
+
+    df = df.dropna(how="all", axis=0)
+    df = df.dropna(how="all", axis=1)
+    df = normalize_columns(df)
+    if df.empty or len(df.columns) == 0:
+        return empty_foreign_df()
+
+    code_col = find_col_any(df, ["證券代號", "代號"])
+    name_col = find_col_any(df, ["證券名稱", "名稱"])
+    shares_col = find_col_any(df, ["發行股數"])
+    foreign_shares_col = find_col_any(df, ["僑外資及陸資持有股數"])
+    foreign_ratio_col = find_col_any(df, ["僑外資及陸資持股比率"])
+
+    out = pd.DataFrame()
+    out["code"] = df[code_col].astype(str).str.strip().str.zfill(4)
+    out["name"] = df[name_col].astype(str).str.strip()
+
+    mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
+    out = out[mask]
+    if out.empty:
+        return empty_foreign_df()
+
+    out["total_shares"] = numeric_series(df.loc[mask, shares_col])
+    out["foreign_shares"] = numeric_series(df.loc[mask, foreign_shares_col])
+    out["foreign_ratio"] = numeric_series(df.loc[mask, foreign_ratio_col], to_float=True)
+    out["date"] = trade_date
+    out["market"] = "TPEX"
     return out[FOREIGN_COLUMNS]
 
 
