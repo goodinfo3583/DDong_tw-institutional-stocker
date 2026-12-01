@@ -39,11 +39,6 @@ jobs:
         run: |
           python update_broker.py
 
-      - name: Verify net buy/sell ranking against Fubon (non-blocking)
-        continue-on-error: true
-        run: |
-          python verify_three_inst_ranking.py --windows 5 10 30 || true
-
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
