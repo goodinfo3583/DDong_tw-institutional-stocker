@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.66,
     "three_inst_ratio_change_20": 0.050000000000000044
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1805",
+    "name": "寶徠",
+    "market": "TWSE",
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0014818057774199545,
+    "three_inst_ratio": 0.65148180577742,
+    "three_inst_ratio_change_20": 0.04148180577742
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1805",
+    "name": "寶徠",
+    "market": "TWSE",
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0007409028887099772,
+    "three_inst_ratio": 0.65074090288871,
+    "three_inst_ratio_change_20": 0.04074090288871002
   }
 ]

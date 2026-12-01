@@ -1813,5 +1813,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8082988252413594,
     "three_inst_ratio_change_20": 0.630759054891157
+  },
+  {
+    "date": "2026-11-30",
+    "code": "7822",
+    "name": "倍利科",
+    "market": "TWSE",
+    "foreign_ratio": 1.82,
+    "trust_ratio": 0.13829882524135953,
+    "dealer_ratio": -7.682048696155506e-05,
+    "three_inst_ratio": 1.9582220047543981,
+    "three_inst_ratio_change_20": 0.7606822344041957
+  },
+  {
+    "date": "2026-12-01",
+    "code": "7822",
+    "name": "倍利科",
+    "market": "TWSE",
+    "foreign_ratio": 1.76,
+    "trust_ratio": 0.13829882524135953,
+    "dealer_ratio": 0.0156252870479803,
+    "three_inst_ratio": 1.9139241122893398,
+    "three_inst_ratio_change_20": 0.7019945998270485
   }
 ]

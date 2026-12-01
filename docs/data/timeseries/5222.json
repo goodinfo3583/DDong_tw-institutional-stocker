@@ -3243,5 +3243,27 @@
     "dealer_ratio": -0.0029965699761767693,
     "three_inst_ratio": 3.4232121052637097,
     "three_inst_ratio_change_20": 0.04916962948361148
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5222",
+    "name": "全訊",
+    "market": "TWSE",
+    "foreign_ratio": 2.89,
+    "trust_ratio": 0.5262086752398867,
+    "dealer_ratio": 0.000997857802066864,
+    "three_inst_ratio": 3.417206533041954,
+    "three_inst_ratio_change_20": 0.05316405726185591
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5222",
+    "name": "全訊",
+    "market": "TWSE",
+    "foreign_ratio": 2.88,
+    "trust_ratio": 0.5262086752398867,
+    "dealer_ratio": -0.0022524217654262047,
+    "three_inst_ratio": 3.4039562534744605,
+    "three_inst_ratio_change_20": 0.009913777694362302
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 51.10762828116289,
     "three_inst_ratio_change_20": 0.8100000000000023
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5284",
+    "name": "jpp-KY",
+    "market": "TWSE",
+    "foreign_ratio": 51.03,
+    "trust_ratio": 0.17762828116288792,
+    "dealer_ratio": 0.0003554415370031959,
+    "three_inst_ratio": 51.20798372269989,
+    "three_inst_ratio_change_20": 1.0803554415370016
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5284",
+    "name": "jpp-KY",
+    "market": "TWSE",
+    "foreign_ratio": 50.93,
+    "trust_ratio": 0.17762828116288792,
+    "dealer_ratio": 0.0013945639895686613,
+    "three_inst_ratio": 51.10902284515246,
+    "three_inst_ratio_change_20": 1.0813945639895692
   }
 ]

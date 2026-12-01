@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4,
     "three_inst_ratio_change_20": 0.3599999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3447",
+    "name": "展達",
+    "market": "TWSE",
+    "foreign_ratio": 1.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.43,
+    "three_inst_ratio_change_20": 0.3699999999999999
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3447",
+    "name": "展達",
+    "market": "TWSE",
+    "foreign_ratio": 1.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0012911702547427266,
+    "three_inst_ratio": 1.4287088297452573,
+    "three_inst_ratio_change_20": 0.3687088297452572
   }
 ]

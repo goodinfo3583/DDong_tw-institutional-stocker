@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.94,
     "three_inst_ratio_change_20": 0.21999999999999997
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00648R",
+    "name": "元大S&P500反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.94,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.18221480816117028,
+    "three_inst_ratio": 1.1222148081611703,
+    "three_inst_ratio_change_20": 0.4022148081611703
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00648R",
+    "name": "元大S&P500反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.94,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.28058433850891823,
+    "three_inst_ratio": 1.2205843385089181,
+    "three_inst_ratio_change_20": 0.5005843385089181
   }
 ]

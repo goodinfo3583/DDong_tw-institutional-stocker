@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.31,
     "three_inst_ratio_change_20": 0.38
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00885",
+    "name": "富邦越南",
+    "market": "TWSE",
+    "foreign_ratio": 1.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.007744154207626858,
+    "three_inst_ratio": 1.372255845792373,
+    "three_inst_ratio_change_20": 0.5422558457923731
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00885",
+    "name": "富邦越南",
+    "market": "TWSE",
+    "foreign_ratio": 1.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.27878283321652036,
+    "three_inst_ratio": 1.7087828332165202,
+    "three_inst_ratio_change_20": 0.8287828332165202
   }
 ]

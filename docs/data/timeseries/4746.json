@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.417506771701625,
     "three_inst_ratio_change_20": -0.4800000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4746",
+    "name": "台耀",
+    "market": "TWSE",
+    "foreign_ratio": 8.96,
+    "trust_ratio": 0.3875067717016245,
+    "dealer_ratio": -0.0016631191918524656,
+    "three_inst_ratio": 9.345843652509773,
+    "three_inst_ratio_change_20": -0.5416631191918508
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4746",
+    "name": "台耀",
+    "market": "TWSE",
+    "foreign_ratio": 8.95,
+    "trust_ratio": 0.3875067717016245,
+    "dealer_ratio": -0.003326238383704931,
+    "three_inst_ratio": 9.334180533317918,
+    "three_inst_ratio_change_20": -0.4733262383837076
   }
 ]

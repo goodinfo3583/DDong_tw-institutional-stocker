@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.08,
     "three_inst_ratio_change_20": 0.27
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2342",
+    "name": "茂矽",
+    "market": "TWSE",
+    "foreign_ratio": 3.12,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.006355068549183997,
+    "three_inst_ratio": 3.113644931450816,
+    "three_inst_ratio_change_20": 0.1336449314508159
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2342",
+    "name": "茂矽",
+    "market": "TWSE",
+    "foreign_ratio": 3.22,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.006343627137513132,
+    "three_inst_ratio": 3.213656372862487,
+    "three_inst_ratio_change_20": 0.46365637286248695
   }
 ]

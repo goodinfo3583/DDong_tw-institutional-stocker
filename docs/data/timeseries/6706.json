@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.345873336934913,
     "three_inst_ratio_change_20": 0.826416996604598
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6706",
+    "name": "惠特",
+    "market": "TWSE",
+    "foreign_ratio": 10.06,
+    "trust_ratio": 2.775873336934913,
+    "dealer_ratio": 0.05930321208333182,
+    "three_inst_ratio": 12.895176549018245,
+    "three_inst_ratio_change_20": 1.22572020868793
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6706",
+    "name": "惠特",
+    "market": "TWSE",
+    "foreign_ratio": 9.68,
+    "trust_ratio": 2.775873336934913,
+    "dealer_ratio": 0.11464201296861513,
+    "three_inst_ratio": 12.570515349903527,
+    "three_inst_ratio_change_20": 0.5210590095732108
   }
 ]

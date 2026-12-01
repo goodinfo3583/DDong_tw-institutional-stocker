@@ -3254,5 +3254,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.060007293901123,
     "three_inst_ratio_change_20": -1.5700000000000003
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3356",
+    "name": "奇偶",
+    "market": "TWSE",
+    "foreign_ratio": 8.06,
+    "trust_ratio": 7.293901122884407e-06,
+    "dealer_ratio": 0.0029175604491537633,
+    "three_inst_ratio": 8.062924854350277,
+    "three_inst_ratio_change_20": -1.4470824395508455
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3356",
+    "name": "奇偶",
+    "market": "TWSE",
+    "foreign_ratio": 8.07,
+    "trust_ratio": 7.293901122884407e-06,
+    "dealer_ratio": 0.0029175604491537633,
+    "three_inst_ratio": 8.072924854350276,
+    "three_inst_ratio_change_20": -1.2070824395508453
   }
 ]

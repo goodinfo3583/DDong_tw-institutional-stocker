@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.62,
     "three_inst_ratio_change_20": -0.040000000000000036
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00932",
+    "name": "兆豐永續高息等權",
+    "market": "TWSE",
+    "foreign_ratio": 0.7,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.012392963098935336,
+    "three_inst_ratio": 0.6876070369010646,
+    "three_inst_ratio_change_20": 0.017607036901064577
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00932",
+    "name": "兆豐永續高息等權",
+    "market": "TWSE",
+    "foreign_ratio": 0.71,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.03701914013276048,
+    "three_inst_ratio": 0.7470191401327605,
+    "three_inst_ratio_change_20": 0.05701914013276055
   }
 ]

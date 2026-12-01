@@ -878,5 +878,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.068144189458241,
     "three_inst_ratio_change_20": -0.9176547880246266
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00410A",
+    "name": "主動永豐科技趨勢",
+    "market": "TWSE",
+    "foreign_ratio": 5.34,
+    "trust_ratio": 2.885007129761662,
+    "dealer_ratio": -3.005883581177429,
+    "three_inst_ratio": 5.219123548584234,
+    "three_inst_ratio_change_20": -0.2503179871923802
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00410A",
+    "name": "主動永豐科技趨勢",
+    "market": "TWSE",
+    "foreign_ratio": 5.55,
+    "trust_ratio": 2.7653031338475054,
+    "dealer_ratio": -4.2538484818900715,
+    "three_inst_ratio": 4.061454651957434,
+    "three_inst_ratio_change_20": 1.1601671911763027
   }
 ]

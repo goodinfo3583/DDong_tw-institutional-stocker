@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.1082613746307146,
     "three_inst_ratio_change_20": 0.04999999999999982
+  },
+  {
+    "date": "2026-11-30",
+    "code": "9937",
+    "name": "全國",
+    "market": "TWSE",
+    "foreign_ratio": 1.94,
+    "trust_ratio": 0.1682613746307148,
+    "dealer_ratio": -0.0003235795665975285,
+    "three_inst_ratio": 2.107937795064117,
+    "three_inst_ratio_change_20": 0.049676420433402146
+  },
+  {
+    "date": "2026-12-01",
+    "code": "9937",
+    "name": "全國",
+    "market": "TWSE",
+    "foreign_ratio": 1.93,
+    "trust_ratio": 0.1682613746307148,
+    "dealer_ratio": -0.000647159133195057,
+    "three_inst_ratio": 2.09761421549752,
+    "three_inst_ratio_change_20": 0.02935284086680534
   }
 ]

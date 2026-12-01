@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.677240322812352,
     "three_inst_ratio_change_20": 0.1818072209027477
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5880",
+    "name": "合庫金",
+    "market": "TWSE",
+    "foreign_ratio": 18.14,
+    "trust_ratio": 0.536887176915081,
+    "dealer_ratio": -0.0007842488089131156,
+    "three_inst_ratio": 18.676102928106168,
+    "three_inst_ratio_change_20": 0.15316162624647234
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5880",
+    "name": "合庫金",
+    "market": "TWSE",
+    "foreign_ratio": 18.12,
+    "trust_ratio": 0.536656976633215,
+    "dealer_ratio": -0.0030890264742149593,
+    "three_inst_ratio": 18.653567950159,
+    "three_inst_ratio_change_20": 0.13627772946081151
   }
 ]

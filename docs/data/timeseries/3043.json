@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.03,
     "three_inst_ratio_change_20": -0.03000000000000025
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3043",
+    "name": "科風",
+    "market": "TWSE",
+    "foreign_ratio": 2.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0051314110759558135,
+    "three_inst_ratio": 2.014868588924044,
+    "three_inst_ratio_change_20": -0.06513141107595599
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3043",
+    "name": "科風",
+    "market": "TWSE",
+    "foreign_ratio": 2.03,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.010262822151911627,
+    "three_inst_ratio": 2.0402628221519112,
+    "three_inst_ratio_change_20": -0.009737177848088585
   }
 ]

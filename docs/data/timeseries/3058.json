@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.99,
     "three_inst_ratio_change_20": -0.11999999999999988
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3058",
+    "name": "立德",
+    "market": "TWSE",
+    "foreign_ratio": 1.97,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.97,
+    "three_inst_ratio_change_20": -0.13000000000000012
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3058",
+    "name": "立德",
+    "market": "TWSE",
+    "foreign_ratio": 1.99,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0004957298352507825,
+    "three_inst_ratio": 1.9904957298352508,
+    "three_inst_ratio_change_20": -0.06950427016474925
   }
 ]

@@ -1560,5 +1560,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.98,
     "three_inst_ratio_change_20": 1.0699999999999998
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00999A",
+    "name": "主動野村臺灣高息",
+    "market": "TWSE",
+    "foreign_ratio": 2.05,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.06440000485066935,
+    "three_inst_ratio": 2.114400004850669,
+    "three_inst_ratio_change_20": 1.024400004850669
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00999A",
+    "name": "主動野村臺灣高息",
+    "market": "TWSE",
+    "foreign_ratio": 2.22,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.2398578567317496,
+    "three_inst_ratio": 2.45985785673175,
+    "three_inst_ratio_change_20": 1.5698578567317498
   }
 ]

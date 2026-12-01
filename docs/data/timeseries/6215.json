@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.990008380253474,
     "three_inst_ratio_change_20": 2.1500000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6215",
+    "name": "和椿",
+    "market": "TWSE",
+    "foreign_ratio": 8.99,
+    "trust_ratio": 8.380253474653618e-06,
+    "dealer_ratio": -0.009528348200681163,
+    "three_inst_ratio": 8.980480032052792,
+    "three_inst_ratio_change_20": 2.080471651799318
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6215",
+    "name": "和椿",
+    "market": "TWSE",
+    "foreign_ratio": 8.57,
+    "trust_ratio": 8.392813099857582e-06,
+    "dealer_ratio": -0.002408737359659126,
+    "three_inst_ratio": 8.567599655453442,
+    "three_inst_ratio_change_20": 1.7075912751999676
   }
 ]

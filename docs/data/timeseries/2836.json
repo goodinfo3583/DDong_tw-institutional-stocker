@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.238654696082815,
     "three_inst_ratio_change_20": -0.1899999999999995
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2836",
+    "name": "高雄銀",
+    "market": "TWSE",
+    "foreign_ratio": 7.2,
+    "trust_ratio": -0.001345303917185506,
+    "dealer_ratio": -0.0017758011706848677,
+    "three_inst_ratio": 7.19687889491213,
+    "three_inst_ratio_change_20": -0.24177580117068498
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2836",
+    "name": "高雄銀",
+    "market": "TWSE",
+    "foreign_ratio": 7.19,
+    "trust_ratio": -0.001345303917185506,
+    "dealer_ratio": -0.0031799217751297243,
+    "three_inst_ratio": 7.185474774307686,
+    "three_inst_ratio_change_20": -0.22317992177512913
   }
 ]

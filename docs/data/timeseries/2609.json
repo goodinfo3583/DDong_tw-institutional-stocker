@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.803359150269586,
     "three_inst_ratio_change_20": 0.5289867298836413
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2609",
+    "name": "陽明",
+    "market": "TWSE",
+    "foreign_ratio": 29.69,
+    "trust_ratio": -8.897442658549254,
+    "dealer_ratio": -0.0007038449627966005,
+    "three_inst_ratio": 20.79185349648795,
+    "three_inst_ratio_change_20": 0.3476242562482206
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2609",
+    "name": "陽明",
+    "market": "TWSE",
+    "foreign_ratio": 29.68,
+    "trust_ratio": -8.835760651556948,
+    "dealer_ratio": 0.0018189892136296379,
+    "three_inst_ratio": 20.846058337656682,
+    "three_inst_ratio_change_20": 0.3217718253584714
   }
 ]

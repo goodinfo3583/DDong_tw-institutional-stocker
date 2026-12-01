@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0,
     "three_inst_ratio_change_20": -0.31000000000000005
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1540",
+    "name": "喬福",
+    "market": "TWSE",
+    "foreign_ratio": 1.03,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.03,
+    "three_inst_ratio_change_20": -0.31000000000000005
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1540",
+    "name": "喬福",
+    "market": "TWSE",
+    "foreign_ratio": 1.03,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0011699517273237499,
+    "three_inst_ratio": 1.0311699517273238,
+    "three_inst_ratio_change_20": -0.2588300482726762
   }
 ]

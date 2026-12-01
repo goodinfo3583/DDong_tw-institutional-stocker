@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.82,
     "three_inst_ratio_change_20": -0.55
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2537",
+    "name": "聯上發",
+    "market": "TWSE",
+    "foreign_ratio": 1.81,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.001330858845301284,
+    "three_inst_ratio": 1.8113308588453014,
+    "three_inst_ratio_change_20": -0.5486691411546984
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2537",
+    "name": "聯上發",
+    "market": "TWSE",
+    "foreign_ratio": 1.76,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.011645014896386235,
+    "three_inst_ratio": 1.7716450148963863,
+    "three_inst_ratio_change_20": -0.5483549851036136
   }
 ]

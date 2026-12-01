@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.03,
     "three_inst_ratio_change_20": -2.120000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4771",
+    "name": "望隼",
+    "market": "TWSE",
+    "foreign_ratio": 9.06,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.003065985109532318,
+    "three_inst_ratio": 9.056934014890468,
+    "three_inst_ratio_change_20": -2.083065985109533
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4771",
+    "name": "望隼",
+    "market": "TWSE",
+    "foreign_ratio": 9.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0013456267980725173,
+    "three_inst_ratio": 9.008654373201928,
+    "three_inst_ratio_change_20": -2.2213456267980725
   }
 ]

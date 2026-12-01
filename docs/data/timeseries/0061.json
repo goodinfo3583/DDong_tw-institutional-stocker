@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": -0.027827315264412622,
     "three_inst_ratio_change_20": -1.9551828717745723
+  },
+  {
+    "date": "2026-11-30",
+    "code": "0061",
+    "name": "元大寶滬深",
+    "market": "TWSE",
+    "foreign_ratio": 2.38,
+    "trust_ratio": -2.4278273152644125,
+    "dealer_ratio": 0.06704886554250905,
+    "three_inst_ratio": 0.01922155027809641,
+    "three_inst_ratio_change_20": -1.8981340062320635
+  },
+  {
+    "date": "2026-12-01",
+    "code": "0061",
+    "name": "元大寶滬深",
+    "market": "TWSE",
+    "foreign_ratio": 2.34,
+    "trust_ratio": -2.4278273152644125,
+    "dealer_ratio": 0.16891277478590977,
+    "three_inst_ratio": 0.0810854595214971,
+    "three_inst_ratio_change_20": -1.8762700969886628
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.67,
     "three_inst_ratio_change_20": 0.15000000000000002
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00728",
+    "name": "第一金工業30",
+    "market": "TWSE",
+    "foreign_ratio": 0.71,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.032665380858151946,
+    "three_inst_ratio": 0.677334619141848,
+    "three_inst_ratio_change_20": 0.19733461914184802
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00728",
+    "name": "第一金工業30",
+    "market": "TWSE",
+    "foreign_ratio": 0.67,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.2479726888157732,
+    "three_inst_ratio": 0.9179726888157732,
+    "three_inst_ratio_change_20": 0.33797268881577325
   }
 ]

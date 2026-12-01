@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": -0.8378112846952154,
     "three_inst_ratio_change_20": 0.14267436535704137
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00757",
+    "name": "統一FANG+",
+    "market": "TWSE",
+    "foreign_ratio": 0.61,
+    "trust_ratio": -1.4967241924454215,
+    "dealer_ratio": -0.09167150745972338,
+    "three_inst_ratio": -0.978395699905145,
+    "three_inst_ratio_change_20": -0.017910049852888132
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00757",
+    "name": "統一FANG+",
+    "market": "TWSE",
+    "foreign_ratio": 0.62,
+    "trust_ratio": -1.4967241924454215,
+    "dealer_ratio": -0.23855746817944512,
+    "three_inst_ratio": -1.1152816606248668,
+    "three_inst_ratio_change_20": -1.0290466609600697
   }
 ]

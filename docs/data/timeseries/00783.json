@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.69,
     "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00783",
+    "name": "富邦中証500",
+    "market": "TWSE",
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.4988447749302882,
+    "three_inst_ratio": 2.1911552250697115,
+    "three_inst_ratio_change_20": -1.4988447749302884
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00783",
+    "name": "富邦中証500",
+    "market": "TWSE",
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.5009294914354003,
+    "three_inst_ratio": 2.1890705085645994,
+    "three_inst_ratio_change_20": -1.5009294914354006
   }
 ]

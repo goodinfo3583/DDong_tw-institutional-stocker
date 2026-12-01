@@ -1351,5 +1351,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.61,
     "three_inst_ratio_change_20": 0.75
+  },
+  {
+    "date": "2026-11-30",
+    "code": "7827",
+    "name": "漢康-KY創",
+    "market": "TWSE",
+    "foreign_ratio": 26.66,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.008511713550650809,
+    "three_inst_ratio": 26.66851171355065,
+    "three_inst_ratio_change_20": 0.8185117135506488
+  },
+  {
+    "date": "2026-12-01",
+    "code": "7827",
+    "name": "漢康-KY創",
+    "market": "TWSE",
+    "foreign_ratio": 27.45,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0028372378502169366,
+    "three_inst_ratio": 27.447162762149784,
+    "three_inst_ratio_change_20": 1.5371627621497836
   }
 ]

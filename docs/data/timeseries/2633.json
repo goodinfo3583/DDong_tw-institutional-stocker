@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.408267581368007,
     "three_inst_ratio_change_20": -0.12672038903984184
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2633",
+    "name": "台灣高鐵",
+    "market": "TWSE",
+    "foreign_ratio": 5.61,
+    "trust_ratio": 1.7171837714211646,
+    "dealer_ratio": -0.000444184404443284,
+    "three_inst_ratio": 7.326739587016721,
+    "three_inst_ratio_change_20": -0.24847935928143716
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2633",
+    "name": "台灣高鐵",
+    "market": "TWSE",
+    "foreign_ratio": 5.58,
+    "trust_ratio": 1.713594761433263,
+    "dealer_ratio": 0.0003198127711991645,
+    "three_inst_ratio": 7.293914574204462,
+    "three_inst_ratio_change_20": -0.2986570330432148
   }
 ]

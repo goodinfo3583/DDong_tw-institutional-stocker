@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.55,
     "three_inst_ratio_change_20": -1.2600000000000051
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2236",
+    "name": "百達-KY",
+    "market": "TWSE",
+    "foreign_ratio": 50.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0014791333714120312,
+    "three_inst_ratio": 50.01852086662859,
+    "three_inst_ratio_change_20": -1.0814791333714098
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2236",
+    "name": "百達-KY",
+    "market": "TWSE",
+    "foreign_ratio": 50.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.04891923796593828,
+    "three_inst_ratio": 49.97108076203406,
+    "three_inst_ratio_change_20": -0.9089192379659394
   }
 ]

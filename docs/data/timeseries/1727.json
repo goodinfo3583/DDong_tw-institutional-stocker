@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.203582895407412,
     "three_inst_ratio_change_20": 1.2451451566865654
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1727",
+    "name": "中華化",
+    "market": "TWSE",
+    "foreign_ratio": 4.27,
+    "trust_ratio": 1.1545110852943963,
+    "dealer_ratio": -0.018373754904123674,
+    "three_inst_ratio": 5.406137330390273,
+    "three_inst_ratio_change_20": 1.337699591669426
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1727",
+    "name": "中華化",
+    "market": "TWSE",
+    "foreign_ratio": 4.4,
+    "trust_ratio": 1.1545110852943963,
+    "dealer_ratio": -0.02121785156282252,
+    "three_inst_ratio": 5.533293233731575,
+    "three_inst_ratio_change_20": 1.6448554950107281
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.281021094286429,
     "three_inst_ratio_change_20": 0.6852965671863132
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4968",
+    "name": "立積",
+    "market": "TWSE",
+    "foreign_ratio": 4.89,
+    "trust_ratio": 2.501021094286429,
+    "dealer_ratio": 0.0007602220750748472,
+    "three_inst_ratio": 7.391781316361503,
+    "three_inst_ratio_change_20": 0.8960567892613867
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4968",
+    "name": "立積",
+    "market": "TWSE",
+    "foreign_ratio": 4.99,
+    "trust_ratio": 2.501021094286429,
+    "dealer_ratio": -0.0019227870743333865,
+    "three_inst_ratio": 7.489098307212096,
+    "three_inst_ratio_change_20": 1.0833737801119794
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.7504985294117645,
     "three_inst_ratio_change_20": 2.13
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6689",
+    "name": "伊雲谷",
+    "market": "TWSE",
+    "foreign_ratio": 7.96,
+    "trust_ratio": -0.8295014705882352,
+    "dealer_ratio": -0.0014705882352941176,
+    "three_inst_ratio": 7.12902794117647,
+    "three_inst_ratio_change_20": 2.2985294117647053
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6689",
+    "name": "伊雲谷",
+    "market": "TWSE",
+    "foreign_ratio": 8.53,
+    "trust_ratio": -0.8295014705882352,
+    "dealer_ratio": 9.411764705882353e-05,
+    "three_inst_ratio": 7.700592647058823,
+    "three_inst_ratio_change_20": 3.2200941176470588
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.485228482832464,
     "three_inst_ratio_change_20": 0.25
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1316",
+    "name": "上曜",
+    "market": "TWSE",
+    "foreign_ratio": 7.51,
+    "trust_ratio": 0.005228482832463351,
+    "dealer_ratio": 0.0002489753729744453,
+    "three_inst_ratio": 7.515477458205438,
+    "three_inst_ratio_change_20": 0.2602489753729742
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1316",
+    "name": "上曜",
+    "market": "TWSE",
+    "foreign_ratio": 7.48,
+    "trust_ratio": 0.005228482832463351,
+    "dealer_ratio": 0.0009959014918977812,
+    "three_inst_ratio": 7.486224384324362,
+    "three_inst_ratio_change_20": 0.38099590149189844
   }
 ]

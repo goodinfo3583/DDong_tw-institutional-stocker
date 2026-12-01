@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.86,
     "three_inst_ratio_change_20": 0.08999999999999986
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2545",
+    "name": "皇翔",
+    "market": "TWSE",
+    "foreign_ratio": 2.86,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0007900250218831665,
+    "three_inst_ratio": 2.859209974978117,
+    "three_inst_ratio_change_20": 0.11920997497811658
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2545",
+    "name": "皇翔",
+    "market": "TWSE",
+    "foreign_ratio": 2.84,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0007900250218831665,
+    "three_inst_ratio": 2.840790025021883,
+    "three_inst_ratio_change_20": 0.12079002502188274
   }
 ]

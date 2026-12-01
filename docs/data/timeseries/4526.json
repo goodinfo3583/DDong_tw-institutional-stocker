@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.41,
     "three_inst_ratio_change_20": 1.7799999999999994
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4526",
+    "name": "東台",
+    "market": "TWSE",
+    "foreign_ratio": 17.17,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0013118731810194545,
+    "three_inst_ratio": 17.171311873181022,
+    "three_inst_ratio_change_20": 1.7013118731810213
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4526",
+    "name": "東台",
+    "market": "TWSE",
+    "foreign_ratio": 16.97,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0041718587458623455,
+    "three_inst_ratio": 16.974171858745862,
+    "three_inst_ratio_change_20": 0.3741718587458607
   }
 ]

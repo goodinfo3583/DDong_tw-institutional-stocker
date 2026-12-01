@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.551594398060867,
     "three_inst_ratio_change_20": 1.0199999999999998
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00636",
+    "name": "國泰中國A50",
+    "market": "TWSE",
+    "foreign_ratio": 1.1,
+    "trust_ratio": 0.15412278448497305,
+    "dealer_ratio": 0.11101977909067558,
+    "three_inst_ratio": 1.3651425635756487,
+    "three_inst_ratio_change_20": 0.8335481655147814
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00636",
+    "name": "國泰中國A50",
+    "market": "TWSE",
+    "foreign_ratio": 1.63,
+    "trust_ratio": 0.15412278448497305,
+    "dealer_ratio": -0.5285137426149499,
+    "three_inst_ratio": 1.2556090418700232,
+    "three_inst_ratio_change_20": 0.6940146438091559
   }
 ]

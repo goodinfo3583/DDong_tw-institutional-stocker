@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.650024098662073,
     "three_inst_ratio_change_20": -0.6800000000000002
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2483",
+    "name": "百容",
+    "market": "TWSE",
+    "foreign_ratio": 2.67,
+    "trust_ratio": 2.409866207286848e-05,
+    "dealer_ratio": -0.0027806148545617476,
+    "three_inst_ratio": 2.667243483807511,
+    "three_inst_ratio_change_20": -0.7027806148545621
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2483",
+    "name": "百容",
+    "market": "TWSE",
+    "foreign_ratio": 2.67,
+    "trust_ratio": 2.409866207286848e-05,
+    "dealer_ratio": -0.008341844563685242,
+    "three_inst_ratio": 2.6616822540983875,
+    "three_inst_ratio_change_20": -0.8783418445636855
   }
 ]

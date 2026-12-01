@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.36,
     "three_inst_ratio_change_20": -0.1999999999999993
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1103",
+    "name": "嘉泥",
+    "market": "TWSE",
+    "foreign_ratio": 4.34,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0003601983022766215,
+    "three_inst_ratio": 4.340360198302276,
+    "three_inst_ratio_change_20": -0.24963980169772348
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1103",
+    "name": "嘉泥",
+    "market": "TWSE",
+    "foreign_ratio": 4.28,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0006003305037943691,
+    "three_inst_ratio": 4.280600330503795,
+    "three_inst_ratio_change_20": -0.3193996694962049
   }
 ]

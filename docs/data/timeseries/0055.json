@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.44,
     "three_inst_ratio_change_20": -1.0007675580738913
+  },
+  {
+    "date": "2026-11-30",
+    "code": "0055",
+    "name": "元大MSCI金融",
+    "market": "TWSE",
+    "foreign_ratio": 0.42,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.6509986910772263,
+    "three_inst_ratio": -1.2309986910772264,
+    "three_inst_ratio_change_20": -2.5117662491511177
+  },
+  {
+    "date": "2026-12-01",
+    "code": "0055",
+    "name": "元大MSCI金融",
+    "market": "TWSE",
+    "foreign_ratio": 0.5,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -2.528841149070897,
+    "three_inst_ratio": -2.028841149070897,
+    "three_inst_ratio_change_20": -3.259608707144788
   }
 ]

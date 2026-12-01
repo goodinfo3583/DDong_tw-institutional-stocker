@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5911659090538122,
     "three_inst_ratio_change_20": -0.3699999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1517",
+    "name": "利奇",
+    "market": "TWSE",
+    "foreign_ratio": 1.54,
+    "trust_ratio": 0.0011659090538119845,
+    "dealer_ratio": -0.0027272726404958705,
+    "three_inst_ratio": 1.5384386364133162,
+    "three_inst_ratio_change_20": -0.4227272726404958
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1517",
+    "name": "利奇",
+    "market": "TWSE",
+    "foreign_ratio": 1.47,
+    "trust_ratio": 0.0011659090538119845,
+    "dealer_ratio": -0.0022727272004132255,
+    "three_inst_ratio": 1.4688931818533988,
+    "three_inst_ratio_change_20": -0.47227272720041324
   }
 ]

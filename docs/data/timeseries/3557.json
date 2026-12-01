@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.38,
     "three_inst_ratio_change_20": 0.039999999999999813
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3557",
+    "name": "嘉威",
+    "market": "TWSE",
+    "foreign_ratio": 1.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.007116134785997368,
+    "three_inst_ratio": 1.3871161347859973,
+    "three_inst_ratio_change_20": 0.0571161347859972
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3557",
+    "name": "嘉威",
+    "market": "TWSE",
+    "foreign_ratio": 1.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.008302157250330263,
+    "three_inst_ratio": 1.3783021572503305,
+    "three_inst_ratio_change_20": 0.03830215725033037
   }
 ]

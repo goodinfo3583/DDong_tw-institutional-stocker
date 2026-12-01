@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.471253332123977,
     "three_inst_ratio_change_20": 0.75
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1232",
+    "name": "大統益",
+    "market": "TWSE",
+    "foreign_ratio": 3.44,
+    "trust_ratio": 0.02125333212397706,
+    "dealer_ratio": 0.0018752940109391524,
+    "three_inst_ratio": 3.463128626134916,
+    "three_inst_ratio_change_20": 0.5718752940109391
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1232",
+    "name": "大統益",
+    "market": "TWSE",
+    "foreign_ratio": 3.45,
+    "trust_ratio": 0.02125333212397706,
+    "dealer_ratio": -0.0006250980036463842,
+    "three_inst_ratio": 3.4706282341203307,
+    "three_inst_ratio_change_20": 0.44937490199635377
   }
 ]

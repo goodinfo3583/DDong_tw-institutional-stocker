@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9,
     "three_inst_ratio_change_20": -0.2799999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00637L",
+    "name": "元大滬深300正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.46,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.7000858083539773,
+    "three_inst_ratio": -0.24008580835397725,
+    "three_inst_ratio_change_20": -1.2700858083539772
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00637L",
+    "name": "元大滬深300正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.35,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.444734018654417,
+    "three_inst_ratio": -0.094734018654417,
+    "three_inst_ratio_change_20": -0.604734018654417
   }
 ]

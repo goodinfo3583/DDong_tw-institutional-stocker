@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.302184313161067,
     "three_inst_ratio_change_20": -0.02999999999999936
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1702",
+    "name": "南僑",
+    "market": "TWSE",
+    "foreign_ratio": 9.51,
+    "trust_ratio": 0.7521843131610663,
+    "dealer_ratio": -0.0010199468905494515,
+    "three_inst_ratio": 10.261164366270517,
+    "three_inst_ratio_change_20": -0.08101994689054948
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1702",
+    "name": "南僑",
+    "market": "TWSE",
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.7521843131610663,
+    "dealer_ratio": -0.0006799645936996344,
+    "three_inst_ratio": 10.241504348567368,
+    "three_inst_ratio_change_20": -0.12067996459369823
   }
 ]

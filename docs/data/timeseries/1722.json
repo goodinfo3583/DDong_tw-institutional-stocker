@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.51425469387755,
     "three_inst_ratio_change_20": -0.4238775510204089
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1722",
+    "name": "台肥",
+    "market": "TWSE",
+    "foreign_ratio": 7.07,
+    "trust_ratio": -0.7056432653061224,
+    "dealer_ratio": -2.0714285714285715e-05,
+    "three_inst_ratio": 6.364336020408164,
+    "three_inst_ratio_change_20": -0.5537962244897958
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1722",
+    "name": "台肥",
+    "market": "TWSE",
+    "foreign_ratio": 7.1,
+    "trust_ratio": -0.7056432653061224,
+    "dealer_ratio": -0.0009390816326530612,
+    "three_inst_ratio": 6.393417653061224,
+    "three_inst_ratio_change_20": -0.43471459183673566
   }
 ]

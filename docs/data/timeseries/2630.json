@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.96,
     "three_inst_ratio_change_20": -0.06000000000000005
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2630",
+    "name": "亞航",
+    "market": "TWSE",
+    "foreign_ratio": 2.95,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.012447585732734797,
+    "three_inst_ratio": 2.9375524142672655,
+    "three_inst_ratio_change_20": -0.10244758573273449
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2630",
+    "name": "亞航",
+    "market": "TWSE",
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0006560407670417189,
+    "three_inst_ratio": 2.9193439592329584,
+    "three_inst_ratio_change_20": -0.14065604076704163
   }
 ]

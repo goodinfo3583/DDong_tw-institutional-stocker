@@ -2253,5 +2253,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.42,
     "three_inst_ratio_change_20": 0.19999999999999996
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1623",
+    "name": "大東電",
+    "market": "TWSE",
+    "foreign_ratio": 1.42,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.00022424242424242424,
+    "three_inst_ratio": 1.4202242424242424,
+    "three_inst_ratio_change_20": 0.1802242424242424
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1623",
+    "name": "大東電",
+    "market": "TWSE",
+    "foreign_ratio": 1.45,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0019075757575757574,
+    "three_inst_ratio": 1.4519075757575757,
+    "three_inst_ratio_change_20": 0.19190757575757567
   }
 ]

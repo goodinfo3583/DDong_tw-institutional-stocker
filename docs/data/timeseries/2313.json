@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.79237656440178,
     "three_inst_ratio_change_20": -0.2847439396555558
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2313",
+    "name": "華通",
+    "market": "TWSE",
+    "foreign_ratio": 18.46,
+    "trust_ratio": 6.426200025099435,
+    "dealer_ratio": -0.03723450589946348,
+    "three_inst_ratio": 24.84896551919997,
+    "three_inst_ratio_change_20": -0.2582191566184022
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2313",
+    "name": "華通",
+    "market": "TWSE",
+    "foreign_ratio": 18.73,
+    "trust_ratio": 6.740502123360173,
+    "dealer_ratio": 0.025313242685724057,
+    "three_inst_ratio": 25.495815366045896,
+    "three_inst_ratio_change_20": 0.6432004031503453
   }
 ]

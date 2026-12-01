@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.2671281720880625,
     "three_inst_ratio_change_20": -0.3099999999999996
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2107",
+    "name": "厚生",
+    "market": "TWSE",
+    "foreign_ratio": 6.23,
+    "trust_ratio": 0.01712817208806252,
+    "dealer_ratio": -0.0013175516990817323,
+    "three_inst_ratio": 6.245810620388982,
+    "three_inst_ratio_change_20": -0.31131755169908093
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2107",
+    "name": "厚生",
+    "market": "TWSE",
+    "foreign_ratio": 6.2,
+    "trust_ratio": 0.01712817208806252,
+    "dealer_ratio": -0.0069171464201790945,
+    "three_inst_ratio": 6.210211025667884,
+    "three_inst_ratio_change_20": -0.36691714642017814
   }
 ]

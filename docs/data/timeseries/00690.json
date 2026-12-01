@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.01,
     "three_inst_ratio_change_20": 0.84
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00690",
+    "name": "兆豐藍籌30",
+    "market": "TWSE",
+    "foreign_ratio": 1.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.07180670873463965,
+    "three_inst_ratio": 1.0918067087346397,
+    "three_inst_ratio_change_20": 0.8418067087346397
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00690",
+    "name": "兆豐藍籌30",
+    "market": "TWSE",
+    "foreign_ratio": 0.95,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.15960699656813904,
+    "three_inst_ratio": 1.109606996568139,
+    "three_inst_ratio_change_20": 0.839606996568139
   }
 ]

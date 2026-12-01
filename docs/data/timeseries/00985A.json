@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.61,
     "three_inst_ratio_change_20": 1.4600000000000002
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00985A",
+    "name": "主動野村台灣50",
+    "market": "TWSE",
+    "foreign_ratio": 2.05,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.1329817114072554,
+    "three_inst_ratio": 1.9170182885927445,
+    "three_inst_ratio_change_20": 1.8170182885927444
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00985A",
+    "name": "主動野村台灣50",
+    "market": "TWSE",
+    "foreign_ratio": 2.1,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.04729820739963835,
+    "three_inst_ratio": 2.0527017926003617,
+    "three_inst_ratio_change_20": 1.7727017926003616
   }
 ]

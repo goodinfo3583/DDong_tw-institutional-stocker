@@ -636,5 +636,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.64,
     "three_inst_ratio_change_20": 1.0899999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00409A",
+    "name": "主動復華全球50",
+    "market": "TWSE",
+    "foreign_ratio": 1.42,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.034827345681380906,
+    "three_inst_ratio": 1.4548273456813807,
+    "three_inst_ratio_change_20": 0.9548273456813807
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00409A",
+    "name": "主動復華全球50",
+    "market": "TWSE",
+    "foreign_ratio": 0.91,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.5732061901868658,
+    "three_inst_ratio": 1.4832061901868658,
+    "three_inst_ratio_change_20": 1.1332061901868657
   }
 ]

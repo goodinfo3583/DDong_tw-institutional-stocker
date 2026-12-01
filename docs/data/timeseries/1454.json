@@ -3177,5 +3177,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.54,
     "three_inst_ratio_change_20": 0.020000000000000018
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1454",
+    "name": "台富",
+    "market": "TWSE",
+    "foreign_ratio": 0.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.003080860701286463,
+    "three_inst_ratio": 0.5469191392987136,
+    "three_inst_ratio_change_20": 0.02691913929871359
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1454",
+    "name": "台富",
+    "market": "TWSE",
+    "foreign_ratio": 0.54,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0007702151753216157,
+    "three_inst_ratio": 0.5392297848246784,
+    "three_inst_ratio_change_20": 0.01922978482467841
   }
 ]

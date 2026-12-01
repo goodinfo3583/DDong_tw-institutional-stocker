@@ -3320,5 +3320,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.35,
     "three_inst_ratio_change_20": -0.020000000000000018
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1731",
+    "name": "美吾華",
+    "market": "TWSE",
+    "foreign_ratio": 1.36,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.36,
+    "three_inst_ratio_change_20": -0.010000000000000009
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1731",
+    "name": "美吾華",
+    "market": "TWSE",
+    "foreign_ratio": 1.35,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0007523591500159304,
+    "three_inst_ratio": 1.3507523591500161,
+    "three_inst_ratio_change_20": -0.02924764084998377
   }
 ]

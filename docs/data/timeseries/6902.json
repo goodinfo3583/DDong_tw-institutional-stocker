@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.260064865842191,
     "three_inst_ratio_change_20": 0.17281452705756895
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6902",
+    "name": "GOGOLOOK",
+    "market": "TWSE",
+    "foreign_ratio": 5.36,
+    "trust_ratio": 0.09006486584219037,
+    "dealer_ratio": -0.013937537989078961,
+    "three_inst_ratio": 5.436127327853112,
+    "three_inst_ratio_change_20": 0.4388769890684898
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6902",
+    "name": "GOGOLOOK",
+    "market": "TWSE",
+    "foreign_ratio": 5.68,
+    "trust_ratio": 0.09006486584219037,
+    "dealer_ratio": -0.014658056915816483,
+    "three_inst_ratio": 5.755406808926374,
+    "three_inst_ratio_change_20": 0.7181564701417518
   }
 ]

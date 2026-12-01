@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.42,
     "three_inst_ratio_change_20": -0.47
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00642U",
+    "name": "期元大S&P石油",
+    "market": "TWSE",
+    "foreign_ratio": 1.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.30236354509940855,
+    "three_inst_ratio": 1.1376364549005915,
+    "three_inst_ratio_change_20": -0.7523635450994084
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00642U",
+    "name": "期元大S&P石油",
+    "market": "TWSE",
+    "foreign_ratio": 1.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.4655616420418585,
+    "three_inst_ratio": 0.9644383579581415,
+    "three_inst_ratio_change_20": -0.8755616420418586
   }
 ]

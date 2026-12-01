@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.300850257866143,
     "three_inst_ratio_change_20": 0.6378399915735784
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5285",
+    "name": "界霖",
+    "market": "TWSE",
+    "foreign_ratio": 10.39,
+    "trust_ratio": 0.15085025786614287,
+    "dealer_ratio": 9.407989888292468e-05,
+    "three_inst_ratio": 10.540944337765026,
+    "three_inst_ratio_change_20": 0.9579340714724616
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5285",
+    "name": "界霖",
+    "market": "TWSE",
+    "foreign_ratio": 10.68,
+    "trust_ratio": 0.15085025786614287,
+    "dealer_ratio": -0.0023029975247382604,
+    "three_inst_ratio": 10.828547260341404,
+    "three_inst_ratio_change_20": 1.175536994048839
   }
 ]

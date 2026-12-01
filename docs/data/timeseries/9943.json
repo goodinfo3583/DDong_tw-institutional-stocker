@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3,
     "three_inst_ratio_change_20": 0.030000000000000027
+  },
+  {
+    "date": "2026-11-30",
+    "code": "9943",
+    "name": "好樂迪",
+    "market": "TWSE",
+    "foreign_ratio": 1.3,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.001597807680038373,
+    "three_inst_ratio": 1.3015978076800385,
+    "three_inst_ratio_change_20": 0.021597807680038494
+  },
+  {
+    "date": "2026-12-01",
+    "code": "9943",
+    "name": "好樂迪",
+    "market": "TWSE",
+    "foreign_ratio": 1.29,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0007989038400191865,
+    "three_inst_ratio": 1.2907989038400192,
+    "three_inst_ratio_change_20": -0.009201096159980882
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.45,
     "three_inst_ratio_change_20": -0.6500000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00936",
+    "name": "台新永續高息中小",
+    "market": "TWSE",
+    "foreign_ratio": 1.18,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.6164908228411685,
+    "three_inst_ratio": 0.5635091771588314,
+    "three_inst_ratio_change_20": -0.5764908228411685
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00936",
+    "name": "台新永續高息中小",
+    "market": "TWSE",
+    "foreign_ratio": 1.3,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.6156241061646978,
+    "three_inst_ratio": 0.6843758938353023,
+    "three_inst_ratio_change_20": -0.2956241061646977
   }
 ]

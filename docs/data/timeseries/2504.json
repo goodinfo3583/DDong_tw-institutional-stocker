@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.46820559322034,
     "three_inst_ratio_change_20": 0.3290740677966113
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2504",
+    "name": "國產",
+    "market": "TWSE",
+    "foreign_ratio": 6.61,
+    "trust_ratio": -1.2628745762711864,
+    "dealer_ratio": -0.00211864406779661,
+    "three_inst_ratio": 5.345006779661017,
+    "three_inst_ratio_change_20": 0.24587525423728795
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2504",
+    "name": "國產",
+    "market": "TWSE",
+    "foreign_ratio": 6.57,
+    "trust_ratio": -1.2568994915254237,
+    "dealer_ratio": -0.0029661016949152543,
+    "three_inst_ratio": 5.310134406779661,
+    "three_inst_ratio_change_20": 0.2109181355932206
   }
 ]

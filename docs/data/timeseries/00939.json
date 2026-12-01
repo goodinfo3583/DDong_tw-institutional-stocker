@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.24913828463492566,
     "three_inst_ratio_change_20": -0.04999439462292532
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00939",
+    "name": "統一台灣高息動能",
+    "market": "TWSE",
+    "foreign_ratio": 0.25,
+    "trust_ratio": -0.0008620868017958992,
+    "dealer_ratio": -0.0924122568053132,
+    "three_inst_ratio": 0.1567256563928909,
+    "three_inst_ratio_change_20": -0.06240702286496008
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00939",
+    "name": "統一台灣高息動能",
+    "market": "TWSE",
+    "foreign_ratio": 0.21,
+    "trust_ratio": -0.0008624585588662464,
+    "dealer_ratio": -0.2014235740972646,
+    "three_inst_ratio": 0.007713967343869144,
+    "three_inst_ratio_change_20": -0.19141871191398185
   }
 ]

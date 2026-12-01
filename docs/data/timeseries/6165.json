@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.75,
     "three_inst_ratio_change_20": -0.33000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6165",
+    "name": "浪凡",
+    "market": "TWSE",
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.06816490293838705,
+    "three_inst_ratio": 9.421835097061614,
+    "three_inst_ratio_change_20": -0.36816490293838555
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6165",
+    "name": "浪凡",
+    "market": "TWSE",
+    "foreign_ratio": 9.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.18005823417687142,
+    "three_inst_ratio": 9.189941765823129,
+    "three_inst_ratio_change_20": -0.2500582341768709
   }
 ]

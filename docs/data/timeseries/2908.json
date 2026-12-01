@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9301961216712018,
     "three_inst_ratio_change_20": -0.010000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2908",
+    "name": "特力",
+    "market": "TWSE",
+    "foreign_ratio": 1.91,
+    "trust_ratio": 0.0001961216712018692,
+    "dealer_ratio": 0.0001961216712018692,
+    "three_inst_ratio": 1.9103922433424037,
+    "three_inst_ratio_change_20": -0.03980387832879817
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2908",
+    "name": "特力",
+    "market": "TWSE",
+    "foreign_ratio": 1.89,
+    "trust_ratio": 0.0001961216712018692,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.8901961216712018,
+    "three_inst_ratio_change_20": -0.07000000000000006
   }
 ]

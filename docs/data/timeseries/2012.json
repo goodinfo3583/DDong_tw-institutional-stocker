@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.55,
     "three_inst_ratio_change_20": 0.030000000000000027
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2012",
+    "name": "春雨",
+    "market": "TWSE",
+    "foreign_ratio": 1.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0019856851954261727,
+    "three_inst_ratio": 1.5519856851954261,
+    "three_inst_ratio_change_20": 0.031985685195426106
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2012",
+    "name": "春雨",
+    "market": "TWSE",
+    "foreign_ratio": 1.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0009928425977130863,
+    "three_inst_ratio": 1.550992842597713,
+    "three_inst_ratio_change_20": 0.020992842597713057
   }
 ]

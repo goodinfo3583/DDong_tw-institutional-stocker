@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.610754321386821,
     "three_inst_ratio_change_20": -0.16000000000000014
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2534",
+    "name": "宏盛",
+    "market": "TWSE",
+    "foreign_ratio": 5.54,
+    "trust_ratio": 0.010754321386821617,
+    "dealer_ratio": -0.0035847737956072054,
+    "three_inst_ratio": 5.547169547591214,
+    "three_inst_ratio_change_20": -0.19358477379560757
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2534",
+    "name": "宏盛",
+    "market": "TWSE",
+    "foreign_ratio": 5.47,
+    "trust_ratio": 0.010754321386821617,
+    "dealer_ratio": -0.0040065118892080535,
+    "three_inst_ratio": 5.476747809497613,
+    "three_inst_ratio_change_20": -0.25400651188920786
   }
 ]

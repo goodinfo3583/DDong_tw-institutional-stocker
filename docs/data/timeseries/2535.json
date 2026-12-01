@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2409612535053265,
     "three_inst_ratio_change_20": -0.1496307155543093
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2535",
+    "name": "達欣工",
+    "market": "TWSE",
+    "foreign_ratio": 7.21,
+    "trust_ratio": 0.05096125350532643,
+    "dealer_ratio": -1.846422228453856e-06,
+    "three_inst_ratio": 7.260959407083098,
+    "three_inst_ratio_change_20": -0.10963256197653859
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2535",
+    "name": "達欣工",
+    "market": "TWSE",
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.05096125350532643,
+    "dealer_ratio": 0.0018445758062254022,
+    "three_inst_ratio": 7.272805829311551,
+    "three_inst_ratio_change_20": -0.09778613974808525
   }
 ]

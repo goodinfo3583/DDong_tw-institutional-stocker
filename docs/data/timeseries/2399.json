@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.738326782706345,
     "three_inst_ratio_change_20": 0.08000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2399",
+    "name": "映泰",
+    "market": "TWSE",
+    "foreign_ratio": 6.67,
+    "trust_ratio": -0.0016732172936552497,
+    "dealer_ratio": -0.003579449747332959,
+    "three_inst_ratio": 6.664747332959012,
+    "three_inst_ratio_change_20": 0.14642055025266743
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2399",
+    "name": "映泰",
+    "market": "TWSE",
+    "foreign_ratio": 6.76,
+    "trust_ratio": -0.0016732172936552497,
+    "dealer_ratio": -0.003018528916339135,
+    "three_inst_ratio": 6.755308253790005,
+    "three_inst_ratio_change_20": 0.18698147108366037
   }
 ]

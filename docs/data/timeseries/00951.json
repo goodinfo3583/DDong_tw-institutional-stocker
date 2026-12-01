@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.04,
     "three_inst_ratio_change_20": 0.43000000000000005
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00951",
+    "name": "台新日本半導體",
+    "market": "TWSE",
+    "foreign_ratio": 1.31,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.029212087970686595,
+    "three_inst_ratio": 1.2807879120293135,
+    "three_inst_ratio_change_20": 0.8107879120293136
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00951",
+    "name": "台新日本半導體",
+    "market": "TWSE",
+    "foreign_ratio": 1.66,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.08424404476236183,
+    "three_inst_ratio": 1.5757559552376381,
+    "three_inst_ratio_change_20": 1.305755955237638
   }
 ]

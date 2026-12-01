@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.39,
     "three_inst_ratio_change_20": 0.010000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1419",
+    "name": "新紡",
+    "market": "TWSE",
+    "foreign_ratio": 1.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0026662997838164137,
+    "three_inst_ratio": 1.3826662997838164,
+    "three_inst_ratio_change_20": -0.017333700216183523
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1419",
+    "name": "新紡",
+    "market": "TWSE",
+    "foreign_ratio": 1.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0026662997838164137,
+    "three_inst_ratio": 1.3726662997838166,
+    "three_inst_ratio_change_20": -0.02733370021618331
   }
 ]

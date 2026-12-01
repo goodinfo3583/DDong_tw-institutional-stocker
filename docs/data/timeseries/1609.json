@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.691695375473335,
     "three_inst_ratio_change_20": -1.2503820381240836
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1609",
+    "name": "大亞",
+    "market": "TWSE",
+    "foreign_ratio": 12.81,
+    "trust_ratio": -0.10830462452666623,
+    "dealer_ratio": -0.0034582090992047363,
+    "three_inst_ratio": 12.698237166374131,
+    "three_inst_ratio_change_20": -1.3938402472232863
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1609",
+    "name": "大亞",
+    "market": "TWSE",
+    "foreign_ratio": 12.78,
+    "trust_ratio": -0.10830462452666623,
+    "dealer_ratio": -0.016988089263625387,
+    "three_inst_ratio": 12.654707286209709,
+    "three_inst_ratio_change_20": -1.2773701273877087
   }
 ]

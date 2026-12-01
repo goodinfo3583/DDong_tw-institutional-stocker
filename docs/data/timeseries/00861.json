@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.28,
     "three_inst_ratio_change_20": -0.03999999999999998
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00861",
+    "name": "元大全球未來通訊",
+    "market": "TWSE",
+    "foreign_ratio": 0.35,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.055847623568504125,
+    "three_inst_ratio": 0.29415237643149583,
+    "three_inst_ratio_change_20": -0.03584762356850418
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00861",
+    "name": "元大全球未來通訊",
+    "market": "TWSE",
+    "foreign_ratio": 0.33,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.22474485254850768,
+    "three_inst_ratio": 0.5547448525485077,
+    "three_inst_ratio_change_20": 0.2347448525485077
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.48,
     "three_inst_ratio_change_20": 2.06
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00739",
+    "name": "元大MSCI A股",
+    "market": "TWSE",
+    "foreign_ratio": 3.15,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.6604810308948295,
+    "three_inst_ratio": 2.4895189691051707,
+    "three_inst_ratio_change_20": 2.0695189691051707
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00739",
+    "name": "元大MSCI A股",
+    "market": "TWSE",
+    "foreign_ratio": 3.41,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.9377221066111734,
+    "three_inst_ratio": 2.472277893388827,
+    "three_inst_ratio_change_20": 2.082277893388827
   }
 ]

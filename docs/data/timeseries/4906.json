@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.691047718287845,
     "three_inst_ratio_change_20": 0.9922138282121367
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4906",
+    "name": "正文",
+    "market": "TWSE",
+    "foreign_ratio": 8.63,
+    "trust_ratio": -0.0889522817121549,
+    "dealer_ratio": -0.006545625874827425,
+    "three_inst_ratio": 8.53450209241302,
+    "three_inst_ratio_change_20": 0.9356682023373111
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4906",
+    "name": "正文",
+    "market": "TWSE",
+    "foreign_ratio": 8.71,
+    "trust_ratio": -0.0889522817121549,
+    "dealer_ratio": 0.015183098027303726,
+    "three_inst_ratio": 8.63623081631515,
+    "three_inst_ratio_change_20": 1.237396926239442
   }
 ]

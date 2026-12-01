@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.07,
     "three_inst_ratio_change_20": 0.10000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 1.07,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0032325177841814674,
+    "three_inst_ratio": 1.0732325177841815,
+    "three_inst_ratio_change_20": 0.10323251778418152
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 1.07,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0016162588920907337,
+    "three_inst_ratio": 1.0716162588920908,
+    "three_inst_ratio_change_20": 0.08161625889209079
   }
 ]

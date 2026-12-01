@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.42,
     "three_inst_ratio_change_20": -0.030000000000000027
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2616",
+    "name": "山隆",
+    "market": "TWSE",
+    "foreign_ratio": 1.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.04734785471641487,
+    "three_inst_ratio": 1.3926521452835852,
+    "three_inst_ratio_change_20": -0.04734785471641478
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2616",
+    "name": "山隆",
+    "market": "TWSE",
+    "foreign_ratio": 1.47,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.04661942618231618,
+    "three_inst_ratio": 1.423380573817684,
+    "three_inst_ratio_change_20": -0.026619426182316053
   }
 ]

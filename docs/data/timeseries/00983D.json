@@ -3023,5 +3023,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.88,
     "three_inst_ratio_change_20": 0.17000000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00983D",
+    "name": "主動富邦複合收益",
+    "market": "TWSE",
+    "foreign_ratio": 0.72,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 0.72,
+    "three_inst_ratio_change_20": -0.020000000000000018
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00983D",
+    "name": "主動富邦複合收益",
+    "market": "TWSE",
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.2634617756202563,
+    "three_inst_ratio": 0.3865382243797437,
+    "three_inst_ratio_change_20": -1.1734617756202563
   }
 ]

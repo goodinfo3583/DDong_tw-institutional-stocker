@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.0380174823864436,
     "three_inst_ratio_change_20": 0.04999999999999982
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3049",
+    "name": "精金",
+    "market": "TWSE",
+    "foreign_ratio": 2.12,
+    "trust_ratio": -0.001982517613556168,
+    "dealer_ratio": 0.0164414300351411,
+    "three_inst_ratio": 2.134458912421585,
+    "three_inst_ratio_change_20": 0.11644143003514129
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3049",
+    "name": "精金",
+    "market": "TWSE",
+    "foreign_ratio": 2.16,
+    "trust_ratio": -0.001982517613556168,
+    "dealer_ratio": 0.010044755908684585,
+    "three_inst_ratio": 2.1680622382951285,
+    "three_inst_ratio_change_20": 0.23004475590868467
   }
 ]

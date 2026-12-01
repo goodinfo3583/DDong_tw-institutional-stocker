@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.15,
     "three_inst_ratio_change_20": -0.6400000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00917",
+    "name": "中信特選金融",
+    "market": "TWSE",
+    "foreign_ratio": 0.69,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.07305875628027317,
+    "three_inst_ratio": 0.7630587562802731,
+    "three_inst_ratio_change_20": -2.466941243719727
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00917",
+    "name": "中信特選金融",
+    "market": "TWSE",
+    "foreign_ratio": 0.54,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.08882637865158398,
+    "three_inst_ratio": 0.628826378651584,
+    "three_inst_ratio_change_20": -3.831173621348416
   }
 ]

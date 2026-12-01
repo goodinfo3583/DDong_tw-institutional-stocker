@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.03979975250541,
     "three_inst_ratio_change_20": 1.1917400227333772
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6933",
+    "name": "AMAX-KY",
+    "market": "TWSE",
+    "foreign_ratio": 32.04,
+    "trust_ratio": 0.0997997525054096,
+    "dealer_ratio": 0.017069963762410902,
+    "three_inst_ratio": 32.15686971626782,
+    "three_inst_ratio_change_20": 1.4388099864957873
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6933",
+    "name": "AMAX-KY",
+    "market": "TWSE",
+    "foreign_ratio": 32.21,
+    "trust_ratio": 0.0997997525054096,
+    "dealer_ratio": 0.03195734890479585,
+    "three_inst_ratio": 32.34175710141021,
+    "three_inst_ratio_change_20": 1.203697371638178
   }
 ]

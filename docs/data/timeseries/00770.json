@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.34,
     "three_inst_ratio_change_20": 0.18000000000000002
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00770",
+    "name": "國泰北美科技",
+    "market": "TWSE",
+    "foreign_ratio": 0.34,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.019807282645483683,
+    "three_inst_ratio": 0.3201927173545163,
+    "three_inst_ratio_change_20": 0.16019271735451632
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00770",
+    "name": "國泰北美科技",
+    "market": "TWSE",
+    "foreign_ratio": 0.32,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.029436182285134088,
+    "three_inst_ratio": 0.34943618228513407,
+    "three_inst_ratio_change_20": 0.26943618228513405
   }
 ]

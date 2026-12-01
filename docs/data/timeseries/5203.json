@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.17673854818596,
     "three_inst_ratio_change_20": 0.5800000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5203",
+    "name": "訊連",
+    "market": "TWSE",
+    "foreign_ratio": 10.24,
+    "trust_ratio": -0.023261451814040268,
+    "dealer_ratio": -0.0012929493532344099,
+    "three_inst_ratio": 10.215445598832726,
+    "three_inst_ratio_change_20": 0.6587070506467665
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5203",
+    "name": "訊連",
+    "market": "TWSE",
+    "foreign_ratio": 10.29,
+    "trust_ratio": -0.023261451814040268,
+    "dealer_ratio": -0.0012929493532344099,
+    "three_inst_ratio": 10.265445598832725,
+    "three_inst_ratio_change_20": 0.728707050646765
   }
 ]

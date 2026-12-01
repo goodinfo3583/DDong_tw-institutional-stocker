@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5,
     "three_inst_ratio_change_20": -0.1299999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1457",
+    "name": "宜進",
+    "market": "TWSE",
+    "foreign_ratio": 1.48,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0009471789194647295,
+    "three_inst_ratio": 1.4809471789194648,
+    "three_inst_ratio_change_20": -0.14905282108053508
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1457",
+    "name": "宜進",
+    "market": "TWSE",
+    "foreign_ratio": 1.45,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0012629052259529726,
+    "three_inst_ratio": 1.451262905225953,
+    "three_inst_ratio_change_20": -0.1687370947740472
   }
 ]

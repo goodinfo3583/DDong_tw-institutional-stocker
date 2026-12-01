@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.23,
     "three_inst_ratio_change_20": -0.009999999999999787
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1604",
+    "name": "聲寶",
+    "market": "TWSE",
+    "foreign_ratio": 8.23,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.00016007482629609834,
+    "three_inst_ratio": 8.229839925173705,
+    "three_inst_ratio_change_20": -0.010160074826295329
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1604",
+    "name": "聲寶",
+    "market": "TWSE",
+    "foreign_ratio": 8.23,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.00010716194548369855,
+    "three_inst_ratio": 8.230107161945485,
+    "three_inst_ratio_change_20": -0.029892838054514925
   }
 ]

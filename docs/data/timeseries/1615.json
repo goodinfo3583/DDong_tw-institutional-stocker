@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8512454956339776,
     "three_inst_ratio_change_20": -0.07949655223616181
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1615",
+    "name": "大山",
+    "market": "TWSE",
+    "foreign_ratio": 0.82,
+    "trust_ratio": 0.021245495633977648,
+    "dealer_ratio": -0.0005034477638383328,
+    "three_inst_ratio": 0.8407420478701392,
+    "three_inst_ratio_change_20": -0.09050344776383845
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1615",
+    "name": "大山",
+    "market": "TWSE",
+    "foreign_ratio": 0.8,
+    "trust_ratio": 0.021245495633977648,
+    "dealer_ratio": -0.0010068955276766657,
+    "three_inst_ratio": 0.820238600106301,
+    "three_inst_ratio_change_20": -0.13100689552767664
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.936466184799773,
     "three_inst_ratio_change_20": -0.522710017152308
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6168",
+    "name": "宏齊",
+    "market": "TWSE",
+    "foreign_ratio": 11.09,
+    "trust_ratio": 0.17646618479977244,
+    "dealer_ratio": -0.0013554508108140054,
+    "three_inst_ratio": 11.265110733988958,
+    "three_inst_ratio_change_20": 0.13496253432385075
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6168",
+    "name": "宏齊",
+    "market": "TWSE",
+    "foreign_ratio": 11.25,
+    "trust_ratio": 0.17646618479977244,
+    "dealer_ratio": -0.002722565594184316,
+    "three_inst_ratio": 11.423743619205588,
+    "three_inst_ratio_change_20": 0.06359541954048176
   }
 ]

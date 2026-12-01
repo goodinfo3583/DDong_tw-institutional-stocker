@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.43,
     "three_inst_ratio_change_20": 0.08999999999999997
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00671R",
+    "name": "富邦NASDAQ反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.5423297634753516,
+    "three_inst_ratio": 0.9723297634753516,
+    "three_inst_ratio_change_20": 0.6323297634753515
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00671R",
+    "name": "富邦NASDAQ反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.623282821161354,
+    "three_inst_ratio": 1.063282821161354,
+    "three_inst_ratio_change_20": 0.723282821161354
   }
 ]

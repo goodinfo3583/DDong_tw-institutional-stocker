@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.015454899938827,
     "three_inst_ratio_change_20": 0.13000000000000034
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6937",
+    "name": "天虹",
+    "market": "TWSE",
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.37545489993882664,
+    "dealer_ratio": 0.006442957734123361,
+    "three_inst_ratio": 4.05189785767295,
+    "three_inst_ratio_change_20": 0.23644295773412338
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6937",
+    "name": "天虹",
+    "market": "TWSE",
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.37545489993882664,
+    "dealer_ratio": -4.138628505516267e-05,
+    "three_inst_ratio": 4.0654135136537715,
+    "three_inst_ratio_change_20": 0.09995861371494508
   }
 ]

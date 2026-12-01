@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9064871432221578,
     "three_inst_ratio_change_20": 0.07000000000000006
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2524",
+    "name": "京城",
+    "market": "TWSE",
+    "foreign_ratio": 0.92,
+    "trust_ratio": -0.013512856777842178,
+    "dealer_ratio": 0.0002730863097256008,
+    "three_inst_ratio": 0.9067602295318834,
+    "three_inst_ratio_change_20": 0.0502730863097256
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2524",
+    "name": "京城",
+    "market": "TWSE",
+    "foreign_ratio": 0.92,
+    "trust_ratio": -0.013512856777842178,
+    "dealer_ratio": 0.0008192589291768023,
+    "three_inst_ratio": 0.9073064021513346,
+    "three_inst_ratio_change_20": 0.040819258929176816
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.272332660395799,
     "three_inst_ratio_change_20": 0.3899999999999988
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1760",
+    "name": "寶齡富錦",
+    "market": "TWSE",
+    "foreign_ratio": 11.37,
+    "trust_ratio": 0.0023326603957990514,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 11.372332660395799,
+    "three_inst_ratio_change_20": 0.48999999999999844
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1760",
+    "name": "寶齡富錦",
+    "market": "TWSE",
+    "foreign_ratio": 11.16,
+    "trust_ratio": 0.0023326603957990514,
+    "dealer_ratio": -0.0023326603957990514,
+    "three_inst_ratio": 11.16,
+    "three_inst_ratio_change_20": 0.20766733960420147
   }
 ]

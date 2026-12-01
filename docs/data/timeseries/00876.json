@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.62,
     "three_inst_ratio_change_20": 0.010000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00876",
+    "name": "元大全球5G",
+    "market": "TWSE",
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.04450565812983919,
+    "three_inst_ratio": 0.6945056581298392,
+    "three_inst_ratio_change_20": 0.08450565812983923
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00876",
+    "name": "元大全球5G",
+    "market": "TWSE",
+    "foreign_ratio": 0.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.3147188141200117,
+    "three_inst_ratio": -0.8747188141200117,
+    "three_inst_ratio_change_20": -1.4247188141200118
   }
 ]

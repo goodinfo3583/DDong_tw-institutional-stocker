@@ -1263,5 +1263,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.92,
     "three_inst_ratio_change_20": 0.6199999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00406A",
+    "name": "主動中信台灣收益",
+    "market": "TWSE",
+    "foreign_ratio": 2.04,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.3715470391169093,
+    "three_inst_ratio": 1.6684529608830907,
+    "three_inst_ratio_change_20": 0.5284529608830908
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00406A",
+    "name": "主動中信台灣收益",
+    "market": "TWSE",
+    "foreign_ratio": 1.32,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.9860397111850698,
+    "three_inst_ratio": 0.33396028881493023,
+    "three_inst_ratio_change_20": -0.39603971118506975
   }
 ]

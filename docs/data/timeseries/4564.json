@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.41,
     "three_inst_ratio_change_20": 0.6200000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4564",
+    "name": "元翎",
+    "market": "TWSE",
+    "foreign_ratio": 2.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0020142764647414434,
+    "three_inst_ratio": 2.3720142764647414,
+    "three_inst_ratio_change_20": 0.5420142764647413
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4564",
+    "name": "元翎",
+    "market": "TWSE",
+    "foreign_ratio": 2.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 6.787282606721008e-05,
+    "three_inst_ratio": 2.380067872826067,
+    "three_inst_ratio_change_20": 0.5300678728260668
   }
 ]

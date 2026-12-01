@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.57641130082885,
     "three_inst_ratio_change_20": 0.20317802025339837
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6525",
+    "name": "捷敏-KY",
+    "market": "TWSE",
+    "foreign_ratio": 15.5,
+    "trust_ratio": 0.10641130082884903,
+    "dealer_ratio": 0.0010430277300313192,
+    "three_inst_ratio": 15.60745432855888,
+    "three_inst_ratio_change_20": 0.24422104798342836
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6525",
+    "name": "捷敏-KY",
+    "market": "TWSE",
+    "foreign_ratio": 15.54,
+    "trust_ratio": 0.10641130082884903,
+    "dealer_ratio": -0.0002913658443475305,
+    "three_inst_ratio": 15.646119934984501,
+    "three_inst_ratio_change_20": 0.3952113818905456
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.070557596736282,
     "three_inst_ratio_change_20": -0.04997829780557339
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2838",
+    "name": "聯邦銀",
+    "market": "TWSE",
+    "foreign_ratio": 4.04,
+    "trust_ratio": 0.010557596736282156,
+    "dealer_ratio": -0.0027775336516011797,
+    "three_inst_ratio": 4.047780063084681,
+    "three_inst_ratio_change_20": -0.07275583145717412
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2838",
+    "name": "聯邦銀",
+    "market": "TWSE",
+    "foreign_ratio": 4.02,
+    "trust_ratio": 0.010557596736282156,
+    "dealer_ratio": -0.002965084015843096,
+    "three_inst_ratio": 4.027592512720439,
+    "three_inst_ratio_change_20": -0.10307359498798085
   }
 ]

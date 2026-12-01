@@ -3210,5 +3210,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.98,
     "three_inst_ratio_change_20": 0.15000000000000002
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6918",
+    "name": "愛派司",
+    "market": "TWSE",
+    "foreign_ratio": 0.98,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0028925978421220095,
+    "three_inst_ratio": 0.982892597842122,
+    "three_inst_ratio_change_20": 0.14289259784212205
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6918",
+    "name": "愛派司",
+    "market": "TWSE",
+    "foreign_ratio": 1.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0028925978421220095,
+    "three_inst_ratio": 1.002892597842122,
+    "three_inst_ratio_change_20": 0.17289259784212196
   }
 ]

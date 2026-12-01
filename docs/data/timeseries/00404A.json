@@ -1285,5 +1285,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.05,
     "three_inst_ratio_change_20": 0.3600000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00404A",
+    "name": "主動聯博動能50",
+    "market": "TWSE",
+    "foreign_ratio": 1.2,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.030336241922158468,
+    "three_inst_ratio": 1.2303362419221584,
+    "three_inst_ratio_change_20": 0.5503362419221584
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00404A",
+    "name": "主動聯博動能50",
+    "market": "TWSE",
+    "foreign_ratio": 0.77,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3916726083364457,
+    "three_inst_ratio": 1.1616726083364457,
+    "three_inst_ratio_change_20": 0.5216726083364457
   }
 ]

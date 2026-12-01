@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.975016350009489,
     "three_inst_ratio_change_20": 1.02
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6235",
+    "name": "華孚",
+    "market": "TWSE",
+    "foreign_ratio": 3.97,
+    "trust_ratio": 0.005016350009488945,
+    "dealer_ratio": -4.4520856685731564e-05,
+    "three_inst_ratio": 3.9749718291528033,
+    "three_inst_ratio_change_20": 0.9699554791433145
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6235",
+    "name": "華孚",
+    "market": "TWSE",
+    "foreign_ratio": 3.97,
+    "trust_ratio": 0.005016350009488945,
+    "dealer_ratio": -0.0015507264688288521,
+    "three_inst_ratio": 3.97346562354066,
+    "three_inst_ratio_change_20": 1.018449273531171
   }
 ]

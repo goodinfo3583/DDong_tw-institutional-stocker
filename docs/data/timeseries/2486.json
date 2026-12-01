@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.901130523877903,
     "three_inst_ratio_change_20": 0.2567960684185877
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2486",
+    "name": "一詮",
+    "market": "TWSE",
+    "foreign_ratio": 9.61,
+    "trust_ratio": 0.5611305238779041,
+    "dealer_ratio": -0.0026769695844322938,
+    "three_inst_ratio": 10.168453554293471,
+    "three_inst_ratio_change_20": 0.51541022930388
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2486",
+    "name": "一詮",
+    "market": "TWSE",
+    "foreign_ratio": 9.66,
+    "trust_ratio": 0.5615579499651517,
+    "dealer_ratio": -0.008048860648961285,
+    "three_inst_ratio": 10.213509089316192,
+    "three_inst_ratio_change_20": 0.6100383382393524
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.098537886872999,
     "three_inst_ratio_change_20": 0.33000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00661",
+    "name": "元大日經225",
+    "market": "TWSE",
+    "foreign_ratio": 2.11,
+    "trust_ratio": 0.008537886872998933,
+    "dealer_ratio": 0.7097673425827108,
+    "three_inst_ratio": 2.82830522945571,
+    "three_inst_ratio_change_20": 1.059767342582711
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00661",
+    "name": "元大日經225",
+    "market": "TWSE",
+    "foreign_ratio": 2.09,
+    "trust_ratio": 0.008537886872998933,
+    "dealer_ratio": 0.8098740661686232,
+    "three_inst_ratio": 2.908411953041622,
+    "three_inst_ratio_change_20": 0.739874066168623
   }
 ]

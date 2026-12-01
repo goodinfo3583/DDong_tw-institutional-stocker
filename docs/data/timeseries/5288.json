@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.26490311544775,
     "three_inst_ratio_change_20": -0.3528453603922159
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5288",
+    "name": "豐祥-KY",
+    "market": "TWSE",
+    "foreign_ratio": 59.91,
+    "trust_ratio": 0.37490311544775123,
+    "dealer_ratio": -0.0003963670342710958,
+    "three_inst_ratio": 60.28450674841348,
+    "three_inst_ratio_change_20": -0.133241727426487
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5288",
+    "name": "豐祥-KY",
+    "market": "TWSE",
+    "foreign_ratio": 59.88,
+    "trust_ratio": 0.4035216738788773,
+    "dealer_ratio": 0.026497923251379608,
+    "three_inst_ratio": 60.31001959713026,
+    "three_inst_ratio_change_20": -0.08772887870971147
   }
 ]

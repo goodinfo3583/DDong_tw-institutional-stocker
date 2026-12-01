@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.513393930568384,
     "three_inst_ratio_change_20": 0.33000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2332",
+    "name": "友訊",
+    "market": "TWSE",
+    "foreign_ratio": 6.75,
+    "trust_ratio": 0.003393930568384327,
+    "dealer_ratio": 0.023669996172283356,
+    "three_inst_ratio": 6.777063926740667,
+    "three_inst_ratio_change_20": 0.5136699961722835
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2332",
+    "name": "友訊",
+    "market": "TWSE",
+    "foreign_ratio": 6.88,
+    "trust_ratio": 0.003393930568384327,
+    "dealer_ratio": 0.02406125224798495,
+    "three_inst_ratio": 6.907455182816369,
+    "three_inst_ratio_change_20": 0.684061252247985
   }
 ]

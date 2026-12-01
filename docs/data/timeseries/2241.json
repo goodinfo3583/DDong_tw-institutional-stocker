@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.67,
     "three_inst_ratio_change_20": -1.7300000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2241",
+    "name": "艾姆勒",
+    "market": "TWSE",
+    "foreign_ratio": 7.63,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.001912003737278985,
+    "three_inst_ratio": 7.628087996262721,
+    "three_inst_ratio_change_20": -1.7219120037372786
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2241",
+    "name": "艾姆勒",
+    "market": "TWSE",
+    "foreign_ratio": 7.58,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0028680056059184776,
+    "three_inst_ratio": 7.577131994394081,
+    "three_inst_ratio_change_20": -1.6328680056059195
   }
 ]

@@ -2737,5 +2737,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.645,
     "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2882B",
+    "name": "國泰金乙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.68,
+    "trust_ratio": -0.034999999999999996,
+    "dealer_ratio": 0.00042857142857142855,
+    "three_inst_ratio": 0.6454285714285715,
+    "three_inst_ratio_change_20": 0.0004285714285714448
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2882B",
+    "name": "國泰金乙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.68,
+    "trust_ratio": -0.034999999999999996,
+    "dealer_ratio": -0.002142857142857143,
+    "three_inst_ratio": 0.6428571428571429,
+    "three_inst_ratio_change_20": -0.002142857142857113
   }
 ]

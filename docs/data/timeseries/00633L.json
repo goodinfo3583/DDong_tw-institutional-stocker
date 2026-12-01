@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.11,
     "three_inst_ratio_change_20": 0.10000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00633L",
+    "name": "富邦上証正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.89,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.4282846688185158,
+    "three_inst_ratio": 0.4617153311814842,
+    "three_inst_ratio_change_20": -0.5582846688185158
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00633L",
+    "name": "富邦上証正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.76,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.7734467268589448,
+    "three_inst_ratio": -0.013446726858944769,
+    "three_inst_ratio_change_20": -0.8834467268589448
   }
 ]

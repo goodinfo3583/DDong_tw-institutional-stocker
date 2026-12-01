@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 75.26,
     "three_inst_ratio_change_20": 0.10999999999999943
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2239",
+    "name": "英利-KY",
+    "market": "TWSE",
+    "foreign_ratio": 75.25,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0008495267791781632,
+    "three_inst_ratio": 75.25084952677918,
+    "three_inst_ratio_change_20": 0.10084952677917158
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2239",
+    "name": "英利-KY",
+    "market": "TWSE",
+    "foreign_ratio": 75.27,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.00254858033753449,
+    "three_inst_ratio": 75.27254858033753,
+    "three_inst_ratio_change_20": 0.11254858033753123
   }
 ]

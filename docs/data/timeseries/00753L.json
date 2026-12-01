@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7,
     "three_inst_ratio_change_20": -0.3900000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00753L",
+    "name": "中信中國50正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.62,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.5926927898367291,
+    "three_inst_ratio": 0.027307210163270867,
+    "three_inst_ratio_change_20": -0.9726927898367291
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00753L",
+    "name": "中信中國50正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.56,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.8121331570080992,
+    "three_inst_ratio": -0.25213315700809913,
+    "three_inst_ratio_change_20": -1.662133157008099
   }
 ]

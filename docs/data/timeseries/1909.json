@@ -3320,5 +3320,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.406263111179774,
     "three_inst_ratio_change_20": -1.0599999999999987
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1909",
+    "name": "榮成",
+    "market": "TWSE",
+    "foreign_ratio": 8.45,
+    "trust_ratio": -1.1537368888202262,
+    "dealer_ratio": -0.0003765951458480957,
+    "three_inst_ratio": 7.295886516033924,
+    "three_inst_ratio_change_20": -1.1603765951458485
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1909",
+    "name": "榮成",
+    "market": "TWSE",
+    "foreign_ratio": 8.36,
+    "trust_ratio": -1.1537368888202262,
+    "dealer_ratio": -0.002560846991767051,
+    "three_inst_ratio": 7.2037022641880055,
+    "three_inst_ratio_change_20": -1.2325608469917677
   }
 ]

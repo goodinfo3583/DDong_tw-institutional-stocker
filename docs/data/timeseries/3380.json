@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.330425114182005,
     "three_inst_ratio_change_20": -0.33520045892473416
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3380",
+    "name": "明泰",
+    "market": "TWSE",
+    "foreign_ratio": 3.43,
+    "trust_ratio": -0.06939028808433075,
+    "dealer_ratio": 0.002399770537633146,
+    "three_inst_ratio": 3.3630094824533026,
+    "three_inst_ratio_change_20": -0.2926160906534361
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3380",
+    "name": "明泰",
+    "market": "TWSE",
+    "foreign_ratio": 3.47,
+    "trust_ratio": -0.06939028808433075,
+    "dealer_ratio": -0.000558961937534859,
+    "three_inst_ratio": 3.4000507499781345,
+    "three_inst_ratio_change_20": -0.12594401859593285
   }
 ]

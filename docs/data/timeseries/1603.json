@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3052168106506405,
     "three_inst_ratio_change_20": 0.07999999999999963
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1603",
+    "name": "華電",
+    "market": "TWSE",
+    "foreign_ratio": 2.32,
+    "trust_ratio": 0.005216810650640624,
+    "dealer_ratio": -0.0005216810650640625,
+    "three_inst_ratio": 2.3246951295855767,
+    "three_inst_ratio_change_20": 0.09947831893493575
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1603",
+    "name": "華電",
+    "market": "TWSE",
+    "foreign_ratio": 2.3,
+    "trust_ratio": 0.005216810650640624,
+    "dealer_ratio": -0.0005216810650640625,
+    "three_inst_ratio": 2.3046951295855767,
+    "three_inst_ratio_change_20": 0.07947831893493573
   }
 ]

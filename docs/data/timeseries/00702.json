@@ -3309,5 +3309,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.44,
     "three_inst_ratio_change_20": -0.009999999999999787
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00702",
+    "name": "國泰標普低波高息",
+    "market": "TWSE",
+    "foreign_ratio": 15.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.003289473684210526,
+    "three_inst_ratio": 15.436710526315789,
+    "three_inst_ratio_change_20": -0.013289473684210407
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00702",
+    "name": "國泰標普低波高息",
+    "market": "TWSE",
+    "foreign_ratio": 15.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0033492822966507173,
+    "three_inst_ratio": 15.44334928229665,
+    "three_inst_ratio_change_20": -0.0066507177033496845
   }
 ]

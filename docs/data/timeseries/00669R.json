@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.32,
     "three_inst_ratio_change_20": 0.030000000000000027
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00669R",
+    "name": "國泰美國道瓊反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.32,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.09288029694821881,
+    "three_inst_ratio": 0.4128802969482188,
+    "three_inst_ratio_change_20": 0.11288029694821883
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00669R",
+    "name": "國泰美國道瓊反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.32,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.12815129578931458,
+    "three_inst_ratio": 0.44815129578931456,
+    "three_inst_ratio_change_20": 0.14815129578931457
   }
 ]

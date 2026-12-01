@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.16,
     "three_inst_ratio_change_20": 1.3900000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6243",
+    "name": "迅杰",
+    "market": "TWSE",
+    "foreign_ratio": 3.23,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.546317476959483e-05,
+    "three_inst_ratio": 3.2299845368252305,
+    "three_inst_ratio_change_20": 1.4299845368252304
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6243",
+    "name": "迅杰",
+    "market": "TWSE",
+    "foreign_ratio": 3.29,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.3254149802509854e-05,
+    "three_inst_ratio": 3.2899867458501975,
+    "three_inst_ratio_change_20": 1.2999867458501975
   }
 ]

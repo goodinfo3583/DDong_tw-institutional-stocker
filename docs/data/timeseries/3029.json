@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.60251603524805,
     "three_inst_ratio_change_20": 1.1945912957494986
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3029",
+    "name": "零壹",
+    "market": "TWSE",
+    "foreign_ratio": 10.52,
+    "trust_ratio": 0.7519172515406286,
+    "dealer_ratio": 0.03285226810765643,
+    "three_inst_ratio": 11.304769519648286,
+    "three_inst_ratio_change_20": 1.9662459964423142
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3029",
+    "name": "零壹",
+    "market": "TWSE",
+    "foreign_ratio": 11.59,
+    "trust_ratio": 0.8458909653669971,
+    "dealer_ratio": 0.10585537893272458,
+    "three_inst_ratio": 12.541746344299723,
+    "three_inst_ratio_change_20": 2.9413073120137128
   }
 ]

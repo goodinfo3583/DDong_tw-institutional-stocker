@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.47,
     "three_inst_ratio_change_20": -0.08000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "0051",
+    "name": "元大中型100",
+    "market": "TWSE",
+    "foreign_ratio": 0.47,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.04671320754716981,
+    "three_inst_ratio": 0.5167132075471698,
+    "three_inst_ratio_change_20": -0.03328679245283028
+  },
+  {
+    "date": "2026-12-01",
+    "code": "0051",
+    "name": "元大中型100",
+    "market": "TWSE",
+    "foreign_ratio": 0.47,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.14482264150943397,
+    "three_inst_ratio": 0.614822641509434,
+    "three_inst_ratio_change_20": 0.004822641509434011
   }
 ]

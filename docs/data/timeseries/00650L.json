@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.44,
     "three_inst_ratio_change_20": -0.23000000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00650L",
+    "name": "復華香港正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.31,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.0368912198755762,
+    "three_inst_ratio": -0.7268912198755761,
+    "three_inst_ratio_change_20": -1.4468912198755761
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00650L",
+    "name": "復華香港正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.29,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -2.1991574221345305,
+    "three_inst_ratio": -1.9091574221345304,
+    "three_inst_ratio_change_20": -2.7291574221345303
   }
 ]

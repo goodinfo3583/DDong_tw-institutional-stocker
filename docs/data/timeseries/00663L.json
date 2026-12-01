@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.76,
     "three_inst_ratio_change_20": 0.75
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00663L",
+    "name": "國泰臺灣加權正2",
+    "market": "TWSE",
+    "foreign_ratio": 3.19,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 1.213828120308141,
+    "three_inst_ratio": 4.403828120308141,
+    "three_inst_ratio_change_20": 2.523828120308141
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00663L",
+    "name": "國泰臺灣加權正2",
+    "market": "TWSE",
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 2.467927976527967,
+    "three_inst_ratio": 5.387927976527967,
+    "three_inst_ratio_change_20": 3.727927976527967
   }
 ]

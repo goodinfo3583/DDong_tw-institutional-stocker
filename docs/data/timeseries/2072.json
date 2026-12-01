@@ -1835,5 +1835,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7489583333333334,
     "three_inst_ratio_change_20": 0.8967708333333335
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2072",
+    "name": "世紀能源",
+    "market": "TWSE",
+    "foreign_ratio": 2.85,
+    "trust_ratio": -0.07604166666666666,
+    "dealer_ratio": -5.4687499999999994e-05,
+    "three_inst_ratio": 2.7739036458333333,
+    "three_inst_ratio_change_20": 0.9017161458333334
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2072",
+    "name": "世紀能源",
+    "market": "TWSE",
+    "foreign_ratio": 3.01,
+    "trust_ratio": -0.078125,
+    "dealer_ratio": -0.0073734375,
+    "three_inst_ratio": 2.9245015624999997,
+    "three_inst_ratio_change_20": 1.0223140624999996
   }
 ]

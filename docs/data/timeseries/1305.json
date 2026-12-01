@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.400164809910651,
     "three_inst_ratio_change_20": -0.33000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1305",
+    "name": "華夏",
+    "market": "TWSE",
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.48016480991065125,
+    "dealer_ratio": 0.0003442041648105027,
+    "three_inst_ratio": 4.5105090140754625,
+    "three_inst_ratio_change_20": -0.21965579583518835
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1305",
+    "name": "華夏",
+    "market": "TWSE",
+    "foreign_ratio": 4.1,
+    "trust_ratio": 0.48016480991065125,
+    "dealer_ratio": 0.0003442041648105027,
+    "three_inst_ratio": 4.580509014075461,
+    "three_inst_ratio_change_20": -0.11965579583519048
   }
 ]

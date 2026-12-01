@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.838295312171002,
     "three_inst_ratio_change_20": -0.4403750238413675
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3094",
+    "name": "聯傑",
+    "market": "TWSE",
+    "foreign_ratio": 9.85,
+    "trust_ratio": 0.2082953121710025,
+    "dealer_ratio": -0.006015610099145797,
+    "three_inst_ratio": 10.052279702071855,
+    "three_inst_ratio_change_20": 0.05120312201982635
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3094",
+    "name": "聯傑",
+    "market": "TWSE",
+    "foreign_ratio": 9.96,
+    "trust_ratio": 0.2082953121710025,
+    "dealer_ratio": -0.006015610099145797,
+    "three_inst_ratio": 10.162279702071858,
+    "three_inst_ratio_change_20": -0.23879687798016924
   }
 ]

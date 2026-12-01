@@ -2154,5 +2154,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3140207589976192,
     "three_inst_ratio_change_20": 0.15760167249695423
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00984D",
+    "name": "主動聯博全球非投",
+    "market": "TWSE",
+    "foreign_ratio": 0.61,
+    "trust_ratio": 0.24172959574310085,
+    "dealer_ratio": -1.151459126615265,
+    "three_inst_ratio": -0.29972953087216414,
+    "three_inst_ratio_change_20": -1.4474020045010412
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00984D",
+    "name": "主動聯博全球非投",
+    "market": "TWSE",
+    "foreign_ratio": 0.27,
+    "trust_ratio": 0.240191950007506,
+    "dealer_ratio": -1.3956068281686127,
+    "three_inst_ratio": -0.8854148781611066,
+    "three_inst_ratio_change_20": -2.2138652941400667
   }
 ]

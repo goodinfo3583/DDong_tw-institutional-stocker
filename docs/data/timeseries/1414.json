@@ -3254,5 +3254,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5512626262626263,
     "three_inst_ratio_change_20": 0.010000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1414",
+    "name": "東和",
+    "market": "TWSE",
+    "foreign_ratio": 1.53,
+    "trust_ratio": 0.021262626262626264,
+    "dealer_ratio": 0.000505050505050505,
+    "three_inst_ratio": 1.551767676767677,
+    "three_inst_ratio_change_20": 0.010505050505050573
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1414",
+    "name": "東和",
+    "market": "TWSE",
+    "foreign_ratio": 1.52,
+    "trust_ratio": 0.021262626262626264,
+    "dealer_ratio": 0.000505050505050505,
+    "three_inst_ratio": 1.541767676767677,
+    "three_inst_ratio_change_20": 0.0005050505050505638
   }
 ]

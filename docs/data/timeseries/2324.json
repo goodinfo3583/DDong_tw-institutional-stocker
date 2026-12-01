@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.132532264001995,
     "three_inst_ratio_change_20": -3.5382975759287376
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2324",
+    "name": "仁寶",
+    "market": "TWSE",
+    "foreign_ratio": 29.47,
+    "trust_ratio": -10.618250669161705,
+    "dealer_ratio": 0.0035937311252947027,
+    "three_inst_ratio": 18.85534306196359,
+    "three_inst_ratio_change_20": -3.8089321364478046
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2324",
+    "name": "仁寶",
+    "market": "TWSE",
+    "foreign_ratio": 29.24,
+    "trust_ratio": -10.61825743090633,
+    "dealer_ratio": -0.0009451920606340163,
+    "three_inst_ratio": 18.620797377033036,
+    "three_inst_ratio_change_20": -4.002518349386666
   }
 ]

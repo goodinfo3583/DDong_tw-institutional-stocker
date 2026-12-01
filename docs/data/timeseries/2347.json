@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.12214809721696,
     "three_inst_ratio_change_20": -1.8422513669271545
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2347",
+    "name": "聯強",
+    "market": "TWSE",
+    "foreign_ratio": 28.86,
+    "trust_ratio": 0.27317367322915986,
+    "dealer_ratio": -0.0001958095828380078,
+    "three_inst_ratio": 29.13297786364632,
+    "three_inst_ratio_change_20": -1.8020211399431005
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2347",
+    "name": "聯強",
+    "market": "TWSE",
+    "foreign_ratio": 28.58,
+    "trust_ratio": 0.4049291811776596,
+    "dealer_ratio": 0.005794968416525818,
+    "three_inst_ratio": 28.990724149594186,
+    "three_inst_ratio_change_20": -1.9297833388669225
   }
 ]

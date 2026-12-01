@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.38,
     "three_inst_ratio_change_20": 0.21
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00664R",
+    "name": "國泰臺灣加權反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -1.829490728649778,
+    "three_inst_ratio": -1.4494907286497778,
+    "three_inst_ratio_change_20": -1.589490728649778
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00664R",
+    "name": "國泰臺灣加權反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -4.847154760582158,
+    "three_inst_ratio": -4.477154760582158,
+    "three_inst_ratio_change_20": -4.647154760582158
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.5036065476261287,
     "three_inst_ratio_change_20": -1.1663934523738713
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00865B",
+    "name": "國泰US短期公債",
+    "market": "TWSE",
+    "foreign_ratio": 0.9,
+    "trust_ratio": 0.03326033719506452,
+    "dealer_ratio": -0.2226923801450504,
+    "three_inst_ratio": 0.7105679570500141,
+    "three_inst_ratio_change_20": -0.3289666012506305
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00865B",
+    "name": "國泰US短期公債",
+    "market": "TWSE",
+    "foreign_ratio": 0.68,
+    "trust_ratio": 0.03326033719506452,
+    "dealer_ratio": -0.05138692662710746,
+    "three_inst_ratio": 0.6618734105679571,
+    "three_inst_ratio_change_20": -0.26745093376247986
   }
 ]

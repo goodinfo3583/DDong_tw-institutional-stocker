@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.79,
     "three_inst_ratio_change_20": -0.4400000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5521",
+    "name": "工信",
+    "market": "TWSE",
+    "foreign_ratio": 7.9,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0010156818123208725,
+    "three_inst_ratio": 7.901015681812321,
+    "three_inst_ratio_change_20": -0.4189843181876789
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5521",
+    "name": "工信",
+    "market": "TWSE",
+    "foreign_ratio": 7.9,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0006094090873925234,
+    "three_inst_ratio": 7.899390590912608,
+    "three_inst_ratio_change_20": -0.19060940908739177
   }
 ]

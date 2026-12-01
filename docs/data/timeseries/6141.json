@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.85,
     "three_inst_ratio_change_20": -0.2600000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6141",
+    "name": "柏承",
+    "market": "TWSE",
+    "foreign_ratio": 4.9,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.004410960159722632,
+    "three_inst_ratio": 4.895589039840278,
+    "three_inst_ratio_change_20": 0.19558903984027776
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6141",
+    "name": "柏承",
+    "market": "TWSE",
+    "foreign_ratio": 4.85,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.004410960159722632,
+    "three_inst_ratio": 4.845589039840277,
+    "three_inst_ratio_change_20": -0.12441096015972253
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.709404338459464,
     "three_inst_ratio_change_20": -1.3662558158296463
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3702",
+    "name": "大聯大",
+    "market": "TWSE",
+    "foreign_ratio": 34.02,
+    "trust_ratio": -3.4213089796481535,
+    "dealer_ratio": 0.0062285748293324904,
+    "three_inst_ratio": 30.604919595181183,
+    "three_inst_ratio_change_20": -1.4933018728622223
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3702",
+    "name": "大聯大",
+    "market": "TWSE",
+    "foreign_ratio": 33.84,
+    "trust_ratio": -3.310504879197504,
+    "dealer_ratio": 0.003773215016574499,
+    "three_inst_ratio": 30.533268335819077,
+    "three_inst_ratio_change_20": -1.559438998372304
   }
 ]

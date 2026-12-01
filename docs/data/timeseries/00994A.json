@@ -2374,5 +2374,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.13,
     "three_inst_ratio_change_20": -0.3900000000000001
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00994A",
+    "name": "主動第一金台股優",
+    "market": "TWSE",
+    "foreign_ratio": 1.98,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.34466931960724945,
+    "three_inst_ratio": 1.6353306803927505,
+    "three_inst_ratio_change_20": 0.5153306803927504
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00994A",
+    "name": "主動第一金台股優",
+    "market": "TWSE",
+    "foreign_ratio": 1.88,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.05871837017172023,
+    "three_inst_ratio": 1.93871837017172,
+    "three_inst_ratio_change_20": 1.16871837017172
   }
 ]

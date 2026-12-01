@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.34,
     "three_inst_ratio_change_20": 4.9399999999999995
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1416",
+    "name": "廣豐",
+    "market": "TWSE",
+    "foreign_ratio": 12.58,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.001619167420119959,
+    "three_inst_ratio": 12.57838083257988,
+    "three_inst_ratio_change_20": 5.2183808325798795
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1416",
+    "name": "廣豐",
+    "market": "TWSE",
+    "foreign_ratio": 12.46,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0016801357368389043,
+    "three_inst_ratio": 12.46168013573684,
+    "three_inst_ratio_change_20": 4.90168013573684
   }
 ]

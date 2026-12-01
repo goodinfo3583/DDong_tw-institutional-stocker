@@ -3144,5 +3144,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.42,
     "three_inst_ratio_change_20": -0.040000000000000036
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1516",
+    "name": "川飛",
+    "market": "TWSE",
+    "foreign_ratio": 5.43,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.006664846052886553,
+    "three_inst_ratio": 5.4233351539471135,
+    "three_inst_ratio_change_20": -0.05666484605288691
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1516",
+    "name": "川飛",
+    "market": "TWSE",
+    "foreign_ratio": 5.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.009997269079329829,
+    "three_inst_ratio": 5.430002730920671,
+    "three_inst_ratio_change_20": -0.049997269079329776
   }
 ]

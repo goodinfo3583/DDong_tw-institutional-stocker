@@ -3320,5 +3320,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.96815465197186,
     "three_inst_ratio_change_20": 1.0019787923219923
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3665",
+    "name": "貿聯-KY",
+    "market": "TWSE",
+    "foreign_ratio": 45.91,
+    "trust_ratio": 5.052742767709219,
+    "dealer_ratio": 0.010082100066381001,
+    "three_inst_ratio": 50.9728248677756,
+    "three_inst_ratio_change_20": 0.9435849483185947
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3665",
+    "name": "貿聯-KY",
+    "market": "TWSE",
+    "foreign_ratio": 45.68,
+    "trust_ratio": 5.229789530009741,
+    "dealer_ratio": -0.014149182735013647,
+    "three_inst_ratio": 50.89564034727473,
+    "three_inst_ratio_change_20": 1.1033649329355555
   }
 ]

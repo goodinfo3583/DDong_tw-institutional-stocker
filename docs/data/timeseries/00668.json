@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.68,
     "three_inst_ratio_change_20": -0.09999999999999998
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00668",
+    "name": "國泰美國道瓊",
+    "market": "TWSE",
+    "foreign_ratio": 0.68,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.2683431581587859,
+    "three_inst_ratio": 0.41165684184121415,
+    "three_inst_ratio_change_20": -0.3083431581587858
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00668",
+    "name": "國泰美國道瓊",
+    "market": "TWSE",
+    "foreign_ratio": 0.68,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.3064467578076006,
+    "three_inst_ratio": 0.37355324219239944,
+    "three_inst_ratio_change_20": -0.34644675780760054
   }
 ]

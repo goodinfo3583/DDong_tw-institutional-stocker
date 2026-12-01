@@ -2693,5 +2693,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.59,
     "three_inst_ratio_change_20": -0.32000000000000006
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6614",
+    "name": "資拓宏宇",
+    "market": "TWSE",
+    "foreign_ratio": 1.04,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.01376137900225068,
+    "three_inst_ratio": 1.0537613790022506,
+    "three_inst_ratio_change_20": 0.1337613790022506
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6614",
+    "name": "資拓宏宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.98,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 9.422205442982448e-05,
+    "three_inst_ratio": 0.9800942220544298,
+    "three_inst_ratio_change_20": 0.050094222054429705
   }
 ]

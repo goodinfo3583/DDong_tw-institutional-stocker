@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.5,
     "three_inst_ratio_change_20": -0.020000000000000018
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00921",
+    "name": "兆豐龍頭等權重",
+    "market": "TWSE",
+    "foreign_ratio": 0.51,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.05375104567508784,
+    "three_inst_ratio": 0.5637510456750878,
+    "three_inst_ratio_change_20": -0.0862489543249122
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00921",
+    "name": "兆豐龍頭等權重",
+    "market": "TWSE",
+    "foreign_ratio": 0.41,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.12161284925547933,
+    "three_inst_ratio": 0.5316128492554792,
+    "three_inst_ratio_change_20": -0.09838715074452076
   }
 ]

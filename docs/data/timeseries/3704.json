@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.153647655187642,
     "three_inst_ratio_change_20": -0.8983150596335303
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3704",
+    "name": "合勤控",
+    "market": "TWSE",
+    "foreign_ratio": 9.01,
+    "trust_ratio": 0.003647655187641338,
+    "dealer_ratio": -0.0010307020927464833,
+    "three_inst_ratio": 9.012616953094895,
+    "three_inst_ratio_change_20": -1.0393457617262776
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3704",
+    "name": "合勤控",
+    "market": "TWSE",
+    "foreign_ratio": 8.76,
+    "trust_ratio": 0.003647655187641338,
+    "dealer_ratio": 0.0009154040305265941,
+    "three_inst_ratio": 8.764563059218169,
+    "three_inst_ratio_change_20": -1.147399655603003
   }
 ]

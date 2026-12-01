@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.43699253317136,
     "three_inst_ratio_change_20": -0.6199999999999992
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2106",
+    "name": "建大",
+    "market": "TWSE",
+    "foreign_ratio": 6.4,
+    "trust_ratio": -0.0030074668286399478,
+    "dealer_ratio": -0.0021377331420373027,
+    "three_inst_ratio": 6.394854800029323,
+    "three_inst_ratio_change_20": -0.6721377331420371
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2106",
+    "name": "建大",
+    "market": "TWSE",
+    "foreign_ratio": 6.37,
+    "trust_ratio": -0.0030074668286399478,
+    "dealer_ratio": -0.0025973672360167137,
+    "three_inst_ratio": 6.364395165935344,
+    "three_inst_ratio_change_20": -0.7425973672360167
   }
 ]

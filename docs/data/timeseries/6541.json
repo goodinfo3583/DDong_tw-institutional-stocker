@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.656035988560875,
     "three_inst_ratio_change_20": 0.3899999999999988
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6541",
+    "name": "泰福-KY",
+    "market": "TWSE",
+    "foreign_ratio": 13.7,
+    "trust_ratio": -0.033964011439124336,
+    "dealer_ratio": -0.0003773779048791593,
+    "three_inst_ratio": 13.665658610655996,
+    "three_inst_ratio_change_20": 0.39962262209511934
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6541",
+    "name": "泰福-KY",
+    "market": "TWSE",
+    "foreign_ratio": 13.65,
+    "trust_ratio": -0.033964011439124336,
+    "dealer_ratio": -0.0003773779048791593,
+    "three_inst_ratio": 13.615658610655997,
+    "three_inst_ratio_change_20": 0.32962262209512083
   }
 ]

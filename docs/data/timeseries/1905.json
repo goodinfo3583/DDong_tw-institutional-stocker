@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3161142459097674,
     "three_inst_ratio_change_20": -0.040000000000000036
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1905",
+    "name": "華紙",
+    "market": "TWSE",
+    "foreign_ratio": 2.32,
+    "trust_ratio": -0.013885754090232634,
+    "dealer_ratio": -0.007527778517386544,
+    "three_inst_ratio": 2.2985864673923806,
+    "three_inst_ratio_change_20": -0.13752777851738696
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1905",
+    "name": "華紙",
+    "market": "TWSE",
+    "foreign_ratio": 2.29,
+    "trust_ratio": -0.013885754090232634,
+    "dealer_ratio": -0.007527778517386544,
+    "three_inst_ratio": 2.268586467392381,
+    "three_inst_ratio_change_20": -0.1375277785173865
   }
 ]

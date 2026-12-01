@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.02,
     "three_inst_ratio_change_20": 0.020000000000000018
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1906",
+    "name": "寶隆",
+    "market": "TWSE",
+    "foreign_ratio": 1.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0026490066225165563,
+    "three_inst_ratio": 1.0126490066225167,
+    "three_inst_ratio_change_20": 0.012649006622516668
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1906",
+    "name": "寶隆",
+    "market": "TWSE",
+    "foreign_ratio": 1.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0033112582781456954,
+    "three_inst_ratio": 1.0233112582781456,
+    "three_inst_ratio_change_20": 0.01331125827814561
   }
 ]

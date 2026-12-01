@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.704751166364327,
     "three_inst_ratio_change_20": 0.5515344879879076
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00710B",
+    "name": "復華彭博非投等債",
+    "market": "TWSE",
+    "foreign_ratio": 1.14,
+    "trust_ratio": 0.5547511663643273,
+    "dealer_ratio": -0.009130649447190463,
+    "three_inst_ratio": 1.6856205169171368,
+    "three_inst_ratio_change_20": 0.5124038385407172
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00710B",
+    "name": "復華彭博非投等債",
+    "market": "TWSE",
+    "foreign_ratio": 1.08,
+    "trust_ratio": 0.5594061344476703,
+    "dealer_ratio": 0.05232852803463843,
+    "three_inst_ratio": 1.6917346624823089,
+    "three_inst_ratio_change_20": 0.5085179841058891
   }
 ]

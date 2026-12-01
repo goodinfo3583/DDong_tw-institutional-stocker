@@ -1175,5 +1175,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.75,
     "three_inst_ratio_change_20": 1.24
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00407A",
+    "name": "主動凱基台灣",
+    "market": "TWSE",
+    "foreign_ratio": 2.23,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.11973308919063462,
+    "three_inst_ratio": 2.3497330891906345,
+    "three_inst_ratio_change_20": 1.7897330891906345
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00407A",
+    "name": "主動凱基台灣",
+    "market": "TWSE",
+    "foreign_ratio": 2.39,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3098999187819625,
+    "three_inst_ratio": 2.699899918781963,
+    "three_inst_ratio_change_20": 2.629899918781963
   }
 ]

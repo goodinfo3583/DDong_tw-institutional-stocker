@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.5345707570427845,
     "three_inst_ratio_change_20": -0.5199999999999996
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3038",
+    "name": "全台",
+    "market": "TWSE",
+    "foreign_ratio": 7.49,
+    "trust_ratio": 0.03457075704278401,
+    "dealer_ratio": 0.0006352933282390432,
+    "three_inst_ratio": 7.525206050371024,
+    "three_inst_ratio_change_20": -0.5293647066717604
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3038",
+    "name": "全台",
+    "market": "TWSE",
+    "foreign_ratio": 7.47,
+    "trust_ratio": 0.03457075704278401,
+    "dealer_ratio": 0.0012705866564780865,
+    "three_inst_ratio": 7.505841343699262,
+    "three_inst_ratio_change_20": -0.48872941334352227
   }
 ]

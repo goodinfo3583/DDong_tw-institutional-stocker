@@ -3188,5 +3188,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7,
     "three_inst_ratio_change_20": -0.030000000000000027
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6645",
+    "name": "金萬林-創",
+    "market": "TWSE",
+    "foreign_ratio": 0.71,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.011501042076562436,
+    "three_inst_ratio": 0.6984989579234375,
+    "three_inst_ratio_change_20": -0.02150104207656245
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6645",
+    "name": "金萬林-創",
+    "market": "TWSE",
+    "foreign_ratio": 0.7,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.014787054098437419,
+    "three_inst_ratio": 0.6852129459015626,
+    "three_inst_ratio_change_20": -0.03478705409843741
   }
 ]

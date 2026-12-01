@@ -3331,5 +3331,27 @@
     "dealer_ratio": -0.0587915664854605,
     "three_inst_ratio": 37.72693387509008,
     "three_inst_ratio_change_20": -1.839644453479245
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2049",
+    "name": "上銀",
+    "market": "TWSE",
+    "foreign_ratio": 38.12,
+    "trust_ratio": -0.3142745584244584,
+    "dealer_ratio": -0.003476051368452853,
+    "three_inst_ratio": 37.80224939020709,
+    "three_inst_ratio_change_20": -1.8143289383622445
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2049",
+    "name": "上銀",
+    "market": "TWSE",
+    "foreign_ratio": 38.56,
+    "trust_ratio": -0.31710107604395166,
+    "dealer_ratio": 0.013617879238956737,
+    "three_inst_ratio": 38.256516803195005,
+    "three_inst_ratio_change_20": -0.9600615253743214
   }
 ]

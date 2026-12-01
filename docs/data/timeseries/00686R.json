@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.01,
     "three_inst_ratio_change_20": -0.33999999999999997
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00686R",
+    "name": "群益臺灣加權反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.21368127183670738,
+    "three_inst_ratio": 0.22368127183670738,
+    "three_inst_ratio_change_20": -0.1263187281632926
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00686R",
+    "name": "群益臺灣加權反1",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.41204592186429057,
+    "three_inst_ratio": -0.40204592186429056,
+    "three_inst_ratio_change_20": -0.6920459218642905
   }
 ]

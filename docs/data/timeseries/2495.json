@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.555248568260654,
     "three_inst_ratio_change_20": 0.40290056442673006
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2495",
+    "name": "普安",
+    "market": "TWSE",
+    "foreign_ratio": 7.45,
+    "trust_ratio": 0.16488300643369075,
+    "dealer_ratio": -0.005180376649902074,
+    "three_inst_ratio": 7.609702629783789,
+    "three_inst_ratio_change_20": 0.3873546259498646
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2495",
+    "name": "普安",
+    "market": "TWSE",
+    "foreign_ratio": 7.4,
+    "trust_ratio": 0.1645174446067271,
+    "dealer_ratio": 3.984623913903931e-05,
+    "three_inst_ratio": 7.564557290845867,
+    "three_inst_ratio_change_20": 0.47220928701194254
   }
 ]

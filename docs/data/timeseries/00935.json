@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.189703233067555,
     "three_inst_ratio_change_20": 1.032467183999981
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00935",
+    "name": "野村臺灣新科技50",
+    "market": "TWSE",
+    "foreign_ratio": 3.21,
+    "trust_ratio": 3.0930048721905097,
+    "dealer_ratio": 0.019126578141270723,
+    "three_inst_ratio": 6.3221314503317805,
+    "three_inst_ratio_change_20": -0.3585946879440094
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00935",
+    "name": "野村臺灣新科技50",
+    "market": "TWSE",
+    "foreign_ratio": 2.98,
+    "trust_ratio": 3.699511112968232,
+    "dealer_ratio": -0.39954330657813264,
+    "three_inst_ratio": 6.279967806390099,
+    "three_inst_ratio_change_20": 0.1804534399352402
   }
 ]

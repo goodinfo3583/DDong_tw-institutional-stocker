@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.53,
     "three_inst_ratio_change_20": 0.10000000000000009
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2038",
+    "name": "海光",
+    "market": "TWSE",
+    "foreign_ratio": 1.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 1.55,
+    "three_inst_ratio_change_20": 0.10000000000000009
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2038",
+    "name": "海光",
+    "market": "TWSE",
+    "foreign_ratio": 1.5,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.002575536586133364,
+    "three_inst_ratio": 1.4974244634138667,
+    "three_inst_ratio_change_20": 0.047424463413866746
   }
 ]

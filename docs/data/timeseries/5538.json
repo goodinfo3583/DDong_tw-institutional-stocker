@@ -3133,5 +3133,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 64.14,
     "three_inst_ratio_change_20": 0.09999999999999432
+  },
+  {
+    "date": "2026-11-30",
+    "code": "5538",
+    "name": "東明-KY",
+    "market": "TWSE",
+    "foreign_ratio": 64.13,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0004970096593777599,
+    "three_inst_ratio": 64.13049700965938,
+    "three_inst_ratio_change_20": 0.0904970096593729
+  },
+  {
+    "date": "2026-12-01",
+    "code": "5538",
+    "name": "東明-KY",
+    "market": "TWSE",
+    "foreign_ratio": 64.14,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.003479067615644319,
+    "three_inst_ratio": 64.14347906761564,
+    "three_inst_ratio_change_20": 0.09347906761564673
   }
 ]

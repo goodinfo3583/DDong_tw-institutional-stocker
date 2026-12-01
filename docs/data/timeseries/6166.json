@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.91582246200794,
     "three_inst_ratio_change_20": 0.16642852776378092
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6166",
+    "name": "凌華",
+    "market": "TWSE",
+    "foreign_ratio": 18.75,
+    "trust_ratio": 0.15582246200794045,
+    "dealer_ratio": -0.002809725813326657,
+    "three_inst_ratio": 18.903012736194615,
+    "three_inst_ratio_change_20": 0.17361880195045742
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6166",
+    "name": "凌華",
+    "market": "TWSE",
+    "foreign_ratio": 18.78,
+    "trust_ratio": 0.15582246200794045,
+    "dealer_ratio": 0.030049234670683076,
+    "three_inst_ratio": 18.965871696678626,
+    "three_inst_ratio_change_20": 0.19647776243446557
   }
 ]

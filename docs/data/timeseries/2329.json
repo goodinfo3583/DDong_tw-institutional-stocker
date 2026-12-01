@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.651034294696354,
     "three_inst_ratio_change_20": 0.9806718228028259
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2329",
+    "name": "華泰",
+    "market": "TWSE",
+    "foreign_ratio": 10.94,
+    "trust_ratio": 0.7510342946963526,
+    "dealer_ratio": -0.0045944010851700304,
+    "three_inst_ratio": 11.686439893611183,
+    "three_inst_ratio_change_20": 0.9260774217176557
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2329",
+    "name": "華泰",
+    "market": "TWSE",
+    "foreign_ratio": 11.04,
+    "trust_ratio": 0.7510342946963526,
+    "dealer_ratio": -0.005922202125676944,
+    "three_inst_ratio": 11.785112092570676,
+    "three_inst_ratio_change_20": 1.1047496206771488
   }
 ]

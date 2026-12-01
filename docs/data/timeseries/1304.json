@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.78,
     "three_inst_ratio_change_20": -0.34999999999999787
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1304",
+    "name": "台聚",
+    "market": "TWSE",
+    "foreign_ratio": 28.79,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.002507984136457756,
+    "three_inst_ratio": 28.792507984136456,
+    "three_inst_ratio_change_20": -0.3274920158635446
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1304",
+    "name": "台聚",
+    "market": "TWSE",
+    "foreign_ratio": 28.82,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0002053394136007709,
+    "three_inst_ratio": 28.8197946605864,
+    "three_inst_ratio_change_20": -0.240205339413599
   }
 ]

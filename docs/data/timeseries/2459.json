@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.564872710860199,
     "three_inst_ratio_change_20": -0.60621196391536
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2459",
+    "name": "敦吉",
+    "market": "TWSE",
+    "foreign_ratio": 14.57,
+    "trust_ratio": -0.05512728913979998,
+    "dealer_ratio": 0.0009470090211605851,
+    "three_inst_ratio": 14.51581971988136,
+    "three_inst_ratio_change_20": -0.665264954894198
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2459",
+    "name": "敦吉",
+    "market": "TWSE",
+    "foreign_ratio": 14.49,
+    "trust_ratio": -0.05512728913979998,
+    "dealer_ratio": -0.0018940180423211701,
+    "three_inst_ratio": 14.432978692817878,
+    "three_inst_ratio_change_20": -0.7381059819576805
   }
 ]

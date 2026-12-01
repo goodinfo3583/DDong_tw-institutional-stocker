@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3958098805750327,
     "three_inst_ratio_change_20": -0.32276121723199935
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00733",
+    "name": "富邦臺灣中小",
+    "market": "TWSE",
+    "foreign_ratio": 1.49,
+    "trust_ratio": 0.38580988057503285,
+    "dealer_ratio": 0.22327506163352864,
+    "three_inst_ratio": 2.0990849422085613,
+    "three_inst_ratio_change_20": 0.6205138444015292
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00733",
+    "name": "富邦臺灣中小",
+    "market": "TWSE",
+    "foreign_ratio": 1.86,
+    "trust_ratio": 0.38580988057503285,
+    "dealer_ratio": -0.36868856658021965,
+    "three_inst_ratio": 1.877121313994813,
+    "three_inst_ratio_change_20": 0.5685502161877809
   }
 ]

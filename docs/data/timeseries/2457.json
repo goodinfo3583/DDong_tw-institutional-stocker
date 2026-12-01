@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.739512680220742,
     "three_inst_ratio_change_20": 0.08000000000000007
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2457",
+    "name": "飛宏",
+    "market": "TWSE",
+    "foreign_ratio": 5.39,
+    "trust_ratio": -0.0004873197792579827,
+    "dealer_ratio": 0.008085506192567834,
+    "three_inst_ratio": 5.39759818641331,
+    "three_inst_ratio_change_20": -0.28191449380743183
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2457",
+    "name": "飛宏",
+    "market": "TWSE",
+    "foreign_ratio": 5.46,
+    "trust_ratio": -0.0004873197792579827,
+    "dealer_ratio": 0.012129318679676223,
+    "three_inst_ratio": 5.471641998900418,
+    "three_inst_ratio_change_20": -0.027870681320323776
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.4032337510631434,
     "three_inst_ratio_change_20": 0.2044110636381633
+  },
+  {
+    "date": "2026-11-30",
+    "code": "4919",
+    "name": "新唐",
+    "market": "TWSE",
+    "foreign_ratio": 1.84,
+    "trust_ratio": -1.2765741613397485,
+    "dealer_ratio": 0.01585330548282746,
+    "three_inst_ratio": 0.579279144143079,
+    "three_inst_ratio_change_20": 0.42780392373156906
+  },
+  {
+    "date": "2026-12-01",
+    "code": "4919",
+    "name": "新唐",
+    "market": "TWSE",
+    "foreign_ratio": 1.9,
+    "trust_ratio": -1.2765900765376677,
+    "dealer_ratio": 0.023705908345033895,
+    "three_inst_ratio": 0.6471158318073662,
+    "three_inst_ratio_change_20": 0.41768301243626627
   }
 ]

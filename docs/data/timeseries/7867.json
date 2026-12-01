@@ -218,5 +218,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.76,
     "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-11-30",
+    "code": "7867",
+    "name": "特力屋",
+    "market": "TWSE",
+    "foreign_ratio": 2.76,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.013182674199623353,
+    "three_inst_ratio": 2.7468173258003765,
+    "three_inst_ratio_change_20": -0.033182674199623285
+  },
+  {
+    "date": "2026-12-01",
+    "code": "7867",
+    "name": "特力屋",
+    "market": "TWSE",
+    "foreign_ratio": 2.76,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.031073446327683617,
+    "three_inst_ratio": 2.728926553672316,
+    "three_inst_ratio_change_20": -0.0010734463276840245
   }
 ]

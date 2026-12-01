@@ -3221,5 +3221,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.55,
     "three_inst_ratio_change_20": -0.1499999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2438",
+    "name": "翔耀",
+    "market": "TWSE",
+    "foreign_ratio": 0.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0013477880728869234,
+    "three_inst_ratio": 0.5486522119271131,
+    "three_inst_ratio_change_20": -0.15134778807288685
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2438",
+    "name": "翔耀",
+    "market": "TWSE",
+    "foreign_ratio": 0.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.002695576145773847,
+    "three_inst_ratio": 0.5473044238542262,
+    "three_inst_ratio_change_20": -0.1626955761457738
   }
 ]

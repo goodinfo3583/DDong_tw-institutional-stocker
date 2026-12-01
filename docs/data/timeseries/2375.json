@@ -3331,5 +3331,27 @@
     "dealer_ratio": -0.0009017685650729171,
     "three_inst_ratio": 9.100828154804658,
     "three_inst_ratio_change_20": 3.051840344010352
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2375",
+    "name": "凱美",
+    "market": "TWSE",
+    "foreign_ratio": 9.12,
+    "trust_ratio": 0.0017299233697317185,
+    "dealer_ratio": 0.006150429682599365,
+    "three_inst_ratio": 9.12788035305233,
+    "three_inst_ratio_change_20": 3.0488925422580238
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2375",
+    "name": "凱美",
+    "market": "TWSE",
+    "foreign_ratio": 8.96,
+    "trust_ratio": 0.0017299233697317185,
+    "dealer_ratio": 0.009539423177664217,
+    "three_inst_ratio": 8.971269346547396,
+    "three_inst_ratio_change_20": 2.49228153575309
   }
 ]

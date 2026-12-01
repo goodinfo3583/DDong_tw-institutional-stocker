@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.3,
     "three_inst_ratio_change_20": -0.10000000000000003
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00717",
+    "name": "富邦美國特別股",
+    "market": "TWSE",
+    "foreign_ratio": 0.3,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0008612893501571854,
+    "three_inst_ratio": 0.2991387106498428,
+    "three_inst_ratio_change_20": -0.1008612893501572
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00717",
+    "name": "富邦美國特別股",
+    "market": "TWSE",
+    "foreign_ratio": 0.3,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0766547521639895,
+    "three_inst_ratio": 0.37665475216398947,
+    "three_inst_ratio_change_20": -0.023345247836010552
   }
 ]

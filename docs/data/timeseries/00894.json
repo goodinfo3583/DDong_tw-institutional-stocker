@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.55,
     "three_inst_ratio_change_20": 0.36000000000000004
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00894",
+    "name": "中信小資高價30",
+    "market": "TWSE",
+    "foreign_ratio": 1.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0438408867806035,
+    "three_inst_ratio": 0.9661591132193965,
+    "three_inst_ratio_change_20": 0.7461591132193965
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00894",
+    "name": "中信小資高價30",
+    "market": "TWSE",
+    "foreign_ratio": 0.96,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0177471968001756,
+    "three_inst_ratio": 0.9777471968001755,
+    "three_inst_ratio_change_20": 0.8077471968001755
   }
 ]

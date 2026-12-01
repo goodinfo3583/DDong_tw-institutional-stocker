@@ -3177,5 +3177,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.35,
     "three_inst_ratio_change_20": -0.1299999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "6951",
+    "name": "青新-創",
+    "market": "TWSE",
+    "foreign_ratio": 1.34,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.005769230769230769,
+    "three_inst_ratio": 1.3342307692307693,
+    "three_inst_ratio_change_20": -0.14576923076923065
+  },
+  {
+    "date": "2026-12-01",
+    "code": "6951",
+    "name": "青新-創",
+    "market": "TWSE",
+    "foreign_ratio": 1.35,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.00823076923076923,
+    "three_inst_ratio": 1.3417692307692308,
+    "three_inst_ratio_change_20": -0.13823076923076916
   }
 ]

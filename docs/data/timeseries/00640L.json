@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.77,
     "three_inst_ratio_change_20": -0.28
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00640L",
+    "name": "富邦日本正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.75,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.9209066832840005,
+    "three_inst_ratio": 1.6709066832840005,
+    "three_inst_ratio_change_20": 0.6409066832840005
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00640L",
+    "name": "富邦日本正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.73,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 1.1385262501947344,
+    "three_inst_ratio": 1.8685262501947344,
+    "three_inst_ratio_change_20": 0.8185262501947344
   }
 ]

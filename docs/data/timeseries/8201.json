@@ -3221,5 +3221,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.02,
     "three_inst_ratio_change_20": 0.26
+  },
+  {
+    "date": "2026-11-30",
+    "code": "8201",
+    "name": "無敵",
+    "market": "TWSE",
+    "foreign_ratio": 1.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.006413722801305673,
+    "three_inst_ratio": 1.0135862771986943,
+    "three_inst_ratio_change_20": 0.2335862771986943
+  },
+  {
+    "date": "2026-12-01",
+    "code": "8201",
+    "name": "無敵",
+    "market": "TWSE",
+    "foreign_ratio": 1.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.006413722801305673,
+    "three_inst_ratio": 0.9935862771986943,
+    "three_inst_ratio_change_20": 0.13358627719869431
   }
 ]

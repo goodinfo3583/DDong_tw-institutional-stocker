@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.27,
     "three_inst_ratio_change_20": 0.020000000000000018
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2514",
+    "name": "龍邦",
+    "market": "TWSE",
+    "foreign_ratio": 2.19,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0025333818790102517,
+    "three_inst_ratio": 2.1925333818790103,
+    "three_inst_ratio_change_20": -0.06746661812098953
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2514",
+    "name": "龍邦",
+    "market": "TWSE",
+    "foreign_ratio": 2.18,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0007600145637030755,
+    "three_inst_ratio": 2.1807600145637034,
+    "three_inst_ratio_change_20": -0.06923998543629661
   }
 ]

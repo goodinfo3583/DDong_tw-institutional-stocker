@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.523135792205913,
     "three_inst_ratio_change_20": 2.204873959007866
+  },
+  {
+    "date": "2026-11-30",
+    "code": "3563",
+    "name": "牧德",
+    "market": "TWSE",
+    "foreign_ratio": 6.3,
+    "trust_ratio": 7.3831357922059135,
+    "dealer_ratio": 0.011322549800692167,
+    "three_inst_ratio": 13.694458342006605,
+    "three_inst_ratio_change_20": 2.3161965088085577
+  },
+  {
+    "date": "2026-12-01",
+    "code": "3563",
+    "name": "牧德",
+    "market": "TWSE",
+    "foreign_ratio": 6.38,
+    "trust_ratio": 7.3831357922059135,
+    "dealer_ratio": -0.005431446838940153,
+    "three_inst_ratio": 13.757704345366973,
+    "three_inst_ratio_change_20": 2.4394425121689256
   }
 ]

@@ -3243,5 +3243,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.71,
     "three_inst_ratio_change_20": 0.9199999999999999
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00956",
+    "name": "中信日經高股息",
+    "market": "TWSE",
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.02062146892655367,
+    "three_inst_ratio": 3.7106214689265538,
+    "three_inst_ratio_change_20": 0.6606214689265539
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00956",
+    "name": "中信日經高股息",
+    "market": "TWSE",
+    "foreign_ratio": 3.64,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.06975319655069878,
+    "three_inst_ratio": 3.5702468034493013,
+    "three_inst_ratio_change_20": -1.3897531965506986
   }
 ]

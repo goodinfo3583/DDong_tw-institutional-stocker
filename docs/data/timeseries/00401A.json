@@ -1736,5 +1736,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.38,
     "three_inst_ratio_change_20": 1.9
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00401A",
+    "name": "主動摩根台灣鑫收",
+    "market": "TWSE",
+    "foreign_ratio": 2.98,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.33210085376736503,
+    "three_inst_ratio": 2.647899146232635,
+    "three_inst_ratio_change_20": 1.307899146232635
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00401A",
+    "name": "主動摩根台灣鑫收",
+    "market": "TWSE",
+    "foreign_ratio": 2.81,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.37642270142116974,
+    "three_inst_ratio": 2.43357729857883,
+    "three_inst_ratio_change_20": 2.06357729857883
   }
 ]

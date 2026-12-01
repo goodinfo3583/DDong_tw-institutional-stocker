@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8640829088122413,
     "three_inst_ratio_change_20": -0.3260740959428139
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2413",
+    "name": "環科",
+    "market": "TWSE",
+    "foreign_ratio": 4.32,
+    "trust_ratio": 0.12408290881224127,
+    "dealer_ratio": -0.0007851808114372577,
+    "three_inst_ratio": 4.443297728000804,
+    "three_inst_ratio_change_20": 0.21314072324574873
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2413",
+    "name": "環科",
+    "market": "TWSE",
+    "foreign_ratio": 5.48,
+    "trust_ratio": 0.12408290881224127,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 5.6040829088122415,
+    "three_inst_ratio_change_20": 1.3639259040571865
   }
 ]

@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.674733182713055,
     "three_inst_ratio_change_20": 0.8418131407644402
+  },
+  {
+    "date": "2026-11-30",
+    "code": "9921",
+    "name": "巨大",
+    "market": "TWSE",
+    "foreign_ratio": 32.82,
+    "trust_ratio": -0.16526681728694775,
+    "dealer_ratio": -0.0034703394315124393,
+    "three_inst_ratio": 32.651262843281536,
+    "three_inst_ratio_change_20": 0.7883428013329201
+  },
+  {
+    "date": "2026-12-01",
+    "code": "9921",
+    "name": "巨大",
+    "market": "TWSE",
+    "foreign_ratio": 32.8,
+    "trust_ratio": -0.16526681728694775,
+    "dealer_ratio": -0.001449248026595155,
+    "three_inst_ratio": 32.63328393468645,
+    "three_inst_ratio_change_20": 0.6503638927378361
   }
 ]

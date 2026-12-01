@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.54,
     "three_inst_ratio_change_20": 0.2
+  },
+  {
+    "date": "2026-11-30",
+    "code": "00688L",
+    "name": "國泰20年美債正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.39469969759908746,
+    "three_inst_ratio": 0.9446996975990876,
+    "three_inst_ratio_change_20": 0.6046996975990875
+  },
+  {
+    "date": "2026-12-01",
+    "code": "00688L",
+    "name": "國泰20年美債正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.53,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.8493226894196482,
+    "three_inst_ratio": 1.3793226894196482,
+    "three_inst_ratio_change_20": 1.0493226894196481
   }
 ]

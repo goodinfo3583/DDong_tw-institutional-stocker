@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.774891914838976,
     "three_inst_ratio_change_20": 0.24424082948865866
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1101",
+    "name": "台泥",
+    "market": "TWSE",
+    "foreign_ratio": 13.97,
+    "trust_ratio": 1.8717386317263847,
+    "dealer_ratio": -0.010985790697916652,
+    "three_inst_ratio": 15.83075284102847,
+    "three_inst_ratio_change_20": 0.36999541769145416
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1101",
+    "name": "台泥",
+    "market": "TWSE",
+    "foreign_ratio": 13.92,
+    "trust_ratio": 1.871339864276271,
+    "dealer_ratio": -0.010183776309999452,
+    "three_inst_ratio": 15.781156087966272,
+    "three_inst_ratio_change_20": 0.20954796073568005
   }
 ]

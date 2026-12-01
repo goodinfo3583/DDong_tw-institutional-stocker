@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.2408838667306274,
     "three_inst_ratio_change_20": 0.14000000000000012
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2516",
+    "name": "新建",
+    "market": "TWSE",
+    "foreign_ratio": 3.17,
+    "trust_ratio": 0.000883866730627388,
+    "dealer_ratio": 0.000441933365313694,
+    "three_inst_ratio": 3.171325800095941,
+    "three_inst_ratio_change_20": 0.10044193336531393
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2516",
+    "name": "新建",
+    "market": "TWSE",
+    "foreign_ratio": 3.13,
+    "trust_ratio": 0.000883866730627388,
+    "dealer_ratio": 0.000883866730627388,
+    "three_inst_ratio": 3.1317677334612544,
+    "three_inst_ratio_change_20": 0.05088386673062706
   }
 ]

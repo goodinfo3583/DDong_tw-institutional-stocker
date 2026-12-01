@@ -3331,5 +3331,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.020781971661693,
     "three_inst_ratio_change_20": 0.0527726060203646
+  },
+  {
+    "date": "2026-11-30",
+    "code": "1582",
+    "name": "信錦",
+    "market": "TWSE",
+    "foreign_ratio": 4.98,
+    "trust_ratio": 0.010781971661692934,
+    "dealer_ratio": -0.0022645259671328073,
+    "three_inst_ratio": 4.98851744569456,
+    "three_inst_ratio_change_20": 0.2105080800532324
+  },
+  {
+    "date": "2026-12-01",
+    "code": "1582",
+    "name": "信錦",
+    "market": "TWSE",
+    "foreign_ratio": 4.95,
+    "trust_ratio": 0.010781971661692934,
+    "dealer_ratio": -0.003692418067620589,
+    "three_inst_ratio": 4.957089553594073,
+    "three_inst_ratio_change_20": 0.1990801879527444
   }
 ]

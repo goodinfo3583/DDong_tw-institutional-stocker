@@ -3254,5 +3254,27 @@
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.333151041720077,
     "three_inst_ratio_change_20": -0.23010215339353568
+  },
+  {
+    "date": "2026-11-30",
+    "code": "2832",
+    "name": "台產",
+    "market": "TWSE",
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.3023184324005637,
+    "dealer_ratio": -0.0003825822074504296,
+    "three_inst_ratio": 4.331935850193114,
+    "three_inst_ratio_change_20": -0.21131734492049947
+  },
+  {
+    "date": "2026-12-01",
+    "code": "2832",
+    "name": "台產",
+    "market": "TWSE",
+    "foreign_ratio": 4.01,
+    "trust_ratio": 0.30065281934689037,
+    "dealer_ratio": -0.0003825822074504296,
+    "three_inst_ratio": 4.31027023713944,
+    "three_inst_ratio_change_20": -0.2129829579741731
   }
 ]
