@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:56:50.524226",
+  "updated": "2026-12-02T08:58:36.293351",
   "brokers": {
     "元大-中和": [
       {
@@ -94,6 +94,13 @@
     ],
     "元大-台北": [
       {
+        "stock_code": "2454",
+        "net_vol": -51,
+        "side": "sell",
+        "pct": 0.4,
+        "rank": 5
+      },
+      {
         "stock_code": "3006",
         "net_vol": -101,
         "side": "sell",
@@ -182,6 +189,15 @@
         "rank": 9
       }
     ],
+    "元大-忠孝鼎富": [
+      {
+        "stock_code": "2454",
+        "net_vol": 36,
+        "side": "buy",
+        "pct": 0.28,
+        "rank": 14
+      }
+    ],
     "元大-斗信": [
       {
         "stock_code": "2618",
@@ -198,6 +214,15 @@
         "side": "sell",
         "pct": 0.48,
         "rank": 11
+      }
+    ],
+    "元大-新竹經國": [
+      {
+        "stock_code": "2454",
+        "net_vol": -46,
+        "side": "sell",
+        "pct": 0.36,
+        "rank": 6
       }
     ],
     "元大-東泰": [
@@ -329,6 +354,13 @@
         "rank": 5
       },
       {
+        "stock_code": "2454",
+        "net_vol": -111,
+        "side": "sell",
+        "pct": 0.87,
+        "rank": 2
+      },
+      {
         "stock_code": "2308",
         "net_vol": -289,
         "side": "sell",
@@ -455,6 +487,13 @@
         "side": "sell",
         "pct": 0.81,
         "rank": 7
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": 181,
+        "side": "buy",
+        "pct": 1.42,
+        "rank": 8
       },
       {
         "stock_code": "2308",
@@ -776,6 +815,13 @@
         "rank": 8
       },
       {
+        "stock_code": "2454",
+        "net_vol": 237,
+        "side": "buy",
+        "pct": 1.86,
+        "rank": 6
+      },
+      {
         "stock_code": "2308",
         "net_vol": 850,
         "side": "buy",
@@ -797,6 +843,15 @@
         "side": "buy",
         "pct": 0.25,
         "rank": 9
+      }
+    ],
+    "凱基-桃園": [
+      {
+        "stock_code": "2454",
+        "net_vol": -30,
+        "side": "sell",
+        "pct": 0.24,
+        "rank": 11
       }
     ],
     "凱基-永康": [
@@ -898,6 +953,13 @@
         "net_vol": 4100,
         "side": "buy",
         "pct": 11.62,
+        "rank": 1
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": 589,
+        "side": "buy",
+        "pct": 4.62,
         "rank": 1
       },
       {
@@ -1013,6 +1075,13 @@
         "side": "buy",
         "pct": 0.43,
         "rank": 14
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": -86,
+        "side": "sell",
+        "pct": 0.67,
+        "rank": 3
       },
       {
         "stock_code": "2881",
@@ -1285,6 +1354,13 @@
         "rank": 4
       },
       {
+        "stock_code": "2454",
+        "net_vol": 37,
+        "side": "buy",
+        "pct": 0.29,
+        "rank": 13
+      },
+      {
         "stock_code": "2308",
         "net_vol": -165,
         "side": "sell",
@@ -1397,6 +1473,13 @@
         "side": "sell",
         "pct": 4.22,
         "rank": 2
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": 278,
+        "side": "buy",
+        "pct": 2.18,
+        "rank": 5
       },
       {
         "stock_code": "2308",
@@ -1532,6 +1615,13 @@
         "side": "buy",
         "pct": 4.88,
         "rank": 2
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": -45,
+        "side": "sell",
+        "pct": 0.35,
+        "rank": 7
       },
       {
         "stock_code": "2308",
@@ -1790,6 +1880,13 @@
         "rank": 7
       },
       {
+        "stock_code": "2454",
+        "net_vol": 198,
+        "side": "buy",
+        "pct": 1.55,
+        "rank": 7
+      },
+      {
         "stock_code": "2308",
         "net_vol": 617,
         "side": "buy",
@@ -1895,6 +1992,13 @@
         "side": "buy",
         "pct": 3.8,
         "rank": 3
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": 75,
+        "side": "buy",
+        "pct": 0.59,
+        "rank": 9
       },
       {
         "stock_code": "2308",
@@ -2030,6 +2134,13 @@
         "side": "sell",
         "pct": 0.85,
         "rank": 5
+      },
+      {
+        "stock_code": "2454",
+        "net_vol": 75,
+        "side": "buy",
+        "pct": 0.59,
+        "rank": 10
       },
       {
         "stock_code": "2308",
