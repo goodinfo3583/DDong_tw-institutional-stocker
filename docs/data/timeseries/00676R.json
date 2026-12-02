@@ -3359,10 +3359,10 @@
     "code": "00676R",
     "name": "富邦臺灣加權反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.58
+    "dealer_ratio": -6.163628501144459,
+    "three_inst_ratio": -5.173628501144459,
+    "three_inst_ratio_change_20": -8.753628501144458
   }
 ]
