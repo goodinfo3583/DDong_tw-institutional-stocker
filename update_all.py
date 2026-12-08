@@ -28,7 +28,7 @@ DOCS_DIR = os.path.join("docs", "data")
 TIMESERIES_DIR = os.path.join(DOCS_DIR, "timeseries")
 INST_BASELINE_PATH = os.path.join(DATA_DIR, "inst_baseline.csv")
 
-WINDOWS = [5, 20, 60, 120]
+WINDOWS = [5, 10, 20, 30, 60, 120]
 FLOW_COLUMNS = ["date", "code", "name", "foreign_net", "trust_net", "dealer_net", "market"]
 FOREIGN_COLUMNS = ["date", "code", "name", "market", "total_shares", "foreign_shares", "foreign_ratio"]
 INIT_FETCH_DAYS = 60
