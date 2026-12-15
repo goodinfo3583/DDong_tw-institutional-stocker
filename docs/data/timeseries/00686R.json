@@ -3458,10 +3458,10 @@
     "code": "00686R",
     "name": "群益臺灣加權反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.01
+    "dealer_ratio": -5.709235360002675,
+    "three_inst_ratio": -5.6992353600026755,
+    "three_inst_ratio_change_20": -5.709235360002675
   }
 ]
