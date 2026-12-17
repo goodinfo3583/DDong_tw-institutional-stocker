@@ -3480,10 +3480,10 @@
     "code": "6443",
     "name": "元晶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 10.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.32
+    "dealer_ratio": 0.0499223152222519,
+    "three_inst_ratio": 10.049922315222252,
+    "three_inst_ratio_change_20": -0.27007768477774796
   }
 ]
