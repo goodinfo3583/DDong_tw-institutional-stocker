@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:56:21.517519",
+  "updated": "2026-12-20T16:10:33.834610",
   "data": [
     {
       "broker_name": "統一",
@@ -19,51 +19,51 @@
     },
     {
       "broker_name": "凱基",
-      "total_net_vol": 44647,
-      "avg_net_vol": 3434.3846153846152,
+      "total_net_vol": 44864,
+      "avg_net_vol": 3738.6666666666665,
       "buy_count": 10,
-      "stocks_traded": 13,
-      "sell_count": 3
+      "stocks_traded": 12,
+      "sell_count": 2
     },
     {
       "broker_name": "兆豐證券",
-      "total_net_vol": -38007,
-      "avg_net_vol": -4223.0,
-      "buy_count": 3,
-      "stocks_traded": 9,
+      "total_net_vol": -38119,
+      "avg_net_vol": -4764.875,
+      "buy_count": 2,
+      "stocks_traded": 8,
       "sell_count": 6
     },
     {
       "broker_name": "摩根大通",
-      "total_net_vol": 27166,
-      "avg_net_vol": 1429.7894736842106,
+      "total_net_vol": 30221,
+      "avg_net_vol": 1678.9444444444443,
       "buy_count": 10,
-      "stocks_traded": 19,
-      "sell_count": 9
+      "stocks_traded": 18,
+      "sell_count": 8
     },
     {
       "broker_name": "元大證券",
-      "total_net_vol": 26149,
-      "avg_net_vol": 1376.2631578947369,
-      "buy_count": 11,
-      "stocks_traded": 19,
+      "total_net_vol": 24158,
+      "avg_net_vol": 1342.111111111111,
+      "buy_count": 10,
+      "stocks_traded": 18,
       "sell_count": 8
     },
     {
       "broker_name": "台灣摩根士丹利",
-      "total_net_vol": 25768,
-      "avg_net_vol": 1288.4,
-      "buy_count": 10,
-      "stocks_traded": 20,
+      "total_net_vol": 21549,
+      "avg_net_vol": 1134.157894736842,
+      "buy_count": 9,
+      "stocks_traded": 19,
       "sell_count": 10
     },
     {
       "broker_name": "國泰證券",
-      "total_net_vol": -23144,
-      "avg_net_vol": -1446.5,
+      "total_net_vol": -20213,
+      "avg_net_vol": -1347.5333333333333,
       "buy_count": 10,
-      "stocks_traded": 16,
-      "sell_count": 6
+      "stocks_traded": 15,
+      "sell_count": 5
     },
     {
       "broker_name": "玉山證券",
@@ -75,19 +75,11 @@
     },
     {
       "broker_name": "群益金鼎",
-      "total_net_vol": 14880,
-      "avg_net_vol": 875.2941176470588,
+      "total_net_vol": 15267,
+      "avg_net_vol": 954.1875,
       "buy_count": 10,
-      "stocks_traded": 17,
-      "sell_count": 7
-    },
-    {
-      "broker_name": "港商麥格理",
-      "total_net_vol": 13729,
-      "avg_net_vol": 807.5882352941177,
-      "buy_count": 15,
-      "stocks_traded": 17,
-      "sell_count": 2
+      "stocks_traded": 16,
+      "sell_count": 6
     },
     {
       "broker_name": "康和",
@@ -98,60 +90,68 @@
       "sell_count": 3
     },
     {
-      "broker_name": "凱基-台北",
-      "total_net_vol": 10762,
-      "avg_net_vol": 538.1,
-      "buy_count": 10,
-      "stocks_traded": 20,
-      "sell_count": 10
+      "broker_name": "美林",
+      "total_net_vol": 11870,
+      "avg_net_vol": 624.7368421052631,
+      "buy_count": 12,
+      "stocks_traded": 19,
+      "sell_count": 7
     },
     {
-      "broker_name": "花旗環球",
-      "total_net_vol": 9652,
-      "avg_net_vol": 567.7647058823529,
-      "buy_count": 15,
-      "stocks_traded": 17,
+      "broker_name": "港商麥格理",
+      "total_net_vol": 11322,
+      "avg_net_vol": 707.625,
+      "buy_count": 14,
+      "stocks_traded": 16,
       "sell_count": 2
     },
     {
-      "broker_name": "永豐金證券",
-      "total_net_vol": 9599,
-      "avg_net_vol": 505.2105263157895,
-      "buy_count": 13,
-      "stocks_traded": 19,
-      "sell_count": 6
-    },
-    {
       "broker_name": "美商高盛",
-      "total_net_vol": 9105,
-      "avg_net_vol": 455.25,
+      "total_net_vol": 10935,
+      "avg_net_vol": 575.5263157894736,
       "buy_count": 9,
-      "stocks_traded": 20,
-      "sell_count": 11
-    },
-    {
-      "broker_name": "富邦證券",
-      "total_net_vol": 8494,
-      "avg_net_vol": 471.8888888888889,
-      "buy_count": 8,
-      "stocks_traded": 18,
+      "stocks_traded": 19,
       "sell_count": 10
     },
     {
       "broker_name": "新加坡商瑞銀",
-      "total_net_vol": -7678,
-      "avg_net_vol": -404.10526315789474,
-      "buy_count": 6,
-      "stocks_traded": 19,
+      "total_net_vol": -9796,
+      "avg_net_vol": -544.2222222222222,
+      "buy_count": 5,
+      "stocks_traded": 18,
       "sell_count": 13
     },
     {
-      "broker_name": "港商野村",
-      "total_net_vol": 4880,
-      "avg_net_vol": 348.57142857142856,
-      "buy_count": 10,
-      "stocks_traded": 14,
-      "sell_count": 4
+      "broker_name": "花旗環球",
+      "total_net_vol": 9265,
+      "avg_net_vol": 579.0625,
+      "buy_count": 14,
+      "stocks_traded": 16,
+      "sell_count": 2
+    },
+    {
+      "broker_name": "富邦證券",
+      "total_net_vol": 8912,
+      "avg_net_vol": 524.2352941176471,
+      "buy_count": 8,
+      "stocks_traded": 17,
+      "sell_count": 9
+    },
+    {
+      "broker_name": "永豐金證券",
+      "total_net_vol": 7487,
+      "avg_net_vol": 415.94444444444446,
+      "buy_count": 12,
+      "stocks_traded": 18,
+      "sell_count": 6
+    },
+    {
+      "broker_name": "凱基-台北",
+      "total_net_vol": 6904,
+      "avg_net_vol": 363.36842105263156,
+      "buy_count": 9,
+      "stocks_traded": 19,
+      "sell_count": 10
     },
     {
       "broker_name": "台新",
@@ -162,20 +162,20 @@
       "sell_count": 6
     },
     {
-      "broker_name": "永豐金-匯立",
-      "total_net_vol": 4625,
-      "avg_net_vol": 420.45454545454544,
-      "buy_count": 8,
-      "stocks_traded": 11,
-      "sell_count": 3
+      "broker_name": "港商野村",
+      "total_net_vol": 4611,
+      "avg_net_vol": 354.6923076923077,
+      "buy_count": 9,
+      "stocks_traded": 13,
+      "sell_count": 4
     },
     {
-      "broker_name": "美林",
-      "total_net_vol": 3157,
-      "avg_net_vol": 157.85,
-      "buy_count": 12,
-      "stocks_traded": 20,
-      "sell_count": 8
+      "broker_name": "永豐金-匯立",
+      "total_net_vol": 4234,
+      "avg_net_vol": 423.4,
+      "buy_count": 7,
+      "stocks_traded": 10,
+      "sell_count": 3
     },
     {
       "broker_name": "國票-敦北法人",
@@ -187,18 +187,18 @@
     },
     {
       "broker_name": "大和國泰",
-      "total_net_vol": 2761,
-      "avg_net_vol": 552.2,
+      "total_net_vol": 3005,
+      "avg_net_vol": 751.25,
       "buy_count": 4,
-      "stocks_traded": 5,
-      "sell_count": 1
+      "stocks_traded": 4,
+      "sell_count": 0
     },
     {
       "broker_name": "華南永昌",
-      "total_net_vol": -2612,
-      "avg_net_vol": -290.22222222222223,
-      "buy_count": 6,
-      "stocks_traded": 9,
+      "total_net_vol": -2702,
+      "avg_net_vol": -337.75,
+      "buy_count": 5,
+      "stocks_traded": 8,
       "sell_count": 3
     },
     {
@@ -218,6 +218,14 @@
       "sell_count": 0
     },
     {
+      "broker_name": "香港上海匯豐",
+      "total_net_vol": -1589,
+      "avg_net_vol": -122.23076923076923,
+      "buy_count": 5,
+      "stocks_traded": 13,
+      "sell_count": 8
+    },
+    {
       "broker_name": "國泰-台中",
       "total_net_vol": -1296,
       "avg_net_vol": -1296.0,
@@ -234,28 +242,12 @@
       "sell_count": 2
     },
     {
-      "broker_name": "香港上海匯豐",
-      "total_net_vol": 826,
-      "avg_net_vol": 59.0,
-      "buy_count": 6,
-      "stocks_traded": 14,
-      "sell_count": 8
-    },
-    {
       "broker_name": "凱基-新店",
       "total_net_vol": -699,
       "avg_net_vol": -699.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
-    },
-    {
-      "broker_name": "國泰-敦南",
-      "total_net_vol": -537,
-      "avg_net_vol": -53.7,
-      "buy_count": 2,
-      "stocks_traded": 10,
-      "sell_count": 8
     },
     {
       "broker_name": "台新-台北",
@@ -290,12 +282,20 @@
       "sell_count": 1
     },
     {
-      "broker_name": "法銀巴黎",
-      "total_net_vol": 444,
-      "avg_net_vol": 40.36363636363637,
-      "buy_count": 9,
-      "stocks_traded": 11,
-      "sell_count": 2
+      "broker_name": "國泰-敦南",
+      "total_net_vol": -459,
+      "avg_net_vol": -51.0,
+      "buy_count": 2,
+      "stocks_traded": 9,
+      "sell_count": 7
+    },
+    {
+      "broker_name": "臺銀",
+      "total_net_vol": 446,
+      "avg_net_vol": 446.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "凱基-文心",
@@ -304,14 +304,6 @@
       "buy_count": 1,
       "stocks_traded": 1,
       "sell_count": 0
-    },
-    {
-      "broker_name": "臺銀",
-      "total_net_vol": 370,
-      "avg_net_vol": 185.0,
-      "buy_count": 1,
-      "stocks_traded": 2,
-      "sell_count": 1
     },
     {
       "broker_name": "(牛牛牛)亞證券",
@@ -458,6 +450,14 @@
       "sell_count": 1
     },
     {
+      "broker_name": "法銀巴黎",
+      "total_net_vol": 187,
+      "avg_net_vol": 18.7,
+      "buy_count": 8,
+      "stocks_traded": 10,
+      "sell_count": 2
+    },
+    {
       "broker_name": "新光",
       "total_net_vol": -184,
       "avg_net_vol": -46.0,
@@ -522,12 +522,12 @@
       "sell_count": 0
     },
     {
-      "broker_name": "玉山-大里",
-      "total_net_vol": 129,
-      "avg_net_vol": 129.0,
-      "buy_count": 1,
+      "broker_name": "凱基-新莊",
+      "total_net_vol": -129,
+      "avg_net_vol": -129.0,
+      "buy_count": 0,
       "stocks_traded": 1,
-      "sell_count": 0
+      "sell_count": 1
     },
     {
       "broker_name": "台新-建北",
@@ -546,20 +546,12 @@
       "sell_count": 0
     },
     {
-      "broker_name": "國票-長城",
+      "broker_name": "玉山-大里",
       "total_net_vol": 129,
-      "avg_net_vol": 64.5,
-      "buy_count": 2,
-      "stocks_traded": 2,
-      "sell_count": 0
-    },
-    {
-      "broker_name": "凱基-新莊",
-      "total_net_vol": -129,
-      "avg_net_vol": -129.0,
-      "buy_count": 0,
+      "avg_net_vol": 129.0,
+      "buy_count": 1,
       "stocks_traded": 1,
-      "sell_count": 1
+      "sell_count": 0
     },
     {
       "broker_name": "元大-東泰",
@@ -602,14 +594,6 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-三民",
-      "total_net_vol": 114,
-      "avg_net_vol": 114.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "玉山-城中",
       "total_net_vol": 114,
       "avg_net_vol": 114.0,
@@ -618,12 +602,12 @@
       "sell_count": 0
     },
     {
-      "broker_name": "永豐金-復興",
-      "total_net_vol": -111,
-      "avg_net_vol": -111.0,
-      "buy_count": 0,
+      "broker_name": "元大-三民",
+      "total_net_vol": 114,
+      "avg_net_vol": 114.0,
+      "buy_count": 1,
       "stocks_traded": 1,
-      "sell_count": 1
+      "sell_count": 0
     },
     {
       "broker_name": "國泰-板橋",
@@ -658,14 +642,6 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-左營",
-      "total_net_vol": -106,
-      "avg_net_vol": -106.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "新光-台中",
       "total_net_vol": -106,
       "avg_net_vol": -53.0,
@@ -674,9 +650,9 @@
       "sell_count": 2
     },
     {
-      "broker_name": "元大-亞灣",
-      "total_net_vol": -104,
-      "avg_net_vol": -104.0,
+      "broker_name": "元大-左營",
+      "total_net_vol": -106,
+      "avg_net_vol": -106.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
@@ -698,12 +674,12 @@
       "sell_count": 0
     },
     {
-      "broker_name": "兆豐-南京",
-      "total_net_vol": -103,
-      "avg_net_vol": -34.333333333333336,
+      "broker_name": "元大-亞灣",
+      "total_net_vol": -104,
+      "avg_net_vol": -104.0,
       "buy_count": 0,
-      "stocks_traded": 3,
-      "sell_count": 3
+      "stocks_traded": 1,
+      "sell_count": 1
     },
     {
       "broker_name": "富邦-宜蘭",
@@ -786,14 +762,6 @@
       "sell_count": 0
     },
     {
-      "broker_name": "華南永昌-古亭",
-      "total_net_vol": -78,
-      "avg_net_vol": -39.0,
-      "buy_count": 0,
-      "stocks_traded": 2,
-      "sell_count": 2
-    },
-    {
       "broker_name": "元大-板橋",
       "total_net_vol": -78,
       "avg_net_vol": -39.0,
@@ -834,20 +802,20 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-土城",
-      "total_net_vol": 68,
-      "avg_net_vol": 68.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "新百王",
       "total_net_vol": -68,
       "avg_net_vol": -68.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
+    },
+    {
+      "broker_name": "元大-土城",
+      "total_net_vol": 68,
+      "avg_net_vol": 68.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "群益金鼎-延平",
@@ -874,20 +842,20 @@
       "sell_count": 1
     },
     {
-      "broker_name": "富邦-左營",
-      "total_net_vol": -64,
-      "avg_net_vol": -64.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "富邦-高雄",
       "total_net_vol": 64,
       "avg_net_vol": 64.0,
       "buy_count": 1,
       "stocks_traded": 1,
       "sell_count": 0
+    },
+    {
+      "broker_name": "富邦-左營",
+      "total_net_vol": -64,
+      "avg_net_vol": -64.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
     },
     {
       "broker_name": "國票-中和",
@@ -914,20 +882,20 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-員林中山",
-      "total_net_vol": 60,
-      "avg_net_vol": 60.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "高橋-龍潭",
       "total_net_vol": -60,
       "avg_net_vol": -60.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
+    },
+    {
+      "broker_name": "元大-員林中山",
+      "total_net_vol": 60,
+      "avg_net_vol": 60.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "華南永昌-竹北",
@@ -938,20 +906,20 @@
       "sell_count": 1
     },
     {
+      "broker_name": "兆豐-南京",
+      "total_net_vol": -56,
+      "avg_net_vol": -28.0,
+      "buy_count": 0,
+      "stocks_traded": 2,
+      "sell_count": 2
+    },
+    {
       "broker_name": "群益金鼎-敦南",
       "total_net_vol": -55,
       "avg_net_vol": -55.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
-    },
-    {
-      "broker_name": "合庫證券",
-      "total_net_vol": 50,
-      "avg_net_vol": 50.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
     },
     {
       "broker_name": "台新-台南",
@@ -962,12 +930,12 @@
       "sell_count": 0
     },
     {
-      "broker_name": "兆豐-新竹",
+      "broker_name": "合庫證券",
       "total_net_vol": 50,
-      "avg_net_vol": 25.0,
+      "avg_net_vol": 50.0,
       "buy_count": 1,
-      "stocks_traded": 2,
-      "sell_count": 1
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "兆豐-大同",
@@ -986,25 +954,17 @@
       "sell_count": 1
     },
     {
-      "broker_name": "凱基-松山",
-      "total_net_vol": -49,
-      "avg_net_vol": -49.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
-      "broker_name": "元大-士林",
-      "total_net_vol": -49,
-      "avg_net_vol": -49.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "元大-竹科",
       "total_net_vol": -49,
       "avg_net_vol": -49.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "第一金-忠孝",
+      "total_net_vol": -48,
+      "avg_net_vol": -48.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
@@ -1018,9 +978,17 @@
       "sell_count": 1
     },
     {
-      "broker_name": "第一金-忠孝",
-      "total_net_vol": -48,
-      "avg_net_vol": -48.0,
+      "broker_name": "富邦-新莊",
+      "total_net_vol": -47,
+      "avg_net_vol": -47.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "中國信託-三重",
+      "total_net_vol": -47,
+      "avg_net_vol": -47.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
@@ -1032,22 +1000,6 @@
       "buy_count": 0,
       "stocks_traded": 2,
       "sell_count": 2
-    },
-    {
-      "broker_name": "中國信託-三重",
-      "total_net_vol": -47,
-      "avg_net_vol": -47.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
-      "broker_name": "富邦-新莊",
-      "total_net_vol": -47,
-      "avg_net_vol": -47.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
     },
     {
       "broker_name": "大展",
@@ -1074,7 +1026,23 @@
       "sell_count": 0
     },
     {
+      "broker_name": "玉山-新莊",
+      "total_net_vol": -40,
+      "avg_net_vol": -40.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
+    },
+    {
       "broker_name": "群益金鼎-台南",
+      "total_net_vol": -40,
+      "avg_net_vol": -40.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "彰銀-七賢",
       "total_net_vol": -40,
       "avg_net_vol": -40.0,
       "buy_count": 0,
@@ -1098,22 +1066,6 @@
       "sell_count": 1
     },
     {
-      "broker_name": "玉山-新莊",
-      "total_net_vol": -40,
-      "avg_net_vol": -40.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
-      "broker_name": "彰銀-七賢",
-      "total_net_vol": -40,
-      "avg_net_vol": -40.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "(牛牛牛)亞-鑫豐",
       "total_net_vol": -39,
       "avg_net_vol": -39.0,
@@ -1130,7 +1082,7 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-大里",
+      "broker_name": "土銀-嘉義",
       "total_net_vol": -38,
       "avg_net_vol": -38.0,
       "buy_count": 0,
@@ -1138,7 +1090,7 @@
       "sell_count": 1
     },
     {
-      "broker_name": "土銀-嘉義",
+      "broker_name": "元大-大里",
       "total_net_vol": -38,
       "avg_net_vol": -38.0,
       "buy_count": 0,
@@ -1178,14 +1130,6 @@
       "sell_count": 1
     },
     {
-      "broker_name": "彰銀",
-      "total_net_vol": -33,
-      "avg_net_vol": -33.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "元大-嘉義",
       "total_net_vol": -33,
       "avg_net_vol": -33.0,
@@ -1194,7 +1138,15 @@
       "sell_count": 1
     },
     {
-      "broker_name": "永豐金-竹科",
+      "broker_name": "彰銀",
+      "total_net_vol": -33,
+      "avg_net_vol": -33.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "台中銀",
       "total_net_vol": -32,
       "avg_net_vol": -32.0,
       "buy_count": 0,
@@ -1202,7 +1154,7 @@
       "sell_count": 1
     },
     {
-      "broker_name": "台中銀",
+      "broker_name": "永豐金-竹科",
       "total_net_vol": -32,
       "avg_net_vol": -32.0,
       "buy_count": 0,
@@ -1218,20 +1170,20 @@
       "sell_count": 1
     },
     {
-      "broker_name": "元大-新店中正",
-      "total_net_vol": 31,
-      "avg_net_vol": 31.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "元大-北府",
       "total_net_vol": -31,
       "avg_net_vol": -31.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
+    },
+    {
+      "broker_name": "元大-新店中正",
+      "total_net_vol": 31,
+      "avg_net_vol": 31.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "元大-樹林",
@@ -1250,11 +1202,11 @@
       "sell_count": 0
     },
     {
-      "broker_name": "富邦-敦南",
+      "broker_name": "兆豐-新竹",
       "total_net_vol": -27,
-      "avg_net_vol": -13.5,
-      "buy_count": 1,
-      "stocks_traded": 2,
+      "avg_net_vol": -27.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
       "sell_count": 1
     },
     {
@@ -1272,6 +1224,14 @@
       "buy_count": 1,
       "stocks_traded": 1,
       "sell_count": 0
+    },
+    {
+      "broker_name": "富邦-敦南",
+      "total_net_vol": -27,
+      "avg_net_vol": -13.5,
+      "buy_count": 1,
+      "stocks_traded": 2,
+      "sell_count": 1
     },
     {
       "broker_name": "台灣企銀-民雄",
@@ -1298,19 +1258,19 @@
       "sell_count": 1
     },
     {
-      "broker_name": "富邦-中壢",
-      "total_net_vol": -23,
-      "avg_net_vol": -23.0,
-      "buy_count": 0,
-      "stocks_traded": 1,
-      "sell_count": 1
-    },
-    {
       "broker_name": "群益金鼎-新竹",
       "total_net_vol": -23,
       "avg_net_vol": -11.5,
       "buy_count": 1,
       "stocks_traded": 2,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "富邦-中壢",
+      "total_net_vol": -23,
+      "avg_net_vol": -23.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
       "sell_count": 1
     },
     {
@@ -1338,7 +1298,7 @@
       "sell_count": 1
     },
     {
-      "broker_name": "凱基-城中",
+      "broker_name": "凱基-板橋",
       "total_net_vol": -21,
       "avg_net_vol": -21.0,
       "buy_count": 0,
@@ -1346,7 +1306,7 @@
       "sell_count": 1
     },
     {
-      "broker_name": "凱基-板橋",
+      "broker_name": "凱基-城中",
       "total_net_vol": -21,
       "avg_net_vol": -21.0,
       "buy_count": 0,
@@ -1418,7 +1378,7 @@
       "sell_count": 0
     },
     {
-      "broker_name": "台中銀-台北",
+      "broker_name": "元大-崇德",
       "total_net_vol": 11,
       "avg_net_vol": 11.0,
       "buy_count": 1,
@@ -1426,7 +1386,7 @@
       "sell_count": 0
     },
     {
-      "broker_name": "元大-崇德",
+      "broker_name": "台中銀-台北",
       "total_net_vol": 11,
       "avg_net_vol": 11.0,
       "buy_count": 1,
@@ -1442,19 +1402,19 @@
       "sell_count": 0
     },
     {
-      "broker_name": "富邦-永康",
-      "total_net_vol": 10,
-      "avg_net_vol": 10.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "富邦-仁愛",
       "total_net_vol": -10,
       "avg_net_vol": -3.3333333333333335,
       "buy_count": 2,
       "stocks_traded": 3,
+      "sell_count": 1
+    },
+    {
+      "broker_name": "華南永昌-古亭",
+      "total_net_vol": -10,
+      "avg_net_vol": -10.0,
+      "buy_count": 0,
+      "stocks_traded": 1,
       "sell_count": 1
     },
     {
@@ -1464,6 +1424,22 @@
       "buy_count": 1,
       "stocks_traded": 2,
       "sell_count": 1
+    },
+    {
+      "broker_name": "富邦-永康",
+      "total_net_vol": 10,
+      "avg_net_vol": 10.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
+    },
+    {
+      "broker_name": "合庫-三重",
+      "total_net_vol": 9,
+      "avg_net_vol": 9.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "元大-古亭",
@@ -1482,20 +1458,20 @@
       "sell_count": 0
     },
     {
-      "broker_name": "合庫-三重",
-      "total_net_vol": 9,
-      "avg_net_vol": 9.0,
-      "buy_count": 1,
-      "stocks_traded": 1,
-      "sell_count": 0
-    },
-    {
       "broker_name": "台中銀-高雄",
       "total_net_vol": -9,
       "avg_net_vol": -9.0,
       "buy_count": 0,
       "stocks_traded": 1,
       "sell_count": 1
+    },
+    {
+      "broker_name": "國票-長城",
+      "total_net_vol": 9,
+      "avg_net_vol": 9.0,
+      "buy_count": 1,
+      "stocks_traded": 1,
+      "sell_count": 0
     },
     {
       "broker_name": "永豐金-南京",

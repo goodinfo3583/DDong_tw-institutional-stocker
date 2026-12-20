@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:56:21.577485",
+  "updated": "2026-12-20T16:10:33.892337",
   "brokers": {
     "元大-三民": [
       {
@@ -121,15 +121,6 @@
         "side": "buy",
         "pct": 0.87,
         "rank": 7
-      }
-    ],
-    "元大-士林": [
-      {
-        "stock_code": "2330",
-        "net_vol": -49,
-        "side": "sell",
-        "pct": 0.1,
-        "rank": 14
       }
     ],
     "元大-大甲": [
@@ -317,13 +308,6 @@
     ],
     "元大證券": [
       {
-        "stock_code": "2330",
-        "net_vol": 1991,
-        "side": "buy",
-        "pct": 3.95,
-        "rank": 7
-      },
-      {
         "stock_code": "2317",
         "net_vol": 1996,
         "side": "buy",
@@ -451,13 +435,6 @@
       }
     ],
     "凱基": [
-      {
-        "stock_code": "2330",
-        "net_vol": -217,
-        "side": "sell",
-        "pct": 0.43,
-        "rank": 8
-      },
       {
         "stock_code": "2317",
         "net_vol": -869,
@@ -587,13 +564,6 @@
       }
     ],
     "凱基-台北": [
-      {
-        "stock_code": "2330",
-        "net_vol": 3858,
-        "side": "buy",
-        "pct": 7.66,
-        "rank": 2
-      },
       {
         "stock_code": "2317",
         "net_vol": -304,
@@ -807,15 +777,6 @@
         "rank": 11
       }
     ],
-    "凱基-松山": [
-      {
-        "stock_code": "2330",
-        "net_vol": -49,
-        "side": "sell",
-        "pct": 0.1,
-        "rank": 13
-      }
-    ],
     "凱基-板橋": [
       {
         "stock_code": "2345",
@@ -851,13 +812,6 @@
       }
     ],
     "台灣摩根士丹利": [
-      {
-        "stock_code": "2330",
-        "net_vol": 4219,
-        "side": "buy",
-        "pct": 8.38,
-        "rank": 1
-      },
       {
         "stock_code": "2317",
         "net_vol": 3711,
@@ -993,13 +947,6 @@
       }
     ],
     "大和國泰": [
-      {
-        "stock_code": "2330",
-        "net_vol": -244,
-        "side": "sell",
-        "pct": 0.48,
-        "rank": 7
-      },
       {
         "stock_code": "2317",
         "net_vol": 47,
@@ -1245,13 +1192,6 @@
     ],
     "富邦證券": [
       {
-        "stock_code": "2330",
-        "net_vol": -418,
-        "side": "sell",
-        "pct": 0.83,
-        "rank": 5
-      },
-      {
         "stock_code": "2317",
         "net_vol": -443,
         "side": "sell",
@@ -1372,13 +1312,6 @@
       }
     ],
     "摩根大通": [
-      {
-        "stock_code": "2330",
-        "net_vol": -3055,
-        "side": "sell",
-        "pct": 6.06,
-        "rank": 2
-      },
       {
         "stock_code": "2454",
         "net_vol": -104,
@@ -1508,13 +1441,6 @@
     ],
     "新加坡商瑞銀": [
       {
-        "stock_code": "2330",
-        "net_vol": 2118,
-        "side": "buy",
-        "pct": 4.2,
-        "rank": 5
-      },
-      {
         "stock_code": "2317",
         "net_vol": -185,
         "side": "sell",
@@ -1643,13 +1569,6 @@
     ],
     "港商野村": [
       {
-        "stock_code": "2330",
-        "net_vol": 269,
-        "side": "buy",
-        "pct": 0.53,
-        "rank": 10
-      },
-      {
         "stock_code": "2317",
         "net_vol": -1724,
         "side": "sell",
@@ -1742,13 +1661,6 @@
       }
     ],
     "港商麥格理": [
-      {
-        "stock_code": "2330",
-        "net_vol": 2407,
-        "side": "buy",
-        "pct": 4.78,
-        "rank": 4
-      },
       {
         "stock_code": "2317",
         "net_vol": 452,
@@ -1863,13 +1775,6 @@
       }
     ],
     "美商高盛": [
-      {
-        "stock_code": "2330",
-        "net_vol": -1830,
-        "side": "sell",
-        "pct": 3.63,
-        "rank": 4
-      },
       {
         "stock_code": "2317",
         "net_vol": -2638,
@@ -2005,13 +1910,6 @@
       }
     ],
     "美林": [
-      {
-        "stock_code": "2330",
-        "net_vol": -8713,
-        "side": "sell",
-        "pct": 17.3,
-        "rank": 1
-      },
       {
         "stock_code": "2317",
         "net_vol": 608,
