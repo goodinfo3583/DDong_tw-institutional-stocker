@@ -337,20 +337,35 @@ def read_first_html_table(text: str) -> pd.DataFrame:
     return pd.DataFrame(body, columns=header)
 
 
-def get_existing_dates(path: str) -> set[date]:
+# ======================== 替換區塊 1  ========================
+def get_existing_dates(
+    path: str,
+    require_valid_shares: bool = False,
+    min_valid_rows: int = 100,
+) -> set[date]:
     if not os.path.exists(path):
         return set()
     try:
-        df = pd.read_csv(path, usecols=["date"])
+        cols = ["date", "total_shares"] if require_valid_shares else ["date"]
+        df = pd.read_csv(path, usecols=cols)
     except Exception as e:  # noqa: BLE001
-        print(f"[WARN] failed reading date column from {path}: {e}")
+        print(f"[WARN] failed reading {cols} from {path}: {e}")
         return set()
 
     if df.empty:
         return set()
 
-    d = pd.to_datetime(df["date"], errors="coerce").dt.date.dropna()
-    return set(d.tolist())
+    df["date"] = pd.to_datetime(df["date"], errors="coerce").dt.date
+    df = df.dropna(subset=["date"])
+    if df.empty:
+        return set()
+
+    if require_valid_shares and "total_shares" in df.columns:
+        ts = pd.to_numeric(df["total_shares"], errors="coerce").fillna(0.0)
+        valid_counts = df.loc[ts > 0].groupby("date").size()
+        return set(valid_counts[valid_counts >= min_valid_rows].index.tolist())
+
+    return set(df["date"].tolist())
 
 
 def calc_fetch_dates(
@@ -358,8 +373,9 @@ def calc_fetch_dates(
     target_date: date,
     init_fetch_days: int = INIT_FETCH_DAYS,
     lookback_days: int = BACKFILL_LOOKBACK_DAYS,
+    require_valid_shares: bool = False,
 ) -> list[date]:
-    existing = get_existing_dates(path)
+    existing = get_existing_dates(path, require_valid_shares=require_valid_shares)
 
     if not existing:
         start = target_date - timedelta(days=init_fetch_days)
@@ -375,6 +391,7 @@ def calc_fetch_dates(
     missing_dates = {d for d in iter_trading_days(repair_start, target_date) if d not in existing}
 
     return sorted(forward_dates | missing_dates)
+# ======================== 替換區塊 1 ========================
 
 
 def assert_inst_holding_valid(
@@ -397,9 +414,13 @@ def assert_inst_holding_valid(
         print("[ABORT] merged 無法解析 latest_date")
         sys.exit(1)
 
+
     latest = merged[dates == latest_date].copy()
     latest[code_col] = normalize_code_series(latest[code_col])
     latest["market"] = latest["market"].astype(str).str.strip().str.upper()
+
+    # ======================== 替換區塊 2 開始 ========================
+    ts_col = "_raw_total_shares" if "_raw_total_shares" in latest.columns else "total_shares"
 
     # 1. 分市場檢查最新一日是否缺漏、total_shares 與 total_inst 歸零比例是否異常
     for mkt in ("TWSE", "TPEX"):
@@ -409,7 +430,7 @@ def assert_inst_holding_valid(
             sys.exit(1)
 
         total_zero_ratio = (
-            pd.to_numeric(sub["total_shares"], errors="coerce").fillna(0.0) <= 0
+            pd.to_numeric(sub[ts_col], errors="coerce").fillna(0.0) <= 0
         ).mean()
         if total_zero_ratio > max_zero_ratio:
             print(
@@ -436,16 +457,17 @@ def assert_inst_holding_valid(
         sys.exit(1)
 
     bad = anchors[
-        (pd.to_numeric(anchors["total_shares"], errors="coerce").fillna(0.0) <= 0)
+        (pd.to_numeric(anchors[ts_col], errors="coerce").fillna(0.0) <= 0)
         | (pd.to_numeric(anchors["foreign_ratio"], errors="coerce").fillna(0.0) == 0)
         | (pd.to_numeric(anchors[val_col], errors="coerce").fillna(0.0) == 0)
     ]
     if not bad.empty:
         print(
             f"[ABORT] {latest_date} 權值股出現異常 0 或缺值：\n"
-            f"{bad[[code_col, 'market', 'total_shares', 'foreign_ratio', val_col]]}"
+            f"{bad[[code_col, 'market', ts_col, 'foreign_ratio', val_col]]}"
         )
         sys.exit(1)
+    # ======================== 替換區塊 2 結束 ========================
 
     print(f"[INFO] sanity check passed for {latest_date} (rows={len(latest)})")
 
@@ -769,13 +791,13 @@ def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.D
 
 
 # ---------- model: holdings estimation ----------
-
+# ======================== 替換區塊 3 開始 ========================
 def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame:
     all_df = pd.concat([twse, tpex], ignore_index=True)
     if all_df.empty:
         return all_df
     all_df = restore_column_from_index(all_df, "code")
-    all_df = ensure_columns(all_df, ["code", "date", "market"])
+    all_df = ensure_columns(all_df, ["code", "date", "market", "total_shares", "foreign_ratio"])
     all_df["date"] = pd.to_datetime(all_df["date"], errors="coerce").dt.date
     all_df["code"] = normalize_code_series(all_df["code"])
     all_df["market"] = all_df["market"].astype(str).str.strip().str.upper()
@@ -786,6 +808,13 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
         all_df.drop_duplicates(subset=["code", "date", "market"], keep="last")
         .sort_values(["code", "date"])
     )
+    # 將 <= 0 的無效總股數與對應外資比先清為 NaN，避免 0 擋住 ffill
+    ts = pd.to_numeric(all_df["total_shares"], errors="coerce")
+    fr = pd.to_numeric(all_df["foreign_ratio"], errors="coerce")
+    invalid = ts.isna() | (ts <= 0)
+    all_df["total_shares"] = ts.where(~invalid)
+    all_df["foreign_ratio"] = fr.where(~invalid)
+
     all_df = (
         all_df.set_index(["code", "date"])
         .sort_index()
@@ -801,11 +830,13 @@ def build_estimated_holdings(
     foreign_master: pd.DataFrame,
     baseline: Optional[pd.DataFrame] = None,
 ) -> pd.DataFrame:
-    """建立三大法人持股估計，支援 baseline 校正。"""
+    """建立三大法人持股估計，支援 baseline 校正，並防堵休市列與單日股數歸零斷層。"""
     flows = restore_column_from_index(flows.copy(), "code")
     foreign_master = restore_column_from_index(foreign_master.copy(), "code")
 
-    flows = ensure_columns(flows, ["date", "code", "market", "trust_net", "dealer_net"])
+    flows = ensure_columns(
+        flows, ["date", "code", "market", "foreign_net", "trust_net", "dealer_net"]
+    )
     foreign_master = ensure_columns(
         foreign_master, ["date", "code", "market", "total_shares", "foreign_ratio"]
     )
@@ -870,6 +901,7 @@ def build_estimated_holdings(
         [
             "code",
             "date",
+            "foreign_net",
             "trust_net",
             "dealer_net",
             "total_shares",
@@ -885,12 +917,41 @@ def build_estimated_holdings(
 
     merged = merged.sort_values(["code", "date"]).reset_index(drop=True)
 
-    # total_shares 先轉 float，避免後面 replace/where 中 extension array 爆炸
-    merged["total_shares"] = pd.to_numeric(
-        merged["total_shares"], errors="coerce"
-    ).fillna(0.0)
+    # 1. 剔除全市場三大法人淨買賣超絕對值總和為 0 的無交易休市殘留列（如元旦、春節、端午）
+    merged["foreign_net"] = pd.to_numeric(merged["foreign_net"], errors="coerce").fillna(0.0)
     merged["trust_net"] = pd.to_numeric(merged["trust_net"], errors="coerce").fillna(0.0)
     merged["dealer_net"] = pd.to_numeric(merged["dealer_net"], errors="coerce").fillna(0.0)
+
+    flow_abs = (
+        merged["foreign_net"].abs()
+        + merged["trust_net"].abs()
+        + merged["dealer_net"].abs()
+    )
+    date_flow_sum = flow_abs.groupby(merged["date"]).transform("sum")
+    holiday_mask = date_flow_sum == 0.0
+    if holiday_mask.any():
+        hol_dates = sorted(merged.loc[holiday_mask, "date"].unique().tolist())
+        print(f"[INFO] 剔除 {len(hol_dates)} 天全市場無交易休市殘留列（最近：{hol_dates[-5:]}）")
+        merged = merged.loc[~holiday_mask].copy().reset_index(drop=True)
+        if merged.empty:
+            return merged
+
+    # 2. 保留原始 total_shares 供 assert_inst_holding_valid 檢核最新一日是否斷抓
+    ts_raw = pd.to_numeric(merged["total_shares"], errors="coerce")
+    fr_raw = pd.to_numeric(merged["foreign_ratio"], errors="coerce")
+    merged["_raw_total_shares"] = ts_raw.fillna(0.0)
+
+    # 3. 單日漏抓或 total_shares <= 0（如 2026-12-02、2026-12-15 上櫃）改依個股向前沿用前值，絕不歸零
+    invalid_foreign = ts_raw.isna() | (ts_raw <= 0)
+    merged["total_shares"] = ts_raw.where(~invalid_foreign)
+    merged["foreign_ratio"] = fr_raw.where(~invalid_foreign)
+
+    merged["total_shares"] = (
+        merged.groupby("code")["total_shares"].ffill().fillna(0.0)
+    )
+    merged["foreign_ratio"] = (
+        merged.groupby("code")["foreign_ratio"].ffill().fillna(0.0)
+    )
 
     merged["trust_cum"] = merged.groupby("code")["trust_net"].cumsum()
     merged["dealer_cum"] = merged.groupby("code")["dealer_net"].cumsum()
@@ -927,7 +988,7 @@ def build_estimated_holdings(
     merged.loc[no_base_by_code, "trust_shares_est"] = merged.loc[no_base_by_code, "trust_cum"]
     merged.loc[no_base_by_code, "dealer_shares_est"] = merged.loc[no_base_by_code, "dealer_cum"]
 
-    # total_shares 已在前面轉成 float 並 fillna(0.0)
+    # total_shares 已在前面轉成 float 並完成 ffill + fillna(0.0)
     denom = merged["total_shares"].astype("float64")
     valid = denom > 0.0
 
@@ -942,14 +1003,11 @@ def build_estimated_holdings(
         merged.loc[valid, "dealer_shares_est"].astype(float) / denom[valid] * 100.0
     )
 
-    merged["foreign_ratio"] = pd.to_numeric(
-        merged["foreign_ratio"], errors="coerce"
-    ).fillna(0.0)
-
     merged["three_inst_ratio_est"] = (
         merged["foreign_ratio"] + merged["trust_ratio_est"] + merged["dealer_ratio_est"]
     )
     return merged
+# ======================== 替換區塊 3 結束 ========================
 
 
 def add_change_metrics(merged: pd.DataFrame, windows: list[int]) -> pd.DataFrame:
@@ -1104,9 +1162,9 @@ def main():
     flow_days_twse_set = set(flow_days_twse)
     flow_days_tpex_set = set(flow_days_tpex)
     flow_days = sorted(flow_days_twse_set | flow_days_tpex_set)
-
-    foreign_days_twse = calc_fetch_dates(twse_foreign_path, target_date)
-    foreign_days_tpex = calc_fetch_dates(tpex_foreign_path, target_date)
+#
+    foreign_days_twse = calc_fetch_dates(twse_foreign_path, target_date, require_valid_shares=True)
+    foreign_days_tpex = calc_fetch_dates(tpex_foreign_path, target_date, require_valid_shares=True)
     foreign_days_twse_set = set(foreign_days_twse)
     foreign_days_tpex_set = set(foreign_days_tpex)
     foreign_days = sorted(foreign_days_twse_set | foreign_days_tpex_set)
