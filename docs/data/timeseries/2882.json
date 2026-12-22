@@ -785,11 +785,11 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.63,
+    "trust_ratio": -1.395847903283917,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.8919860595128
+    "three_inst_ratio": 18.23415209671608,
+    "three_inst_ratio_change_20": 0.3421660372032811
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.6,
+    "trust_ratio": -1.185737817389318,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.251148597750866
+    "three_inst_ratio": 18.414262182610685,
+    "three_inst_ratio_change_20": 0.16311358485981842
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.4190159741639772,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.620984025836023,
-    "three_inst_ratio_change_20": 18.620984025836023
+    "three_inst_ratio_change_20": 0.3868319291199427
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.5627399294146915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.71726007058531,
-    "three_inst_ratio_change_20": 18.71726007058531
+    "three_inst_ratio_change_20": 0.3029978879746267
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.66,
+    "trust_ratio": -1.5957277928223021,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.47977163521343
+    "three_inst_ratio": 19.064272207177698,
+    "three_inst_ratio_change_20": 0.5845005719642664
   },
   {
     "date": "2026-02-18",
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.66,
+    "trust_ratio": -1.5947325108764712,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.52181597867694
+    "three_inst_ratio": 19.065267489123528,
+    "three_inst_ratio_change_20": 0.5434515104465873
   },
   {
     "date": "2026-02-19",
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.66,
+    "trust_ratio": -1.59373722893064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.602373670686845
+    "three_inst_ratio": 19.06626277106936,
+    "three_inst_ratio_change_20": 0.4638891003825165
   },
   {
     "date": "2026-02-20",
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.66,
+    "trust_ratio": -1.592741946984809,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.597055129554825
+    "three_inst_ratio": 19.06725805301519,
+    "three_inst_ratio_change_20": 0.4702029234603664
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.4250601987150158,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.904939801284982,
-    "three_inst_ratio_change_20": 18.904939801284982
+    "three_inst_ratio_change_20": -0.1593324058927159
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.3897768879243366,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.83022311207566,
-    "three_inst_ratio_change_20": 18.83022311207566
+    "three_inst_ratio_change_20": -0.23504437704786696
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.3500696579564329,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.87993034204357,
-    "three_inst_ratio_change_20": 18.87993034204357
+    "three_inst_ratio_change_20": -0.18633242902579283
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.2821407584925149,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.907859241507488,
-    "three_inst_ratio_change_20": 18.907859241507488
+    "three_inst_ratio_change_20": -0.1593988115077032
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.0,
+    "trust_ratio": -1.145455000874741,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.94218737082365
+    "three_inst_ratio": 18.85454499912526,
+    "three_inst_ratio_change_20": -0.08764237169839006
   },
   {
     "date": "2026-04-06",
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.0,
+    "trust_ratio": -1.14445971892891,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.941671200896714
+    "three_inst_ratio": 18.85554028107109,
+    "three_inst_ratio_change_20": -0.08613091982562437
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.98,
+    "trust_ratio": -1.4694936817936897,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.51050631820631,
+    "three_inst_ratio_change_20": -0.34403868091894907
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.5385683075682506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.44143169243175,
-    "three_inst_ratio_change_20": 18.44143169243175
+    "three_inst_ratio_change_20": -0.4141085886393405
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -3.007779165681333,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.51222083431867,
-    "three_inst_ratio_change_20": 18.51222083431867
+    "three_inst_ratio_change_20": 0.0017145161123579555
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2882",
     "name": "國泰金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.98,
+    "trust_ratio": -3.5254786350961456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.48415249374905
+    "three_inst_ratio": 18.454521364903854,
+    "three_inst_ratio_change_20": -0.02963112884519603
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -4.02880842147004,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.88119157852996,
-    "three_inst_ratio_change_20": 18.88119157852996
+    "three_inst_ratio_change_20": 0.4266702136261067
   },
   {
     "date": "2026-07-21",

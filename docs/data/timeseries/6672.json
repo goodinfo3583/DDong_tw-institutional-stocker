@@ -785,11 +785,11 @@
     "code": "6672",
     "name": "騰輝電子-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 22.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.69
+    "three_inst_ratio": 22.69,
+    "three_inst_ratio_change_20": -1.0
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6672",
     "name": "騰輝電子-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 21.54,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.83
+    "three_inst_ratio": 21.54,
+    "three_inst_ratio_change_20": -2.289999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.06,
-    "three_inst_ratio_change_20": 21.06
+    "three_inst_ratio_change_20": -1.6300000000000026
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.85,
-    "three_inst_ratio_change_20": 20.85
+    "three_inst_ratio_change_20": -0.6899999999999977
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6672",
     "name": "騰輝電子-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.38,
+    "trust_ratio": 0.18338415010790618,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.37
+    "three_inst_ratio": 21.563384150107904,
+    "three_inst_ratio_change_20": 0.193384150107903
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.163785843989504,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.393785843989505,
-    "three_inst_ratio_change_20": 17.393785843989505
+    "three_inst_ratio_change_20": -4.169598306118399
   },
   {
     "date": "2026-06-01",

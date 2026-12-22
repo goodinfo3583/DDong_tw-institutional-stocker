@@ -785,11 +785,11 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.42,
+    "trust_ratio": 0.06849022161262197,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.450586861049743
+    "three_inst_ratio": 21.488490221612622,
+    "three_inst_ratio_change_20": 4.037903360562879
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.68,
+    "trust_ratio": -0.023063033808331888,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.710586861049745
+    "three_inst_ratio": 26.65693696619167,
+    "three_inst_ratio_change_20": 9.946350105141924
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.3008677592268751,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.230867759226875,
-    "three_inst_ratio_change_20": 30.230867759226875
+    "three_inst_ratio_change_20": 8.742377537614253
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.8208343396329032,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.740834339632904,
-    "three_inst_ratio_change_20": 25.740834339632904
+    "three_inst_ratio_change_20": -0.9161026265587644
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.92,
+    "trust_ratio": 0.8466928926907298,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.787070723471086
+    "three_inst_ratio": 26.76669289269073,
+    "three_inst_ratio_change_20": -4.020377830780355
   },
   {
     "date": "2026-02-18",
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.92,
+    "trust_ratio": 0.7565373968945234,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.567070723471083
+    "three_inst_ratio": 26.676537396894524,
+    "three_inst_ratio_change_20": -3.890533326576559
   },
   {
     "date": "2026-02-19",
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.92,
+    "trust_ratio": 0.6663819010983169,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.399301120187626
+    "three_inst_ratio": 26.586381901098317,
+    "three_inst_ratio_change_20": -3.8129192190893093
   },
   {
     "date": "2026-02-20",
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.92,
+    "trust_ratio": 0.5762264053021104,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.225375355872224
+    "three_inst_ratio": 26.496226405302114,
+    "three_inst_ratio_change_20": -3.72914895057011
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.7170506874954097,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.19705068749541,
-    "three_inst_ratio_change_20": 32.19705068749541
+    "three_inst_ratio_change_20": 5.4303577948046815
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7352215626171257,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.16522156261713,
-    "three_inst_ratio_change_20": 32.16522156261713
+    "three_inst_ratio_change_20": 5.488684165722603
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.7339744115919448,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.533974411591945,
-    "three_inst_ratio_change_20": 31.533974411591945
+    "three_inst_ratio_change_20": 4.947592510493628
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.7339744115919448,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.763974411591946,
-    "three_inst_ratio_change_20": 31.763974411591946
+    "three_inst_ratio_change_20": 5.267748006289832
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.22,
+    "trust_ratio": 0.5989136553255269,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.71062701190463
+    "three_inst_ratio": 30.818913655325527,
+    "three_inst_ratio_change_20": 3.1082866434208967
   },
   {
     "date": "2026-04-06",
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.22,
+    "trust_ratio": 0.5121284686634736,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.00062701190463
+    "three_inst_ratio": 30.732128468663472,
+    "three_inst_ratio_change_20": 2.731501456758842
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.85,
+    "trust_ratio": 0.28002855084635436,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 25.130028550846355,
+    "three_inst_ratio_change_20": -5.688885104479173
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.2749829004590257,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.084982900459025,
-    "three_inst_ratio_change_20": 25.084982900459025
+    "three_inst_ratio_change_20": -5.647145568204447
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.2832466666633926,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.423246666663395,
-    "three_inst_ratio_change_20": 33.423246666663395
+    "three_inst_ratio_change_20": 8.29321811581704
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3006",
     "name": "晶豪科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.26,
+    "trust_ratio": 0.06325630977586219,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.32122840650846
+    "three_inst_ratio": 33.32325630977586,
+    "three_inst_ratio_change_20": 0.00202790326739688
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.47528277489835224,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.994717225101645,
-    "three_inst_ratio_change_20": 33.994717225101645
+    "three_inst_ratio_change_20": 0.6714609153257882
   },
   {
     "date": "2026-07-21",

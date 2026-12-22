@@ -785,11 +785,11 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.98,
+    "trust_ratio": 1.0696704887480808,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.5287300578070315
+    "three_inst_ratio": 5.049670488748081,
+    "three_inst_ratio_change_20": -0.47905956905895053
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.89,
+    "trust_ratio": 1.0815447217406589,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.168730057807031
+    "three_inst_ratio": 4.971544721740659,
+    "three_inst_ratio_change_20": 0.8028146639336278
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.816353518239747,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.946353518239747,
-    "three_inst_ratio_change_20": 2.946353518239747
+    "three_inst_ratio_change_20": -2.103316970508334
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.44330469838958386,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.2033046983895836,
-    "three_inst_ratio_change_20": 2.2033046983895836
+    "three_inst_ratio_change_20": -2.7682400233510753
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.17,
+    "trust_ratio": 0.43934662072539116,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3284713576529965
+    "three_inst_ratio": 3.609346620725391,
+    "three_inst_ratio_change_20": 0.2808752630723945
   },
   {
     "date": "2026-02-18",
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.17,
+    "trust_ratio": 0.43934662072539116,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.2345132799888034
+    "three_inst_ratio": 3.609346620725391,
+    "three_inst_ratio_change_20": 0.3748333407365876
   },
   {
     "date": "2026-02-19",
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.17,
+    "trust_ratio": 0.43934662072539116,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.2162827071418634
+    "three_inst_ratio": 3.609346620725391,
+    "three_inst_ratio_change_20": 0.39306391358352766
   },
   {
     "date": "2026-02-20",
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.17,
+    "trust_ratio": 0.43934662072539116,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.374047789770346
+    "three_inst_ratio": 3.609346620725391,
+    "three_inst_ratio_change_20": 0.235298830955045
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.0973770323974297,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.227377032397429,
-    "three_inst_ratio_change_20": 6.227377032397429
+    "three_inst_ratio_change_20": 2.6180304116720383
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.082534241156707,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.782534241156707,
-    "three_inst_ratio_change_20": 5.782534241156707
+    "three_inst_ratio_change_20": 2.173187620431316
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.0815447217406589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.661544721740659,
-    "three_inst_ratio_change_20": 5.661544721740659
+    "three_inst_ratio_change_20": 2.0521981010152683
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.0815447217406589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.381544721740658,
-    "three_inst_ratio_change_20": 5.381544721740658
+    "three_inst_ratio_change_20": 1.7721981010152672
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.3852705466095929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.75560760524437
+    "three_inst_ratio": 4.075270546609593,
+    "three_inst_ratio_change_20": -3.680337058634777
   },
   {
     "date": "2026-04-06",
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.69,
+    "trust_ratio": 0.3852705466095929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.21560760524437
+    "three_inst_ratio": 4.075270546609593,
+    "three_inst_ratio_change_20": -3.1403370586347767
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.8,
+    "trust_ratio": 0.04767236561583347,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.8476723656158334,
+    "three_inst_ratio_change_20": -0.2275981809937595
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.04767236561583347,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.137672365615833,
-    "three_inst_ratio_change_20": 4.137672365615833
+    "three_inst_ratio_change_20": 0.06240181900624009
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.046699460195102176,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.026699460195102,
-    "three_inst_ratio_change_20": 6.026699460195102
+    "three_inst_ratio_change_20": 2.179027094579269
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4722",
     "name": "國精化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.66,
+    "trust_ratio": 3.090920521663325,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.956699460195102
+    "three_inst_ratio": 6.750920521663325,
+    "three_inst_ratio_change_20": -0.2057789385317772
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 6.29469807213148,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.89469807213148,
-    "three_inst_ratio_change_20": 9.89469807213148
+    "three_inst_ratio_change_20": 3.1437775504681547
   },
   {
     "date": "2026-07-21",

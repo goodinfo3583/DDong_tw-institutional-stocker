@@ -785,11 +785,11 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.81453095806858
+    "foreign_ratio": 33.78,
+    "trust_ratio": -1.0002767303167097,
+    "dealer_ratio": -0.11709045220445315,
+    "three_inst_ratio": 32.66263281747884,
+    "three_inst_ratio_change_20": -0.1518981405897435
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.746254004589524
+    "foreign_ratio": 34.01,
+    "trust_ratio": -1.0113227345663662,
+    "dealer_ratio": -0.09340569192283263,
+    "three_inst_ratio": 32.9052715735108,
+    "three_inst_ratio_change_20": 0.1590175689212785
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.2877766382782365,
     "dealer_ratio": -0.09327254181942217,
     "three_inst_ratio": 32.75895081990234,
-    "three_inst_ratio_change_20": 32.75895081990234
+    "three_inst_ratio_change_20": 0.09631800242350153
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.3949530750951922,
     "dealer_ratio": -0.09327254181942217,
     "three_inst_ratio": 32.80177438308538,
-    "three_inst_ratio_change_20": 32.80177438308538
+    "three_inst_ratio_change_20": -0.10349719042542205
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.821408325990966
+    "foreign_ratio": 34.31,
+    "trust_ratio": -1.4337927189320794,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.786664827822946,
+    "three_inst_ratio_change_20": -0.03474349816801947
   },
   {
     "date": "2026-02-18",
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.84167586425784
+    "foreign_ratio": 34.31,
+    "trust_ratio": -1.411320713923608,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.80913683283142,
+    "three_inst_ratio_change_20": -0.0325390314264169
   },
   {
     "date": "2026-02-19",
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.83576022678932
+    "foreign_ratio": 34.31,
+    "trust_ratio": -1.3888487089151365,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.831608837839894,
+    "three_inst_ratio_change_20": -0.0041513889494240175
   },
   {
     "date": "2026-02-20",
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.79952389983268
+    "foreign_ratio": 34.31,
+    "trust_ratio": -1.3663767039066652,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.85408084284836,
+    "three_inst_ratio_change_20": 0.054556943015683146
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.1634700085307528,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 32.426987538224274,
-    "three_inst_ratio_change_20": 32.426987538224274
+    "three_inst_ratio_change_20": -0.35967728959867173
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.1332430782298961,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 32.38721446852513,
-    "three_inst_ratio_change_20": 32.38721446852513
+    "three_inst_ratio_change_20": -0.4219223643062904
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.1050415961886948,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 32.385415950566326,
-    "three_inst_ratio_change_20": 32.385415950566326
+    "three_inst_ratio_change_20": -0.4461928872735683
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.0194944133737476,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 32.430963133381276,
-    "three_inst_ratio_change_20": 32.430963133381276
+    "three_inst_ratio_change_20": -0.4231177094670855
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.63751398863445
+    "foreign_ratio": 33.48,
+    "trust_ratio": -0.8413317230061229,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.5491258237489,
+    "three_inst_ratio_change_20": -0.08838816488555068
   },
   {
     "date": "2026-04-06",
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.647143045801414
+    "foreign_ratio": 33.48,
+    "trust_ratio": -0.8188597179976516,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 32.57159782875737,
+    "three_inst_ratio_change_20": -0.07554521704404493
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 33.29,
+    "trust_ratio": -1.4174106933451427,
+    "dealer_ratio": -0.08954245324497213,
+    "three_inst_ratio": 31.783046853409882,
+    "three_inst_ratio_change_20": -0.7660789703390201
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.4725030699712676,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 31.81795447678376,
-    "three_inst_ratio_change_20": 31.81795447678376
+    "three_inst_ratio_change_20": -0.7536433519736079
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -1.9461353049870889,
     "dealer_ratio": -0.08954245324497213,
     "three_inst_ratio": 32.444322241767935,
-    "three_inst_ratio_change_20": 32.444322241767935
+    "three_inst_ratio_change_20": 0.6612753883580531
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2891",
     "name": "中信金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.45830184625079
+    "foreign_ratio": 34.66,
+    "trust_ratio": -2.2159125414858236,
+    "dealer_ratio": -0.08954663310663769,
+    "three_inst_ratio": 32.35454082540754,
+    "three_inst_ratio_change_20": -0.10376102084325112
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.1504061148609535,
     "dealer_ratio": -0.08954663310663769,
     "three_inst_ratio": 32.420047252032404,
-    "three_inst_ratio_change_20": 32.420047252032404
+    "three_inst_ratio_change_20": 0.06550642662486439
   },
   {
     "date": "2026-07-21",

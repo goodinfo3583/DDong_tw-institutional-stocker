@@ -785,11 +785,11 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.61,
+    "trust_ratio": 0.09499958232942252,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.63
+    "three_inst_ratio": 0.7049995823294225,
+    "three_inst_ratio_change_20": 0.0749995823294225
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.6,
+    "trust_ratio": 0.09445807934152947,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.61
+    "three_inst_ratio": 0.6944580793415295,
+    "three_inst_ratio_change_20": 0.08445807934152949
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08800826670753488,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8980082667075349,
-    "three_inst_ratio_change_20": 1.8980082667075349
+    "three_inst_ratio_change_20": 1.1930086843781122
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0874114017623947,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7274114017623945,
-    "three_inst_ratio_change_20": 1.7274114017623945
+    "three_inst_ratio_change_20": 1.0329533224208651
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": 0.08529048025893014,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0086133387519878
+    "three_inst_ratio": 1.72529048025893,
+    "three_inst_ratio_change_20": -0.2833228584930578
   },
   {
     "date": "2026-02-18",
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": 0.08529048025893014,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9180082667075349
+    "three_inst_ratio": 1.72529048025893,
+    "three_inst_ratio_change_20": -0.19271778644860493
   },
   {
     "date": "2026-02-19",
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": 0.08529048025893014,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.8980082667075349
+    "three_inst_ratio": 1.72529048025893,
+    "three_inst_ratio_change_20": -0.17271778644860492
   },
   {
     "date": "2026-02-20",
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": 0.08529048025893014,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9080082667075349
+    "three_inst_ratio": 1.72529048025893,
+    "three_inst_ratio_change_20": -0.18271778644860492
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.08363024473381792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.683630244733818,
-    "three_inst_ratio_change_20": 1.683630244733818
+    "three_inst_ratio_change_20": -0.04166023552511189
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.08309110366474745,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.6630911036647475,
-    "three_inst_ratio_change_20": 1.6630911036647475
+    "three_inst_ratio_change_20": -0.0621993765941824
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.08285371034628565,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.6528537103462857,
-    "three_inst_ratio_change_20": 1.6528537103462857
+    "three_inst_ratio_change_20": -0.07243676991264425
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.08303162789232801,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.823031627892328,
-    "three_inst_ratio_change_20": 1.823031627892328
+    "three_inst_ratio_change_20": 0.09774114763339803
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.65,
+    "trust_ratio": 0.08214960008724853,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6941764279877916
+    "three_inst_ratio": 1.7321496000872485,
+    "three_inst_ratio_change_20": 0.03797317209945694
   },
   {
     "date": "2026-04-06",
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.65,
+    "trust_ratio": 0.08214960008724853,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6839328016624484
+    "three_inst_ratio": 1.7321496000872485,
+    "three_inst_ratio_change_20": 0.04821679842480009
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.48,
+    "trust_ratio": 0.035637968551938494,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.5156379685519386,
+    "three_inst_ratio_change_20": -0.21651163153530995
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.030005763897902247,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4900057638979023,
-    "three_inst_ratio_change_20": 1.4900057638979023
+    "three_inst_ratio_change_20": -0.2421438361893462
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.013879177136633229,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7838791771366332,
-    "three_inst_ratio_change_20": 0.7838791771366332
+    "three_inst_ratio_change_20": -0.7317587914153053
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.61,
+    "trust_ratio": 0.012634938130919617,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7792427895940303
+    "three_inst_ratio": 0.6226349381309196,
+    "three_inst_ratio_change_20": -0.15660785146311063
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.027648845833491736,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.31764884583349173,
-    "three_inst_ratio_change_20": 0.31764884583349173
+    "three_inst_ratio_change_20": -0.3049860922974279
   },
   {
     "date": "2026-07-21",

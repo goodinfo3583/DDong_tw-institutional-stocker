@@ -774,11 +774,11 @@
     "code": "5292",
     "name": "華懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.52
+    "three_inst_ratio": 2.33,
+    "three_inst_ratio_change_20": 0.81
   },
   {
     "date": "2025-12-26",
@@ -829,11 +829,11 @@
     "code": "5292",
     "name": "華懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.6,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.66
+    "three_inst_ratio": 2.6,
+    "three_inst_ratio_change_20": 0.9400000000000002
   },
   {
     "date": "2026-01-02",
@@ -998,7 +998,7 @@
     "trust_ratio": 0.20423672461290016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8342367246129,
-    "three_inst_ratio_change_20": 3.8342367246129
+    "three_inst_ratio_change_20": 1.5042367246129
   },
   {
     "date": "2026-01-23",
@@ -1053,7 +1053,7 @@
     "trust_ratio": 0.2517336373135746,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.221733637313575,
-    "three_inst_ratio_change_20": 4.221733637313575
+    "three_inst_ratio_change_20": 1.6217336373135747
   },
   {
     "date": "2026-01-30",
@@ -1665,11 +1665,11 @@
     "code": "5292",
     "name": "華懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.68,
+    "trust_ratio": 0.12824166429182104,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.553736107153035
+    "three_inst_ratio": 6.80824166429182,
+    "three_inst_ratio_change_20": 0.25450555713878575
   },
   {
     "date": "2026-05-04",
@@ -1889,7 +1889,7 @@
     "trust_ratio": 0.1139925904816187,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.233992590481619,
-    "three_inst_ratio_change_20": 6.233992590481619
+    "three_inst_ratio_change_20": -0.5742490738102015
   },
   {
     "date": "2026-06-01",

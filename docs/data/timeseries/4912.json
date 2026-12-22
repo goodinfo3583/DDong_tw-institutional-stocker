@@ -785,11 +785,11 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 27.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.7
+    "three_inst_ratio": 27.44,
+    "three_inst_ratio_change_20": 0.740000000000002
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.53,
+    "trust_ratio": 0.002028524572996695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.95
+    "three_inst_ratio": 27.532028524572997,
+    "three_inst_ratio_change_20": 0.5820285245729977
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.24348405787605665,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.783484057876056,
-    "three_inst_ratio_change_20": 24.783484057876056
+    "three_inst_ratio_change_20": -2.6565159421239457
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.29863130930947157,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.11863130930947,
-    "three_inst_ratio_change_20": 24.11863130930947
+    "three_inst_ratio_change_20": -3.413397215263526
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.68,
+    "trust_ratio": 0.2941599105446001,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.932028524572996
+    "three_inst_ratio": 23.9741599105446,
+    "three_inst_ratio_change_20": -2.9578686140283956
   },
   {
     "date": "2026-02-18",
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.68,
+    "trust_ratio": 0.2941599105446001,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.762028524572997
+    "three_inst_ratio": 23.9741599105446,
+    "three_inst_ratio_change_20": -2.7878686140283975
   },
   {
     "date": "2026-02-19",
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.68,
+    "trust_ratio": 0.2941599105446001,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.746118573536155
+    "three_inst_ratio": 23.9741599105446,
+    "three_inst_ratio_change_20": -2.7719586629915547
   },
   {
     "date": "2026-02-20",
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.68,
+    "trust_ratio": 0.2941599105446001,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.636118573536155
+    "three_inst_ratio": 23.9741599105446,
+    "three_inst_ratio_change_20": -2.6619586629915553
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2643505854454569,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.304350585445455,
-    "three_inst_ratio_change_20": 24.304350585445455
+    "three_inst_ratio_change_20": 0.3301906749008552
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.25987918668058546,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.229879186680584,
-    "three_inst_ratio_change_20": 24.229879186680584
+    "three_inst_ratio_change_20": 0.25571927613598433
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.25838872042562827,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.21838872042563,
-    "three_inst_ratio_change_20": 24.21838872042563
+    "three_inst_ratio_change_20": 0.24422880988102946
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.25838872042562827,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.228388720425627,
-    "three_inst_ratio_change_20": 24.228388720425627
+    "three_inst_ratio_change_20": 0.2542288098810275
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.91,
+    "trust_ratio": 0.2524268554057996,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.475841051700414
+    "three_inst_ratio": 24.1624268554058,
+    "three_inst_ratio_change_20": -0.3134141962946124
   },
   {
     "date": "2026-04-06",
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.91,
+    "trust_ratio": 0.2524268554057996,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.495841051700413
+    "three_inst_ratio": 24.1624268554058,
+    "three_inst_ratio_change_20": -0.333414196294612
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.24,
+    "trust_ratio": 0.0020315525334930395,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 24.24203155253349,
+    "three_inst_ratio_change_20": 0.0796046971276887
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.0020315525334930395,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.08203155253349,
-    "three_inst_ratio_change_20": 24.08203155253349
+    "three_inst_ratio_change_20": -0.08039530287231145
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.0020315525334930395,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.22203155253349,
-    "three_inst_ratio_change_20": 25.22203155253349
+    "three_inst_ratio_change_20": 0.9800000000000004
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4912",
     "name": "聯德控股-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.41,
+    "trust_ratio": 0.0020315525334930395,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.322031552533492
+    "three_inst_ratio": 24.41203155253349,
+    "three_inst_ratio_change_20": -1.9100000000000001
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.0020315525334930395,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.88203155253349,
-    "three_inst_ratio_change_20": 23.88203155253349
+    "three_inst_ratio_change_20": -0.5300000000000011
   },
   {
     "date": "2026-07-21",

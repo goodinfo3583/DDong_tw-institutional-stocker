@@ -785,11 +785,11 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.67,
+    "trust_ratio": 2.4577361418995407,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.522617419838888
+    "three_inst_ratio": 23.127736141899543,
+    "three_inst_ratio_change_20": -1.3948812779393442
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.8,
+    "trust_ratio": 2.059640876294539,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.80525381105686
+    "three_inst_ratio": 21.85964087629454,
+    "three_inst_ratio_change_20": -2.9456129347623197
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.25515738797612175,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.06515738797612,
-    "three_inst_ratio_change_20": 21.06515738797612
+    "three_inst_ratio_change_20": -2.0625787539234217
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.4615993852742392,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.04840061472576,
-    "three_inst_ratio_change_20": 20.04840061472576
+    "three_inst_ratio_change_20": -1.8112402615687806
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.51,
+    "trust_ratio": -0.7010952623252293,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.11412582980589
+    "three_inst_ratio": 19.808904737674773,
+    "three_inst_ratio_change_20": -1.3052210921311165
   },
   {
     "date": "2026-02-18",
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.51,
+    "trust_ratio": -0.6552673708117638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.218987984039707
+    "three_inst_ratio": 19.854732629188238,
+    "three_inst_ratio_change_20": -1.364255354851469
   },
   {
     "date": "2026-02-19",
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.51,
+    "trust_ratio": -0.6094394792982982,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.15591803436047
+    "three_inst_ratio": 19.900560520701703,
+    "three_inst_ratio_change_20": -1.255357513658769
   },
   {
     "date": "2026-02-20",
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.51,
+    "trust_ratio": -0.5636115877848327,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.97630740649213
+    "three_inst_ratio": 19.946388412215168,
+    "three_inst_ratio_change_20": -1.0299189942769615
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.4591545938016963,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.310845406198304,
-    "three_inst_ratio_change_20": 21.310845406198304
+    "three_inst_ratio_change_20": 1.501940668523531
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.4891007269114132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.250899273088585,
-    "three_inst_ratio_change_20": 21.250899273088585
+    "three_inst_ratio_change_20": 1.3961666439003473
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.5006667975315169,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.249333202468485,
-    "three_inst_ratio_change_20": 21.249333202468485
+    "three_inst_ratio_change_20": 1.348772681766782
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.3579990992630524,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.23200090073695,
-    "three_inst_ratio_change_20": 21.23200090073695
+    "three_inst_ratio_change_20": 1.2856124885217817
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.27,
+    "trust_ratio": -1.015482464088982,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.491205696292003
+    "three_inst_ratio": 20.254517535911017,
+    "three_inst_ratio_change_20": -1.2366881603809858
   },
   {
     "date": "2026-04-06",
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.27,
+    "trust_ratio": -0.9696545725755166,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.298305140795375
+    "three_inst_ratio": 20.30034542742448,
+    "three_inst_ratio_change_20": -0.9979597133708928
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.95,
+    "trust_ratio": -5.987739609463532,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 20.962260390536468,
+    "three_inst_ratio_change_20": 0.707742854625451
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -6.19396785726765,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.89603214273235,
-    "three_inst_ratio_change_20": 20.89603214273235
+    "three_inst_ratio_change_20": 0.5956867153078669
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.890626063136546,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.419373936863453,
-    "three_inst_ratio_change_20": 14.419373936863453
+    "three_inst_ratio_change_20": -6.542886453673015
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6278",
     "name": "台表科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.12,
+    "trust_ratio": -6.211716589251787,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.193359192895315
+    "three_inst_ratio": 12.908283410748215,
+    "three_inst_ratio_change_20": -4.2850757821471
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -6.258381352784159,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.881618647215841,
-    "three_inst_ratio_change_20": 9.881618647215841
+    "three_inst_ratio_change_20": -3.0266647635323736
   },
   {
     "date": "2026-07-21",

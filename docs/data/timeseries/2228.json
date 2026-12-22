@@ -785,11 +785,11 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.2,
+    "trust_ratio": 2.9346921972481814,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.000468557935381
+    "three_inst_ratio": 6.134692197248182,
+    "three_inst_ratio_change_20": -1.8657763606871995
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.14,
+    "trust_ratio": 2.8014114033714432,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.140468557935382
+    "three_inst_ratio": 5.941411403371443,
+    "three_inst_ratio_change_20": -0.19905715456393835
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.800154037391474,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.660154037391473,
-    "three_inst_ratio_change_20": 5.660154037391473
+    "three_inst_ratio_change_20": -0.4745381598567082
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.585144454816736,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.205144454816736,
-    "three_inst_ratio_change_20": 5.205144454816736
+    "three_inst_ratio_change_20": -0.7362669485547073
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": 2.4594317467734323,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.911411403371443
+    "three_inst_ratio": 5.3894317467734325,
+    "three_inst_ratio_change_20": -0.5219796565980106
   },
   {
     "date": "2026-02-18",
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": 2.326150952896694,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.901411403371443
+    "three_inst_ratio": 5.256150952896695,
+    "three_inst_ratio_change_20": -0.6452604504747486
   },
   {
     "date": "2026-02-19",
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": 2.192870159019956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.720154037391474
+    "three_inst_ratio": 5.122870159019956,
+    "three_inst_ratio_change_20": -0.5972838783715178
   },
   {
     "date": "2026-02-20",
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": 2.0595893651432173,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.6101540373914744
+    "three_inst_ratio": 4.9895893651432175,
+    "three_inst_ratio_change_20": -0.620564672248257
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.058331999163248,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.338331999163248,
-    "three_inst_ratio_change_20": 5.338331999163248
+    "three_inst_ratio_change_20": -0.05109974761018421
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.0570746331832788,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.287074633183279,
-    "three_inst_ratio_change_20": 5.287074633183279
+    "three_inst_ratio_change_20": 0.030923680286583988
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.0570746331832788,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.277074633183279,
-    "three_inst_ratio_change_20": 5.277074633183279
+    "three_inst_ratio_change_20": 0.15420447416332284
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.0570746331832788,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.447074633183279,
-    "three_inst_ratio_change_20": 5.447074633183279
+    "three_inst_ratio_change_20": 0.4574852680400614
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.62,
+    "trust_ratio": 1.9237938393065406,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.238331999163249
+    "three_inst_ratio": 5.543793839306541,
+    "three_inst_ratio_change_20": 0.30546184014329203
   },
   {
     "date": "2026-04-06",
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.62,
+    "trust_ratio": 1.7905130454298022,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.298331999163248
+    "three_inst_ratio": 5.410513045429802,
+    "three_inst_ratio_change_20": 0.11218104626655379
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.97,
+    "trust_ratio": 1.7590788959305714,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.729078895930572,
+    "three_inst_ratio_change_20": -0.8147149433759688
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.7590788959305714,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.799078895930571,
-    "three_inst_ratio_change_20": 4.799078895930571
+    "three_inst_ratio_change_20": -0.6114341494992308
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.7536029093719738,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.733602909371974,
-    "three_inst_ratio_change_20": 4.733602909371974
+    "three_inst_ratio_change_20": 0.004524013441401742
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2228",
     "name": "劍麟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.39,
+    "trust_ratio": 1.487871123894537,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.893602909371974
+    "three_inst_ratio": 4.877871123894537,
+    "three_inst_ratio_change_20": -0.01573178547743659
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.487871123894537,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.5678711238945375,
-    "three_inst_ratio_change_20": 4.5678711238945375
+    "three_inst_ratio_change_20": -0.3099999999999996
   },
   {
     "date": "2026-07-21",

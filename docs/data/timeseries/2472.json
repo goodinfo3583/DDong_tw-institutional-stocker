@@ -785,11 +785,11 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.92,
+    "trust_ratio": 3.479451988436444,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.319715803374724
+    "three_inst_ratio": 13.399451988436443,
+    "three_inst_ratio_change_20": 1.0797361850617193
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.01,
+    "trust_ratio": 3.5606307839474467,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.308949953828005
+    "three_inst_ratio": 13.570630783947447,
+    "three_inst_ratio_change_20": 1.2616808301194418
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.0591599714394873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.379159971439488,
-    "three_inst_ratio_change_20": 12.379159971439488
+    "three_inst_ratio_change_20": -1.0202920169969545
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.1565708838424675,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.996570883842468,
-    "three_inst_ratio_change_20": 11.996570883842468
+    "three_inst_ratio_change_20": -1.574059900104979
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.36,
+    "trust_ratio": 1.9783878894033398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.909062995406986
+    "three_inst_ratio": 10.33838788940334,
+    "three_inst_ratio_change_20": -2.5706751060036463
   },
   {
     "date": "2026-02-18",
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.36,
+    "trust_ratio": 2.081583845709856,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.774494154516653
+    "three_inst_ratio": 10.441583845709856,
+    "three_inst_ratio_change_20": -2.332910308806797
   },
   {
     "date": "2026-02-19",
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.36,
+    "trust_ratio": 2.1847798020163727,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.147748523437352
+    "three_inst_ratio": 10.544779802016372,
+    "three_inst_ratio_change_20": -1.6029687214209805
   },
   {
     "date": "2026-02-20",
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.36,
+    "trust_ratio": 2.287975758322889,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.407748523437352
+    "three_inst_ratio": 10.647975758322888,
+    "three_inst_ratio_change_20": -1.7597727651144641
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.093839883108848,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.633839883108847,
-    "three_inst_ratio_change_20": 13.633839883108847
+    "three_inst_ratio_change_20": 3.295451993705507
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.093839883108848,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.993839883108848,
-    "three_inst_ratio_change_20": 13.993839883108848
+    "three_inst_ratio_change_20": 3.552256037398992
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.093839883108848,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.483839883108848,
-    "three_inst_ratio_change_20": 13.483839883108848
+    "three_inst_ratio_change_20": 2.9390600810924763
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.0932328480717506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.81323284807175,
-    "three_inst_ratio_change_20": 13.81323284807175
+    "three_inst_ratio_change_20": 3.165257089748863
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.77,
+    "trust_ratio": 2.1959947743267425,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.254756834481523
+    "three_inst_ratio": 13.965994774326742,
+    "three_inst_ratio_change_20": 0.7112379398452191
   },
   {
     "date": "2026-04-06",
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.77,
+    "trust_ratio": 2.299190730633259,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.634702201328185
+    "three_inst_ratio": 14.06919073063326,
+    "three_inst_ratio_change_20": 1.4344885293050744
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.63,
+    "trust_ratio": 2.7541264618003143,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 15.384126461800316,
+    "three_inst_ratio_change_20": 1.4181316874735739
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 2.7644460574309657,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.304446057430965,
-    "three_inst_ratio_change_20": 15.304446057430965
+    "three_inst_ratio_change_20": 1.2352553267977058
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 4.414997997664578,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.884997997664579,
-    "three_inst_ratio_change_20": 14.884997997664579
+    "three_inst_ratio_change_20": -0.49912846413573675
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2472",
     "name": "立隆電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.152821207475611
+    "foreign_ratio": 7.72,
+    "trust_ratio": 5.093663169139198,
+    "dealer_ratio": 0.10319595630651644,
+    "three_inst_ratio": 12.916859125445713,
+    "three_inst_ratio_change_20": -0.2359620820298982
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 9.240926542586966,
     "dealer_ratio": 0.10319595630651644,
     "three_inst_ratio": 20.214122498893484,
-    "three_inst_ratio_change_20": 20.214122498893484
+    "three_inst_ratio_change_20": 7.297263373447771
   },
   {
     "date": "2026-07-21",

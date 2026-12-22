@@ -785,11 +785,11 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.3,
+    "trust_ratio": 1.0709198790475631,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.973186170718336
+    "three_inst_ratio": 11.370919879047564,
+    "three_inst_ratio_change_20": 0.3977337083292287
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.93,
+    "trust_ratio": 1.0709198790475631,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.743186170718335
+    "three_inst_ratio": 11.000919879047563,
+    "three_inst_ratio_change_20": 0.25773370832922815
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.709607721205312,
-    "three_inst_ratio_change_20": 12.709607721205312
+    "three_inst_ratio_change_20": 1.3386878421577482
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.469607721205312,
-    "three_inst_ratio_change_20": 9.469607721205312
+    "three_inst_ratio_change_20": -1.531312157842251
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.74,
+    "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.88203696420221
+    "three_inst_ratio": 13.429607721205313,
+    "three_inst_ratio_change_20": 2.5475707570031023
   },
   {
     "date": "2026-02-18",
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.74,
+    "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.859607721205313
+    "three_inst_ratio": 13.429607721205313,
+    "three_inst_ratio_change_20": 2.5700000000000003
   },
   {
     "date": "2026-02-19",
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.74,
+    "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.009607721205313
+    "three_inst_ratio": 13.429607721205313,
+    "three_inst_ratio_change_20": 2.42
   },
   {
     "date": "2026-02-20",
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.74,
+    "trust_ratio": 0.689607721205313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.099607721205313
+    "three_inst_ratio": 13.429607721205313,
+    "three_inst_ratio_change_20": 2.33
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.7750172363289384,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.12501723632894,
-    "three_inst_ratio_change_20": 20.12501723632894
+    "three_inst_ratio_change_20": 6.695409515123627
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7750172363289384,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.78501723632894,
-    "three_inst_ratio_change_20": 19.78501723632894
+    "three_inst_ratio_change_20": 6.355409515123627
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.7760085377335022,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.7660085377335,
-    "three_inst_ratio_change_20": 19.7660085377335
+    "three_inst_ratio_change_20": 6.336400816528188
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.7760085377335022,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.776008537733503,
-    "three_inst_ratio_change_20": 19.776008537733503
+    "three_inst_ratio_change_20": 6.34640081652819
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.22,
+    "trust_ratio": 1.059505035108573,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.479607721205312
+    "three_inst_ratio": 22.27950503510857,
+    "three_inst_ratio_change_20": 6.799897313903259
   },
   {
     "date": "2026-04-06",
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.22,
+    "trust_ratio": 1.059505035108573,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.819607721205314
+    "three_inst_ratio": 22.27950503510857,
+    "three_inst_ratio_change_20": 6.459897313903257
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.34,
+    "trust_ratio": 1.1946498884615102,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.53464988846151,
+    "three_inst_ratio_change_20": -7.74485514664706
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.1907926845527013,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.930792684552701,
-    "three_inst_ratio_change_20": 14.930792684552701
+    "three_inst_ratio_change_20": -7.34871235055587
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.9231069219629416,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.673106921962942,
-    "three_inst_ratio_change_20": 12.673106921962942
+    "three_inst_ratio_change_20": -1.8615429664985683
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6213",
     "name": "聯茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.95,
+    "trust_ratio": 1.032854299508097,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.590218081294639
+    "three_inst_ratio": 15.982854299508096,
+    "three_inst_ratio_change_20": 3.3926362182134575
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.8294870343210414,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.61948703432104,
-    "three_inst_ratio_change_20": 21.61948703432104
+    "three_inst_ratio_change_20": 5.6366327348129435
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.5,
+    "trust_ratio": -0.5255549132789705,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.68124552262644
+    "three_inst_ratio": 27.97444508672103,
+    "three_inst_ratio_change_20": -5.706800435905411
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.0,
+    "trust_ratio": -0.7734549848466868,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.07396751260675
+    "three_inst_ratio": 27.226545015153313,
+    "three_inst_ratio_change_20": -4.847422497453437
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.2229420381057664,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.147057961894234,
-    "three_inst_ratio_change_20": 28.147057961894234
+    "three_inst_ratio_change_20": 0.17261287517320412
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.4818732401577083,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.82812675984229,
-    "three_inst_ratio_change_20": 27.82812675984229
+    "three_inst_ratio_change_20": 0.6015817446889784
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.02,
+    "trust_ratio": -0.15510061662512936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.314262817133248
+    "three_inst_ratio": 26.86489938337487,
+    "three_inst_ratio_change_20": -1.4493634337583785
   },
   {
     "date": "2026-02-18",
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.02,
+    "trust_ratio": -0.15510061662512936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.148871825076988
+    "three_inst_ratio": 26.86489938337487,
+    "three_inst_ratio_change_20": -1.2839724417021188
   },
   {
     "date": "2026-02-19",
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.02,
+    "trust_ratio": -0.15510061662512936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.84972628099522
+    "three_inst_ratio": 26.86489938337487,
+    "three_inst_ratio_change_20": -0.9848268976203514
   },
   {
     "date": "2026-02-20",
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.02,
+    "trust_ratio": -0.15510061662512936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.785359816470887
+    "three_inst_ratio": 26.86489938337487,
+    "three_inst_ratio_change_20": -0.920460433096018
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.3784179293222176,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.171582070677783,
-    "three_inst_ratio_change_20": 24.171582070677783
+    "three_inst_ratio_change_20": -2.6933173126970864
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.384410750439142,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.195589249560857,
-    "three_inst_ratio_change_20": 24.195589249560857
+    "three_inst_ratio_change_20": -2.6693101338140117
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.3799969343620252,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.100003065637974,
-    "three_inst_ratio_change_20": 24.100003065637974
+    "three_inst_ratio_change_20": -2.764896317736895
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.3773104973096108,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.01268950269039,
-    "three_inst_ratio_change_20": 24.01268950269039
+    "three_inst_ratio_change_20": -2.8522098806844802
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.32,
+    "trust_ratio": -0.19531347956471246,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.112811146626616
+    "three_inst_ratio": 26.124686520435286,
+    "three_inst_ratio_change_20": 2.011875373808671
   },
   {
     "date": "2026-04-06",
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.32,
+    "trust_ratio": -0.19531347956471246,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.863053690046023
+    "three_inst_ratio": 26.124686520435286,
+    "three_inst_ratio_change_20": 2.2616328303892637
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.64,
+    "trust_ratio": -2.9910075136028,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 24.6489924863972,
+    "three_inst_ratio_change_20": -1.475694034038085
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.1712054451185967,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.008794554881405,
-    "three_inst_ratio_change_20": 25.008794554881405
+    "three_inst_ratio_change_20": -1.1158919655538817
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -4.777623301907013,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.562376698092987,
-    "three_inst_ratio_change_20": 23.562376698092987
+    "three_inst_ratio_change_20": -1.086615788304215
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6257",
     "name": "矽格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.73,
+    "trust_ratio": -5.455756060769892,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.98275946526057
+    "three_inst_ratio": 23.274243939230107,
+    "three_inst_ratio_change_20": -0.7085155260304639
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -5.300430403379373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.269569596620627,
-    "three_inst_ratio_change_20": 25.269569596620627
+    "three_inst_ratio_change_20": 1.99532565739052
   },
   {
     "date": "2026-07-21",

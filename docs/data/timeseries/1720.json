@@ -785,11 +785,11 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.16,
+    "trust_ratio": 0.05987819912499596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.8698781991249955
+    "three_inst_ratio": 5.219878199124996,
+    "three_inst_ratio_change_20": 0.35000000000000053
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.19,
+    "trust_ratio": 0.05931858978737918,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.879878199124996
+    "three_inst_ratio": 5.2493185897873795,
+    "three_inst_ratio_change_20": -0.6305596093376167
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.057639761774528814,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.377639761774529,
-    "three_inst_ratio_change_20": 5.377639761774529
+    "three_inst_ratio_change_20": 0.157761562649533
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.057639761774528814,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.477639761774529,
-    "three_inst_ratio_change_20": 5.477639761774529
+    "three_inst_ratio_change_20": 0.22832117198714919
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.38,
+    "trust_ratio": 0.058199371112145605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.359318589787379
+    "three_inst_ratio": 5.4381993711121455,
+    "three_inst_ratio_change_20": 0.0788807813247665
   },
   {
     "date": "2026-02-18",
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.38,
+    "trust_ratio": 0.058199371112145605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.418758980449763
+    "three_inst_ratio": 5.4381993711121455,
+    "three_inst_ratio_change_20": 0.01944039066238279
   },
   {
     "date": "2026-02-19",
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.38,
+    "trust_ratio": 0.058199371112145605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.397639761774529
+    "three_inst_ratio": 5.4381993711121455,
+    "three_inst_ratio_change_20": 0.04055960933761682
   },
   {
     "date": "2026-02-20",
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.38,
+    "trust_ratio": 0.058199371112145605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.357639761774529
+    "three_inst_ratio": 5.4381993711121455,
+    "three_inst_ratio_change_20": 0.08055960933761686
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.696520543099295,
-    "three_inst_ratio_change_20": 5.696520543099295
+    "three_inst_ratio_change_20": 0.25832117198714943
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.566520543099295,
-    "three_inst_ratio_change_20": 5.566520543099295
+    "three_inst_ratio_change_20": 0.12832117198714954
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.486520543099295,
-    "three_inst_ratio_change_20": 5.486520543099295
+    "three_inst_ratio_change_20": 0.04832117198714947
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.426520543099295,
-    "three_inst_ratio_change_20": 5.426520543099295
+    "three_inst_ratio_change_20": -0.01167882801285014
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.63,
+    "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.937639761774529
+    "three_inst_ratio": 5.686520543099295,
+    "three_inst_ratio_change_20": -0.25111921867523357
   },
   {
     "date": "2026-04-06",
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.63,
+    "trust_ratio": 0.05652054309929525,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.907639761774528
+    "three_inst_ratio": 5.686520543099295,
+    "three_inst_ratio_change_20": -0.22111921867523332
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.18,
+    "trust_ratio": 0.05372249641121132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.233722496411211,
+    "three_inst_ratio_change_20": -0.4527980466880841
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.05372249641121132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.183722496411211,
-    "three_inst_ratio_change_20": 5.183722496411211
+    "three_inst_ratio_change_20": -0.5027980466880839
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.05372249641121132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.943722496411211,
-    "three_inst_ratio_change_20": 4.943722496411211
+    "three_inst_ratio_change_20": -0.29000000000000004
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1720",
     "name": "生達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.34,
+    "trust_ratio": 0.05372249641121132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.963722496411211
+    "three_inst_ratio": 5.393722496411211,
+    "three_inst_ratio_change_20": 0.4299999999999997
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.05596093376167847,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.485960933761678,
-    "three_inst_ratio_change_20": 5.485960933761678
+    "three_inst_ratio_change_20": 0.092238437350467
   },
   {
     "date": "2026-07-21",

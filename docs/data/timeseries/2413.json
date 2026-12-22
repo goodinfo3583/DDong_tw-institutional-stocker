@@ -785,11 +785,11 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.67
+    "three_inst_ratio": 2.66,
+    "three_inst_ratio_change_20": -1.0099999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.61,
+    "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.05
+    "three_inst_ratio": 3.6092148191885625,
+    "three_inst_ratio_change_20": 0.5592148191885626
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.17431014013907123,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.2743101401390713,
-    "three_inst_ratio_change_20": 3.2743101401390713
+    "three_inst_ratio_change_20": 0.6143101401390711
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.2143543615223714,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.134354361522371,
-    "three_inst_ratio_change_20": 4.134354361522371
+    "three_inst_ratio_change_20": 0.5251395423338088
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.21199881908805956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.229214819188563
+    "three_inst_ratio": 3.8819988190880594,
+    "three_inst_ratio_change_20": -0.3472160001005036
   },
   {
     "date": "2026-02-18",
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.21199881908805956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.199214819188563
+    "three_inst_ratio": 3.8819988190880594,
+    "three_inst_ratio_change_20": -0.3172160001005033
   },
   {
     "date": "2026-02-19",
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.21199881908805956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.165540487063361
+    "three_inst_ratio": 3.8819988190880594,
+    "three_inst_ratio_change_20": -0.2835416679753018
   },
   {
     "date": "2026-02-20",
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.21199881908805956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0418661549381594
+    "three_inst_ratio": 3.8819988190880594,
+    "three_inst_ratio_change_20": 0.8401326641499001
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.18922857555637912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.199228575556379,
-    "three_inst_ratio_change_20": 6.199228575556379
+    "three_inst_ratio_change_20": 2.3172297564683197
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.18687303312206735,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.196873033122067,
-    "three_inst_ratio_change_20": 6.196873033122067
+    "three_inst_ratio_change_20": 2.3148742140340075
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.1860878523106301,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.91608785231063,
-    "three_inst_ratio_change_20": 5.91608785231063
+    "three_inst_ratio_change_20": 2.0340890332225707
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1860878523106301,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.98608785231063,
-    "three_inst_ratio_change_20": 5.98608785231063
+    "three_inst_ratio_change_20": 2.10408903322257
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.18137676744200654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.33158411799069
+    "three_inst_ratio": 5.241376767442006,
+    "three_inst_ratio_change_20": -1.0902073505486847
   },
   {
     "date": "2026-04-06",
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.18137676744200654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.441584117990691
+    "three_inst_ratio": 5.241376767442006,
+    "three_inst_ratio_change_20": -1.200207350548685
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.84,
+    "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.8392148191885624,
+    "three_inst_ratio_change_20": -1.4021619482534433
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.039214819188563,
-    "three_inst_ratio_change_20": 4.039214819188563
+    "three_inst_ratio_change_20": -1.2021619482534431
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.099214819188562,
-    "three_inst_ratio_change_20": 5.099214819188562
+    "three_inst_ratio_change_20": 1.2599999999999998
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2413",
     "name": "環科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.78,
+    "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.5092148191885624
+    "three_inst_ratio": 8.779214819188562,
+    "three_inst_ratio_change_20": 5.27
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0007851808114372577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.4592148191885626,
-    "three_inst_ratio_change_20": 4.4592148191885626
+    "three_inst_ratio_change_20": -4.319999999999999
   },
   {
     "date": "2026-07-21",

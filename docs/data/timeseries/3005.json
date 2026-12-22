@@ -785,11 +785,11 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.97,
+    "trust_ratio": 2.223876395300411,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.76798841983896
+    "three_inst_ratio": 23.19387639530041,
+    "three_inst_ratio_change_20": -1.5741120245385503
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.71,
+    "trust_ratio": 2.392389811354401,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.315163893734425
+    "three_inst_ratio": 23.102389811354403,
+    "three_inst_ratio_change_20": -1.2127740823800224
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.3330812705704578,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.043081270570458,
-    "three_inst_ratio_change_20": 20.043081270570458
+    "three_inst_ratio_change_20": -3.150795124729953
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.0270588032328742,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.647058803232873,
-    "three_inst_ratio_change_20": 18.647058803232873
+    "three_inst_ratio_change_20": -4.455331008121529
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.67,
+    "trust_ratio": 0.9656285819180063,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.36911069999979
+    "three_inst_ratio": 17.63562858191801,
+    "three_inst_ratio_change_20": -3.733482118081781
   },
   {
     "date": "2026-02-18",
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.67,
+    "trust_ratio": 0.9938445628369088,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.097522725554118
+    "three_inst_ratio": 17.66384456283691,
+    "three_inst_ratio_change_20": -3.4336781627172073
   },
   {
     "date": "2026-02-19",
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.67,
+    "trust_ratio": 1.0220605437558115,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.92916639673378
+    "three_inst_ratio": 17.69206054375581,
+    "three_inst_ratio_change_20": -3.237105852977969
   },
   {
     "date": "2026-02-20",
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.67,
+    "trust_ratio": 1.050276524674714,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.622734434895975
+    "three_inst_ratio": 17.720276524674716,
+    "three_inst_ratio_change_20": -2.9024579102212584
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.730226683966019,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.66022668396602,
-    "three_inst_ratio_change_20": 11.66022668396602
+    "three_inst_ratio_change_20": -5.97540189795199
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7050741524040257,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.295074152404025,
-    "three_inst_ratio_change_20": 11.295074152404025
+    "three_inst_ratio_change_20": -6.3687704104328855
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8779100955006152,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.317910095500615,
-    "three_inst_ratio_change_20": 11.317910095500615
+    "three_inst_ratio_change_20": -6.374150448255197
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.0530104113744907,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.183010411374491,
-    "three_inst_ratio_change_20": 11.183010411374491
+    "three_inst_ratio_change_20": -6.537266113300225
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.26,
+    "trust_ratio": 0.14674535109467526,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.253657855272657
+    "three_inst_ratio": 10.406745351094676,
+    "three_inst_ratio_change_20": -3.846912504177981
   },
   {
     "date": "2026-04-06",
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.26,
+    "trust_ratio": 0.17496133201357786,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.806721304629564
+    "three_inst_ratio": 10.434961332013577,
+    "three_inst_ratio_change_20": -3.371759972615987
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.58,
+    "trust_ratio": -0.8783326684661462,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.701667331533853,
+    "three_inst_ratio_change_20": -1.7050780195608226
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.9113950814350849,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.798604918564916,
-    "three_inst_ratio_change_20": 8.798604918564916
+    "three_inst_ratio_change_20": -1.6363564134486612
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.7280668110233353,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.761933188976665,
-    "three_inst_ratio_change_20": 8.761933188976665
+    "three_inst_ratio_change_20": 0.06026585744281121
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3005",
     "name": "神基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.27,
+    "trust_ratio": -2.7460058113743626,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.201530974628557
+    "three_inst_ratio": 8.523994188625636,
+    "three_inst_ratio_change_20": -0.6775367860029213
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -4.554867640707107,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.105132359292893,
-    "three_inst_ratio_change_20": 9.105132359292893
+    "three_inst_ratio_change_20": 0.5811381706672574
   },
   {
     "date": "2026-07-21",

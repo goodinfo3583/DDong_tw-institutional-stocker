@@ -785,11 +785,11 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6500024591269534
+    "three_inst_ratio": 0.6505489317832582,
+    "three_inst_ratio_change_20": 0.0005464726563048083
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.64,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6600024591269534
+    "three_inst_ratio": 0.6405489317832582,
+    "three_inst_ratio_change_20": -0.01945352734369521
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6005489317832582,
-    "three_inst_ratio_change_20": 0.6005489317832582
+    "three_inst_ratio_change_20": -0.050000000000000044
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6205489317832582,
-    "three_inst_ratio_change_20": 0.6205489317832582
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.66,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6405489317832582
+    "three_inst_ratio": 0.6605489317832582,
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-02-18",
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.66,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6305489317832582
+    "three_inst_ratio": 0.6605489317832582,
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-02-19",
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.66,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6505489317832582
+    "three_inst_ratio": 0.6605489317832582,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-20",
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.66,
+    "trust_ratio": 0.000548931783258179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6305489317832582
+    "three_inst_ratio": 0.6605489317832582,
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.01338612095251441,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6766138790474855,
-    "three_inst_ratio_change_20": 0.6766138790474855
+    "three_inst_ratio_change_20": 0.016064947264227247
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.01338612095251441,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6766138790474855,
-    "three_inst_ratio_change_20": 0.6766138790474855
+    "three_inst_ratio_change_20": 0.016064947264227247
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6564797200103628,
-    "three_inst_ratio_change_20": 0.6564797200103628
+    "three_inst_ratio_change_20": -0.004069211772895431
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6064797200103628,
-    "three_inst_ratio_change_20": 0.6064797200103628
+    "three_inst_ratio_change_20": -0.054069211772895476
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.61,
+    "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7405489317832582
+    "three_inst_ratio": 0.5964797200103628,
+    "three_inst_ratio_change_20": -0.14406921177289544
   },
   {
     "date": "2026-04-06",
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.61,
+    "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7005489317832582
+    "three_inst_ratio": 0.5964797200103628,
+    "three_inst_ratio_change_20": -0.10406921177289541
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.69,
+    "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.6764797200103627,
+    "three_inst_ratio_change_20": 0.07999999999999996
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6864797200103627,
-    "three_inst_ratio_change_20": 0.6864797200103627
+    "three_inst_ratio_change_20": 0.08999999999999997
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6864797200103627,
-    "three_inst_ratio_change_20": 0.6864797200103627
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2524",
     "name": "京城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.75,
+    "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.6764797200103627
+    "three_inst_ratio": 0.7364797200103628,
+    "three_inst_ratio_change_20": 0.06000000000000005
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.01352027998963724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8164797200103627,
-    "three_inst_ratio_change_20": 0.8164797200103627
+    "three_inst_ratio_change_20": 0.07999999999999996
   },
   {
     "date": "2026-07-21",

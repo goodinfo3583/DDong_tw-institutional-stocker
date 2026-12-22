@@ -785,11 +785,11 @@
     "code": "5484",
     "name": "慧友",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.96
+    "three_inst_ratio": 0.69,
+    "three_inst_ratio_change_20": -0.27
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "5484",
     "name": "慧友",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.67,
+    "trust_ratio": -0.0014969835780901484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.09
+    "three_inst_ratio": 0.6685030164219099,
+    "three_inst_ratio_change_20": -0.4214969835780902
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.23352943818206315,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4835294381820632,
-    "three_inst_ratio_change_20": 1.4835294381820632
+    "three_inst_ratio_change_20": 0.7935294381820632
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.28742084699330844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0874208469933084,
-    "three_inst_ratio_change_20": 1.0874208469933084
+    "three_inst_ratio_change_20": 0.41891783057139853
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "5484",
     "name": "慧友",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.94,
+    "trust_ratio": 0.1452074070747444,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.554008323228694
+    "three_inst_ratio": 1.0852074070747444,
+    "three_inst_ratio_change_20": -1.4688009161539497
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.12874058771575275,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.1087405877157526,
-    "three_inst_ratio_change_20": 2.1087405877157526
+    "three_inst_ratio_change_20": 1.0235331806410082
   },
   {
     "date": "2026-06-01",

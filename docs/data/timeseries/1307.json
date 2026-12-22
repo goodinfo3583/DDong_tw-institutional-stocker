@@ -785,11 +785,11 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.71,
+    "trust_ratio": 0.6008786035053617,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.512386830408024
+    "three_inst_ratio": 7.310878603505362,
+    "three_inst_ratio_change_20": -0.20150822690266246
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.59,
+    "trust_ratio": 0.6008786035053617,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.420878603505362
+    "three_inst_ratio": 7.190878603505362,
+    "three_inst_ratio_change_20": -0.23000000000000043
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.319905105983029,
-    "three_inst_ratio_change_20": 7.319905105983029
+    "three_inst_ratio_change_20": 0.009026502477667009
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.469905105983029,
-    "three_inst_ratio_change_20": 7.469905105983029
+    "three_inst_ratio_change_20": 0.27902650247766747
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.326353922797375
+    "three_inst_ratio": 7.779905105983029,
+    "three_inst_ratio_change_20": 0.45355118318565424
   },
   {
     "date": "2026-02-18",
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.309009313416755
+    "three_inst_ratio": 7.779905105983029,
+    "three_inst_ratio_change_20": 0.47089579256627356
   },
   {
     "date": "2026-02-19",
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.382222292354773
+    "three_inst_ratio": 7.779905105983029,
+    "three_inst_ratio_change_20": 0.39768281362825597
   },
   {
     "date": "2026-02-20",
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.5599051059830291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.269905105983029
+    "three_inst_ratio": 7.779905105983029,
+    "three_inst_ratio_change_20": 0.5099999999999998
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.138396879080367,
-    "three_inst_ratio_change_20": 7.138396879080367
+    "three_inst_ratio_change_20": -0.641508226902662
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.188396879080367,
-    "three_inst_ratio_change_20": 7.188396879080367
+    "three_inst_ratio_change_20": -0.5915082269026621
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.058396879080367,
-    "three_inst_ratio_change_20": 7.058396879080367
+    "three_inst_ratio_change_20": -0.721508226902662
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.128396879080367,
-    "three_inst_ratio_change_20": 7.128396879080367
+    "three_inst_ratio_change_20": -0.6515082269026617
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.3,
+    "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.469402363682142
+    "three_inst_ratio": 6.858396879080367,
+    "three_inst_ratio_change_20": -0.6110054846017752
   },
   {
     "date": "2026-04-06",
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.3,
+    "trust_ratio": 0.5583968790803665,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.3994023636821415
+    "three_inst_ratio": 6.858396879080367,
+    "three_inst_ratio_change_20": -0.5410054846017749
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.39,
+    "trust_ratio": 0.6760591899223818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.066059189922381,
+    "three_inst_ratio_change_20": 0.20766231084201436
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7640390925776972,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.064039092577697,
-    "three_inst_ratio_change_20": 7.064039092577697
+    "three_inst_ratio_change_20": 0.20564221349733014
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.8817114582657302,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.47171145826573,
-    "three_inst_ratio_change_20": 7.47171145826573
+    "three_inst_ratio_change_20": 0.4056522683433492
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1307",
     "name": "三芳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.75,
+    "trust_ratio": 0.8462892412297975,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.79488561599629
+    "three_inst_ratio": 8.596289241229798,
+    "three_inst_ratio_change_20": 0.8014036252335073
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.8750943641014487,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.015094364101449,
-    "three_inst_ratio_change_20": 8.015094364101449
+    "three_inst_ratio_change_20": -0.5811948771283486
   },
   {
     "date": "2026-07-21",

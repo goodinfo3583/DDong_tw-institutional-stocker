@@ -785,11 +785,11 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.2,
+    "trust_ratio": 3.3786475450652325,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.498647545065232
+    "three_inst_ratio": 14.578647545065232,
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.38,
+    "trust_ratio": 3.3918708295986457,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.528647545065233
+    "three_inst_ratio": 14.771870829598647,
+    "three_inst_ratio_change_20": 0.24322328453341413
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 3.393115725525346,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.983115725525346,
-    "three_inst_ratio_change_20": 12.983115725525346
+    "three_inst_ratio_change_20": -1.595531819539886
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 3.393115725525346,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.593115725525346,
-    "three_inst_ratio_change_20": 12.593115725525346
+    "three_inst_ratio_change_20": -2.1787551040733018
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.87,
+    "trust_ratio": 3.4055646847923513,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.113115725525347
+    "three_inst_ratio": 12.27556468479235,
+    "three_inst_ratio_change_20": -1.837551040732997
   },
   {
     "date": "2026-02-18",
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.87,
+    "trust_ratio": 3.4180136440593567,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.093115725525346
+    "three_inst_ratio": 12.288013644059356,
+    "three_inst_ratio_change_20": -0.8051020814659893
   },
   {
     "date": "2026-02-19",
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.87,
+    "trust_ratio": 3.4304626033263617,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.903115725525346
+    "three_inst_ratio": 12.30046260332636,
+    "three_inst_ratio_change_20": -0.6026531221989853
   },
   {
     "date": "2026-02-20",
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.87,
+    "trust_ratio": 3.442911562593367,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.963115725525347
+    "three_inst_ratio": 12.312911562593367,
+    "three_inst_ratio_change_20": -0.6502041629319795
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.4468006174683796,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.64680061746838,
-    "three_inst_ratio_change_20": 17.64680061746838
+    "three_inst_ratio_change_20": 5.371235932676029
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 3.4468006174683796,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.226800617468378,
-    "three_inst_ratio_change_20": 18.226800617468378
+    "three_inst_ratio_change_20": 5.938786973409021
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 3.4475425754406928,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.247542575440693,
-    "three_inst_ratio_change_20": 19.247542575440693
+    "three_inst_ratio_change_20": 6.947079972114333
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 3.51103226770242,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.04103226770242,
-    "three_inst_ratio_change_20": 20.04103226770242
+    "three_inst_ratio_change_20": 7.728120705109053
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.65,
+    "trust_ratio": 3.9437020715068223,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.894156458520067
+    "three_inst_ratio": 22.593702071506822,
+    "three_inst_ratio_change_20": 8.699545612986755
   },
   {
     "date": "2026-04-06",
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.65,
+    "trust_ratio": 3.9561510307738272,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.575401354446768
+    "three_inst_ratio": 22.606151030773827,
+    "three_inst_ratio_change_20": 9.030749676327058
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.42,
+    "trust_ratio": 5.72574320286824,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 26.145743202868243,
+    "three_inst_ratio_change_20": 3.5520411313614204
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 6.162701673140125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.712701673140124,
-    "three_inst_ratio_change_20": 25.712701673140124
+    "three_inst_ratio_change_20": 3.1065506423662974
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 9.097100941327815,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.287100941327814,
-    "three_inst_ratio_change_20": 25.287100941327814
+    "three_inst_ratio_change_20": -0.8586422615404281
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3583",
     "name": "辛耘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.85,
+    "trust_ratio": 9.163065578308238,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.71058990805774
+    "three_inst_ratio": 28.01306557830824,
+    "three_inst_ratio_change_20": 2.302475670250498
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 8.247401740072446,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.987401740072443,
-    "three_inst_ratio_change_20": 28.987401740072443
+    "three_inst_ratio_change_20": 0.974336161764203
   },
   {
     "date": "2026-07-21",

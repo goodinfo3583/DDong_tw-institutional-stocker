@@ -785,11 +785,11 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.13,
+    "trust_ratio": -0.05040571916832344,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.179239895111845
+    "three_inst_ratio": 21.079594280831675,
+    "three_inst_ratio_change_20": -0.09964561428017049
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.27477470980066
+    "foreign_ratio": 21.02,
+    "trust_ratio": -0.04616553201713864,
+    "dealer_ratio": -0.005446985741477769,
+    "three_inst_ratio": 20.968387482241383,
+    "three_inst_ratio_change_20": -0.30638722755927716
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.13901476526775197,
     "dealer_ratio": -0.005446985741477769,
     "three_inst_ratio": 20.63553824899077,
-    "three_inst_ratio_change_20": 20.63553824899077
+    "three_inst_ratio_change_20": -0.4440560318409048
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.18621993907833922,
     "dealer_ratio": -0.005446985741477769,
     "three_inst_ratio": 20.63833307518018,
-    "three_inst_ratio_change_20": 20.63833307518018
+    "three_inst_ratio_change_20": -0.33005440706120126
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.80344575775176
+    "foreign_ratio": 20.85,
+    "trust_ratio": -0.1697399777807406,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 20.67637033512957,
+    "three_inst_ratio_change_20": -0.12707542262219107
   },
   {
     "date": "2026-02-18",
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.834400785160263
+    "foreign_ratio": 20.85,
+    "trust_ratio": -0.16818267912895393,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 20.677927633781355,
+    "three_inst_ratio_change_20": -0.15647315137890772
   },
   {
     "date": "2026-02-19",
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.813009401701443
+    "foreign_ratio": 20.85,
+    "trust_ratio": -0.1666253804771673,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 20.67948493243314,
+    "three_inst_ratio_change_20": -0.13352446926830197
   },
   {
     "date": "2026-02-20",
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.733020422981753
+    "foreign_ratio": 20.85,
+    "trust_ratio": -0.16506808182538063,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 20.681042231084927,
+    "three_inst_ratio_change_20": -0.05197819189682562
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.17160904627430443,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 20.704501266636,
-    "three_inst_ratio_change_20": 20.704501266636
+    "three_inst_ratio_change_20": 0.028130931506431978
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.17225623532439757,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 20.66385407758591,
-    "three_inst_ratio_change_20": 20.66385407758591
+    "three_inst_ratio_change_20": -0.014073556195445036
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.1862058694580523,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 20.619904443452253,
-    "three_inst_ratio_change_20": 20.619904443452253
+    "three_inst_ratio_change_20": -0.05958048898088819
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.1847327458320934,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 20.621377567078213,
-    "three_inst_ratio_change_20": 20.621377567078213
+    "three_inst_ratio_change_20": -0.05966466400671422
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.88080439585057
+    "foreign_ratio": 21.17,
+    "trust_ratio": -0.1670196129904105,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 20.999090699919897,
+    "three_inst_ratio_change_20": 0.11828630406932561
   },
   {
     "date": "2026-04-06",
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.81628945113961
+    "foreign_ratio": 21.17,
+    "trust_ratio": -0.16546231433862385,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 21.000647998571687,
+    "three_inst_ratio_change_20": 0.18435854743207614
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 21.6,
+    "trust_ratio": -0.4669691939566758,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 21.129141118953633,
+    "three_inst_ratio_change_20": 0.13005041903373638
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.46900292487262,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 21.087107388037687,
-    "three_inst_ratio_change_20": 21.087107388037687
+    "three_inst_ratio_change_20": 0.0864593894660004
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.02115127747943454,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 21.474959035430874,
-    "three_inst_ratio_change_20": 21.474959035430874
+    "three_inst_ratio_change_20": 0.345817916477241
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.43517792797297
+    "foreign_ratio": 21.06,
+    "trust_ratio": 0.5895235956202522,
+    "dealer_ratio": -0.0038896870896911167,
+    "three_inst_ratio": 21.64563390853056,
+    "three_inst_ratio_change_20": 0.2104559805575903
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.858164572762697,
     "dealer_ratio": -0.0038896870896911167,
     "three_inst_ratio": 22.224274885673005,
-    "three_inst_ratio_change_20": 22.224274885673005
+    "three_inst_ratio_change_20": 0.5786409771424452
   },
   {
     "date": "2026-07-21",

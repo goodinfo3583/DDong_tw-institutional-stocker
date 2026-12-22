@@ -785,11 +785,11 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.04,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.440667941538907
+    "three_inst_ratio": 3.202695297268104,
+    "three_inst_ratio_change_20": -1.2379726442708026
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.1,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0706679415389067
+    "three_inst_ratio": 3.2626952972681043,
+    "three_inst_ratio_change_20": 0.1920273557291976
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.202695297268104,
-    "three_inst_ratio_change_20": 3.202695297268104
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.062695297268104,
-    "three_inst_ratio_change_20": 3.062695297268104
+    "three_inst_ratio_change_20": -0.20000000000000018
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.28,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.482695297268104
+    "three_inst_ratio": 3.442695297268104,
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-02-18",
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.28,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.4926952972681042
+    "three_inst_ratio": 3.442695297268104,
+    "three_inst_ratio_change_20": -0.050000000000000266
   },
   {
     "date": "2026-02-19",
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.28,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.602695297268104
+    "three_inst_ratio": 3.442695297268104,
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-02-20",
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.28,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.292695297268104
+    "three_inst_ratio": 3.442695297268104,
+    "three_inst_ratio_change_20": 0.1499999999999999
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.2626952972681043,
-    "three_inst_ratio_change_20": 3.2626952972681043
+    "three_inst_ratio_change_20": -0.17999999999999972
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.212695297268104,
-    "three_inst_ratio_change_20": 3.212695297268104
+    "three_inst_ratio_change_20": -0.22999999999999998
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.222695297268104,
-    "three_inst_ratio_change_20": 3.222695297268104
+    "three_inst_ratio_change_20": -0.21999999999999975
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.232695297268104,
-    "three_inst_ratio_change_20": 3.232695297268104
+    "three_inst_ratio_change_20": -0.20999999999999996
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.24,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.8226952972681043
+    "three_inst_ratio": 3.4026952972681044,
+    "three_inst_ratio_change_20": -0.41999999999999993
   },
   {
     "date": "2026-04-06",
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.24,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.7826952972681043
+    "three_inst_ratio": 3.4026952972681044,
+    "three_inst_ratio_change_20": -0.3799999999999999
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.49,
+    "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.6526952972681044,
+    "three_inst_ratio_change_20": 0.25
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.1626952972681042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.732695297268104,
-    "three_inst_ratio_change_20": 3.732695297268104
+    "three_inst_ratio_change_20": 0.3299999999999996
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.16212156174700437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.6921215617470042,
-    "three_inst_ratio_change_20": 3.6921215617470042
+    "three_inst_ratio_change_20": 0.03942626447889985
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2427",
     "name": "三商電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.64,
+    "trust_ratio": 0.16212156174700437,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.9021215617470046
+    "three_inst_ratio": 2.8021215617470046,
+    "three_inst_ratio_change_20": -1.1
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.16212156174700437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7121215617470043,
-    "three_inst_ratio_change_20": 2.7121215617470043
+    "three_inst_ratio_change_20": -0.0900000000000003
   },
   {
     "date": "2026-07-21",

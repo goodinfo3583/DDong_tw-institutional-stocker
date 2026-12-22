@@ -59,10 +59,10 @@
     "code": "00991A",
     "name": "主動復華未來50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.23,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 2.23,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -114,10 +114,10 @@
     "code": "00991A",
     "name": "主動復華未來50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 1.25,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -283,7 +283,7 @@
     "trust_ratio": 0.47417582153648097,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5841758215364812,
-    "three_inst_ratio_change_20": 1.5841758215364812
+    "three_inst_ratio_change_20": -0.6458241784635188
   },
   {
     "date": "2026-01-23",
@@ -338,7 +338,7 @@
     "trust_ratio": 0.6794503008085875,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2094503008085875,
-    "three_inst_ratio_change_20": 1.2094503008085875
+    "three_inst_ratio_change_20": -0.04054969919141249
   },
   {
     "date": "2026-01-30",
@@ -950,11 +950,11 @@
     "code": "00991A",
     "name": "主動復華未來50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.323635289694581
+    "three_inst_ratio": 3.25,
+    "three_inst_ratio_change_20": -0.07363528969458111
   },
   {
     "date": "2026-05-04",
@@ -1174,7 +1174,7 @@
     "trust_ratio": 0.0952440306515071,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.065244030651507,
-    "three_inst_ratio_change_20": 5.065244030651507
+    "three_inst_ratio_change_20": 1.815244030651507
   },
   {
     "date": "2026-06-01",

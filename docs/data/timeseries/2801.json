@@ -785,11 +785,11 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.26,
+    "trust_ratio": 0.8183481853596279,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.880290626314608
+    "three_inst_ratio": 19.07834818535963,
+    "three_inst_ratio_change_20": 0.1980575590450222
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.18,
+    "trust_ratio": 0.6483531456503446,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.850990907215497
+    "three_inst_ratio": 18.828353145650343,
+    "three_inst_ratio_change_20": -0.022637761565153625
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.2259718976816094,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.08402810231839,
-    "three_inst_ratio_change_20": 18.08402810231839
+    "three_inst_ratio_change_20": -0.9943200830412415
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.2551126126360979,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.174887387363903,
-    "three_inst_ratio_change_20": 18.174887387363903
+    "three_inst_ratio_change_20": -0.6534657582864405
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.68,
+    "trust_ratio": -0.23893700054792738,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.287320822673806
+    "three_inst_ratio": 18.441062999452072,
+    "three_inst_ratio_change_20": 0.15374217677826607
   },
   {
     "date": "2026-02-18",
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.68,
+    "trust_ratio": -0.23893700054792738,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.27704294683262
+    "three_inst_ratio": 18.441062999452072,
+    "three_inst_ratio_change_20": 0.16402005261945263
   },
   {
     "date": "2026-02-19",
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.68,
+    "trust_ratio": -0.23893700054792738,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.285121800211744
+    "three_inst_ratio": 18.441062999452072,
+    "three_inst_ratio_change_20": 0.15594119924032768
   },
   {
     "date": "2026-02-20",
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.68,
+    "trust_ratio": -0.23893700054792738,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.254589284882016
+    "three_inst_ratio": 18.441062999452072,
+    "three_inst_ratio_change_20": 0.1864737145700559
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.2367718892223192,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.03322811077768,
-    "three_inst_ratio_change_20": 18.03322811077768
+    "three_inst_ratio_change_20": -0.40783488867439033
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.23669539793708647,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.983304602062912,
-    "three_inst_ratio_change_20": 17.983304602062912
+    "three_inst_ratio_change_20": -0.4577583973891599
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.23858859124272386,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.951411408757277,
-    "three_inst_ratio_change_20": 17.951411408757277
+    "three_inst_ratio_change_20": -0.4896515906947947
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.23858859124272386,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.831411408757276,
-    "three_inst_ratio_change_20": 17.831411408757276
+    "three_inst_ratio_change_20": -0.6096515906947957
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.11,
+    "trust_ratio": -0.23867358155964918,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.194750351106748
+    "three_inst_ratio": 17.87132641844035,
+    "three_inst_ratio_change_20": -0.32342393266639746
   },
   {
     "date": "2026-04-06",
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.11,
+    "trust_ratio": -0.23867358155964918,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.07475035110675
+    "three_inst_ratio": 17.87132641844035,
+    "three_inst_ratio_change_20": -0.20342393266640002
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.48,
+    "trust_ratio": -0.3631827385440077,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.116817261455992,
+    "three_inst_ratio_change_20": 0.2454908430156415
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.36600441706592707,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.913995582934074,
-    "three_inst_ratio_change_20": 17.913995582934074
+    "three_inst_ratio_change_20": 0.0426691644937236
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.26848368025024116,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.771516319749757,
-    "three_inst_ratio_change_20": 16.771516319749757
+    "three_inst_ratio_change_20": -1.3453009417062347
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2801",
     "name": "彰銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.24,
+    "trust_ratio": -0.22053403022603263,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.069322455145205
+    "three_inst_ratio": 18.019465969773965,
+    "three_inst_ratio_change_20": 0.9501435146287598
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.0467363832485181,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.656736383248518,
-    "three_inst_ratio_change_20": 18.656736383248518
+    "three_inst_ratio_change_20": 0.6372704134745533
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.89,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.02
+    "three_inst_ratio": 4.89,
+    "three_inst_ratio_change_20": -0.1299999999999999
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.37
+    "three_inst_ratio": 4.74,
+    "three_inst_ratio_change_20": -0.6299999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.0334493093113784,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.7965506906886217,
-    "three_inst_ratio_change_20": 3.7965506906886217
+    "three_inst_ratio_change_20": -1.093449309311378
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.0334493093113784,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8565506906886213,
-    "three_inst_ratio_change_20": 3.8565506906886213
+    "three_inst_ratio_change_20": -0.8834493093113789
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.92,
+    "trust_ratio": -1.046974244433587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.68
+    "three_inst_ratio": 4.873025755566413,
+    "three_inst_ratio_change_20": 0.19302575556641344
   },
   {
     "date": "2026-02-18",
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.92,
+    "trust_ratio": -1.046974244433587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.025374842036955
+    "three_inst_ratio": 4.873025755566413,
+    "three_inst_ratio_change_20": 0.8476509135294581
   },
   {
     "date": "2026-02-19",
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.92,
+    "trust_ratio": -1.046974244433587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.9453748420369545
+    "three_inst_ratio": 4.873025755566413,
+    "three_inst_ratio_change_20": 0.9276509135294586
   },
   {
     "date": "2026-02-20",
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.92,
+    "trust_ratio": -1.046974244433587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.8709816834739663
+    "three_inst_ratio": 4.873025755566413,
+    "three_inst_ratio_change_20": 1.0020440720924468
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.079952482090788,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.570047517909212,
-    "three_inst_ratio_change_20": 3.570047517909212
+    "three_inst_ratio_change_20": -1.302978237657201
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.079952482090788,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.360047517909212,
-    "three_inst_ratio_change_20": 3.360047517909212
+    "three_inst_ratio_change_20": -1.512978237657201
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.089759889570998,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.5602401104290022,
-    "three_inst_ratio_change_20": 3.5602401104290022
+    "three_inst_ratio_change_20": -1.312785645137411
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.089759889570998,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.440240110429002,
-    "three_inst_ratio_change_20": 3.440240110429002
+    "three_inst_ratio_change_20": -1.432785645137411
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.44,
+    "trust_ratio": -1.0997470581766193,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.113025755566413
+    "three_inst_ratio": 3.340252941823381,
+    "three_inst_ratio_change_20": -1.7727728137430323
   },
   {
     "date": "2026-04-06",
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.44,
+    "trust_ratio": -1.0997470581766193,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.068438431070139
+    "three_inst_ratio": 3.340252941823381,
+    "three_inst_ratio_change_20": -1.728185489246758
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": -1.1470520761642578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.5229479238357424,
+    "three_inst_ratio_change_20": -0.8173050179876387
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.1470520761642578,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8129479238357424,
-    "three_inst_ratio_change_20": 2.8129479238357424
+    "three_inst_ratio_change_20": -0.5273050179876386
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -1.1751341611500645,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.094865838849935,
-    "three_inst_ratio_change_20": 4.094865838849935
+    "three_inst_ratio_change_20": 1.5719179150141924
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "0061",
     "name": "元大寶滬深",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.15,
+    "trust_ratio": -1.2046257629296497,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.276262073780985
+    "three_inst_ratio": 3.9453742370703506,
+    "three_inst_ratio_change_20": 0.6691121632893657
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.2653321800733144,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.0746678199266855,
-    "three_inst_ratio_change_20": 4.0746678199266855
+    "three_inst_ratio_change_20": 0.12929358285633485
   },
   {
     "date": "2026-07-21",

@@ -1,12 +1,5 @@
 [
   {
-    "code": "8105",
-    "name": "凌巨",
-    "market": "TWSE",
-    "three_inst_ratio": 39.69861398245589,
-    "change": 39.69861398245589
-  },
-  {
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
@@ -19,13 +12,6 @@
     "market": "TWSE",
     "three_inst_ratio": 19.224726757847804,
     "change": 18.304726757847803
-  },
-  {
-    "code": "6108",
-    "name": "競國",
-    "market": "TWSE",
-    "three_inst_ratio": 15.813895102453056,
-    "change": 15.813895102453056
   },
   {
     "code": "2351",
@@ -105,6 +91,13 @@
     "change": 12.287211380947689
   },
   {
+    "code": "6108",
+    "name": "競國",
+    "market": "TWSE",
+    "three_inst_ratio": 15.813895102453056,
+    "change": 11.853895102453055
+  },
+  {
     "code": "6805",
     "name": "富世達",
     "market": "TWSE",
@@ -119,25 +112,11 @@
     "change": 10.636240383204328
   },
   {
-    "code": "2323",
-    "name": "中環",
-    "market": "TWSE",
-    "three_inst_ratio": 10.636179658308356,
-    "change": 10.636179658308356
-  },
-  {
     "code": "3105",
     "name": "穩懋",
     "market": "TPEX",
     "three_inst_ratio": 15.726769026090233,
     "change": 10.52324234343289
-  },
-  {
-    "code": "2601",
-    "name": "益航",
-    "market": "TWSE",
-    "three_inst_ratio": 10.040869087835,
-    "change": 10.040869087835
   },
   {
     "code": "00990A",
@@ -1398,5 +1377,26 @@
     "market": "TWSE",
     "three_inst_ratio": 13.336768208547182,
     "change": 2.5039899807124577
+  },
+  {
+    "code": "2753",
+    "name": "八方雲集",
+    "market": "TWSE",
+    "three_inst_ratio": 7.875941221060005,
+    "change": 2.49936981584481
+  },
+  {
+    "code": "7765",
+    "name": "中華資安",
+    "market": "TWSE",
+    "three_inst_ratio": 3.015596715911605,
+    "change": 2.4698925788451613
+  },
+  {
+    "code": "5880",
+    "name": "合庫金",
+    "market": "TWSE",
+    "three_inst_ratio": 18.58590566471016,
+    "change": 2.463808482767501
   }
 ]

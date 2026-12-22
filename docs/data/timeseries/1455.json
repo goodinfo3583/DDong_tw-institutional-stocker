@@ -785,11 +785,11 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.3,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.44
+    "three_inst_ratio": 2.3,
+    "three_inst_ratio_change_20": -0.14000000000000012
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.3,
+    "trust_ratio": 0.04607962280462101,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.46
+    "three_inst_ratio": 2.346079622804621,
+    "three_inst_ratio_change_20": -0.11392037719537917
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.04607962280462101,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.366079622804621,
-    "three_inst_ratio_change_20": 2.366079622804621
+    "three_inst_ratio_change_20": 0.06607962280462099
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.04607962280462101,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.136079622804621,
-    "three_inst_ratio_change_20": 2.136079622804621
+    "three_inst_ratio_change_20": -0.20999999999999996
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 0.09215924560924202,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.366079622804621
+    "three_inst_ratio": 2.272159245609242,
+    "three_inst_ratio_change_20": -0.09392037719537871
   },
   {
     "date": "2026-02-18",
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 0.13823886841386304,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.366079622804621
+    "three_inst_ratio": 2.318238868413863,
+    "three_inst_ratio_change_20": -0.047840754390757745
   },
   {
     "date": "2026-02-19",
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 0.18431849121848404,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.376079622804621
+    "three_inst_ratio": 2.364318491218484,
+    "three_inst_ratio_change_20": -0.011761131586137008
   },
   {
     "date": "2026-02-20",
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 0.23039811402310503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.366079622804621
+    "three_inst_ratio": 2.410398114023105,
+    "three_inst_ratio_change_20": 0.04431849121848419
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.23039811402310503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.430398114023105,
-    "three_inst_ratio_change_20": 2.430398114023105
+    "three_inst_ratio_change_20": 0.15823886841386292
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.23039811402310503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.460398114023105,
-    "three_inst_ratio_change_20": 2.460398114023105
+    "three_inst_ratio_change_20": 0.14215924560924176
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.23039811402310503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.420398114023105,
-    "three_inst_ratio_change_20": 2.420398114023105
+    "three_inst_ratio_change_20": 0.056079622804620755
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.23039811402310503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.460398114023105,
-    "three_inst_ratio_change_20": 2.460398114023105
+    "three_inst_ratio_change_20": 0.04999999999999982
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.28,
+    "trust_ratio": 0.2764777368277261,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.5303981140231047
+    "three_inst_ratio": 2.556477736827726,
+    "three_inst_ratio_change_20": 0.026079622804621394
   },
   {
     "date": "2026-04-06",
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.28,
+    "trust_ratio": 0.32255735963234705,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.450398114023105
+    "three_inst_ratio": 2.602557359632347,
+    "three_inst_ratio_change_20": 0.152159245609242
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.29,
+    "trust_ratio": 0.32255735963234705,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.6125573596323473,
+    "three_inst_ratio_change_20": 0.0560796228046212
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.32255735963234705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.662557359632347,
-    "three_inst_ratio_change_20": 2.662557359632347
+    "three_inst_ratio_change_20": 0.06000000000000005
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.32255735963234705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.662557359632347,
-    "three_inst_ratio_change_20": 2.662557359632347
+    "three_inst_ratio_change_20": 0.04999999999999982
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1455",
     "name": "集盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.1,
+    "trust_ratio": 0.4147166052415891,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.602557359632347
+    "three_inst_ratio": 3.5147166052415892,
+    "three_inst_ratio_change_20": 0.9121592456092422
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.4147166052415891,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.044716605241589,
-    "three_inst_ratio_change_20": 3.044716605241589
+    "three_inst_ratio_change_20": -0.4700000000000002
   },
   {
     "date": "2026-07-21",

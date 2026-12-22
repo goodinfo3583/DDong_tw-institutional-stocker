@@ -785,11 +785,11 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.64,
+    "trust_ratio": 0.3717110019899046,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.195864657982492
+    "three_inst_ratio": 16.011711001989905,
+    "three_inst_ratio_change_20": 0.8158463440074133
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.14,
+    "trust_ratio": 0.37054209946792377,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.577037223299488
+    "three_inst_ratio": 16.510542099467923,
+    "three_inst_ratio_change_20": -0.0664951238315652
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.11065610541418543,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.790656105414184,
-    "three_inst_ratio_change_20": 10.790656105414184
+    "three_inst_ratio_change_20": -5.221054896575721
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.056107321055079935,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.56610732105508,
-    "three_inst_ratio_change_20": 14.56610732105508
+    "three_inst_ratio_change_20": -1.9444347784128428
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.45,
+    "trust_ratio": 0.05922439444702882,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.157423194678467
+    "three_inst_ratio": 14.509224394447028,
+    "three_inst_ratio_change_20": 2.351801199768561
   },
   {
     "date": "2026-02-18",
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.45,
+    "trust_ratio": 0.05922439444702882,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.340020145372588
+    "three_inst_ratio": 14.509224394447028,
+    "three_inst_ratio_change_20": 3.16920424907444
   },
   {
     "date": "2026-02-19",
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.45,
+    "trust_ratio": 0.05922439444702882,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.34767867753361
+    "three_inst_ratio": 14.509224394447028,
+    "three_inst_ratio_change_20": 2.161545716913418
   },
   {
     "date": "2026-02-20",
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.45,
+    "trust_ratio": 0.05922439444702882,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.55468842987048
+    "three_inst_ratio": 14.509224394447028,
+    "three_inst_ratio_change_20": 2.9545359645765483
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.02220914791763581,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.957790852082365,
-    "three_inst_ratio_change_20": 16.957790852082365
+    "three_inst_ratio_change_20": 2.448566457635337
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.023378050439616643,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.99662194956038,
-    "three_inst_ratio_change_20": 16.99662194956038
+    "three_inst_ratio_change_20": 2.487397555113354
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.023907952916247952,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.386092047083753,
-    "three_inst_ratio_change_20": 16.386092047083753
+    "three_inst_ratio_change_20": 1.8768676526367258
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.023907952916247952,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.116092047083754,
-    "three_inst_ratio_change_20": 17.116092047083754
+    "three_inst_ratio_change_20": 2.6068676526367263
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.51,
+    "trust_ratio": 0.022429680860116194,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.118570120430352
+    "three_inst_ratio": 18.53242968086012,
+    "three_inst_ratio_change_20": 2.413859560429767
   },
   {
     "date": "2026-04-06",
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.51,
+    "trust_ratio": 0.022429680860116194,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.932466462170288
+    "three_inst_ratio": 18.53242968086012,
+    "three_inst_ratio_change_20": 2.5999632186898314
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.25,
+    "trust_ratio": 0.022395003418630762,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.27239500341863,
+    "three_inst_ratio_change_20": -4.260034677441489
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.02161573507064354,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.521615735070643,
-    "three_inst_ratio_change_20": 13.521615735070643
+    "three_inst_ratio_change_20": -5.010813945789476
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.16972909601953426,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.440270903980466,
-    "three_inst_ratio_change_20": 21.440270903980466
+    "three_inst_ratio_change_20": 7.167875900561835
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8039",
     "name": "台虹",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.56,
+    "trust_ratio": -0.22017112865383026,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.3593350345168
+    "three_inst_ratio": 16.339828871346167,
+    "three_inst_ratio_change_20": -2.0195061631706324
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.8535235659904706,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.34352356599047,
-    "three_inst_ratio_change_20": 22.34352356599047
+    "three_inst_ratio_change_20": 6.003694694644302
   },
   {
     "date": "2026-07-21",

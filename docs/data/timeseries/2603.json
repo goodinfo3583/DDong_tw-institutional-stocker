@@ -785,11 +785,11 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.3,
+    "trust_ratio": 1.6240980001304326,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.224510835774645
+    "three_inst_ratio": 17.924098000130435,
+    "three_inst_ratio_change_20": 0.6995871643557905
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.102336204578545
+    "foreign_ratio": 16.64,
+    "trust_ratio": 1.7018281423543609,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 18.364090979669395,
+    "three_inst_ratio_change_20": 1.26175477509085
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.0883442981748526,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 18.310607135489885,
-    "three_inst_ratio_change_20": 18.310607135489885
+    "three_inst_ratio_change_20": 0.3865091353594501
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.7876420020990659,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 18.189904839414098,
-    "three_inst_ratio_change_20": 18.189904839414098
+    "three_inst_ratio_change_20": -0.17418614025529777
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.34852327919311
+    "foreign_ratio": 17.25,
+    "trust_ratio": 0.5272141486838167,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 17.79947698599885,
+    "three_inst_ratio_change_20": -0.5490462931942588
   },
   {
     "date": "2026-02-18",
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.920005277419442
+    "foreign_ratio": 17.25,
+    "trust_ratio": 0.49418940038454556,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 17.76645223769958,
+    "three_inst_ratio_change_20": -0.15355303971986345
   },
   {
     "date": "2026-02-19",
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.879984533942253
+    "foreign_ratio": 17.25,
+    "trust_ratio": 0.46116465208527435,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 17.733427489400306,
+    "three_inst_ratio_change_20": -0.14655704454194662
   },
   {
     "date": "2026-02-20",
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.030451730021902
+    "foreign_ratio": 17.25,
+    "trust_ratio": 0.4281399037860032,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 17.700402741101037,
+    "three_inst_ratio_change_20": -0.33004898892086487
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.03594575264499736,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 20.80820858996003,
-    "three_inst_ratio_change_20": 20.80820858996003
+    "three_inst_ratio_change_20": 3.0087316039611807
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.017839876654347976,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 21.020102713969383,
-    "three_inst_ratio_change_20": 21.020102713969383
+    "three_inst_ratio_change_20": 3.2536504762698044
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.053543093700297126,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 20.945805931015332,
-    "three_inst_ratio_change_20": 20.945805931015332
+    "three_inst_ratio_change_20": 3.2123784416150265
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.18379307050029597,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 20.88605590781533,
-    "three_inst_ratio_change_20": 20.88605590781533
+    "three_inst_ratio_change_20": 3.1856531667142924
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.427123424277713
+    "foreign_ratio": 20.12,
+    "trust_ratio": 0.27092242559787016,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 20.413185262912904,
+    "three_inst_ratio_change_20": 0.9860618386351909
   },
   {
     "date": "2026-04-06",
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.438081834990033
+    "foreign_ratio": 20.12,
+    "trust_ratio": 0.237897677298599,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 20.38016051461363,
+    "three_inst_ratio_change_20": 0.9420786796235987
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 20.33,
+    "trust_ratio": 0.06140515465310418,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 20.413667991968136,
+    "three_inst_ratio_change_20": 0.0004827290552320562
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.05031918543940085,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 20.722582022754434,
-    "three_inst_ratio_change_20": 20.722582022754434
+    "three_inst_ratio_change_20": 0.3424215081408022
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.7369981136393098,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 22.33926095095434,
-    "three_inst_ratio_change_20": 22.33926095095434
+    "three_inst_ratio_change_20": 1.9255929589862042
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2603",
     "name": "長榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.872531625916956
+    "foreign_ratio": 18.38,
+    "trust_ratio": 2.939726329573549,
+    "dealer_ratio": 0.022262837315033163,
+    "three_inst_ratio": 21.34198916688858,
+    "three_inst_ratio_change_20": -0.5305424590283749
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.607271731059885,
     "dealer_ratio": 0.022262837315033163,
     "three_inst_ratio": 23.079534568374918,
-    "three_inst_ratio_change_20": 23.079534568374918
+    "three_inst_ratio_change_20": 1.7375454014863365
   },
   {
     "date": "2026-07-21",

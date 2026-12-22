@@ -3251,9 +3251,9 @@
     "market": "TPEX",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0008261979295176695
+    "dealer_ratio": -0.0008261979295176695,
+    "three_inst_ratio": -0.0008261979295176695,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-03",
@@ -3350,9 +3350,9 @@
     "market": "TPEX",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.0008582015190402702
+    "dealer_ratio": 0.00338480069187718,
+    "three_inst_ratio": 0.00338480069187718,
+    "three_inst_ratio_change_20": 0.0025265991728369097
   },
   {
     "date": "2026-12-16",

@@ -785,11 +785,11 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.75,
+    "trust_ratio": 0.9525985839085619,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.484664554468738
+    "three_inst_ratio": 4.702598583908562,
+    "three_inst_ratio_change_20": -0.7820659705601765
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.67,
+    "trust_ratio": 0.8925241865644624,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.219283032871941
+    "three_inst_ratio": 4.562524186564462,
+    "three_inst_ratio_change_20": -0.6567588463074783
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.6188710359838419,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.938871035983842,
-    "three_inst_ratio_change_20": 7.938871035983842
+    "three_inst_ratio_change_20": 3.236272452075281
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.5409840812131576,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.530984081213157,
-    "three_inst_ratio_change_20": 8.530984081213157
+    "three_inst_ratio_change_20": 3.968459894648695
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.5339347100308219,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.86714043117668
+    "three_inst_ratio": 6.823934710030822,
+    "three_inst_ratio_change_20": 0.9567942788541419
   },
   {
     "date": "2026-02-18",
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.5404682735656696,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.775232663636194
+    "three_inst_ratio": 6.830468273565669,
+    "three_inst_ratio_change_20": 1.0552356099294755
   },
   {
     "date": "2026-02-19",
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.5470018371005173,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.915232663636194
+    "three_inst_ratio": 6.837001837100518,
+    "three_inst_ratio_change_20": 0.9217691734643241
   },
   {
     "date": "2026-02-20",
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.553535400635365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.925232663636194
+    "three_inst_ratio": 6.843535400635365,
+    "three_inst_ratio_change_20": -2.0816972630008292
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.7986471947216509,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.728647194721651,
-    "three_inst_ratio_change_20": 6.728647194721651
+    "three_inst_ratio_change_20": -0.09528751530917123
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7987503562511485,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.908750356251149,
-    "three_inst_ratio_change_20": 5.908750356251149
+    "three_inst_ratio_change_20": -0.9217179173145205
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.6394386596043659,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.209438659604366,
-    "three_inst_ratio_change_20": 5.209438659604366
+    "three_inst_ratio_change_20": -1.6275631774961514
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.4290923009587695,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.9790923009587695,
-    "three_inst_ratio_change_20": 4.9790923009587695
+    "three_inst_ratio_change_20": -1.8644430996765955
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.91,
+    "trust_ratio": 0.4277168138988016,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.183667722490533
+    "three_inst_ratio": 4.337716813898802,
+    "three_inst_ratio_change_20": -3.845950908591731
   },
   {
     "date": "2026-04-06",
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.91,
+    "trust_ratio": 0.43425037743364925,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.193667722490533
+    "three_inst_ratio": 4.344250377433649,
+    "three_inst_ratio_change_20": -3.8494173450568834
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.63,
+    "trust_ratio": 0.43088043413672783,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.0608804341367275,
+    "three_inst_ratio_change_20": 1.7231636202379255
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.43088043413672783,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.290880434136728,
-    "three_inst_ratio_change_20": 5.290880434136728
+    "three_inst_ratio_change_20": 0.9466300567030785
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5125155911458248,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.342515591145824,
-    "three_inst_ratio_change_20": 6.342515591145824
+    "three_inst_ratio_change_20": 0.2816351570090969
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1802",
     "name": "台玻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.86,
+    "trust_ratio": 0.5300186639839167,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.591740113549208
+    "three_inst_ratio": 6.390018663983917,
+    "three_inst_ratio_change_20": 0.7982785504347092
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.4793663530005975,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.499366353000597,
-    "three_inst_ratio_change_20": 5.499366353000597
+    "three_inst_ratio_change_20": -0.8906523109833202
   },
   {
     "date": "2026-07-21",

@@ -752,11 +752,11 @@
     "code": "4764",
     "name": "雙鍵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 25.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.63
+    "three_inst_ratio": 25.08,
+    "three_inst_ratio_change_20": 1.4499999999999993
   },
   {
     "date": "2025-12-26",
@@ -807,11 +807,11 @@
     "code": "4764",
     "name": "雙鍵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 25.91,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.36
+    "three_inst_ratio": 25.91,
+    "three_inst_ratio_change_20": 2.5500000000000007
   },
   {
     "date": "2026-01-02",
@@ -976,7 +976,7 @@
     "trust_ratio": 0.10871844543565011,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.848718445435647,
-    "three_inst_ratio_change_20": 23.848718445435647
+    "three_inst_ratio_change_20": -1.231281554564351
   },
   {
     "date": "2026-01-23",
@@ -1031,7 +1031,7 @@
     "trust_ratio": 0.13443678736666415,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.774436787366664,
-    "three_inst_ratio_change_20": 23.774436787366664
+    "three_inst_ratio_change_20": -2.135563212633336
   },
   {
     "date": "2026-01-30",
@@ -1643,11 +1643,11 @@
     "code": "4764",
     "name": "雙鍵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 31.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.773394507604927
+    "three_inst_ratio": 31.43,
+    "three_inst_ratio_change_20": 5.656605492395073
   },
   {
     "date": "2026-05-04",
@@ -1867,7 +1867,7 @@
     "trust_ratio": 1.3303396871588153,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.920339687158815,
-    "three_inst_ratio_change_20": 28.920339687158815
+    "three_inst_ratio_change_20": -2.5096603128411843
   },
   {
     "date": "2026-06-01",

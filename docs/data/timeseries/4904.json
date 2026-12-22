@@ -785,11 +785,11 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.74,
+    "trust_ratio": -0.0380103159937702,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.511504629325707
+    "three_inst_ratio": 20.70198968400623,
+    "three_inst_ratio_change_20": -0.8095149453194779
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.83,
+    "trust_ratio": -0.06509838624065921,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.174173440411813
+    "three_inst_ratio": 20.76490161375934,
+    "three_inst_ratio_change_20": -0.40927182665247486
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1773451630326313,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.47265483696737,
-    "three_inst_ratio_change_20": 20.47265483696737
+    "three_inst_ratio_change_20": -0.2293348470388601
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.268794173603033,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.471205826396965,
-    "three_inst_ratio_change_20": 20.471205826396965
+    "three_inst_ratio_change_20": -0.293695787362374
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.01,
+    "trust_ratio": -0.3657090731120136,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.588793305244845
+    "three_inst_ratio": 20.644290926887987,
+    "three_inst_ratio_change_20": 0.055497621643141315
   },
   {
     "date": "2026-02-18",
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.01,
+    "trust_ratio": -0.3657090731120136,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.562877322436854
+    "three_inst_ratio": 20.644290926887987,
+    "three_inst_ratio_change_20": 0.08141360445113222
   },
   {
     "date": "2026-02-19",
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.01,
+    "trust_ratio": -0.3657090731120136,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.517649084802372
+    "three_inst_ratio": 20.644290926887987,
+    "three_inst_ratio_change_20": 0.1266418420856148
   },
   {
     "date": "2026-02-20",
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.01,
+    "trust_ratio": -0.3657090731120136,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.522038949580914
+    "three_inst_ratio": 20.644290926887987,
+    "three_inst_ratio_change_20": 0.12225197730707293
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.6097323922971246,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.120267607702875,
-    "three_inst_ratio_change_20": 21.120267607702875
+    "three_inst_ratio_change_20": 0.4759766808148882
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.6543397859456744,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.145660214054327,
-    "three_inst_ratio_change_20": 21.145660214054327
+    "three_inst_ratio_change_20": 0.5013692871663409
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.6628023824008842,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.207197617599117,
-    "three_inst_ratio_change_20": 21.207197617599117
+    "three_inst_ratio_change_20": 0.5629066907111309
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.6615771622921808,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.258422837707823,
-    "three_inst_ratio_change_20": 21.258422837707823
+    "three_inst_ratio_change_20": 0.614131910819836
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.15,
+    "trust_ratio": -0.6309591075048271,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.06716477693173
+    "three_inst_ratio": 21.51904089249517,
+    "three_inst_ratio_change_20": 0.4518761155634401
   },
   {
     "date": "2026-04-06",
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.15,
+    "trust_ratio": -0.6309591075048271,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.07429539336338
+    "three_inst_ratio": 21.51904089249517,
+    "three_inst_ratio_change_20": 0.4447454991317912
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.29,
+    "trust_ratio": -0.7505618985311724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 21.539438101468825,
+    "three_inst_ratio_change_20": 0.020397208973655268
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.7949396569767446,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.465060343023257,
-    "three_inst_ratio_change_20": 21.465060343023257
+    "three_inst_ratio_change_20": -0.05398054947191255
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.47593734246296987,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.19406265753703,
-    "three_inst_ratio_change_20": 21.19406265753703
+    "three_inst_ratio_change_20": -0.3453754439317933
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4904",
     "name": "遠傳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.31,
+    "trust_ratio": 0.12726818145199212,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.56782458950149
+    "three_inst_ratio": 21.43726818145199,
+    "three_inst_ratio_change_20": -0.1305564080495003
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.621773400825981,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.50177340082598,
-    "three_inst_ratio_change_20": 21.50177340082598
+    "three_inst_ratio_change_20": 0.0645052193739879
   },
   {
     "date": "2026-07-21",

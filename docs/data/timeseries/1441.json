@@ -1126,11 +1126,11 @@
     "code": "1441",
     "name": "大東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.29,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2
+    "three_inst_ratio": 1.29,
+    "three_inst_ratio_change_20": 0.09000000000000008
   },
   {
     "date": "2026-05-04",
@@ -1350,7 +1350,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.36,
-    "three_inst_ratio_change_20": 1.36
+    "three_inst_ratio_change_20": 0.07000000000000006
   },
   {
     "date": "2026-06-01",

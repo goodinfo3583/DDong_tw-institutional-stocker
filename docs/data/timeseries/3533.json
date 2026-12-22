@@ -785,11 +785,11 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 36.95,
+    "trust_ratio": -0.09270030341132762,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.326770653771106
+    "three_inst_ratio": 36.857299696588676,
+    "three_inst_ratio_change_20": -0.4694709571824305
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.22,
+    "trust_ratio": 0.3041062244530444,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.72399753885671
+    "three_inst_ratio": 37.52410622445304,
+    "three_inst_ratio_change_20": 0.8001086855963351
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.7055868665423358,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 38.75558686654233,
-    "three_inst_ratio_change_20": 38.75558686654233
+    "three_inst_ratio_change_20": 1.8982871699536545
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.8873086077963284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 39.67730860779633,
-    "three_inst_ratio_change_20": 39.67730860779633
+    "three_inst_ratio_change_20": 2.1532023833432845
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.24,
+    "trust_ratio": 2.189044976362,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.07036534307452
+    "three_inst_ratio": 42.429044976362,
+    "three_inst_ratio_change_20": 4.35867963328748
   },
   {
     "date": "2026-02-18",
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.24,
+    "trust_ratio": 2.5364933911801475,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.96125395794618
+    "three_inst_ratio": 42.776493391180146,
+    "three_inst_ratio_change_20": 4.81523943323397
   },
   {
     "date": "2026-02-19",
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.24,
+    "trust_ratio": 2.8839418059982944,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.33657331640072
+    "three_inst_ratio": 43.1239418059983,
+    "three_inst_ratio_change_20": 4.787368489597583
   },
   {
     "date": "2026-02-20",
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.24,
+    "trust_ratio": 3.2313902208164413,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.29366990459857
+    "three_inst_ratio": 43.471390220816446,
+    "three_inst_ratio_change_20": 5.177720316217872
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.666436512452858,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 46.256436512452865,
-    "three_inst_ratio_change_20": 46.256436512452865
+    "three_inst_ratio_change_20": 3.8273915360908646
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 4.064404459954487,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 46.73440445995449,
-    "three_inst_ratio_change_20": 46.73440445995449
+    "three_inst_ratio_change_20": 3.9579110687743437
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 4.485744755810455,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 47.32574475581046,
-    "three_inst_ratio_change_20": 47.32574475581046
+    "three_inst_ratio_change_20": 4.201802949812162
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 4.54128318528906,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 47.92128318528906,
-    "three_inst_ratio_change_20": 47.92128318528906
+    "three_inst_ratio_change_20": 4.4498929644726175
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.84,
+    "trust_ratio": 6.649175408496923,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -44.89133910795561
+    "three_inst_ratio": 50.489175408496926,
+    "three_inst_ratio_change_20": 5.597836300541317
   },
   {
     "date": "2026-04-06",
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.84,
+    "trust_ratio": 6.996623823315069,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.057170593110705
+    "three_inst_ratio": 50.83662382331507,
+    "three_inst_ratio_change_20": 5.779453230204368
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 44.21,
+    "trust_ratio": 7.6625535853650675,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 51.87255358536507,
+    "three_inst_ratio_change_20": 1.383378176868142
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 7.424404799760813,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 51.87440479976082,
-    "three_inst_ratio_change_20": 51.87440479976082
+    "three_inst_ratio_change_20": 1.0377809764457453
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 8.090773537557409,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.25077353755741,
-    "three_inst_ratio_change_20": 53.25077353755741
+    "three_inst_ratio_change_20": 1.3782199521923388
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3533",
     "name": "嘉澤",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 48.92,
+    "trust_ratio": 7.182917488083741,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -52.81944233756327
+    "three_inst_ratio": 56.10291748808374,
+    "three_inst_ratio_change_20": 3.2834751505204736
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 5.965547992662992,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 55.81554799266299,
-    "three_inst_ratio_change_20": 55.81554799266299
+    "three_inst_ratio_change_20": -0.28736949542074797
   },
   {
     "date": "2026-07-21",

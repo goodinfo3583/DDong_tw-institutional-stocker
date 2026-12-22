@@ -785,11 +785,11 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.41,
+    "trust_ratio": 1.265525524941749,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.838161479527002
+    "three_inst_ratio": 19.675525524941747,
+    "three_inst_ratio_change_20": -1.1626359545852551
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.16,
+    "trust_ratio": 1.2440733100697234,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.85000121731715
+    "three_inst_ratio": 19.404073310069723,
+    "three_inst_ratio_change_20": -1.4459279072474267
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8788015989519193,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.31880159895192,
-    "three_inst_ratio_change_20": 18.31880159895192
+    "three_inst_ratio_change_20": -1.3567239259898258
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.6592970636243258,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.079297063624328,
-    "three_inst_ratio_change_20": 18.079297063624328
+    "three_inst_ratio_change_20": -1.3247762464453956
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.63,
+    "trust_ratio": 0.589709769150719,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.90217012731225
+    "three_inst_ratio": 18.219709769150718,
+    "three_inst_ratio_change_20": -0.6824603581615314
   },
   {
     "date": "2026-02-18",
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.63,
+    "trust_ratio": 0.589709769150719,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.665702585887793
+    "three_inst_ratio": 18.219709769150718,
+    "three_inst_ratio_change_20": -0.4459928167370748
   },
   {
     "date": "2026-02-19",
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.63,
+    "trust_ratio": 0.589709769150719,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.544566735924676
+    "three_inst_ratio": 18.219709769150718,
+    "three_inst_ratio_change_20": -0.32485696677395737
   },
   {
     "date": "2026-02-20",
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.63,
+    "trust_ratio": 0.589709769150719,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.545242772385627
+    "three_inst_ratio": 18.219709769150718,
+    "three_inst_ratio_change_20": -0.3255330032349093
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.20777267797138488,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.907772677971384,
-    "three_inst_ratio_change_20": 17.907772677971384
+    "three_inst_ratio_change_20": -0.31193709117933466
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.20777267797138488,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.767772677971383,
-    "three_inst_ratio_change_20": 17.767772677971383
+    "three_inst_ratio_change_20": -0.4519370911793352
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.9835577250123412,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.926442274987657,
-    "three_inst_ratio_change_20": 17.926442274987657
+    "three_inst_ratio_change_20": -0.29326749416306086
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.9849234133603653,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.995076586639634,
-    "three_inst_ratio_change_20": 17.995076586639634
+    "three_inst_ratio_change_20": -0.22463318251108433
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.51,
+    "trust_ratio": -1.03927007603353,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.942031082722444
+    "three_inst_ratio": 18.47072992396647,
+    "three_inst_ratio_change_20": 0.5286988412440259
   },
   {
     "date": "2026-04-06",
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.51,
+    "trust_ratio": -1.03927007603353,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.008760065260436
+    "three_inst_ratio": 18.47072992396647,
+    "three_inst_ratio_change_20": 0.46196985870603413
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.58,
+    "trust_ratio": -1.3166352426728303,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.263364757327167,
+    "three_inst_ratio_change_20": -0.2073651666393026
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.3166352426728303,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.25336475732717,
-    "three_inst_ratio_change_20": 18.25336475732717
+    "three_inst_ratio_change_20": -0.2173651666393006
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.6455446646820773,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.595544664682077,
-    "three_inst_ratio_change_20": 16.595544664682077
+    "three_inst_ratio_change_20": -1.6678200926450906
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2912",
     "name": "統一超",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.64,
+    "trust_ratio": 3.292391908251329,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.07056053551874
+    "three_inst_ratio": 16.93239190825133,
+    "three_inst_ratio_change_20": -1.1381686272674116
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.041602399132943,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.881602399132944,
-    "three_inst_ratio_change_20": 17.881602399132944
+    "three_inst_ratio_change_20": 0.9492104908816152
   },
   {
     "date": "2026-07-21",

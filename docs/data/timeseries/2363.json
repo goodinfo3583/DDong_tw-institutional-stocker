@@ -785,11 +785,11 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.09,
+    "trust_ratio": 0.025248153228905005,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.287966662324884
+    "three_inst_ratio": 5.1152481532289045,
+    "three_inst_ratio_change_20": -0.1727185090959793
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.94,
+    "trust_ratio": 0.025248153228905005,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.297966662324884
+    "three_inst_ratio": 4.965248153228905,
+    "three_inst_ratio_change_20": -0.33271850909597855
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.05340414029440184,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.743404140294402,
-    "three_inst_ratio_change_20": 4.743404140294402
+    "three_inst_ratio_change_20": -0.37184401293450264
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.07670564683136473,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.256705646831365,
-    "three_inst_ratio_change_20": 5.256705646831365
+    "three_inst_ratio_change_20": 0.29145749360245965
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.13,
+    "trust_ratio": 0.09418177673408691,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.013986218180267
+    "three_inst_ratio": 5.224181776734087,
+    "three_inst_ratio_change_20": 0.21019555855381977
   },
   {
     "date": "2026-02-18",
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.13,
+    "trust_ratio": 0.09418177673408691,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.273986218180267
+    "three_inst_ratio": 5.224181776734087,
+    "three_inst_ratio_change_20": -0.049804441446180014
   },
   {
     "date": "2026-02-19",
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.13,
+    "trust_ratio": 0.09418177673408691,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.305636971448747
+    "three_inst_ratio": 5.224181776734087,
+    "three_inst_ratio_change_20": -0.08145519471466045
   },
   {
     "date": "2026-02-20",
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.13,
+    "trust_ratio": 0.09418177673408691,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.103404140294401
+    "three_inst_ratio": 5.224181776734087,
+    "three_inst_ratio_change_20": 0.12077763643968531
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.09223998452267333,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.552239984522673,
-    "three_inst_ratio_change_20": 5.552239984522673
+    "three_inst_ratio_change_20": 0.32805820778858674
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.09243416374381468,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 5.450880729974684,
-    "three_inst_ratio_change_20": 5.450880729974684
+    "three_inst_ratio_change_20": 0.2266989532405974
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.09216969164462016,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 5.4806162578754885,
-    "three_inst_ratio_change_20": 5.4806162578754885
+    "three_inst_ratio_change_20": 0.2564344811414019
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.09216969164462016,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 5.530616257875489,
-    "three_inst_ratio_change_20": 5.530616257875489
+    "three_inst_ratio_change_20": 0.3064344811414026
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.269230436483762
+    "foreign_ratio": 5.27,
+    "trust_ratio": 0.08245179834337978,
+    "dealer_ratio": -0.0015534337691308596,
+    "three_inst_ratio": 5.350898364574248,
+    "three_inst_ratio_change_20": 0.08166792809048573
   },
   {
     "date": "2026-04-06",
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.099230436483762
+    "foreign_ratio": 5.27,
+    "trust_ratio": 0.08245179834337978,
+    "dealer_ratio": -0.0015534337691308596,
+    "three_inst_ratio": 5.350898364574248,
+    "three_inst_ratio_change_20": 0.25166792809048566
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 6.17,
+    "trust_ratio": 0.05934447102755824,
+    "dealer_ratio": -0.0015534337691308596,
+    "three_inst_ratio": 6.227791037258427,
+    "three_inst_ratio_change_20": 0.8768926726841793
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.05934447102755824,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 6.707791037258428,
-    "three_inst_ratio_change_20": 6.707791037258428
+    "three_inst_ratio_change_20": 1.3568926726841797
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.07740313859370448,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 8.745849704824574,
-    "three_inst_ratio_change_20": 8.745849704824574
+    "three_inst_ratio_change_20": 2.5180586675661463
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2363",
     "name": "矽統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.614296271055442
+    "foreign_ratio": 8.74,
+    "trust_ratio": 0.08322851522794521,
+    "dealer_ratio": -0.0015534337691308596,
+    "three_inst_ratio": 8.821675081458816,
+    "three_inst_ratio_change_20": -1.7926211895966269
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.12225853867735806,
     "dealer_ratio": -0.0015534337691308596,
     "three_inst_ratio": 6.970705104908227,
-    "three_inst_ratio_change_20": 6.970705104908227
+    "three_inst_ratio_change_20": -1.850969976550589
   },
   {
     "date": "2026-07-21",

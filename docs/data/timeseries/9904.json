@@ -785,11 +785,11 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.77,
+    "trust_ratio": 0.9428395059348319,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.61162975662743
+    "three_inst_ratio": 42.71283950593484,
+    "three_inst_ratio_change_20": 0.101209749307408
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.79,
+    "trust_ratio": 0.7482498872917431,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.8995784378307
+    "three_inst_ratio": 42.53824988729174,
+    "three_inst_ratio_change_20": -0.36132855053895696
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.201888788364306,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.068111211635696,
-    "three_inst_ratio_change_20": 43.068111211635696
+    "three_inst_ratio_change_20": 0.35527170570085786
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.27544340372431225,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.09455659627569,
-    "three_inst_ratio_change_20": 43.09455659627569
+    "three_inst_ratio_change_20": 0.5563067089839464
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.57,
+    "trust_ratio": -0.41373876424513994,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.223765145274506
+    "three_inst_ratio": 43.15626123575486,
+    "three_inst_ratio_change_20": -0.06750390951964391
   },
   {
     "date": "2026-02-18",
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.57,
+    "trust_ratio": -0.41815034847580634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.21517365285581
+    "three_inst_ratio": 43.151849651524195,
+    "three_inst_ratio_change_20": -0.06332400133161542
   },
   {
     "date": "2026-02-19",
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.57,
+    "trust_ratio": -0.4225619327064726,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.229295874991976
+    "three_inst_ratio": 43.14743806729353,
+    "three_inst_ratio_change_20": -0.08185780769844797
   },
   {
     "date": "2026-02-20",
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.57,
+    "trust_ratio": -0.426973516937139,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.264251471533036
+    "three_inst_ratio": 43.14302648306286,
+    "three_inst_ratio_change_20": -0.12122498847017482
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.7907517684752489,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.47924823152476,
-    "three_inst_ratio_change_20": 42.47924823152476
+    "three_inst_ratio_change_20": -0.6770130042301048
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.7912097587889186,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.31879024121108,
-    "three_inst_ratio_change_20": 42.31879024121108
+    "three_inst_ratio_change_20": -0.8330594103131119
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.7702728890591259,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.32972711094087,
-    "three_inst_ratio_change_20": 42.32972711094087
+    "three_inst_ratio_change_20": -0.8177109563526557
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.7701793295381726,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.279820670461824,
-    "three_inst_ratio_change_20": 42.279820670461824
+    "three_inst_ratio_change_20": -0.8632058126010378
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.93,
+    "trust_ratio": -0.7842880170662665,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.129838087043446
+    "three_inst_ratio": 42.14571198293373,
+    "three_inst_ratio_change_20": -0.9841261041097127
   },
   {
     "date": "2026-04-06",
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.93,
+    "trust_ratio": -0.788699601296933,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.130694918506826
+    "three_inst_ratio": 42.141300398703066,
+    "three_inst_ratio_change_20": -0.9893945198037599
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 39.54,
+    "trust_ratio": -0.8073130932240136,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 38.73268690677599,
+    "three_inst_ratio_change_20": -3.4130250761577443
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.8226324212707923,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 38.57736757872921,
-    "three_inst_ratio_change_20": 38.57736757872921
+    "three_inst_ratio_change_20": -3.563932819973857
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -1.4607560332182017,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.909243966781794,
-    "three_inst_ratio_change_20": 30.909243966781794
+    "three_inst_ratio_change_20": -7.8234429399941945
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9904",
     "name": "寶成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.08,
+    "trust_ratio": -1.974629343554166,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.523958282497816
+    "three_inst_ratio": 28.10537065644583,
+    "three_inst_ratio_change_20": -8.418587626051984
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -4.5683950441385335,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.231604955861467,
-    "three_inst_ratio_change_20": 24.231604955861467
+    "three_inst_ratio_change_20": -3.8737657005843644
   },
   {
     "date": "2026-07-21",

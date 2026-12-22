@@ -785,11 +785,11 @@
     "code": "1587",
     "name": "吉茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 21.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.28
+    "three_inst_ratio": 21.69,
+    "three_inst_ratio_change_20": 0.41000000000000014
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1587",
     "name": "吉茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 21.87,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.97
+    "three_inst_ratio": 21.87,
+    "three_inst_ratio_change_20": 0.9000000000000021
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.59,
-    "three_inst_ratio_change_20": 19.59
+    "three_inst_ratio_change_20": -2.1000000000000014
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.89,
-    "three_inst_ratio_change_20": 19.89
+    "three_inst_ratio_change_20": -1.9800000000000004
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "1587",
     "name": "吉茂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 20.63,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.21
+    "three_inst_ratio": 20.63,
+    "three_inst_ratio_change_20": -0.5800000000000018
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.63,
-    "three_inst_ratio_change_20": 20.63
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-01",

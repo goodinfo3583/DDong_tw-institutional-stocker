@@ -785,11 +785,11 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.76,
+    "trust_ratio": 0.018838918560008532,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.727941274638786
+    "three_inst_ratio": 5.778838918560008,
+    "three_inst_ratio_change_20": 0.05089764392122209
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.7,
+    "trust_ratio": 0.017417100855659326,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.926050277014716
+    "three_inst_ratio": 5.717417100855659,
+    "three_inst_ratio_change_20": -0.20863317615905697
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.007740306517067802,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.702259693482932,
-    "three_inst_ratio_change_20": 5.702259693482932
+    "three_inst_ratio_change_20": -0.07657922507707582
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.014503403901977801,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.595496596098022,
-    "three_inst_ratio_change_20": 5.595496596098022
+    "three_inst_ratio_change_20": -0.12192050475763683
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.46,
+    "trust_ratio": -0.01937882411518644,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.793758420036322
+    "three_inst_ratio": 5.4406211758848135,
+    "three_inst_ratio_change_20": -0.35313724415150816
   },
   {
     "date": "2026-02-18",
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.46,
+    "trust_ratio": -0.01937882411518644,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.782289783953572
+    "three_inst_ratio": 5.4406211758848135,
+    "three_inst_ratio_change_20": -0.3416686080687583
   },
   {
     "date": "2026-02-19",
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.46,
+    "trust_ratio": -0.01937882411518644,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.817930029993248
+    "three_inst_ratio": 5.4406211758848135,
+    "three_inst_ratio_change_20": -0.37730885410843484
   },
   {
     "date": "2026-02-20",
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.46,
+    "trust_ratio": -0.01937882411518644,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.773762862270319
+    "three_inst_ratio": 5.4406211758848135,
+    "three_inst_ratio_change_20": -0.33314168638550523
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.03789698697636234,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.622103013023638,
-    "three_inst_ratio_change_20": 4.622103013023638
+    "three_inst_ratio_change_20": -0.8185181628611753
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.03789698697636234,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.512103013023638,
-    "three_inst_ratio_change_20": 4.512103013023638
+    "three_inst_ratio_change_20": -0.9285181628611756
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.03789698697636234,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.452103013023638,
-    "three_inst_ratio_change_20": 4.452103013023638
+    "three_inst_ratio_change_20": -0.9885181628611752
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.03789698697636234,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.4421030130236385,
-    "three_inst_ratio_change_20": 4.4421030130236385
+    "three_inst_ratio_change_20": -0.998518162861175
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.51,
+    "trust_ratio": -0.03864508489506826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.266481693562463
+    "three_inst_ratio": 4.471354915104931,
+    "three_inst_ratio_change_20": -0.795126778457532
   },
   {
     "date": "2026-04-06",
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.51,
+    "trust_ratio": -0.03864508489506826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.246481693562464
+    "three_inst_ratio": 4.471354915104931,
+    "three_inst_ratio_change_20": -0.7751267784575324
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.66,
+    "trust_ratio": -0.0978261715558734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.562173828444127,
+    "three_inst_ratio_change_20": 0.0908189133391959
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.10119211412219471,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.578807885877805,
-    "three_inst_ratio_change_20": 4.578807885877805
+    "three_inst_ratio_change_20": 0.10745297077287397
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.11947552100089165,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.680524478999108,
-    "three_inst_ratio_change_20": 4.680524478999108
+    "three_inst_ratio_change_20": 0.11835065055498095
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2852",
     "name": "第一保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.65,
+    "trust_ratio": -0.12284876856242449,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.733053667568474
+    "three_inst_ratio": 4.527151231437576,
+    "three_inst_ratio_change_20": -0.20590243613089854
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.22633763958816508,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.023662360411835,
-    "three_inst_ratio_change_20": 5.023662360411835
+    "three_inst_ratio_change_20": 0.49651112897425964
   },
   {
     "date": "2026-07-21",

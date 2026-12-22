@@ -785,11 +785,11 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 9.53,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.24
+    "three_inst_ratio": 9.53,
+    "three_inst_ratio_change_20": 0.28999999999999915
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": -0.01571887869429135,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.12
+    "three_inst_ratio": 9.254281121305707,
+    "three_inst_ratio_change_20": -0.8657188786942918
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.01571887869429135,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.474281121305708,
-    "three_inst_ratio_change_20": 10.474281121305708
+    "three_inst_ratio_change_20": 0.9442811213057087
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.01571887869429135,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.144281121305708,
-    "three_inst_ratio_change_20": 9.144281121305708
+    "three_inst_ratio_change_20": -0.10999999999999943
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.84,
+    "trust_ratio": -0.0314377573885827,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.834281121305708
+    "three_inst_ratio": 8.808562242611417,
+    "three_inst_ratio_change_20": -1.0257188786942901
   },
   {
     "date": "2026-02-18",
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.84,
+    "trust_ratio": -0.04715663608287404,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.934281121305707
+    "three_inst_ratio": 8.792843363917125,
+    "three_inst_ratio_change_20": -1.1414377573885819
   },
   {
     "date": "2026-02-19",
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.84,
+    "trust_ratio": -0.0628755147771654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.274281121305707
+    "three_inst_ratio": 8.777124485222835,
+    "three_inst_ratio_change_20": -1.497156636082872
   },
   {
     "date": "2026-02-20",
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.84,
+    "trust_ratio": -0.07859439347145673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.224281121305708
+    "three_inst_ratio": 8.761405606528543,
+    "three_inst_ratio_change_20": -1.4628755147771653
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.08035097816554379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.919649021834456,
-    "three_inst_ratio_change_20": 9.919649021834456
+    "three_inst_ratio_change_20": 1.1110867792230383
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.08035097816554379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.949649021834455,
-    "three_inst_ratio_change_20": 9.949649021834455
+    "three_inst_ratio_change_20": 1.1568056579173298
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.08035097816554379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.149649021834456,
-    "three_inst_ratio_change_20": 10.149649021834456
+    "three_inst_ratio_change_20": 1.3725245366116212
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.08035097816554379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.199649021834455,
-    "three_inst_ratio_change_20": 10.199649021834455
+    "three_inst_ratio_change_20": 1.4382434153059123
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.23,
+    "trust_ratio": -0.09606985685983514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.581405606528543
+    "three_inst_ratio": 10.133930143140166,
+    "three_inst_ratio_change_20": 1.5525245366116227
   },
   {
     "date": "2026-04-06",
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.23,
+    "trust_ratio": -0.1117887355541265,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.191405606528543
+    "three_inst_ratio": 10.118211264445874,
+    "three_inst_ratio_change_20": 1.9268056579173312
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.15,
+    "trust_ratio": -0.1117887355541265,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.038211264445874,
+    "three_inst_ratio_change_20": 0.9042811213057078
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.1117887355541265,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.948211264445874,
-    "three_inst_ratio_change_20": 10.948211264445874
+    "three_inst_ratio_change_20": 0.8300000000000001
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.1117887355541265,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.508211264445873,
-    "three_inst_ratio_change_20": 11.508211264445873
+    "three_inst_ratio_change_20": 0.46999999999999886
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6153",
     "name": "嘉聯益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.53,
+    "trust_ratio": -0.1432264929427092,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.718211264445873
+    "three_inst_ratio": 12.38677350705729,
+    "three_inst_ratio_change_20": 0.6685622426114168
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.1432264929427092,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.63677350705729,
-    "three_inst_ratio_change_20": 9.63677350705729
+    "three_inst_ratio_change_20": -2.75
   },
   {
     "date": "2026-07-21",

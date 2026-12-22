@@ -785,11 +785,11 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.45,
+    "trust_ratio": 0.32030243363104455,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.312992022608686
+    "three_inst_ratio": 17.770302433631045,
+    "three_inst_ratio_change_20": -2.542689588977641
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.13,
+    "trust_ratio": 0.10460744219742207,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.267159194206837
+    "three_inst_ratio": 16.234607442197422,
+    "three_inst_ratio_change_20": -4.0325517520094145
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1657055942773323,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.094294405722668,
-    "three_inst_ratio_change_20": 14.094294405722668
+    "three_inst_ratio_change_20": -3.6760080279083773
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.01573740280846173,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.985737402808462,
-    "three_inst_ratio_change_20": 13.985737402808462
+    "three_inst_ratio_change_20": -2.24887003938896
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.53,
+    "trust_ratio": 0.1407108956991872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.406490709882487
+    "three_inst_ratio": 13.670710895699187,
+    "three_inst_ratio_change_20": -0.7357798141832994
   },
   {
     "date": "2026-02-18",
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.53,
+    "trust_ratio": 0.1407108956991872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.78001060284371
+    "three_inst_ratio": 13.670710895699187,
+    "three_inst_ratio_change_20": -1.1092997071445225
   },
   {
     "date": "2026-02-19",
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.53,
+    "trust_ratio": 0.1407108956991872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.410397859224432
+    "three_inst_ratio": 13.670710895699187,
+    "three_inst_ratio_change_20": -0.7396869635252443
   },
   {
     "date": "2026-02-20",
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.53,
+    "trust_ratio": 0.1407108956991872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.282808997262034
+    "three_inst_ratio": 13.670710895699187,
+    "three_inst_ratio_change_20": -0.6120981015628466
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.15644829850764894,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.526448298507647,
-    "three_inst_ratio_change_20": 14.526448298507647
+    "three_inst_ratio_change_20": 0.8557374028084599
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.15367110977674392,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.503671109776743,
-    "three_inst_ratio_change_20": 14.503671109776743
+    "three_inst_ratio_change_20": 0.8329602140775556
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.1534443060303867,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.183444306030387,
-    "three_inst_ratio_change_20": 14.183444306030387
+    "three_inst_ratio_change_20": 0.5127334103311991
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.15251857645341835,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.36251857645342,
-    "three_inst_ratio_change_20": 14.36251857645342
+    "three_inst_ratio_change_20": 0.6918076807542324
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.7,
+    "trust_ratio": 0.17173672247128102,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.799408512585206
+    "three_inst_ratio": 13.87173672247128,
+    "three_inst_ratio_change_20": 0.07232820988607358
   },
   {
     "date": "2026-04-06",
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.7,
+    "trust_ratio": 0.17173672247128102,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.432734777356066
+    "three_inst_ratio": 13.87173672247128,
+    "three_inst_ratio_change_20": 0.43900194511521384
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.54,
+    "trust_ratio": -0.5105259757543833,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.029474024245616,
+    "three_inst_ratio_change_20": 0.1577373017743362
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.5123774349083199,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.28762256509168,
-    "three_inst_ratio_change_20": 14.28762256509168
+    "three_inst_ratio_change_20": 0.4158858426204013
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.6685353533712018,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.3514646466288,
-    "three_inst_ratio_change_20": 16.3514646466288
+    "three_inst_ratio_change_20": 2.3219906223831828
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3413",
     "name": "京鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.12,
+    "trust_ratio": -1.1687056279448202,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.312582102860288
+    "three_inst_ratio": 20.95129437205518,
+    "three_inst_ratio_change_20": 6.638712269194892
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.1711006671224175,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.751100667122415,
-    "three_inst_ratio_change_20": 28.751100667122415
+    "three_inst_ratio_change_20": 7.799806295067235
   },
   {
     "date": "2026-07-21",

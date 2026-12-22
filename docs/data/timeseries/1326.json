@@ -785,11 +785,11 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.94,
+    "trust_ratio": 0.15195246419100725,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.45434034256667
+    "three_inst_ratio": 33.091952464191,
+    "three_inst_ratio_change_20": -0.3623878783756638
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.94,
+    "trust_ratio": 0.15922061740862692,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.643743193828136
+    "three_inst_ratio": 33.099220617408626,
+    "three_inst_ratio_change_20": -0.5445225764195101
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1574803553706053,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.2974803553706,
-    "three_inst_ratio_change_20": 34.2974803553706
+    "three_inst_ratio_change_20": 1.2055278911795995
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3650492568860067,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.01504925688601,
-    "three_inst_ratio_change_20": 35.01504925688601
+    "three_inst_ratio_change_20": 1.9158286394773825
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.52,
+    "trust_ratio": 0.5212121827096521,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.92812868828673
+    "three_inst_ratio": 35.04121218270966,
+    "three_inst_ratio_change_20": 1.1130834944229235
   },
   {
     "date": "2026-02-18",
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.52,
+    "trust_ratio": 0.5361409011730728,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.97812868828673
+    "three_inst_ratio": 35.05614090117307,
+    "three_inst_ratio_change_20": 1.0780122128863425
   },
   {
     "date": "2026-02-19",
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.52,
+    "trust_ratio": 0.5510696196364935,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.07799219714649
+    "three_inst_ratio": 35.071069619636496,
+    "three_inst_ratio_change_20": 0.9930774224900034
   },
   {
     "date": "2026-02-20",
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.52,
+    "trust_ratio": 0.5659983380999142,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.047497416763136
+    "three_inst_ratio": 35.08599833809992,
+    "three_inst_ratio_change_20": 1.0385009213367837
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.5291627063214941,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.729162706321496,
-    "three_inst_ratio_change_20": 34.729162706321496
+    "three_inst_ratio_change_20": -0.31204947638816094
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.5291627063214941,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.60916270632149,
-    "three_inst_ratio_change_20": 34.60916270632149
+    "three_inst_ratio_change_20": -0.44697819485158163
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.5113368951609731,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.391336895160975,
-    "three_inst_ratio_change_20": 34.391336895160975
+    "three_inst_ratio_change_20": -0.6797327244755209
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.5113539565535028,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.29135395655351,
-    "three_inst_ratio_change_20": 34.29135395655351
+    "three_inst_ratio_change_20": -0.7946443815464121
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.55,
+    "trust_ratio": 0.4497623295215613,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.99943353998574
+    "three_inst_ratio": 34.99976232952156,
+    "three_inst_ratio_change_20": 0.00032878953582127224
   },
   {
     "date": "2026-04-06",
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.55,
+    "trust_ratio": 0.464691047984982,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.74877624158764
+    "three_inst_ratio": 35.01469104798498,
+    "three_inst_ratio_change_20": 0.26591480639734044
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.15,
+    "trust_ratio": 0.23666553682656186,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 37.38666553682656,
+    "three_inst_ratio_change_20": 2.3869032073050036
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.23608544948055468,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.36608544948056,
-    "three_inst_ratio_change_20": 37.36608544948056
+    "three_inst_ratio_change_20": 2.3513944014955754
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.23570161933281572,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.455701619332814,
-    "three_inst_ratio_change_20": 37.455701619332814
+    "three_inst_ratio_change_20": 0.06903608250625126
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1326",
     "name": "台化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 38.04,
+    "trust_ratio": 0.2878681919035424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.01582952859261
+    "three_inst_ratio": 38.32786819190354,
+    "three_inst_ratio_change_20": 1.312038663310929
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.30325777270197335,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.773257772701974,
-    "three_inst_ratio_change_20": 37.773257772701974
+    "three_inst_ratio_change_20": -0.5546104192015662
   },
   {
     "date": "2026-07-21",

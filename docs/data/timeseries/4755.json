@@ -785,11 +785,11 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.68,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.445232856036384
+    "three_inst_ratio": 21.116915377435305,
+    "three_inst_ratio_change_20": -0.32831747860107896
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.71,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.475583381327827
+    "three_inst_ratio": 21.146915377435306,
+    "three_inst_ratio_change_20": -0.3286680038925205
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.906915377435304,
-    "three_inst_ratio_change_20": 20.906915377435304
+    "three_inst_ratio_change_20": -0.21000000000000085
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.296915377435305,
-    "three_inst_ratio_change_20": 21.296915377435305
+    "three_inst_ratio_change_20": 0.14999999999999858
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.47,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.766915377435303
+    "three_inst_ratio": 21.906915377435304,
+    "three_inst_ratio_change_20": 1.1400000000000006
   },
   {
     "date": "2026-02-18",
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.47,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.816915377435304
+    "three_inst_ratio": 21.906915377435304,
+    "three_inst_ratio_change_20": 1.0899999999999999
   },
   {
     "date": "2026-02-19",
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.47,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.816915377435304
+    "three_inst_ratio": 21.906915377435304,
+    "three_inst_ratio_change_20": 1.0899999999999999
   },
   {
     "date": "2026-02-20",
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.47,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.876915377435306
+    "three_inst_ratio": 21.906915377435304,
+    "three_inst_ratio_change_20": 1.0299999999999976
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.566915377435304,
-    "three_inst_ratio_change_20": 23.566915377435304
+    "three_inst_ratio_change_20": 1.6600000000000001
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.786915377435307,
-    "three_inst_ratio_change_20": 23.786915377435307
+    "three_inst_ratio_change_20": 1.8800000000000026
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.586915377435304,
-    "three_inst_ratio_change_20": 23.586915377435304
+    "three_inst_ratio_change_20": 1.6799999999999997
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.876915377435306,
-    "three_inst_ratio_change_20": 23.876915377435306
+    "three_inst_ratio_change_20": 1.9700000000000024
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.33,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.966915377435306
+    "three_inst_ratio": 23.766915377435303,
+    "three_inst_ratio_change_20": 0.7999999999999972
   },
   {
     "date": "2026-04-06",
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.33,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.946915377435307
+    "three_inst_ratio": 23.766915377435303,
+    "three_inst_ratio_change_20": 0.8199999999999967
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.36,
+    "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 24.796915377435305,
+    "three_inst_ratio_change_20": 1.0300000000000011
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.43691537743530673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.626915377435306,
-    "three_inst_ratio_change_20": 24.626915377435306
+    "three_inst_ratio_change_20": 0.860000000000003
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.7129664568148869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.302966456814886,
-    "three_inst_ratio_change_20": 25.302966456814886
+    "three_inst_ratio_change_20": 0.5060510793795814
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4755",
     "name": "三福化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.7,
+    "trust_ratio": 0.7298472782157964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.117288940083014
+    "three_inst_ratio": 25.429847278215796,
+    "three_inst_ratio_change_20": 1.3125583381327814
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.7298472782157964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.469847278215795,
-    "three_inst_ratio_change_20": 24.469847278215795
+    "three_inst_ratio_change_20": -0.9600000000000009
   },
   {
     "date": "2026-07-21",

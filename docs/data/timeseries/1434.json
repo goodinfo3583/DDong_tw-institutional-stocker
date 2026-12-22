@@ -785,11 +785,11 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.61,
+    "trust_ratio": 0.16282694726024574,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.751576427000171
+    "three_inst_ratio": 6.7728269472602465,
+    "three_inst_ratio_change_20": 0.021250520260075234
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": 0.10643590187736575,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.816835670113256
+    "three_inst_ratio": 6.766435901877366,
+    "three_inst_ratio_change_20": -0.05039976823588965
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.123876999265344,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2161230007346555,
-    "three_inst_ratio_change_20": 7.2161230007346555
+    "three_inst_ratio_change_20": 0.44329605347440904
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.123876999265344,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.476123000734655,
-    "three_inst_ratio_change_20": 7.476123000734655
+    "three_inst_ratio_change_20": 0.7096870988572892
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.89,
+    "trust_ratio": -0.1296941807890516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.016123000734655
+    "three_inst_ratio": 7.760305819210948,
+    "three_inst_ratio_change_20": 0.7441828184762924
   },
   {
     "date": "2026-02-18",
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.89,
+    "trust_ratio": -0.1296941807890516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.066123000734656
+    "three_inst_ratio": 7.760305819210948,
+    "three_inst_ratio_change_20": 0.6941828184762917
   },
   {
     "date": "2026-02-19",
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.89,
+    "trust_ratio": -0.1296941807890516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.2161230007346555
+    "three_inst_ratio": 7.760305819210948,
+    "three_inst_ratio_change_20": 0.5441828184762922
   },
   {
     "date": "2026-02-20",
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.89,
+    "trust_ratio": -0.1296941807890516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.136123000734655
+    "three_inst_ratio": 7.760305819210948,
+    "three_inst_ratio_change_20": 0.6241828184762923
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.12524225615356108,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.684757743846439,
-    "three_inst_ratio_change_20": 7.684757743846439
+    "three_inst_ratio_change_20": -0.0755480753645088
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.12524225615356108,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.664757743846439,
-    "three_inst_ratio_change_20": 7.664757743846439
+    "three_inst_ratio_change_20": -0.09554807536450838
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.12552878202310125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.604471217976899,
-    "three_inst_ratio_change_20": 7.604471217976899
+    "three_inst_ratio_change_20": -0.1558346012340488
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.12552878202310125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.574471217976899,
-    "three_inst_ratio_change_20": 7.574471217976899
+    "three_inst_ratio_change_20": -0.18583460123404905
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.66,
+    "trust_ratio": -0.11971160049939363,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.934164153895041
+    "three_inst_ratio": 7.540288399500606,
+    "three_inst_ratio_change_20": -0.39387575439443445
   },
   {
     "date": "2026-04-06",
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.66,
+    "trust_ratio": -0.11971160049939363,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.90416415389504
+    "three_inst_ratio": 7.540288399500606,
+    "three_inst_ratio_change_20": -0.3638757543944333
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.5,
+    "trust_ratio": -0.10641518558806194,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.3935848144119385,
+    "three_inst_ratio_change_20": -0.14670358508866777
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.09691774636568216,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.413082253634317,
-    "three_inst_ratio_change_20": 7.413082253634317
+    "three_inst_ratio_change_20": -0.12720614586628898
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.09317812967187011,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.0668218703281305,
-    "three_inst_ratio_change_20": 7.0668218703281305
+    "three_inst_ratio_change_20": -0.326762944083808
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1434",
     "name": "福懋",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.73,
+    "trust_ratio": -0.15224032983604438,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.15694058831841
+    "three_inst_ratio": 7.577759670163956,
+    "three_inst_ratio_change_20": 0.4208190818455462
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.15301199677286276,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.8369880032271375,
-    "three_inst_ratio_change_20": 7.8369880032271375
+    "three_inst_ratio_change_20": 0.2592283330631817
   },
   {
     "date": "2026-07-21",

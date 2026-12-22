@@ -785,11 +785,11 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 19.56,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.49
+    "three_inst_ratio": 19.56,
+    "three_inst_ratio_change_20": 0.07000000000000028
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.56,
+    "trust_ratio": 0.1555038109487975,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.79
+    "three_inst_ratio": 19.715503810948796,
+    "three_inst_ratio_change_20": -0.07449618905120303
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.15438174698156668,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.404381746981567,
-    "three_inst_ratio_change_20": 19.404381746981567
+    "three_inst_ratio_change_20": -0.15561825301843157
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.15438174698156668,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.274381746981568,
-    "three_inst_ratio_change_20": 19.274381746981568
+    "three_inst_ratio_change_20": -0.441122063967228
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.03,
+    "trust_ratio": 0.30876349396313335,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.304381746981566
+    "three_inst_ratio": 19.338763493963135,
+    "three_inst_ratio_change_20": 0.034381746981569705
   },
   {
     "date": "2026-02-18",
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.03,
+    "trust_ratio": 0.4631452409447,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.234381746981565
+    "three_inst_ratio": 19.493145240944703,
+    "three_inst_ratio_change_20": 0.25876349396313714
   },
   {
     "date": "2026-02-19",
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.03,
+    "trust_ratio": 0.6175269879262667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.314381746981567
+    "three_inst_ratio": 19.647526987926266,
+    "three_inst_ratio_change_20": 0.3331452409446989
   },
   {
     "date": "2026-02-20",
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.03,
+    "trust_ratio": 0.7719087349078334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.25438174698157
+    "three_inst_ratio": 19.801908734907833,
+    "three_inst_ratio_change_20": 0.5475269879262648
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.7719087349078334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.621908734907834,
-    "three_inst_ratio_change_20": 19.621908734907834
+    "three_inst_ratio_change_20": 0.2831452409446982
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7719087349078334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.63190873490783,
-    "three_inst_ratio_change_20": 19.63190873490783
+    "three_inst_ratio_change_20": 0.13876349396312904
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.7719087349078334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.58190873490783,
-    "three_inst_ratio_change_20": 19.58190873490783
+    "three_inst_ratio_change_20": -0.06561825301843527
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.7719087349078334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.571908734907833,
-    "three_inst_ratio_change_20": 19.571908734907833
+    "three_inst_ratio_change_20": -0.23000000000000043
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.8,
+    "trust_ratio": 0.9262904818894,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.731908734907833
+    "three_inst_ratio": 19.7262904818894,
+    "three_inst_ratio_change_20": -0.005618253018432995
   },
   {
     "date": "2026-04-06",
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.8,
+    "trust_ratio": 1.0806722288709667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.74190873490783
+    "three_inst_ratio": 19.880672228870967,
+    "three_inst_ratio_change_20": 0.13876349396313614
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.87,
+    "trust_ratio": 1.0806722288709667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 19.950672228870967,
+    "three_inst_ratio_change_20": 0.22438174698156743
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.0806722288709667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.940672228870966,
-    "three_inst_ratio_change_20": 19.940672228870966
+    "three_inst_ratio_change_20": 0.05999999999999872
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.0806722288709667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.630672228870967,
-    "three_inst_ratio_change_20": 19.630672228870967
+    "three_inst_ratio_change_20": -0.3200000000000003
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6283",
     "name": "淳安",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.25,
+    "trust_ratio": 1.3894357228341,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.470672228870967
+    "three_inst_ratio": 20.6394357228341,
+    "three_inst_ratio_change_20": 1.1687634939631337
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.3894357228341,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.419435722834102,
-    "three_inst_ratio_change_20": 20.419435722834102
+    "three_inst_ratio_change_20": -0.21999999999999886
   },
   {
     "date": "2026-07-21",

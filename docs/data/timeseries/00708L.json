@@ -785,11 +785,11 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.11,
+    "trust_ratio": 0.8026822688263965,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.123260827874396
+    "three_inst_ratio": 1.9126822688263965,
+    "three_inst_ratio_change_20": -0.21057855904799938
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.2,
+    "trust_ratio": 0.8071628727406697,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6937541499683046
+    "three_inst_ratio": 2.0071628727406696,
+    "three_inst_ratio_change_20": 0.313408722772365
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.6964813667862527,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.006481366786253,
-    "three_inst_ratio_change_20": 2.006481366786253
+    "three_inst_ratio_change_20": 0.09379909795985641
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.5088836229019471,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.618883622901947,
-    "three_inst_ratio_change_20": 2.618883622901947
+    "three_inst_ratio_change_20": 0.6117207501612776
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.13,
+    "trust_ratio": 0.26763104181311564,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3789077349446313
+    "three_inst_ratio": 13.397631041813117,
+    "three_inst_ratio_change_20": 11.018723306868486
   },
   {
     "date": "2026-02-18",
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.13,
+    "trust_ratio": 0.26763104181311564,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3789077349446313
+    "three_inst_ratio": 13.397631041813117,
+    "three_inst_ratio_change_20": 11.018723306868486
   },
   {
     "date": "2026-02-19",
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.13,
+    "trust_ratio": 0.26763104181311564,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.2489077349446314
+    "three_inst_ratio": 13.397631041813117,
+    "three_inst_ratio_change_20": 11.148723306868487
   },
   {
     "date": "2026-02-20",
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.13,
+    "trust_ratio": 0.26763104181311564,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.1689077349446313
+    "three_inst_ratio": 13.397631041813117,
+    "three_inst_ratio_change_20": 11.228723306868485
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2937540089055804,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.13375400890558,
-    "three_inst_ratio_change_20": 10.13375400890558
+    "three_inst_ratio_change_20": -3.263877032907537
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.2870822090794291,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.707082209079429,
-    "three_inst_ratio_change_20": 9.707082209079429
+    "three_inst_ratio_change_20": -3.690548832733688
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.275806690930673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.8758066909306725,
-    "three_inst_ratio_change_20": 6.8758066909306725
+    "three_inst_ratio_change_20": -6.5218243508824445
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.27460829212760596,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.624608292127606,
-    "three_inst_ratio_change_20": 1.624608292127606
+    "three_inst_ratio_change_20": -11.773022749685511
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.3456311696472991,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.508235143916249
+    "three_inst_ratio": 4.375631169647299,
+    "three_inst_ratio_change_20": -7.1326039742689495
   },
   {
     "date": "2026-04-06",
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.3456311696472991,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.72195908024234
+    "three_inst_ratio": 4.375631169647299,
+    "three_inst_ratio_change_20": -7.346327910595042
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.57,
+    "trust_ratio": 0.2897142280857774,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.859714228085778,
+    "three_inst_ratio_change_20": 0.484083058438479
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.2910484190360403,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.81104841903604,
-    "three_inst_ratio_change_20": 4.81104841903604
+    "three_inst_ratio_change_20": 0.43541724938874093
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.2870822090794291,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.007082209079429,
-    "three_inst_ratio_change_20": 4.007082209079429
+    "three_inst_ratio_change_20": -0.8526320190063492
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00708L",
     "name": "期元大S&P黃金正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.27,
+    "trust_ratio": 0.2844975826708561,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.754497582670856
+    "three_inst_ratio": 0.5544975826708561,
+    "three_inst_ratio_change_20": -3.2
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.21015540439114186,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.110155404391142,
-    "three_inst_ratio_change_20": 1.110155404391142
+    "three_inst_ratio_change_20": 0.5556578217202858
   },
   {
     "date": "2026-07-21",

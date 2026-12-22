@@ -785,11 +785,11 @@
     "code": "00984A",
     "name": "主動安聯台灣高息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.42,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.49
+    "three_inst_ratio": 0.42,
+    "three_inst_ratio_change_20": -0.07
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00984A",
     "name": "主動安聯台灣高息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.64
+    "three_inst_ratio": 0.58,
+    "three_inst_ratio_change_20": -0.06000000000000005
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.07343049656638999,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.49343049656639,
-    "three_inst_ratio_change_20": 0.49343049656639
+    "three_inst_ratio_change_20": 0.07343049656639
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.10867713491825717,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9386771349182571,
-    "three_inst_ratio_change_20": 0.9386771349182571
+    "three_inst_ratio_change_20": 0.35867713491825715
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00984A",
     "name": "主動安聯台灣高息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.83,
+    "trust_ratio": 0.17515104074315938,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7650262530628573
+    "three_inst_ratio": 2.0051510407431596,
+    "three_inst_ratio_change_20": 1.2401247876803023
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.1776479412577474,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8176479412577474,
-    "three_inst_ratio_change_20": 0.8176479412577474
+    "three_inst_ratio_change_20": -1.1875030994854123
   },
   {
     "date": "2026-06-01",

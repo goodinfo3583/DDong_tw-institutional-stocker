@@ -785,11 +785,11 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 49.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.17
+    "three_inst_ratio": 49.69,
+    "three_inst_ratio_change_20": -1.480000000000004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.59,
+    "trust_ratio": -0.018050552198941944,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.92
+    "three_inst_ratio": 49.57194944780106,
+    "three_inst_ratio_change_20": -1.3480505521989414
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.018050552198941944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 49.021949447801056,
-    "three_inst_ratio_change_20": 49.021949447801056
+    "three_inst_ratio_change_20": -0.6680505521989417
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.018050552198941944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.521949447801056,
-    "three_inst_ratio_change_20": 48.521949447801056
+    "three_inst_ratio_change_20": -1.0500000000000043
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -49.15194944780106
+    "foreign_ratio": 48.8,
+    "trust_ratio": -0.017754641507156006,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 48.7641948062939,
+    "three_inst_ratio_change_20": -0.38775464150715777
   },
   {
     "date": "2026-02-18",
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -49.14194944780105
+    "foreign_ratio": 48.8,
+    "trust_ratio": -0.03580519370609795,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 48.74614425409496,
+    "three_inst_ratio_change_20": -0.3958051937060958
   },
   {
     "date": "2026-02-19",
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -49.211949447801054
+    "foreign_ratio": 48.8,
+    "trust_ratio": -0.05385574590503989,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 48.728093701896015,
+    "three_inst_ratio_change_20": -0.4838557459050392
   },
   {
     "date": "2026-02-20",
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -49.15194944780106
+    "foreign_ratio": 48.8,
+    "trust_ratio": -0.07190629810398183,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 48.71004314969707,
+    "three_inst_ratio_change_20": -0.4419062981039872
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.07190629810398183,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 45.57004314969707,
-    "three_inst_ratio_change_20": 45.57004314969707
+    "three_inst_ratio_change_20": -3.19415165659683
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.07190629810398183,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 45.300043149697075,
-    "three_inst_ratio_change_20": 45.300043149697075
+    "three_inst_ratio_change_20": -3.446101104397883
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.07190629810398183,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 45.090043149697074,
-    "three_inst_ratio_change_20": 45.090043149697074
+    "three_inst_ratio_change_20": -3.6380505521989406
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.07190629810398183,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 44.97004314969708,
-    "three_inst_ratio_change_20": 44.97004314969708
+    "three_inst_ratio_change_20": -3.739999999999995
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.89004314969707
+    "foreign_ratio": 46.77,
+    "trust_ratio": -0.09002668522618526,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 46.661922762574875,
+    "three_inst_ratio_change_20": -1.2281203871221962
   },
   {
     "date": "2026-04-06",
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.840043149697074
+    "foreign_ratio": 46.77,
+    "trust_ratio": -0.10807723742512719,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 46.64387221037593,
+    "three_inst_ratio_change_20": -1.1961709393211422
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 44.89,
+    "trust_ratio": -0.1083568730288649,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 44.76359257477219,
+    "three_inst_ratio_change_20": -1.898330187802685
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.1083568730288649,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 44.82359257477219,
-    "three_inst_ratio_change_20": 44.82359257477219
+    "three_inst_ratio_change_20": -1.8202796356037396
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.1083568730288649,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 44.58359257477219,
-    "three_inst_ratio_change_20": 44.58359257477219
+    "three_inst_ratio_change_20": -0.17999999999999972
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6456",
     "name": "GIS-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.48359257477219
+    "foreign_ratio": 45.55,
+    "trust_ratio": -0.1444579774267488,
+    "dealer_ratio": -0.018050552198941944,
+    "three_inst_ratio": 45.38749147037431,
+    "three_inst_ratio_change_20": -0.09610110439788144
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.1444579774267488,
     "dealer_ratio": -0.018050552198941944,
     "three_inst_ratio": 43.72749147037431,
-    "three_inst_ratio_change_20": 43.72749147037431
+    "three_inst_ratio_change_20": -1.6599999999999966
   },
   {
     "date": "2026-07-21",

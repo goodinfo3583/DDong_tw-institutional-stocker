@@ -785,11 +785,11 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.64,
+    "trust_ratio": 0.06760151501253113,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.64
+    "three_inst_ratio": 3.707601515012531,
+    "three_inst_ratio_change_20": -3.9323984849874685
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.71,
+    "trust_ratio": 0.0664426318980306,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2685672509412815
+    "three_inst_ratio": 3.7764426318980306,
+    "three_inst_ratio_change_20": 2.507875380956749
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.28102915526637934,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8310291552663793,
-    "three_inst_ratio_change_20": 1.8310291552663793
+    "three_inst_ratio_change_20": -1.8765723597461519
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3258393023604,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.6258393023604,
-    "three_inst_ratio_change_20": 1.6258393023604
+    "three_inst_ratio_change_20": -2.1506033295376303
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.87,
+    "trust_ratio": 0.26886088256412377,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.2327291817097743
+    "three_inst_ratio": 4.138860882564124,
+    "three_inst_ratio_change_20": 1.90613170085435
   },
   {
     "date": "2026-02-18",
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.87,
+    "trust_ratio": 0.26886088256412377,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.332729181709774
+    "three_inst_ratio": 4.138860882564124,
+    "three_inst_ratio_change_20": 1.8061317008543503
   },
   {
     "date": "2026-02-19",
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.87,
+    "trust_ratio": 0.26886088256412377,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.312729181709774
+    "three_inst_ratio": 4.138860882564124,
+    "three_inst_ratio_change_20": -0.17386829914565016
   },
   {
     "date": "2026-02-20",
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.87,
+    "trust_ratio": 0.26886088256412377,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.748897947663587
+    "three_inst_ratio": 4.138860882564124,
+    "three_inst_ratio_change_20": 1.3899629349005371
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.24278601248786175,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.4627860124878618,
-    "three_inst_ratio_change_20": 2.4627860124878618
+    "three_inst_ratio_change_20": -1.6760748700762624
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.23950251033011022,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.2295025103301103,
-    "three_inst_ratio_change_20": 2.2295025103301103
+    "three_inst_ratio_change_20": -1.909358372234014
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.23872065052219388,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9287206505221937,
-    "three_inst_ratio_change_20": 3.9287206505221937
+    "three_inst_ratio_change_20": -0.21014023204193055
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.23872065052219388,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8887206505221936,
-    "three_inst_ratio_change_20": 2.8887206505221936
+    "three_inst_ratio_change_20": -1.2501402320419306
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.45,
+    "trust_ratio": 0.23215557767854836,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.295876367459863
+    "three_inst_ratio": 2.6821555776785484,
+    "three_inst_ratio_change_20": -1.6137207897813148
   },
   {
     "date": "2026-04-06",
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.45,
+    "trust_ratio": 0.23215557767854836,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.955876367459863
+    "three_inst_ratio": 2.6821555776785484,
+    "three_inst_ratio_change_20": -2.273720789781315
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.56,
+    "trust_ratio": -0.002711400193559748,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.5572885998064403,
+    "three_inst_ratio_change_20": -0.1248669778721081
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.002711400193559748,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.20728859980644,
-    "three_inst_ratio_change_20": 3.20728859980644
+    "three_inst_ratio_change_20": 0.5251330221278918
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.002711400193559748,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.31728859980644,
-    "three_inst_ratio_change_20": 2.31728859980644
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8110",
     "name": "華東",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.97,
+    "trust_ratio": -0.002711400193559748,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.25728859980644
+    "three_inst_ratio": 1.9672885998064402,
+    "three_inst_ratio_change_20": -0.2899999999999998
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.002711400193559748,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3772885998064401,
-    "three_inst_ratio_change_20": 1.3772885998064401
+    "three_inst_ratio_change_20": -0.5900000000000001
   },
   {
     "date": "2026-07-21",

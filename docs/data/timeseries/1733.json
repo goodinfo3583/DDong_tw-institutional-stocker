@@ -785,11 +785,11 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.34,
+    "trust_ratio": 0.26213056199031615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.539134050287767
+    "three_inst_ratio": 5.602130561990316,
+    "three_inst_ratio_change_20": 0.06299651170254972
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.18,
+    "trust_ratio": 0.26113006366210884,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.669134050287767
+    "three_inst_ratio": 5.441130063662109,
+    "three_inst_ratio_change_20": -0.22800398662565868
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.04602292309753642,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.906022923097536,
-    "three_inst_ratio_change_20": 4.906022923097536
+    "three_inst_ratio_change_20": -0.69610763889278
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.865002491641037,
-    "three_inst_ratio_change_20": 4.865002491641037
+    "three_inst_ratio_change_20": -0.5761275720210719
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.82,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.33811860211334
+    "three_inst_ratio": 4.825002491641037,
+    "three_inst_ratio_change_20": -0.5131161104723034
   },
   {
     "date": "2026-02-18",
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.82,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.283116110472304
+    "three_inst_ratio": 4.825002491641037,
+    "three_inst_ratio_change_20": -0.4581136188312671
   },
   {
     "date": "2026-02-19",
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.82,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.150089699077316
+    "three_inst_ratio": 4.825002491641037,
+    "three_inst_ratio_change_20": -0.3250872074362796
   },
   {
     "date": "2026-02-20",
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.82,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.025067274307987
+    "three_inst_ratio": 4.825002491641037,
+    "three_inst_ratio_change_20": -0.20006478266695016
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.325002491641037,
-    "three_inst_ratio_change_20": 4.325002491641037
+    "three_inst_ratio_change_20": -0.5
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.265002491641036,
-    "three_inst_ratio_change_20": 4.265002491641036
+    "three_inst_ratio_change_20": -0.5600000000000005
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.195002491641037,
-    "three_inst_ratio_change_20": 4.195002491641037
+    "three_inst_ratio_change_20": -0.6299999999999999
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.155002491641037,
-    "three_inst_ratio_change_20": 4.155002491641037
+    "three_inst_ratio_change_20": -0.6699999999999999
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.15,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.535002491641037
+    "three_inst_ratio": 4.155002491641037,
+    "three_inst_ratio_change_20": -0.3799999999999999
   },
   {
     "date": "2026-04-06",
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.15,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.405002491641037
+    "three_inst_ratio": 4.155002491641037,
+    "three_inst_ratio_change_20": -0.25
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.98,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.9850024916410365,
+    "three_inst_ratio_change_20": -0.17000000000000037
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9050024916410364,
-    "three_inst_ratio_change_20": 3.9050024916410364
+    "three_inst_ratio_change_20": -0.25000000000000044
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.3050024916410363,
-    "three_inst_ratio_change_20": 3.3050024916410363
+    "three_inst_ratio_change_20": -0.6800000000000002
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1733",
     "name": "五鼎",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.4650024916410365
+    "three_inst_ratio": 2.9250024916410364,
+    "three_inst_ratio_change_20": -0.54
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.005002491641036568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.6650024916410366,
-    "three_inst_ratio_change_20": 3.6650024916410366
+    "three_inst_ratio_change_20": 0.7400000000000002
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.62,
+    "trust_ratio": 0.7095096403231799,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.348797854432865
+    "three_inst_ratio": 8.32950964032318,
+    "three_inst_ratio_change_20": -1.019288214109686
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.41,
+    "trust_ratio": 0.6020224978499197,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.254669640161895
+    "three_inst_ratio": 8.01202249784992,
+    "three_inst_ratio_change_20": -1.2426471423119754
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.5455614266229949,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.685561426622995,
-    "three_inst_ratio_change_20": 7.685561426622995
+    "three_inst_ratio_change_20": -0.6439482137001846
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.5359210695145676,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.765921069514568,
-    "three_inst_ratio_change_20": 7.765921069514568
+    "three_inst_ratio_change_20": -0.24610142833535154
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.1,
+    "trust_ratio": 0.5291017838246365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.477596426544299
+    "three_inst_ratio": 7.629101783824636,
+    "three_inst_ratio_change_20": 0.1515053572803371
   },
   {
     "date": "2026-02-18",
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.1,
+    "trust_ratio": 0.5291017838246365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.473464997987625
+    "three_inst_ratio": 7.629101783824636,
+    "three_inst_ratio_change_20": 0.1556367858370109
   },
   {
     "date": "2026-02-19",
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.1,
+    "trust_ratio": 0.5291017838246365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.573824283736341
+    "three_inst_ratio": 7.629101783824636,
+    "three_inst_ratio_change_20": 0.05527750008829457
   },
   {
     "date": "2026-02-20",
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.1,
+    "trust_ratio": 0.5291017838246365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.541069998031893
+    "three_inst_ratio": 7.629101783824636,
+    "three_inst_ratio_change_20": 0.08803178579274284
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.4862699982633214,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.306269998263321,
-    "three_inst_ratio_change_20": 7.306269998263321
+    "three_inst_ratio_change_20": -0.32283178556131453
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.48355678398729723,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.223556783987298,
-    "three_inst_ratio_change_20": 7.223556783987298
+    "three_inst_ratio_change_20": -0.40554499983733816
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.48355678398729723,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.293556783987297,
-    "three_inst_ratio_change_20": 7.293556783987297
+    "three_inst_ratio_change_20": -0.33554499983733876
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.4794874982875446,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2194874982875445,
-    "three_inst_ratio_change_20": 7.2194874982875445
+    "three_inst_ratio_change_20": -0.4096142855370912
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.23,
+    "trust_ratio": 0.47810392686391456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.419823212500631
+    "three_inst_ratio": 6.708103926863915,
+    "three_inst_ratio_change_20": -0.7117192856367165
   },
   {
     "date": "2026-04-06",
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.23,
+    "trust_ratio": 0.47810392686391456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.33846571250548
+    "three_inst_ratio": 6.708103926863915,
+    "three_inst_ratio_change_20": -0.6303617856415649
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.04,
+    "trust_ratio": 0.12514285669591838,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.165142856695918,
+    "three_inst_ratio_change_20": -0.5429610701679968
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.025142857053061227,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.075142857053061,
-    "three_inst_ratio_change_20": 6.075142857053061
+    "three_inst_ratio_change_20": -0.6329610698108539
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.08268785684754337,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.757312143152457,
-    "three_inst_ratio_change_20": 6.757312143152457
+    "three_inst_ratio_change_20": 0.5921692864565387
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8163",
     "name": "達方",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.52,
+    "trust_ratio": -0.08268785684754337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.527312143152457
+    "three_inst_ratio": 9.437312143152456,
+    "three_inst_ratio_change_20": 2.9099999999999984
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.08268785684754337,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.517312143152456,
-    "three_inst_ratio_change_20": 9.517312143152456
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-07-21",

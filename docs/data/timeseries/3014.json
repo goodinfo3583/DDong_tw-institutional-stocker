@@ -785,11 +785,11 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.22,
+    "trust_ratio": -0.136753903400289,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.171983165848015
+    "three_inst_ratio": 22.08324609659971,
+    "three_inst_ratio_change_20": -2.0887370692483067
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.05,
+    "trust_ratio": -0.23081117563796058,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.92089478092427
+    "three_inst_ratio": 21.81918882436204,
+    "three_inst_ratio_change_20": -2.101705956562231
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.6878166167373783,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.12218338326262,
-    "three_inst_ratio_change_20": 21.12218338326262
+    "three_inst_ratio_change_20": -0.961062713337089
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.8121352806603132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.717864719339687,
-    "three_inst_ratio_change_20": 20.717864719339687
+    "three_inst_ratio_change_20": -1.1013241050223535
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.45,
+    "trust_ratio": -0.8488603465926817,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.211992992608533
+    "three_inst_ratio": 20.60113965340732,
+    "three_inst_ratio_change_20": -0.6108533392012134
   },
   {
     "date": "2026-02-18",
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.45,
+    "trust_ratio": -0.7585098539018077,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.320196817344865
+    "three_inst_ratio": 20.691490146098193,
+    "three_inst_ratio_change_20": -0.6287066712466718
   },
   {
     "date": "2026-02-19",
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.45,
+    "trust_ratio": -0.6681593612109337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.530385318830387
+    "three_inst_ratio": 20.781840638789067,
+    "three_inst_ratio_change_20": -0.74854468004132
   },
   {
     "date": "2026-02-20",
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.45,
+    "trust_ratio": -0.5778088685200596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.370337771582435
+    "three_inst_ratio": 20.87219113147994,
+    "three_inst_ratio_change_20": -0.4981466401024939
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.6273799888237114,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.942620011176288,
-    "three_inst_ratio_change_20": 18.942620011176288
+    "three_inst_ratio_change_20": -1.658519642231031
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.6304585408685073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.709541459131493,
-    "three_inst_ratio_change_20": 18.709541459131493
+    "three_inst_ratio_change_20": -1.9819486869666996
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.631060997237352,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.59893900276265,
-    "three_inst_ratio_change_20": 18.59893900276265
+    "three_inst_ratio_change_20": -2.1829016360264184
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.6329677716447452,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.527032228355257,
-    "three_inst_ratio_change_20": 18.527032228355257
+    "three_inst_ratio_change_20": -2.345158903124684
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.41,
+    "trust_ratio": -0.4978747628641364,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.580207057067373
+    "three_inst_ratio": 17.912125237135864,
+    "three_inst_ratio_change_20": -2.6680818199315084
   },
   {
     "date": "2026-04-06",
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.41,
+    "trust_ratio": -0.40750630753744493,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.0737873459244
+    "three_inst_ratio": 18.002493692462554,
+    "three_inst_ratio_change_20": -2.071293653461847
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.03,
+    "trust_ratio": -0.511554739631491,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.51844526036851,
+    "three_inst_ratio_change_20": 0.6063200232326444
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.4984085392069327,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.91159146079307,
-    "three_inst_ratio_change_20": 18.91159146079307
+    "three_inst_ratio_change_20": 0.9090977683305148
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.5536724643774176,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.896327535622582,
-    "three_inst_ratio_change_20": 22.896327535622582
+    "three_inst_ratio_change_20": 4.377882275254073
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3014",
     "name": "聯陽",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.65,
+    "trust_ratio": 0.21778160487218862,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.566045932574866
+    "three_inst_ratio": 22.86778160487219,
+    "three_inst_ratio_change_20": 0.30173567229732257
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.39307143228446,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.963071432284462,
-    "three_inst_ratio_change_20": 21.963071432284462
+    "three_inst_ratio_change_20": -0.9047101725877269
   },
   {
     "date": "2026-07-21",

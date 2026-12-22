@@ -785,11 +785,11 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.24,
+    "trust_ratio": 2.512418308717253,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.367782375786344
+    "three_inst_ratio": 13.752418308717253,
+    "three_inst_ratio_change_20": -1.6153640670690912
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.86,
+    "trust_ratio": 2.688403876327737,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.308859910247728
+    "three_inst_ratio": 13.548403876327736,
+    "three_inst_ratio_change_20": -0.7604560339199917
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 5.577199452003539,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.447199452003538,
-    "three_inst_ratio_change_20": 19.447199452003538
+    "three_inst_ratio_change_20": 5.694781143286285
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 5.580294634337226,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.190294634337224,
-    "three_inst_ratio_change_20": 20.190294634337224
+    "three_inst_ratio_change_20": 6.641890758009488
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.36,
+    "trust_ratio": 5.68580940009258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.843493656973976
+    "three_inst_ratio": 19.04580940009258,
+    "three_inst_ratio_change_20": 5.202315743118604
   },
   {
     "date": "2026-02-18",
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.36,
+    "trust_ratio": 5.68580940009258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.335023758859471
+    "three_inst_ratio": 19.04580940009258,
+    "three_inst_ratio_change_20": 3.710785641233109
   },
   {
     "date": "2026-02-19",
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.36,
+    "trust_ratio": 5.68580940009258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.861305951473696
+    "three_inst_ratio": 19.04580940009258,
+    "three_inst_ratio_change_20": 2.1845034486188837
   },
   {
     "date": "2026-02-20",
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.36,
+    "trust_ratio": 5.68580940009258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.54838989227848
+    "three_inst_ratio": 19.04580940009258,
+    "three_inst_ratio_change_20": 0.4974195078141008
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 7.798271652351498,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.5082716523515,
-    "three_inst_ratio_change_20": 19.5082716523515
+    "three_inst_ratio_change_20": 0.4624622522589199
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 7.831854380671991,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.18185438067199,
-    "three_inst_ratio_change_20": 19.18185438067199
+    "three_inst_ratio_change_20": 0.13604498057940972
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 7.859931089139089,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.18993108913909,
-    "three_inst_ratio_change_20": 19.18993108913909
+    "three_inst_ratio_change_20": 0.14412168904651068
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 7.88624013897542,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.48624013897542,
-    "three_inst_ratio_change_20": 19.48624013897542
+    "three_inst_ratio_change_20": 0.44043073888283857
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.46,
+    "trust_ratio": 8.995327229539885,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.139693374090715
+    "three_inst_ratio": 21.455327229539886,
+    "three_inst_ratio_change_20": 1.315633855449171
   },
   {
     "date": "2026-04-06",
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.46,
+    "trust_ratio": 8.995327229539885,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.170776687907505
+    "three_inst_ratio": 21.455327229539886,
+    "three_inst_ratio_change_20": 1.284550541632381
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.7,
+    "trust_ratio": 11.085365814345947,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.785365814345944,
+    "three_inst_ratio_change_20": 1.3300385848060579
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 11.145876628969507,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.33587662896951,
-    "three_inst_ratio_change_20": 22.33587662896951
+    "three_inst_ratio_change_20": 0.8805493994296221
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 9.794618603639535,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.874618603639533,
-    "three_inst_ratio_change_20": 20.874618603639533
+    "three_inst_ratio_change_20": -1.9107472107064112
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8046",
     "name": "南電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.8,
+    "trust_ratio": 9.98511763597179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.783274499632938
+    "three_inst_ratio": 22.78511763597179,
+    "three_inst_ratio_change_20": 0.001843136338852247
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 13.107554442937927,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.747554442937926,
-    "three_inst_ratio_change_20": 26.747554442937926
+    "three_inst_ratio_change_20": 3.962436806966135
   },
   {
     "date": "2026-07-21",

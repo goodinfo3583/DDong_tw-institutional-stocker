@@ -785,11 +785,11 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.29,
+    "trust_ratio": -0.006496133195279728,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.86470275319714
+    "three_inst_ratio": 27.28350386680472,
+    "three_inst_ratio_change_20": -0.5811988863924213
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.03,
+    "trust_ratio": 0.010934532585391494,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.0401223895265
+    "three_inst_ratio": 27.040934532585393,
+    "three_inst_ratio_change_20": -0.9991878569411057
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.006559048103972741,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.093440951896028,
-    "three_inst_ratio_change_20": 29.093440951896028
+    "three_inst_ratio_change_20": 1.8099370850913097
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.04512494458734071,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.64512494458734,
-    "three_inst_ratio_change_20": 29.64512494458734
+    "three_inst_ratio_change_20": 2.604190412001948
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.23,
+    "trust_ratio": 0.050387490008603916,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.392117962459334
+    "three_inst_ratio": 29.280387490008604,
+    "three_inst_ratio_change_20": 0.8882695275492694
   },
   {
     "date": "2026-02-18",
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.23,
+    "trust_ratio": 0.056498326333593134,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.691537904281184
+    "three_inst_ratio": 29.286498326333593,
+    "three_inst_ratio_change_20": 0.5949604220524094
   },
   {
     "date": "2026-02-19",
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.23,
+    "trust_ratio": 0.06260916265858234,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.810583875487215
+    "three_inst_ratio": 29.292609162658582,
+    "three_inst_ratio_change_20": 0.4820252871713677
   },
   {
     "date": "2026-02-20",
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.23,
+    "trust_ratio": 0.06871999898357156,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.76026183912562
+    "three_inst_ratio": 29.29871999898357,
+    "three_inst_ratio_change_20": 0.538458159857953
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.07798495368861297,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.117984953688612,
-    "three_inst_ratio_change_20": 29.117984953688612
+    "three_inst_ratio_change_20": -0.16240253631999124
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.07955586276958707,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.049555862769587,
-    "three_inst_ratio_change_20": 29.049555862769587
+    "three_inst_ratio_change_20": -0.23694246356400583
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.07689350176824299,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.90689350176824,
-    "three_inst_ratio_change_20": 28.90689350176824
+    "three_inst_ratio_change_20": -0.38571566089034093
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.07689350176824299,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.616893501768242,
-    "three_inst_ratio_change_20": 28.616893501768242
+    "three_inst_ratio_change_20": -0.6818264972153294
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.59,
+    "trust_ratio": 0.14860374189653952,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.779547376179913
+    "three_inst_ratio": 28.73860374189654,
+    "three_inst_ratio_change_20": -1.0409436342833729
   },
   {
     "date": "2026-04-06",
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.59,
+    "trust_ratio": 0.15471457822152876,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.299734785633273
+    "three_inst_ratio": 28.74471457822153,
+    "three_inst_ratio_change_20": -0.5550202074117436
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.99,
+    "trust_ratio": 0.003721310812828714,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 30.993721310812827,
+    "three_inst_ratio_change_20": 2.255117568916287
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.003721310812828714,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.96372131081283,
-    "three_inst_ratio_change_20": 30.96372131081283
+    "three_inst_ratio_change_20": 2.2190067325913
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.005269850148489733,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.53473014985151,
-    "three_inst_ratio_change_20": 30.53473014985151
+    "three_inst_ratio_change_20": -0.4589911609613182
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1301",
     "name": "台塑",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.67,
+    "trust_ratio": -1.6803487870455904,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.450602694978006
+    "three_inst_ratio": 30.98965121295441,
+    "three_inst_ratio_change_20": 0.5390485179764042
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.6829970255742965,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.1170029744257,
-    "three_inst_ratio_change_20": 32.1170029744257
+    "three_inst_ratio_change_20": 1.1273517614712922
   },
   {
     "date": "2026-07-21",

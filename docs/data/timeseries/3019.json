@@ -785,11 +785,11 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.03,
+    "trust_ratio": 0.6389754596645604,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.944928818015617
+    "three_inst_ratio": 7.66897545966456,
+    "three_inst_ratio_change_20": -1.2759533583510567
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.29,
+    "trust_ratio": 0.6384812680295567,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.264928818015617
+    "three_inst_ratio": 7.928481268029556,
+    "three_inst_ratio_change_20": -0.33644754998606086
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.6028027806415726,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.422802780641573,
-    "three_inst_ratio_change_20": 7.422802780641573
+    "three_inst_ratio_change_20": -0.24617267902298767
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.6557564886618598,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.355756488661859,
-    "three_inst_ratio_change_20": 10.355756488661859
+    "three_inst_ratio_change_20": 2.4272752206323025
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.6549901335177236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.888123158149119
+    "three_inst_ratio": 6.484990133517724,
+    "three_inst_ratio_change_20": -0.4031330246313951
   },
   {
     "date": "2026-02-18",
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.6549901335177236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.727765048268681
+    "three_inst_ratio": 6.484990133517724,
+    "three_inst_ratio_change_20": -0.24277491475095747
   },
   {
     "date": "2026-02-19",
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.6549901335177236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.983028389866248
+    "three_inst_ratio": 6.484990133517724,
+    "three_inst_ratio_change_20": -0.49803825634852394
   },
   {
     "date": "2026-02-20",
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.6549901335177236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.813028389866248
+    "three_inst_ratio": 6.484990133517724,
+    "three_inst_ratio_change_20": -0.328038256348524
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.6008618250896015,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.450861825089601,
-    "three_inst_ratio_change_20": 5.450861825089601
+    "three_inst_ratio_change_20": -1.034128308428123
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.6008618250896015,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.180861825089601,
-    "three_inst_ratio_change_20": 5.180861825089601
+    "three_inst_ratio_change_20": -1.3041283084281226
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.6020371417171972,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.182037141717197,
-    "three_inst_ratio_change_20": 5.182037141717197
+    "three_inst_ratio_change_20": -1.3029529918005265
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.6020371417171972,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.312037141717197,
-    "three_inst_ratio_change_20": 5.312037141717197
+    "three_inst_ratio_change_20": -1.1729529918005266
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.94,
+    "trust_ratio": 0.6014333684587797,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.294624861439678
+    "three_inst_ratio": 5.54143336845878,
+    "three_inst_ratio_change_20": -0.7531914929808972
   },
   {
     "date": "2026-04-06",
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.94,
+    "trust_ratio": 0.6014333684587797,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.37457830715522
+    "three_inst_ratio": 5.54143336845878,
+    "three_inst_ratio_change_20": -0.8331449386964396
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.47,
+    "trust_ratio": 0.6007726557293726,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.070772655729372,
+    "three_inst_ratio_change_20": -0.47066071272940846
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.6007726557293726,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.260772655729372,
-    "three_inst_ratio_change_20": 5.260772655729372
+    "three_inst_ratio_change_20": -0.28066071272940807
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5991156813125884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.239115681312589,
-    "three_inst_ratio_change_20": 8.239115681312589
+    "three_inst_ratio_change_20": 3.1683430255832166
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3019",
     "name": "亞光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.91,
+    "trust_ratio": 0.5991156813125884,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.3691156813125875
+    "three_inst_ratio": 8.509115681312588,
+    "three_inst_ratio_change_20": 1.1400000000000006
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.5991156813125884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.979115681312589,
-    "three_inst_ratio_change_20": 6.979115681312589
+    "three_inst_ratio_change_20": -1.5299999999999994
   },
   {
     "date": "2026-07-21",

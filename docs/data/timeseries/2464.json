@@ -785,11 +785,11 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.41,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6804843759077506
+    "three_inst_ratio": 1.4104843759077506,
+    "three_inst_ratio_change_20": -0.27
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.54,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2004843759077506
+    "three_inst_ratio": 1.5404843759077507,
+    "three_inst_ratio_change_20": 0.3400000000000001
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7604843759077506,
-    "three_inst_ratio_change_20": 1.7604843759077506
+    "three_inst_ratio_change_20": 0.3500000000000001
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5804843759077507,
-    "three_inst_ratio_change_20": 1.5804843759077507
+    "three_inst_ratio_change_20": 0.040000000000000036
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.37,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4404843759077506
+    "three_inst_ratio": 2.370484375907751,
+    "three_inst_ratio_change_20": 0.9300000000000004
   },
   {
     "date": "2026-02-18",
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.37,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.7404843759077506
+    "three_inst_ratio": 2.370484375907751,
+    "three_inst_ratio_change_20": 0.6300000000000003
   },
   {
     "date": "2026-02-19",
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.37,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9604843759077506
+    "three_inst_ratio": 2.370484375907751,
+    "three_inst_ratio_change_20": 0.41000000000000036
   },
   {
     "date": "2026-02-20",
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.37,
+    "trust_ratio": 0.00048437590775072463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9804843759077506
+    "three_inst_ratio": 2.370484375907751,
+    "three_inst_ratio_change_20": 0.39000000000000035
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.05005204088295555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.329947959117044,
-    "three_inst_ratio_change_20": 4.329947959117044
+    "three_inst_ratio_change_20": 1.9594635832092933
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.05005204088295555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.269947959117045,
-    "three_inst_ratio_change_20": 4.269947959117045
+    "three_inst_ratio_change_20": 1.8994635832092936
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.05005204088295555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.289947959117044,
-    "three_inst_ratio_change_20": 4.289947959117044
+    "three_inst_ratio_change_20": 1.9194635832092932
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.05005204088295555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.419947959117044,
-    "three_inst_ratio_change_20": 4.419947959117044
+    "three_inst_ratio_change_20": 2.049463583209293
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.52,
+    "trust_ratio": -0.051581956678076635,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9104843759077506
+    "three_inst_ratio": 3.4684180433219236,
+    "three_inst_ratio_change_20": 1.557933667414173
   },
   {
     "date": "2026-04-06",
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.52,
+    "trust_ratio": -0.051581956678076635,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9504843759077506
+    "three_inst_ratio": 3.4684180433219236,
+    "three_inst_ratio_change_20": 1.517933667414173
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.16,
+    "trust_ratio": -0.05242566380487606,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 12.107574336195125,
+    "three_inst_ratio_change_20": 8.639156292873201
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.05242566380487606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.167574336195125,
-    "three_inst_ratio_change_20": 11.167574336195125
+    "three_inst_ratio_change_20": 7.699156292873202
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.022688985622988253,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.592688985622988,
-    "three_inst_ratio_change_20": 12.592688985622988
+    "three_inst_ratio_change_20": 0.48511464942786375
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2464",
     "name": "盟立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.26,
+    "trust_ratio": 0.03139980382619052,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.352688985622988
+    "three_inst_ratio": 7.291399803826191,
+    "three_inst_ratio_change_20": -3.0612891817967975
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.07023292190747596,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.7597670780925245,
-    "three_inst_ratio_change_20": 7.7597670780925245
+    "three_inst_ratio_change_20": 0.46836727426633384
   },
   {
     "date": "2026-07-21",

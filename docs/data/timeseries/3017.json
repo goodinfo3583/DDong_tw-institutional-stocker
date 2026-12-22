@@ -785,11 +785,11 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.601793687661214
+    "foreign_ratio": 49.56,
+    "trust_ratio": 2.823056717289454,
+    "dealer_ratio": 0.06646621058669319,
+    "three_inst_ratio": 52.44952292787615,
+    "three_inst_ratio_change_20": 0.8477292402149388
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.773943168458224
+    "foreign_ratio": 50.15,
+    "trust_ratio": 2.805648495398079,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 53.061094562284154,
+    "three_inst_ratio_change_20": 1.2871513938259298
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.19928630901660752,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 50.51473237590268,
-    "three_inst_ratio_change_20": 50.51473237590268
+    "three_inst_ratio_change_20": -1.934790551973471
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.08252965100805784,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 52.69797571789413,
-    "three_inst_ratio_change_20": 52.69797571789413
+    "three_inst_ratio_change_20": -0.36311884439002284
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.06141616981263
+    "foreign_ratio": 54.41,
+    "trust_ratio": 0.45195013755375496,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 54.96739620443982,
+    "three_inst_ratio_change_20": 3.9059800346271913
   },
   {
     "date": "2026-02-18",
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.82102797800587
+    "foreign_ratio": 54.41,
+    "trust_ratio": 0.45195013755375496,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 54.96739620443982,
+    "three_inst_ratio_change_20": 4.14636822643395
   },
   {
     "date": "2026-02-19",
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.5787943436956
+    "foreign_ratio": 54.41,
+    "trust_ratio": 0.45195013755375496,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 54.96739620443982,
+    "three_inst_ratio_change_20": 4.388601860744224
   },
   {
     "date": "2026-02-20",
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.41252765308014
+    "foreign_ratio": 54.41,
+    "trust_ratio": 0.45195013755375496,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 54.96739620443982,
+    "three_inst_ratio_change_20": 4.554868551359682
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.0983185782510703,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 56.09376464513714,
-    "three_inst_ratio_change_20": 56.09376464513714
+    "three_inst_ratio_change_20": 1.1263684406973198
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.1541192806273406,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 56.92956534751342,
-    "three_inst_ratio_change_20": 56.92956534751342
+    "three_inst_ratio_change_20": 1.962169143073595
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.2672334357231567,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 57.09267950260923,
-    "three_inst_ratio_change_20": 57.09267950260923
+    "three_inst_ratio_change_20": 2.125283298169407
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.3045884765567635,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 57.06003454344284,
-    "three_inst_ratio_change_20": 57.06003454344284
+    "three_inst_ratio_change_20": 2.0926383390030168
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -56.37251327659336
+    "foreign_ratio": 55.55,
+    "trust_ratio": 1.6790320568002097,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 57.33447812368628,
+    "three_inst_ratio_change_20": 0.9619648470929221
   },
   {
     "date": "2026-04-06",
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -56.192931099912705
+    "foreign_ratio": 55.55,
+    "trust_ratio": 1.6790320568002097,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 57.33447812368628,
+    "three_inst_ratio_change_20": 1.141547023773576
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 54.7,
+    "trust_ratio": 2.3906716043985146,
+    "dealer_ratio": 0.10544606688607609,
+    "three_inst_ratio": 57.19611767128459,
+    "three_inst_ratio_change_20": -0.1383604524016917
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 2.431118096887316,
     "dealer_ratio": 0.10544606688607609,
     "three_inst_ratio": 57.376564163773395,
-    "three_inst_ratio_change_20": 57.376564163773395
+    "three_inst_ratio_change_20": 0.042086040087113474
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.4904634207379983,
     "dealer_ratio": 0.10427061307960073,
     "three_inst_ratio": 55.304734033817596,
-    "three_inst_ratio_change_20": 55.304734033817596
+    "three_inst_ratio_change_20": -1.8913836374669941
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3017",
     "name": "奇鋐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -55.040228425636734
+    "foreign_ratio": 52.68,
+    "trust_ratio": 1.8265659742092921,
+    "dealer_ratio": 0.10427061307960073,
+    "three_inst_ratio": 54.610836587288894,
+    "three_inst_ratio_change_20": -0.4293918383478399
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.56828775961356,
     "dealer_ratio": 0.10427061307960073,
     "three_inst_ratio": 55.18255837269316,
-    "three_inst_ratio_change_20": 55.18255837269316
+    "three_inst_ratio_change_20": 0.5717217854042644
   },
   {
     "date": "2026-07-21",

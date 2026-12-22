@@ -785,11 +785,11 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.78,
+    "trust_ratio": 0.10576414595452141,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9118157135584593
+    "three_inst_ratio": 0.8857641459545215,
+    "three_inst_ratio_change_20": -0.026051567603937786
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.29,
+    "trust_ratio": 0.10651517841292384,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.2928630207440425
+    "three_inst_ratio": 0.39651517841292383,
+    "three_inst_ratio_change_20": 0.1036521576688813
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.10689470871191875,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6168947087119188,
-    "three_inst_ratio_change_20": 0.6168947087119188
+    "three_inst_ratio_change_20": -0.2688694372426027
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.10689470871191875,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.45689470871191873,
-    "three_inst_ratio_change_20": 0.45689470871191873
+    "three_inst_ratio_change_20": 0.0603795302989949
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.46,
+    "trust_ratio": 0.11043622308117064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.5668947087119187
+    "three_inst_ratio": 0.5704362230811707,
+    "three_inst_ratio_change_20": 0.0035415143692519857
   },
   {
     "date": "2026-02-18",
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.46,
+    "trust_ratio": 0.11043622308117064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.5668947087119187
+    "three_inst_ratio": 0.5704362230811707,
+    "three_inst_ratio_change_20": 0.0035415143692519857
   },
   {
     "date": "2026-02-19",
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.46,
+    "trust_ratio": 0.11043622308117064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.5568947087119187
+    "three_inst_ratio": 0.5704362230811707,
+    "three_inst_ratio_change_20": 0.013541514369251995
   },
   {
     "date": "2026-02-20",
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.46,
+    "trust_ratio": 0.11043622308117064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.5568947087119187
+    "three_inst_ratio": 0.5704362230811707,
+    "three_inst_ratio_change_20": 0.013541514369251995
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.12466237274049449,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7146623727404945,
-    "three_inst_ratio_change_20": 0.7146623727404945
+    "three_inst_ratio_change_20": 0.1442261496593238
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.12466237274049449,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8046623727404946,
-    "three_inst_ratio_change_20": 0.8046623727404946
+    "three_inst_ratio_change_20": 0.23422614965932387
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.12518255789693303,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0551825578969332,
-    "three_inst_ratio_change_20": 1.0551825578969332
+    "three_inst_ratio_change_20": 0.48474633481576246
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1267694908092119,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.6067694908092118,
-    "three_inst_ratio_change_20": 0.6067694908092118
+    "three_inst_ratio_change_20": 0.03633326772804113
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.69,
+    "trust_ratio": 0.12784998934583422,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8116298398540441
+    "three_inst_ratio": 0.8178499893458342,
+    "three_inst_ratio_change_20": 0.006220149491790061
   },
   {
     "date": "2026-04-06",
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.69,
+    "trust_ratio": 0.12784998934583422,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.772124974557297
+    "three_inst_ratio": 0.8178499893458342,
+    "three_inst_ratio_change_20": 0.04572501478853719
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.85,
+    "trust_ratio": 0.13596193065941536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.9859619306594154,
+    "three_inst_ratio_change_20": 0.1681119413135812
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.13596193065941536,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1559619306594153,
-    "three_inst_ratio_change_20": 1.1559619306594153
+    "three_inst_ratio_change_20": 0.33811194131358113
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.14174344436569808,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2917434443656979,
-    "three_inst_ratio_change_20": 1.2917434443656979
+    "three_inst_ratio_change_20": 0.3057815137062825
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00636",
     "name": "國泰中國A50",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.55,
+    "trust_ratio": 0.1465917419985341,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1197624039133474
+    "three_inst_ratio": 0.6965917419985341,
+    "three_inst_ratio_change_20": -0.42317066191481323
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.15255530129672007,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.89255530129672,
-    "three_inst_ratio_change_20": 0.89255530129672
+    "three_inst_ratio_change_20": 0.19596355929818587
   },
   {
     "date": "2026-07-21",

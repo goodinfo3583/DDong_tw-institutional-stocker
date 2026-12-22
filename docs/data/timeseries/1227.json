@@ -785,11 +785,11 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.93,
+    "trust_ratio": 0.03617656710948207,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.950114524305632
+    "three_inst_ratio": 5.966176567109482,
+    "three_inst_ratio_change_20": 0.01606204280385004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.93,
+    "trust_ratio": 0.03617656710948207,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.9567229616974195
+    "three_inst_ratio": 5.966176567109482,
+    "three_inst_ratio_change_20": 0.009453605412062416
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.03748791412053118,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.707487914120531,
-    "three_inst_ratio_change_20": 5.707487914120531
+    "three_inst_ratio_change_20": -0.25868865298895116
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.03748791412053118,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.667487914120531,
-    "three_inst_ratio_change_20": 5.667487914120531
+    "three_inst_ratio_change_20": -0.2986886529889512
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.03803430870846831,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.817487914120531
+    "three_inst_ratio": 5.688034308708469,
+    "three_inst_ratio_change_20": -0.12945360541206252
   },
   {
     "date": "2026-02-18",
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.03803430870846831,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.757487914120531
+    "three_inst_ratio": 5.688034308708469,
+    "three_inst_ratio_change_20": -0.06945360541206202
   },
   {
     "date": "2026-02-19",
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.03803430870846831,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.757487914120531
+    "three_inst_ratio": 5.688034308708469,
+    "three_inst_ratio_change_20": -0.06945360541206202
   },
   {
     "date": "2026-02-20",
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.03803430870846831,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.727487914120531
+    "three_inst_ratio": 5.688034308708469,
+    "three_inst_ratio_change_20": -0.039453605412062664
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.04535599618682582,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.105355996186826,
-    "three_inst_ratio_change_20": 6.105355996186826
+    "three_inst_ratio_change_20": 0.4173216874783572
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.04546527510441325,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.075465275104413,
-    "three_inst_ratio_change_20": 6.075465275104413
+    "three_inst_ratio_change_20": 0.38743096639594476
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.045181149918685944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.155181149918686,
-    "three_inst_ratio_change_20": 6.155181149918686
+    "three_inst_ratio_change_20": 0.46714684121021754
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.045181149918685944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.095181149918686,
-    "three_inst_ratio_change_20": 6.095181149918686
+    "three_inst_ratio_change_20": 0.40714684121021705
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.04583682342421049,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.924809601598889
+    "three_inst_ratio": 6.32583682342421,
+    "three_inst_ratio_change_20": 0.4010272218253217
   },
   {
     "date": "2026-04-06",
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.04583682342421049,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.954809601598889
+    "three_inst_ratio": 6.32583682342421,
+    "three_inst_ratio_change_20": 0.37102722182532144
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.82,
+    "trust_ratio": 0.05905957245228899,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.879059572452289,
+    "three_inst_ratio_change_20": -0.44677725097192145
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.06955034854068184,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.859550348540682,
-    "three_inst_ratio_change_20": 5.859550348540682
+    "three_inst_ratio_change_20": -0.46628647488352826
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.07392150524417887,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.533921505244179,
-    "three_inst_ratio_change_20": 5.533921505244179
+    "three_inst_ratio_change_20": -0.3451380672081097
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1227",
     "name": "佳格",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 0.014255216241444496,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.614030784161766
+    "three_inst_ratio": 6.744255216241445,
+    "three_inst_ratio_change_20": 1.1302244320796788
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.01359954273591994,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.993599542735921,
-    "three_inst_ratio_change_20": 6.993599542735921
+    "three_inst_ratio_change_20": 0.2493443264944757
   },
   {
     "date": "2026-07-21",

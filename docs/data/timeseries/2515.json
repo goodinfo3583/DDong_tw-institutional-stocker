@@ -785,11 +785,11 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.34,
+    "trust_ratio": -0.0002673045017279774,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.132137961800613
+    "three_inst_ratio": 12.339732695498272,
+    "three_inst_ratio_change_20": -1.7924052663023406
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.08,
+    "trust_ratio": 0.15465487181385876,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.659738715757719
+    "three_inst_ratio": 12.23465487181386,
+    "three_inst_ratio_change_20": -1.4250838439438596
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.15282982514024138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.052829825140241,
-    "three_inst_ratio_change_20": 12.052829825140241
+    "three_inst_ratio_change_20": -0.2869028703580305
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.15258105408232797,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.142581054082328,
-    "three_inst_ratio_change_20": 11.142581054082328
+    "three_inst_ratio_change_20": -1.0920738177315314
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.09,
+    "trust_ratio": 0.3078763869847848,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.753078596198154
+    "three_inst_ratio": 11.397876386984784,
+    "three_inst_ratio_change_20": -0.3552022092133704
   },
   {
     "date": "2026-02-18",
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.09,
+    "trust_ratio": 0.46335829818067675,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.842892017904719
+    "three_inst_ratio": 11.553358298180676,
+    "three_inst_ratio_change_20": -0.2895337197240426
   },
   {
     "date": "2026-02-19",
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.09,
+    "trust_ratio": 0.6188402093765688,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.04289201790472
+    "three_inst_ratio": 11.708840209376568,
+    "three_inst_ratio_change_20": -0.33405180852815164
   },
   {
     "date": "2026-02-20",
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.09,
+    "trust_ratio": 0.7743221205724607,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.902829825140241
+    "three_inst_ratio": 11.86432212057246,
+    "three_inst_ratio_change_20": -0.038507704567781076
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.7979553710742363,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.297955371074236,
-    "three_inst_ratio_change_20": 11.297955371074236
+    "three_inst_ratio_change_20": -0.0999210159105477
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7979553710742363,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.237955371074236,
-    "three_inst_ratio_change_20": 11.237955371074236
+    "three_inst_ratio_change_20": -0.31540292710644025
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.7979553710742363,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.177955371074237,
-    "three_inst_ratio_change_20": 11.177955371074237
+    "three_inst_ratio_change_20": -0.530884838302331
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.7979553710742363,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.217955371074236,
-    "three_inst_ratio_change_20": 11.217955371074236
+    "three_inst_ratio_change_20": -0.6463667494982239
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.22,
+    "trust_ratio": 0.9536238605635633,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.434011156750069
+    "three_inst_ratio": 11.173623860563564,
+    "three_inst_ratio_change_20": -1.2603872961865044
   },
   {
     "date": "2026-04-06",
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.22,
+    "trust_ratio": 1.1091057717594552,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.544011156750068
+    "three_inst_ratio": 11.329105771759457,
+    "three_inst_ratio_change_20": -1.2149053849906117
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.72,
+    "trust_ratio": 1.1082972658212367,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.828297265821238,
+    "three_inst_ratio_change_20": -1.3453265947423265
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.1082972658212367,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.828297265821238,
-    "three_inst_ratio_change_20": 9.828297265821238
+    "three_inst_ratio_change_20": -1.5008085059382186
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.1067424467092777,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.206742446709278,
-    "three_inst_ratio_change_20": 8.206742446709278
+    "three_inst_ratio_change_20": -1.6215548191119602
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2515",
     "name": "中工",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.0,
+    "trust_ratio": 1.4166489921049294,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.776991217767192
+    "three_inst_ratio": 9.41664899210493,
+    "three_inst_ratio_change_20": 0.6396577743377385
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.364142253151961,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.33414225315196,
-    "three_inst_ratio_change_20": 9.33414225315196
+    "three_inst_ratio_change_20": -0.08250673895297034
   },
   {
     "date": "2026-07-21",

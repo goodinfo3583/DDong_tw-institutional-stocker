@@ -785,11 +785,11 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.0,
+    "trust_ratio": 0.235899265637564,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.53366231949718
+    "three_inst_ratio": 32.23589926563756,
+    "three_inst_ratio_change_20": -1.2977630538596188
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.94,
+    "trust_ratio": 0.24264570107311442,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.49391344289076
+    "three_inst_ratio": 32.18264570107311,
+    "three_inst_ratio_change_20": -1.3112677418176446
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08433955482368294,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.61433955482369,
-    "three_inst_ratio_change_20": 33.61433955482369
+    "three_inst_ratio_change_20": 1.3784402891861234
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.06308154041101523,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.49308154041101,
-    "three_inst_ratio_change_20": 33.49308154041101
+    "three_inst_ratio_change_20": 1.3104358393378988
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.79,
+    "trust_ratio": 0.11433549701224939,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.08867863174752
+    "three_inst_ratio": 33.90433549701225,
+    "three_inst_ratio_change_20": 0.815656865264728
   },
   {
     "date": "2026-02-18",
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.79,
+    "trust_ratio": 0.11542892252854606,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.316819808369814
+    "three_inst_ratio": 33.90542892252854,
+    "three_inst_ratio_change_20": 0.5886091141587286
   },
   {
     "date": "2026-02-19",
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.79,
+    "trust_ratio": 0.11652234804484272,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.4187853743884
+    "three_inst_ratio": 33.906522348044845,
+    "three_inst_ratio_change_20": 0.4877369736564461
   },
   {
     "date": "2026-02-20",
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.79,
+    "trust_ratio": 0.1176157735611394,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.45489803608422
+    "three_inst_ratio": 33.90761577356114,
+    "three_inst_ratio_change_20": 0.4527177374769238
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.1030542614854446,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.933054261485445,
-    "three_inst_ratio_change_20": 32.933054261485445
+    "three_inst_ratio_change_20": -0.9712812355268028
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.10232531114124681,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.70232531114125,
-    "three_inst_ratio_change_20": 32.70232531114125
+    "three_inst_ratio_change_20": -1.2031036113872915
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.0927166521792038,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.592716652179206,
-    "three_inst_ratio_change_20": 32.592716652179206
+    "three_inst_ratio_change_20": -1.3138056958656392
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.09223918970375425,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.412239189703755,
-    "three_inst_ratio_change_20": 32.412239189703755
+    "three_inst_ratio_change_20": -1.4953765838573858
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.25,
+    "trust_ratio": 0.06569409844462006,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.306075031711806
+    "three_inst_ratio": 32.31569409844462,
+    "three_inst_ratio_change_20": -0.9903809332671898
   },
   {
     "date": "2026-04-06",
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.25,
+    "trust_ratio": 0.06678752396091674,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.255830104396146
+    "three_inst_ratio": 32.31678752396092,
+    "three_inst_ratio_change_20": -0.9390425804352276
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.74,
+    "trust_ratio": 0.7776945247639394,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 31.51769452476394,
+    "three_inst_ratio_change_20": -0.7979995736806771
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7652112501195524,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.475211250119553,
-    "three_inst_ratio_change_20": 31.475211250119553
+    "three_inst_ratio_change_20": -0.8415762738413655
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.6275340341357459,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.677534034135746,
-    "three_inst_ratio_change_20": 31.677534034135746
+    "three_inst_ratio_change_20": 0.1598395093718068
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1476",
     "name": "儒鴻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.52,
+    "trust_ratio": 0.9795725844122768,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.14869212563892
+    "three_inst_ratio": 29.499572584412277,
+    "three_inst_ratio_change_20": -1.6491195412266428
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.4152771393944517,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.085277139394453,
-    "three_inst_ratio_change_20": 31.085277139394453
+    "three_inst_ratio_change_20": 1.5857045549821756
   },
   {
     "date": "2026-07-21",

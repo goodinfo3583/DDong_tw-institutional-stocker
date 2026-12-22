@@ -697,11 +697,11 @@
     "code": "3168",
     "name": "眾福科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.19
+    "three_inst_ratio": 1.19,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -741,11 +741,11 @@
     "code": "3168",
     "name": "眾福科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.2,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2
+    "three_inst_ratio": 1.2,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-02",
@@ -921,7 +921,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.19,
-    "three_inst_ratio_change_20": 1.19
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-26",
@@ -965,7 +965,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.21,
-    "three_inst_ratio_change_20": 1.21
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-02",
@@ -1566,11 +1566,11 @@
     "code": "3168",
     "name": "眾福科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.19
+    "three_inst_ratio": 1.25,
+    "three_inst_ratio_change_20": 0.06000000000000005
   },
   {
     "date": "2026-05-04",
@@ -1790,7 +1790,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.25,
-    "three_inst_ratio_change_20": 1.25
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-01",

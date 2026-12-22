@@ -785,11 +785,11 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 63.73,
+    "trust_ratio": 0.5480177689848268,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -64.86501022207203
+    "three_inst_ratio": 64.27801776898482,
+    "three_inst_ratio_change_20": -0.5869924530872055
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 63.74,
+    "trust_ratio": 0.5407360040229766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -64.8629415367069
+    "three_inst_ratio": 64.28073600402298,
+    "three_inst_ratio_change_20": -0.5822055326839148
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.6278061974149267,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.43780619741493,
-    "three_inst_ratio_change_20": 65.43780619741493
+    "three_inst_ratio_change_20": 1.1597884284301045
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.6699534058090009,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.339953405809,
-    "three_inst_ratio_change_20": 65.339953405809
+    "three_inst_ratio_change_20": 1.0592174017860145
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.43,
+    "trust_ratio": 0.6770975792257901,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -64.95795029505743
+    "three_inst_ratio": 65.1070975792258,
+    "three_inst_ratio_change_20": 0.14914728416836454
   },
   {
     "date": "2026-02-18",
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.43,
+    "trust_ratio": 0.6770975792257901,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.20474552338064
+    "three_inst_ratio": 65.1070975792258,
+    "three_inst_ratio_change_20": -0.09764794415484346
   },
   {
     "date": "2026-02-19",
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.43,
+    "trust_ratio": 0.6770975792257901,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.15428632026102
+    "three_inst_ratio": 65.1070975792258,
+    "three_inst_ratio_change_20": -0.04718874103522808
   },
   {
     "date": "2026-02-20",
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.43,
+    "trust_ratio": 0.6770975792257901,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.17995794846277
+    "three_inst_ratio": 65.1070975792258,
+    "three_inst_ratio_change_20": -0.07286036923697736
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8486848998390664,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.23868489983907,
-    "three_inst_ratio_change_20": 65.23868489983907
+    "three_inst_ratio_change_20": 0.13158732061327783
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8438340856642549,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.28383408566425,
-    "three_inst_ratio_change_20": 65.28383408566425
+    "three_inst_ratio_change_20": 0.17673650643845917
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8276584940847391,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.35765849408475,
-    "three_inst_ratio_change_20": 65.35765849408475
+    "three_inst_ratio_change_20": 0.2505609148589514
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.8401491038227066,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.24014910382272,
-    "three_inst_ratio_change_20": 65.24014910382272
+    "three_inst_ratio_change_20": 0.13305152459692238
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.21,
+    "trust_ratio": 0.919401217811216,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.06962047609794
+    "three_inst_ratio": 65.1294012178112,
+    "three_inst_ratio_change_20": 0.059780741713268526
   },
   {
     "date": "2026-04-06",
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.21,
+    "trust_ratio": 0.919401217811216,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.09991589627492
+    "three_inst_ratio": 65.1294012178112,
+    "three_inst_ratio_change_20": 0.029485321536284914
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 64.42,
+    "trust_ratio": 0.9683831918863055,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 65.3883831918863,
+    "three_inst_ratio_change_20": 0.25898197407509826
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.9758075531220523,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.38580755312205,
-    "three_inst_ratio_change_20": 65.38580755312205
+    "three_inst_ratio_change_20": 0.25640633531084234
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.9673206494566235,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 65.30732064945663,
-    "three_inst_ratio_change_20": 65.30732064945663
+    "three_inst_ratio_change_20": -0.08106254242967736
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2308",
     "name": "台達電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 63.96,
+    "trust_ratio": 0.85060005557274,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -65.04333300978018
+    "three_inst_ratio": 64.81060005557273,
+    "three_inst_ratio_change_20": -0.23273295420744944
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.5750869613309153,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 63.515086961330915,
-    "three_inst_ratio_change_20": 63.515086961330915
+    "three_inst_ratio_change_20": -1.2955130942418194
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.91,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.67
+    "three_inst_ratio": 5.91,
+    "three_inst_ratio_change_20": -0.7599999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.85,
+    "trust_ratio": -0.03990926987996373,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.13
+    "three_inst_ratio": 5.810090730120036,
+    "three_inst_ratio_change_20": -0.3199092698799637
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.03990926987996373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.050090730120036,
-    "three_inst_ratio_change_20": 6.050090730120036
+    "three_inst_ratio_change_20": 0.14009073012003626
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.03990926987996373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.400090730120037,
-    "three_inst_ratio_change_20": 6.400090730120037
+    "three_inst_ratio_change_20": 0.5900000000000007
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.49,
+    "trust_ratio": -0.07981853975992746,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.970090730120036
+    "three_inst_ratio": 6.410181460240072,
+    "three_inst_ratio_change_20": 0.4400907301200361
   },
   {
     "date": "2026-02-18",
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.49,
+    "trust_ratio": -0.1197278096398912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.860090730120037
+    "three_inst_ratio": 6.370272190360109,
+    "three_inst_ratio_change_20": 0.510181460240072
   },
   {
     "date": "2026-02-19",
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.49,
+    "trust_ratio": -0.15963707951985492,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.940090730120037
+    "three_inst_ratio": 6.3303629204801455,
+    "three_inst_ratio_change_20": 0.3902721903601085
   },
   {
     "date": "2026-02-20",
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.49,
+    "trust_ratio": -0.19954634939981863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.900090730120037
+    "three_inst_ratio": 6.290453650600181,
+    "three_inst_ratio_change_20": 0.3903629204801442
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.19954634939981863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.090453650600182,
-    "three_inst_ratio_change_20": 6.090453650600182
+    "three_inst_ratio_change_20": -0.31972780963989056
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.19954634939981863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.990453650600182,
-    "three_inst_ratio_change_20": 5.990453650600182
+    "three_inst_ratio_change_20": -0.37981853975992674
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.19954634939981863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.930453650600182,
-    "three_inst_ratio_change_20": 5.930453650600182
+    "three_inst_ratio_change_20": -0.3999092698799638
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.19954634939981863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.890453650600181,
-    "three_inst_ratio_change_20": 5.890453650600181
+    "three_inst_ratio_change_20": -0.40000000000000036
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.13,
+    "trust_ratio": -0.2394556192797824,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.090453650600182
+    "three_inst_ratio": 5.890544380720217,
+    "three_inst_ratio_change_20": -0.1999092698799645
   },
   {
     "date": "2026-04-06",
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.13,
+    "trust_ratio": -0.2793648891597461,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.890453650600181
+    "three_inst_ratio": 5.850635110840254,
+    "three_inst_ratio_change_20": -0.039818539759926885
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.69,
+    "trust_ratio": -0.2793648891597461,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.410635110840254,
+    "three_inst_ratio_change_20": -0.47990926987996296
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.2793648891597461,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.350635110840254,
-    "three_inst_ratio_change_20": 5.350635110840254
+    "three_inst_ratio_change_20": -0.5
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.2793648891597461,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.110635110840254,
-    "three_inst_ratio_change_20": 5.110635110840254
+    "three_inst_ratio_change_20": -0.3000000000000007
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2104",
     "name": "國際中橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": -0.3591834289196736,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.020635110840254
+    "three_inst_ratio": 5.2908165710803265,
+    "three_inst_ratio_change_20": 0.2701814602400727
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.3591834289196736,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.280816571080326,
-    "three_inst_ratio_change_20": 5.280816571080326
+    "three_inst_ratio_change_20": -0.010000000000000675
   },
   {
     "date": "2026-07-21",

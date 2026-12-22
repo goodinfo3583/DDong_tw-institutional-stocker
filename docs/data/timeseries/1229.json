@@ -785,11 +785,11 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.72,
+    "trust_ratio": -0.0027537351391483814,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.65752466739433
+    "three_inst_ratio": 9.717246264860853,
+    "three_inst_ratio_change_20": 0.05972159746652217
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.74,
+    "trust_ratio": 0.018404857405262508,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.627524667394331
+    "three_inst_ratio": 9.758404857405262,
+    "three_inst_ratio_change_20": 0.13088019001093087
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.01801509385839178,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.658015093858392,
-    "three_inst_ratio_change_20": 9.658015093858392
+    "three_inst_ratio_change_20": -0.05923117100246067
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.018404857405262508,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.678404857405262,
-    "three_inst_ratio_change_20": 9.678404857405262
+    "three_inst_ratio_change_20": -0.08000000000000007
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.48,
+    "trust_ratio": 0.039285047416194305,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.647903732845
+    "three_inst_ratio": 9.519285047416195,
+    "three_inst_ratio_change_20": -0.12861868542880472
   },
   {
     "date": "2026-02-18",
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.48,
+    "trust_ratio": 0.06005387641373447,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.627903732844999
+    "three_inst_ratio": 9.540053876413735,
+    "three_inst_ratio_change_20": -0.08784985643126397
   },
   {
     "date": "2026-02-19",
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.48,
+    "trust_ratio": 0.08082270541127463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.667903732845
+    "three_inst_ratio": 9.560822705411274,
+    "three_inst_ratio_change_20": -0.1070810274337255
   },
   {
     "date": "2026-02-20",
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.48,
+    "trust_ratio": 0.1015915344088148,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.668293496391872
+    "three_inst_ratio": 9.581591534408815,
+    "three_inst_ratio_change_20": -0.08670196198305646
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.10292786656951441,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.452927866569514,
-    "three_inst_ratio_change_20": 9.452927866569514
+    "three_inst_ratio_change_20": -0.06635718084668163
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.10292786656951441,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.442927866569514,
-    "three_inst_ratio_change_20": 9.442927866569514
+    "three_inst_ratio_change_20": -0.09712600984422082
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.10252178863418182,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.412521788634182,
-    "three_inst_ratio_change_20": 9.412521788634182
+    "three_inst_ratio_change_20": -0.14830091677709234
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.10252178863418182,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.442521788634181,
-    "three_inst_ratio_change_20": 9.442521788634181
+    "three_inst_ratio_change_20": -0.13906974577463416
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.45,
+    "trust_ratio": 0.12356902016520109,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.560923368328465
+    "three_inst_ratio": 9.5735690201652,
+    "three_inst_ratio_change_20": 0.012645651836734828
   },
   {
     "date": "2026-04-06",
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.45,
+    "trust_ratio": 0.14433784916274123,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.540923368328464
+    "three_inst_ratio": 9.594337849162741,
+    "three_inst_ratio_change_20": 0.053414480834277356
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.28,
+    "trust_ratio": 0.14456057118952453,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.424560571189524,
+    "three_inst_ratio_change_20": -0.14900844897567644
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.14456057118952453,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.504560571189524,
-    "three_inst_ratio_change_20": 9.504560571189524
+    "three_inst_ratio_change_20": -0.08977727797321755
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.15174335655328505,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.111743356553285,
-    "three_inst_ratio_change_20": 9.111743356553285
+    "three_inst_ratio_change_20": -0.31281721463623846
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1229",
     "name": "聯華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.94,
+    "trust_ratio": 0.19392640730147662,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.14179903705998
+    "three_inst_ratio": 9.133926407301477,
+    "three_inst_ratio_change_20": -0.00787262975850389
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.2768346817715498,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.01683468177155,
-    "three_inst_ratio_change_20": 9.01683468177155
+    "three_inst_ratio_change_20": -0.1170917255299262
   },
   {
     "date": "2026-07-21",

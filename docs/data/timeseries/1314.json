@@ -785,11 +785,11 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 5.204961708748029e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.910005204961708
+    "three_inst_ratio": 9.400005204961708,
+    "three_inst_ratio_change_20": -0.5099999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.45,
+    "trust_ratio": 0.001062049978713424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.490005204961708
+    "three_inst_ratio": 9.451062049978713,
+    "three_inst_ratio_change_20": -0.038943154982995054
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.001062049978713424,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.631062049978715,
-    "three_inst_ratio_change_20": 10.631062049978715
+    "three_inst_ratio_change_20": 1.2310568450170063
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.001062049978713424,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.981062049978714,
-    "three_inst_ratio_change_20": 10.981062049978714
+    "three_inst_ratio_change_20": 1.5300000000000011
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.86,
+    "trust_ratio": 0.0021188949957181,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.391062049978714
+    "three_inst_ratio": 10.862118894995717,
+    "three_inst_ratio_change_20": 0.47105684501700296
   },
   {
     "date": "2026-02-18",
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.86,
+    "trust_ratio": 0.0031757400127227758,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.261062049978714
+    "three_inst_ratio": 10.863175740012721,
+    "three_inst_ratio_change_20": 0.6021136900340078
   },
   {
     "date": "2026-02-19",
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.731062049978714
+    "foreign_ratio": 10.86,
+    "trust_ratio": 0.020666525044150164,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 10.881723370061154,
+    "three_inst_ratio_change_20": 0.15066132008244004
   },
   {
     "date": "2026-02-20",
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.511062049978714
+    "foreign_ratio": 10.86,
+    "trust_ratio": 0.021723370061154837,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 10.882780215078158,
+    "three_inst_ratio_change_20": 0.3717181650994448
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.021723370061154837,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 9.442780215078159,
-    "three_inst_ratio_change_20": 9.442780215078159
+    "three_inst_ratio_change_20": -1.4193386799175585
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.021723370061154837,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 9.352780215078159,
-    "three_inst_ratio_change_20": 9.352780215078159
+    "three_inst_ratio_change_20": -1.5103955249345624
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.023453742407496595,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 9.204510587424501,
-    "three_inst_ratio_change_20": 9.204510587424501
+    "three_inst_ratio_change_20": -1.6772127826366532
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.023453742407496595,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 8.674510587424502,
-    "three_inst_ratio_change_20": 8.674510587424502
+    "three_inst_ratio_change_20": -2.2082696276536566
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.722780215078158
+    "foreign_ratio": 8.99,
+    "trust_ratio": 0.02451058742450127,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 9.015567432441506,
+    "three_inst_ratio_change_20": -2.7072127826366525
   },
   {
     "date": "2026-04-06",
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.642780215078158
+    "foreign_ratio": 8.99,
+    "trust_ratio": 0.02556743244150595,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 9.01662427745851,
+    "three_inst_ratio_change_20": -2.6261559376196484
   },
   {
     "date": "2026-04-07",
@@ -1731,11 +1731,11 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.014510587424502
+    "foreign_ratio": 8.83,
+    "trust_ratio": 0.02556743244150595,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 8.85662427745851,
+    "three_inst_ratio_change_20": -0.15788630996599196
   },
   {
     "date": "2026-05-04",
@@ -1746,7 +1746,7 @@
     "trust_ratio": 0.02556743244150595,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 8.75662427745851,
-    "three_inst_ratio_change_20": 8.75662427745851
+    "three_inst_ratio_change_20": -0.2589431549829957
   },
   {
     "date": "2026-05-05",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.02556743244150595,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 8.85662427745851,
-    "three_inst_ratio_change_20": 8.85662427745851
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-05-06",
@@ -1955,7 +1955,7 @@
     "trust_ratio": 0.02556743244150595,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 8.82662427745851,
-    "three_inst_ratio_change_20": 8.82662427745851
+    "three_inst_ratio_change_20": -0.02999999999999936
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "1314",
     "name": "中石化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.75662427745851
+    "foreign_ratio": 8.97,
+    "trust_ratio": 0.0276811224755153,
+    "dealer_ratio": 0.001056845017004676,
+    "three_inst_ratio": 8.99873796749252,
+    "three_inst_ratio_change_20": 0.24211369003401018
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": 0.0276811224755153,
     "dealer_ratio": 0.001056845017004676,
     "three_inst_ratio": 9.99873796749252,
-    "three_inst_ratio_change_20": 9.99873796749252
+    "three_inst_ratio_change_20": 1.0
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "00936",
     "name": "台新永續高息中小",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.87
+    "three_inst_ratio": 1.06,
+    "three_inst_ratio_change_20": 0.19000000000000006
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00936",
     "name": "台新永續高息中小",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.07
+    "three_inst_ratio": 1.66,
+    "three_inst_ratio_change_20": 0.5899999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.58,
-    "three_inst_ratio_change_20": 1.58
+    "three_inst_ratio_change_20": 0.52
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.16,
-    "three_inst_ratio_change_20": 2.16
+    "three_inst_ratio_change_20": 0.5000000000000002
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00936",
     "name": "台新永續高息中小",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 6.24,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.28
+    "three_inst_ratio": 6.24,
+    "three_inst_ratio_change_20": 4.96
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.73,
-    "three_inst_ratio_change_20": 9.73
+    "three_inst_ratio_change_20": 3.49
   },
   {
     "date": "2026-06-01",

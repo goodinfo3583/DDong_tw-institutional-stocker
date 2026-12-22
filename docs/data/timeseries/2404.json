@@ -785,11 +785,11 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.76,
+    "trust_ratio": 3.8718043165845706,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.904942723127505
+    "three_inst_ratio": 35.63180431658457,
+    "three_inst_ratio_change_20": -1.2731384065429339
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.77,
+    "trust_ratio": 2.7831150104715072,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.686971438583825
+    "three_inst_ratio": 35.55311501047151,
+    "three_inst_ratio_change_20": -1.133856428112317
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.4725728759936856,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.95257287599368,
-    "three_inst_ratio_change_20": 35.95257287599368
+    "three_inst_ratio_change_20": 0.3207685594091103
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.9730175502594625,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.23301755025946,
-    "three_inst_ratio_change_20": 34.23301755025946
+    "three_inst_ratio_change_20": -1.3200974602120468
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.62,
+    "trust_ratio": 1.4545180902394352,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.3722693990952
+    "three_inst_ratio": 33.07451809023944,
+    "three_inst_ratio_change_20": -3.2977513088557657
   },
   {
     "date": "2026-02-18",
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.62,
+    "trust_ratio": 1.388406445868536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.73625398672892
+    "three_inst_ratio": 33.00840644586854,
+    "three_inst_ratio_change_20": -2.727847540860381
   },
   {
     "date": "2026-02-19",
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.62,
+    "trust_ratio": 1.3222948014976366,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.872830130358835
+    "three_inst_ratio": 32.94229480149764,
+    "three_inst_ratio_change_20": -2.930535328861197
   },
   {
     "date": "2026-02-20",
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.62,
+    "trust_ratio": 1.256183157126737,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.80280387091863
+    "three_inst_ratio": 32.87618315712674,
+    "three_inst_ratio_change_20": -2.926620713791891
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.556398232997352,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.16639823299735,
-    "three_inst_ratio_change_20": 32.16639823299735
+    "three_inst_ratio_change_20": -0.9081198572420845
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.319760521796752,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.35976052179675,
-    "three_inst_ratio_change_20": 31.35976052179675
+    "three_inst_ratio_change_20": -1.6486459240717863
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.2480577212161994,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.8480577212162,
-    "three_inst_ratio_change_20": 30.8480577212162
+    "three_inst_ratio_change_20": -2.094237080281438
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.2769159786796873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.606915978679687,
-    "three_inst_ratio_change_20": 30.606915978679687
+    "three_inst_ratio_change_20": -2.269267178447052
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.16,
+    "trust_ratio": 0.2745427700310963,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.802587522451326
+    "three_inst_ratio": 27.434542770031097,
+    "three_inst_ratio_change_20": -8.368044752420229
   },
   {
     "date": "2026-04-06",
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.16,
+    "trust_ratio": 0.2084311256601969,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.95126244844223
+    "three_inst_ratio": 27.368431125660198,
+    "three_inst_ratio_change_20": -8.582831322782031
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.65,
+    "trust_ratio": -1.3400630929657011,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 24.3099369070343,
+    "three_inst_ratio_change_20": -3.1246058629967983
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.3956808255316957,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.274319174468307,
-    "three_inst_ratio_change_20": 24.274319174468307
+    "three_inst_ratio_change_20": -3.0941119511918913
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.249011103597587,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.640988896402412,
-    "three_inst_ratio_change_20": 30.640988896402412
+    "three_inst_ratio_change_20": 6.331051989368113
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2404",
     "name": "漢唐",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 35.53,
+    "trust_ratio": -5.04125424325259,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.620626480343347
+    "three_inst_ratio": 30.488745756747413,
+    "three_inst_ratio_change_20": 1.868119276404066
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -5.462952089132685,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.437047910867314,
-    "three_inst_ratio_change_20": 32.437047910867314
+    "three_inst_ratio_change_20": 1.9483021541199008
   },
   {
     "date": "2026-07-21",

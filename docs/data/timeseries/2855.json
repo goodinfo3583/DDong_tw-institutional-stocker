@@ -785,11 +785,11 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.16,
+    "trust_ratio": 0.30884677689294626,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.850301288596194
+    "three_inst_ratio": 10.468846776892946,
+    "three_inst_ratio_change_20": -0.3814545117032484
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.94,
+    "trust_ratio": 0.3075978809778189,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.071416462240826
+    "three_inst_ratio": 10.247597880977818,
+    "three_inst_ratio_change_20": -0.8238185812630086
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.16341284757636618,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.513412847576365,
-    "three_inst_ratio_change_20": 11.513412847576365
+    "three_inst_ratio_change_20": 1.0445660706834197
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.12938043388914586,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.839380433889147,
-    "three_inst_ratio_change_20": 11.839380433889147
+    "three_inst_ratio_change_20": 1.5917825529113294
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.29,
+    "trust_ratio": 0.17128089184166848,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.22761554633578
+    "three_inst_ratio": 11.461280891841668,
+    "three_inst_ratio_change_20": 0.23366534550588725
   },
   {
     "date": "2026-02-18",
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.29,
+    "trust_ratio": 0.17128089184166848,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.36299463144981
+    "three_inst_ratio": 11.461280891841668,
+    "three_inst_ratio_change_20": 0.09828626039185728
   },
   {
     "date": "2026-02-19",
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.29,
+    "trust_ratio": 0.17128089184166848,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.413253243311818
+    "three_inst_ratio": 11.461280891841668,
+    "three_inst_ratio_change_20": 0.04802764852984964
   },
   {
     "date": "2026-02-20",
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.29,
+    "trust_ratio": 0.17128089184166848,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.336161034632534
+    "three_inst_ratio": 11.461280891841668,
+    "three_inst_ratio_change_20": 0.12511985720913366
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3318889065270459,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.141888906527047,
-    "three_inst_ratio_change_20": 13.141888906527047
+    "three_inst_ratio_change_20": 1.6806080146853795
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.33176401693553315,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.091764016935533,
-    "three_inst_ratio_change_20": 13.091764016935533
+    "three_inst_ratio_change_20": 1.6304831250938658
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.33240744811100675,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.082407448111006,
-    "three_inst_ratio_change_20": 13.082407448111006
+    "three_inst_ratio_change_20": 1.6211265562693384
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.3321576689279813,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.172157668927982,
-    "three_inst_ratio_change_20": 13.172157668927982
+    "three_inst_ratio_change_20": 1.7108767770863142
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.07,
+    "trust_ratio": 0.3321576689279813,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.014661743491493
+    "three_inst_ratio": 13.402157668927982,
+    "three_inst_ratio_change_20": 1.3874959254364896
   },
   {
     "date": "2026-04-06",
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.07,
+    "trust_ratio": 0.3321576689279813,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.044661743491494
+    "three_inst_ratio": 13.402157668927982,
+    "three_inst_ratio_change_20": 1.3574959254364884
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.15,
+    "trust_ratio": 0.36422506978234026,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.514225069782341,
+    "three_inst_ratio_change_20": 1.1120674008543592
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.4032099802209981,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.613209980220999,
-    "three_inst_ratio_change_20": 14.613209980220999
+    "three_inst_ratio_change_20": 1.2110523112930167
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.4921493534792433,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.402149353479244,
-    "three_inst_ratio_change_20": 14.402149353479244
+    "three_inst_ratio_change_20": -0.11207571630309765
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2855",
     "name": "統一證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.09,
+    "trust_ratio": 4.422665772851843,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.943124179185796
+    "three_inst_ratio": 12.512665772851843,
+    "three_inst_ratio_change_20": -1.430458406333953
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.8182451863658,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.618245186365801,
-    "three_inst_ratio_change_20": 12.618245186365801
+    "three_inst_ratio_change_20": 0.10557941351395783
   },
   {
     "date": "2026-07-21",

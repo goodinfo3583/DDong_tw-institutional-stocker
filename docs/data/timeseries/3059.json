@@ -785,11 +785,11 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.48,
+    "trust_ratio": 0.29683439301638503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.039438203481442
+    "three_inst_ratio": 14.776834393016385,
+    "three_inst_ratio_change_20": -1.2626038104650572
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.32,
+    "trust_ratio": 0.29683439301638503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.109438203481442
+    "three_inst_ratio": 14.616834393016385,
+    "three_inst_ratio_change_20": -1.4926038104650576
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.29553248778385705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.285532487783858,
-    "three_inst_ratio_change_20": 11.285532487783858
+    "three_inst_ratio_change_20": -3.491301905232527
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.29520701147572503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.915207011475724,
-    "three_inst_ratio_change_20": 9.915207011475724
+    "three_inst_ratio_change_20": -4.701627381540661
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.54,
+    "trust_ratio": 0.2948815351675931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.725532487783857
+    "three_inst_ratio": 9.834881535167593,
+    "three_inst_ratio_change_20": -4.890650952616264
   },
   {
     "date": "2026-02-18",
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.54,
+    "trust_ratio": 0.2948815351675931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.625532487783858
+    "three_inst_ratio": 9.834881535167593,
+    "three_inst_ratio_change_20": -4.790650952616264
   },
   {
     "date": "2026-02-19",
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.54,
+    "trust_ratio": 0.2948815351675931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.725532487783857
+    "three_inst_ratio": 9.834881535167593,
+    "three_inst_ratio_change_20": -4.890650952616264
   },
   {
     "date": "2026-02-20",
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.54,
+    "trust_ratio": 0.2948815351675931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.715532487783857
+    "three_inst_ratio": 9.834881535167593,
+    "three_inst_ratio_change_20": -4.880650952616264
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.29390510624319705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.753905106243199,
-    "three_inst_ratio_change_20": 9.753905106243199
+    "three_inst_ratio_change_20": -0.08097642892439438
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.29390510624319705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.653905106243197,
-    "three_inst_ratio_change_20": 9.653905106243197
+    "three_inst_ratio_change_20": -0.1809764289243958
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.29390510624319705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.843905106243199,
-    "three_inst_ratio_change_20": 9.843905106243199
+    "three_inst_ratio_change_20": 0.009023571075605474
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.29390510624319705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.833905106243197,
-    "three_inst_ratio_change_20": 9.833905106243197
+    "three_inst_ratio_change_20": -0.0009764289243960889
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.65,
+    "trust_ratio": 0.29342672866410296,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.903905106243197
+    "three_inst_ratio": 9.943426728664104,
+    "three_inst_ratio_change_20": 0.03952162242090651
   },
   {
     "date": "2026-04-06",
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.65,
+    "trust_ratio": 0.29342672866410296,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.883905106243198
+    "three_inst_ratio": 9.943426728664104,
+    "three_inst_ratio_change_20": 0.059521622420906084
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": 0.2927767808752213,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.272776780875223,
+    "three_inst_ratio_change_20": -0.6706499477888812
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.29245180698078044,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.422451806980781,
-    "three_inst_ratio_change_20": 9.422451806980781
+    "three_inst_ratio_change_20": -0.5209749216833224
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.2879162072462799,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.737916207246279,
-    "three_inst_ratio_change_20": 8.737916207246279
+    "three_inst_ratio_change_20": -0.5348605736289436
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3059",
     "name": "華晶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.72,
+    "trust_ratio": 0.2908411148740409,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.417252224669728
+    "three_inst_ratio": 7.010841114874041,
+    "three_inst_ratio_change_20": -1.4064111097956866
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.2898661456647872,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.029866145664787,
-    "three_inst_ratio_change_20": 8.029866145664787
+    "three_inst_ratio_change_20": 1.019025030790746
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.81,
+    "trust_ratio": 0.009206571000853736,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.844497957199684
+    "three_inst_ratio": 11.819206571000855,
+    "three_inst_ratio_change_20": -0.025291386198828647
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.83,
+    "trust_ratio": 0.009206571000853736,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.739206571000855
+    "three_inst_ratio": 11.839206571000854,
+    "three_inst_ratio_change_20": 0.09999999999999964
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.042696245379798194,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.342696245379798,
-    "three_inst_ratio_change_20": 12.342696245379798
+    "three_inst_ratio_change_20": 0.5234896743789434
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.042696245379798194,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.442696245379798,
-    "three_inst_ratio_change_20": 12.442696245379798
+    "three_inst_ratio_change_20": 0.6034896743789435
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.64,
+    "trust_ratio": 0.04257266724555855,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.299206571000854
+    "three_inst_ratio": 12.682572667245559,
+    "three_inst_ratio_change_20": 0.3833660962447052
   },
   {
     "date": "2026-02-18",
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.64,
+    "trust_ratio": 0.04257266724555855,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.399206571000855
+    "three_inst_ratio": 12.682572667245559,
+    "three_inst_ratio_change_20": 0.28336609624470377
   },
   {
     "date": "2026-02-19",
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.64,
+    "trust_ratio": 0.04257266724555855,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.602696245379798
+    "three_inst_ratio": 12.682572667245559,
+    "three_inst_ratio_change_20": 0.0798764218657606
   },
   {
     "date": "2026-02-20",
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.64,
+    "trust_ratio": 0.04257266724555855,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.462696245379798
+    "three_inst_ratio": 12.682572667245559,
+    "three_inst_ratio_change_20": 0.21987642186576117
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.0502345115684167,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.660234511568417,
-    "three_inst_ratio_change_20": 13.660234511568417
+    "three_inst_ratio_change_20": 0.9776618443228582
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.050296300635536514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.660296300635537,
-    "three_inst_ratio_change_20": 13.660296300635537
+    "three_inst_ratio_change_20": 0.9777236333899779
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.0502345115684167,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.640234511568417,
-    "three_inst_ratio_change_20": 13.640234511568417
+    "three_inst_ratio_change_20": 0.9576618443228586
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.05017272250129686,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.550172722501296,
-    "three_inst_ratio_change_20": 13.550172722501296
+    "three_inst_ratio_change_20": 0.8676000552557372
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.42,
+    "trust_ratio": 0.05048166783689599,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.07214014377572
+    "three_inst_ratio": 13.470481667836896,
+    "three_inst_ratio_change_20": 0.39834152406117695
   },
   {
     "date": "2026-04-06",
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.42,
+    "trust_ratio": 0.05048166783689599,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.96214014377572
+    "three_inst_ratio": 13.470481667836896,
+    "three_inst_ratio_change_20": 0.5083415240611764
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.61,
+    "trust_ratio": 0.018969243605785887,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 12.628969243605786,
+    "three_inst_ratio_change_20": -0.8415124242311105
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.018969243605785887,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.438969243605786,
-    "three_inst_ratio_change_20": 12.438969243605786
+    "three_inst_ratio_change_20": -1.03151242423111
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.048627995823301275,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.358627995823301,
-    "three_inst_ratio_change_20": 14.358627995823301
+    "three_inst_ratio_change_20": 1.7296587522175155
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1409",
     "name": "新纖",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.1,
+    "trust_ratio": 0.046959691011066035,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.78936946462874
+    "three_inst_ratio": 13.146959691011066,
+    "three_inst_ratio_change_20": -0.6424097736176737
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.17684031009693552,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.976840310096936,
-    "three_inst_ratio_change_20": 11.976840310096936
+    "three_inst_ratio_change_20": -1.1701193809141301
   },
   {
     "date": "2026-07-21",

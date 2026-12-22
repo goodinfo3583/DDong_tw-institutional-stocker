@@ -785,11 +785,11 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.14,
+    "trust_ratio": 0.3326083989558412,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.076718409420621
+    "three_inst_ratio": 13.472608398955842,
+    "three_inst_ratio_change_20": -1.6041100104647796
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.31,
+    "trust_ratio": 0.3326083989558412,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.906718409420622
+    "three_inst_ratio": 13.642608398955842,
+    "three_inst_ratio_change_20": -1.2641100104647798
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.935869238851426,
-    "three_inst_ratio_change_20": 12.935869238851426
+    "three_inst_ratio_change_20": -0.5367391601044158
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.875869238851426,
-    "three_inst_ratio_change_20": 11.875869238851426
+    "three_inst_ratio_change_20": -1.7667391601044162
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.31,
+    "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.732608398955842
+    "three_inst_ratio": 11.675869238851426,
+    "three_inst_ratio_change_20": -1.0567391601044154
   },
   {
     "date": "2026-02-18",
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.31,
+    "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.592608398955841
+    "three_inst_ratio": 11.675869238851426,
+    "three_inst_ratio_change_20": -0.9167391601044148
   },
   {
     "date": "2026-02-19",
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.31,
+    "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.575869238851427
+    "three_inst_ratio": 11.675869238851426,
+    "three_inst_ratio_change_20": -0.9000000000000004
   },
   {
     "date": "2026-02-20",
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.31,
+    "trust_ratio": 0.36586923885142536,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.315869238851425
+    "three_inst_ratio": 11.675869238851426,
+    "three_inst_ratio_change_20": -0.6399999999999988
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.02463735589233,
-    "three_inst_ratio_change_20": 12.02463735589233
+    "three_inst_ratio_change_20": 0.34876811704090294
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.794637355892329,
-    "three_inst_ratio_change_20": 11.794637355892329
+    "three_inst_ratio_change_20": 0.11876811704090251
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.68463735589233,
-    "three_inst_ratio_change_20": 11.68463735589233
+    "three_inst_ratio_change_20": 0.008768117040903078
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.454637355892329,
-    "three_inst_ratio_change_20": 11.454637355892329
+    "three_inst_ratio_change_20": -0.22123188295909735
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.95,
+    "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.895869238851425
+    "three_inst_ratio": 11.314637355892328,
+    "three_inst_ratio_change_20": -0.5812318829590968
   },
   {
     "date": "2026-04-06",
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.95,
+    "trust_ratio": 0.3646373558923296,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.745869238851427
+    "three_inst_ratio": 11.314637355892328,
+    "three_inst_ratio_change_20": -0.4312318829590982
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.6,
+    "trust_ratio": 0.3326083989558412,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 15.932608398955841,
+    "three_inst_ratio_change_20": 4.617971043063513
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.3326083989558412,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.78260839895584,
-    "three_inst_ratio_change_20": 13.78260839895584
+    "three_inst_ratio_change_20": 2.4679710430635122
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.3088954316373481,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.598895431637347,
-    "three_inst_ratio_change_20": 11.598895431637347
+    "three_inst_ratio_change_20": -4.333712967318494
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3605",
     "name": "宏致",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.09,
+    "trust_ratio": 0.3091058443151437,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.788895431637348
+    "three_inst_ratio": 12.399105844315143,
+    "three_inst_ratio_change_20": 1.6102104126777945
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.3091058443151437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.289105844315145,
-    "three_inst_ratio_change_20": 16.289105844315145
+    "three_inst_ratio_change_20": 3.8900000000000023
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.59,
+    "trust_ratio": -6.088017349538368,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.136842531091428
+    "three_inst_ratio": 6.501982650461632,
+    "three_inst_ratio_change_20": -2.6348598806297963
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.71,
+    "trust_ratio": -6.117878522484258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.102084432105546
+    "three_inst_ratio": 6.592121477515743,
+    "three_inst_ratio_change_20": -2.5099629545898026
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -6.754627017460632,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.505372982539368,
-    "three_inst_ratio_change_20": 5.505372982539368
+    "three_inst_ratio_change_20": -0.9966096679222645
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -6.756595886006514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.863404113993485,
-    "three_inst_ratio_change_20": 4.863404113993485
+    "three_inst_ratio_change_20": -1.7287173635222581
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.11,
+    "trust_ratio": -6.756595886006514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.409924933605242
+    "three_inst_ratio": 5.353404113993485,
+    "three_inst_ratio_change_20": -0.056520819611757034
   },
   {
     "date": "2026-02-18",
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.11,
+    "trust_ratio": -6.756595886006514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.289112986819361
+    "three_inst_ratio": 5.353404113993485,
+    "three_inst_ratio_change_20": 0.06429112717412444
   },
   {
     "date": "2026-02-19",
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.11,
+    "trust_ratio": -6.756595886006514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.381262757960541
+    "three_inst_ratio": 5.353404113993485,
+    "three_inst_ratio_change_20": -0.02785864396705584
   },
   {
     "date": "2026-02-20",
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.11,
+    "trust_ratio": -6.756595886006514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.5453729825393685
+    "three_inst_ratio": 5.353404113993485,
+    "three_inst_ratio_change_20": -0.19196886854588335
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -6.745274891867689,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.174725108132311,
-    "three_inst_ratio_change_20": 6.174725108132311
+    "three_inst_ratio_change_20": 0.8213209941388255
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -6.745931181382983,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.124068818617016,
-    "three_inst_ratio_change_20": 6.124068818617016
+    "three_inst_ratio_change_20": 0.7706647046235311
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -6.746108543624491,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.2438914563755095,
-    "three_inst_ratio_change_20": 6.2438914563755095
+    "three_inst_ratio_change_20": 0.8904873423820243
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -6.746108543624491,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.043891456375508,
-    "three_inst_ratio_change_20": 6.043891456375508
+    "three_inst_ratio_change_20": 0.6904873423820233
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.77,
+    "trust_ratio": -6.746108543624491,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.431927462584072
+    "three_inst_ratio": 6.023891456375509,
+    "three_inst_ratio_change_20": 0.5919639937914365
   },
   {
     "date": "2026-04-06",
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.77,
+    "trust_ratio": -6.746108543624491,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.611927462584072
+    "three_inst_ratio": 6.023891456375509,
+    "three_inst_ratio_change_20": 0.4119639937914368
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.06,
+    "trust_ratio": -6.753491800671552,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.306508199328449,
+    "three_inst_ratio_change_20": -0.71738325704706
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -6.754148090186845,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.245851909813155,
-    "three_inst_ratio_change_20": 5.245851909813155
+    "three_inst_ratio_change_20": -0.7780395465623542
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -6.761039130097435,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.108960869902564,
-    "three_inst_ratio_change_20": 5.108960869902564
+    "three_inst_ratio_change_20": -0.19754732942588493
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2520",
     "name": "冠德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.2,
+    "trust_ratio": -6.763992432916259,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.411750100342564
+    "three_inst_ratio": 5.43600756708374,
+    "three_inst_ratio_change_20": 0.024257466741175904
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -6.789751796391559,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.640248203608441,
-    "three_inst_ratio_change_20": 5.640248203608441
+    "three_inst_ratio_change_20": 0.20424063652470092
   },
   {
     "date": "2026-07-21",

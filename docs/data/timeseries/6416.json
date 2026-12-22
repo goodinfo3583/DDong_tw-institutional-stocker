@@ -785,11 +785,11 @@
     "code": "6416",
     "name": "瑞祺電通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.97
+    "three_inst_ratio": 3.4,
+    "three_inst_ratio_change_20": 0.4299999999999997
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6416",
     "name": "瑞祺電通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.65,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.03
+    "three_inst_ratio": 3.65,
+    "three_inst_ratio_change_20": 0.6200000000000001
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.24,
-    "three_inst_ratio_change_20": 3.24
+    "three_inst_ratio_change_20": -0.1599999999999997
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.2,
-    "three_inst_ratio_change_20": 3.2
+    "three_inst_ratio_change_20": -0.44999999999999973
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6416",
     "name": "瑞祺電通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.79,
+    "trust_ratio": -0.002072299813792955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.4088779587192426
+    "three_inst_ratio": 3.787927700186207,
+    "three_inst_ratio_change_20": 0.37904974146696446
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.002072299813792955,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.657927700186208,
-    "three_inst_ratio_change_20": 4.657927700186208
+    "three_inst_ratio_change_20": 0.8700000000000006
   },
   {
     "date": "2026-06-01",

@@ -785,11 +785,11 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.63,
+    "trust_ratio": -0.44970059880239516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.5203592814371256
+    "three_inst_ratio": 3.1802994011976047,
+    "three_inst_ratio_change_20": -0.34005988023952094
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.73,
+    "trust_ratio": -0.44970059880239516,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3897604790419162
+    "three_inst_ratio": 3.2802994011976048,
+    "three_inst_ratio_change_20": -0.10946107784431147
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.44970059880239516,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0002994011976047,
-    "three_inst_ratio_change_20": 1.0002994011976047
+    "three_inst_ratio_change_20": -2.1799999999999997
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.44970059880239516,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2002994011976047,
-    "three_inst_ratio_change_20": 1.2002994011976047
+    "three_inst_ratio_change_20": -2.08
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.1,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7502994011976047
+    "three_inst_ratio": 1.6532934131736527,
+    "three_inst_ratio_change_20": 0.902994011976048
   },
   {
     "date": "2026-02-18",
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.1,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9502994011976047
+    "three_inst_ratio": 1.6532934131736527,
+    "three_inst_ratio_change_20": 0.702994011976048
   },
   {
     "date": "2026-02-19",
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.1,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2102994011976047
+    "three_inst_ratio": 1.6532934131736527,
+    "three_inst_ratio_change_20": 0.44299401197604804
   },
   {
     "date": "2026-02-20",
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.1,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2202994011976047
+    "three_inst_ratio": 1.6532934131736527,
+    "three_inst_ratio_change_20": 0.43299401197604803
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8032934131736527,
-    "three_inst_ratio_change_20": 1.8032934131736527
+    "three_inst_ratio_change_20": 0.1499999999999999
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8332934131736525,
-    "three_inst_ratio_change_20": 1.8332934131736525
+    "three_inst_ratio_change_20": 0.17999999999999972
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9032934131736527,
-    "three_inst_ratio_change_20": 1.9032934131736527
+    "three_inst_ratio_change_20": 0.25
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7732934131736529,
-    "three_inst_ratio_change_20": 1.7732934131736529
+    "three_inst_ratio_change_20": 0.1200000000000001
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9432934131736528
+    "three_inst_ratio": 2.0932934131736527,
+    "three_inst_ratio_change_20": 0.1499999999999999
   },
   {
     "date": "2026-04-06",
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9432934131736528
+    "three_inst_ratio": 2.0932934131736527,
+    "three_inst_ratio_change_20": 0.1499999999999999
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.59,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.1432934131736525,
+    "three_inst_ratio_change_20": 0.04999999999999982
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5532934131736527,
-    "three_inst_ratio_change_20": 1.5532934131736527
+    "three_inst_ratio_change_20": -0.54
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.1032934131736525,
-    "three_inst_ratio_change_20": 2.1032934131736525
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3051",
     "name": "力特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.99,
+    "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3932934131736525
+    "three_inst_ratio": 2.543293413173653,
+    "three_inst_ratio_change_20": 0.15000000000000036
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.44670658682634734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3032934131736527,
-    "three_inst_ratio_change_20": 2.3032934131736527
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-07-21",

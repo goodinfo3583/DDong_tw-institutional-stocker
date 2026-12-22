@@ -279,11 +279,11 @@
     "code": "2072",
     "name": "世紀風電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.52,
+    "trust_ratio": 0.35104166666666664,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.23
+    "three_inst_ratio": 1.8710416666666667,
+    "three_inst_ratio_change_20": 1.6410416666666667
   },
   {
     "date": "2026-05-04",
@@ -503,7 +503,7 @@
     "trust_ratio": 0.4291666666666667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.2491666666666665,
-    "three_inst_ratio_change_20": 2.2491666666666665
+    "three_inst_ratio_change_20": 0.3781249999999998
   },
   {
     "date": "2026-06-01",

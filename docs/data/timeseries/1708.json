@@ -785,11 +785,11 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.71,
+    "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.097349149945998
+    "three_inst_ratio": 9.747349149945999,
+    "three_inst_ratio_change_20": -0.34999999999999964
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.8,
+    "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.617349149945998
+    "three_inst_ratio": 9.837349149945998,
+    "three_inst_ratio_change_20": 0.22000000000000064
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.540682262263394,
-    "three_inst_ratio_change_20": 10.540682262263394
+    "three_inst_ratio_change_20": 0.793333112317395
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.100682262263392,
-    "three_inst_ratio_change_20": 11.100682262263392
+    "three_inst_ratio_change_20": 1.2633331123173939
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.14,
+    "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.457349149945998
+    "three_inst_ratio": 12.210682262263393,
+    "three_inst_ratio_change_20": 1.7533331123173959
   },
   {
     "date": "2026-02-18",
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.14,
+    "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.847349149945998
+    "three_inst_ratio": 12.210682262263393,
+    "three_inst_ratio_change_20": 1.3633331123173953
   },
   {
     "date": "2026-02-19",
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.14,
+    "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.810682262263393
+    "three_inst_ratio": 12.210682262263393,
+    "three_inst_ratio_change_20": 1.4000000000000004
   },
   {
     "date": "2026-02-20",
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.14,
+    "trust_ratio": 0.0706822622633936,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.660682262263393
+    "three_inst_ratio": 12.210682262263393,
+    "three_inst_ratio_change_20": 1.5500000000000007
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.069477450974813,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.059477450974812,
-    "three_inst_ratio_change_20": 15.059477450974812
+    "three_inst_ratio_change_20": 2.848795188711419
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.069477450974813,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.419477450974814,
-    "three_inst_ratio_change_20": 16.419477450974814
+    "three_inst_ratio_change_20": 4.20879518871142
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.06907584721195283,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.509075847211953,
-    "three_inst_ratio_change_20": 16.509075847211953
+    "three_inst_ratio_change_20": 4.29839358494856
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.06907584721195283,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.839075847211953,
-    "three_inst_ratio_change_20": 14.839075847211953
+    "three_inst_ratio_change_20": 2.62839358494856
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.91,
+    "trust_ratio": 0.06907584721195283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.370280658500533
+    "three_inst_ratio": 13.979075847211954,
+    "three_inst_ratio_change_20": 0.6087951887114205
   },
   {
     "date": "2026-04-06",
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.91,
+    "trust_ratio": 0.06907584721195283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.920280658500532
+    "three_inst_ratio": 13.979075847211954,
+    "three_inst_ratio_change_20": 1.0587951887114215
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.05,
+    "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 16.087349149946,
+    "three_inst_ratio_change_20": 2.1082733027340463
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.367349149945998,
-    "three_inst_ratio_change_20": 15.367349149945998
+    "three_inst_ratio_change_20": 1.388273302734044
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.237349149945997,
-    "three_inst_ratio_change_20": 15.237349149945997
+    "three_inst_ratio_change_20": -0.8500000000000032
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1708",
     "name": "東鹼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.03,
+    "trust_ratio": 0.03734914994599775,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.007349149946
+    "three_inst_ratio": 17.067349149946,
+    "three_inst_ratio_change_20": 1.0600000000000023
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.1317260342181426,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.891726034218143,
-    "three_inst_ratio_change_20": 10.891726034218143
+    "three_inst_ratio_change_20": -6.175623115727857
   },
   {
     "date": "2026-07-21",

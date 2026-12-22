@@ -785,11 +785,11 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.61,
+    "trust_ratio": 0.005598469882281563,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.77850924507781
+    "three_inst_ratio": 41.61559846988228,
+    "three_inst_ratio_change_20": -0.16291077519552744
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.65,
+    "trust_ratio": 0.005356151916716611,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.75790437504162
+    "three_inst_ratio": 41.65535615191671,
+    "three_inst_ratio_change_20": -0.10254822312490575
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.031508364594200644,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.4215083645942,
-    "three_inst_ratio_change_20": 41.4215083645942
+    "three_inst_ratio_change_20": -0.19409010528807613
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.02934637040983182,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.43934637040983,
-    "three_inst_ratio_change_20": 41.43934637040983
+    "three_inst_ratio_change_20": -0.21600978150688377
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.46,
+    "trust_ratio": 0.027523991328346393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.45098850931907
+    "three_inst_ratio": 41.487523991328345,
+    "three_inst_ratio_change_20": 0.03653548200927759
   },
   {
     "date": "2026-02-18",
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.46,
+    "trust_ratio": 0.027523991328346393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.43062521734627
+    "three_inst_ratio": 41.487523991328345,
+    "three_inst_ratio_change_20": 0.05689877398207699
   },
   {
     "date": "2026-02-19",
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.46,
+    "trust_ratio": 0.027523991328346393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.44332149489837
+    "three_inst_ratio": 41.487523991328345,
+    "three_inst_ratio_change_20": 0.04420249642997476
   },
   {
     "date": "2026-02-20",
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.46,
+    "trust_ratio": 0.027523991328346393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.43198893106331
+    "three_inst_ratio": 41.487523991328345,
+    "three_inst_ratio_change_20": 0.05553506026503641
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.020547823577723025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.71054782357772,
-    "three_inst_ratio_change_20": 41.71054782357772
+    "three_inst_ratio_change_20": 0.22302383224937472
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.020547823577723025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.66054782357772,
-    "three_inst_ratio_change_20": 41.66054782357772
+    "three_inst_ratio_change_20": 0.17302383224937756
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.020547823577723025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.67054782357772,
-    "three_inst_ratio_change_20": 41.67054782357772
+    "three_inst_ratio_change_20": 0.18302383224937557
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.020547823577723025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.650547823577725,
-    "three_inst_ratio_change_20": 41.650547823577725
+    "three_inst_ratio_change_20": 0.16302383224937955
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.61,
+    "trust_ratio": 0.020308465220897798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.79273941384949
+    "three_inst_ratio": 41.6303084652209,
+    "three_inst_ratio_change_20": -0.16243094862858953
   },
   {
     "date": "2026-04-06",
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.61,
+    "trust_ratio": 0.020308465220897798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.742739413849485
+    "three_inst_ratio": 41.6303084652209,
+    "three_inst_ratio_change_20": -0.11243094862858527
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.38,
+    "trust_ratio": -0.020237064660051943,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 42.35976293533995,
+    "three_inst_ratio_change_20": 0.7294544701190517
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0213132523880343,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.378686747611965,
-    "three_inst_ratio_change_20": 42.378686747611965
+    "three_inst_ratio_change_20": 0.7483782823910659
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.027159219551175336,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 42.22284078044883,
-    "three_inst_ratio_change_20": 42.22284078044883
+    "three_inst_ratio_change_20": -0.13692215489112414
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2527",
     "name": "宏璟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.04,
+    "trust_ratio": -0.028237996936804958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.003649493536955
+    "three_inst_ratio": 42.0117620030632,
+    "three_inst_ratio_change_20": 0.008112509526242206
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.030622701678838057,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 44.03937729832116,
-    "three_inst_ratio_change_20": 44.03937729832116
+    "three_inst_ratio_change_20": 2.0276152952579665
   },
   {
     "date": "2026-07-21",

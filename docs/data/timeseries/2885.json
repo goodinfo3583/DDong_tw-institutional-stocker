@@ -785,11 +785,11 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.96,
+    "trust_ratio": -0.23403912735496285,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.823029665199446
+    "three_inst_ratio": 25.72596087264504,
+    "three_inst_ratio_change_20": -0.09706879255440626
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.62,
+    "trust_ratio": -0.7914204433028437,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.867357873961158
+    "three_inst_ratio": 25.828579556697157,
+    "three_inst_ratio_change_20": -0.038778317264000606
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.5201194407149008,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.7398805592851,
-    "three_inst_ratio_change_20": 25.7398805592851
+    "three_inst_ratio_change_20": 0.013919686640061713
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.5855640725384126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.624435927461587,
-    "three_inst_ratio_change_20": 25.624435927461587
+    "three_inst_ratio_change_20": -0.2041436292355705
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -1.5465704971825243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.859904825920857
+    "three_inst_ratio": 25.323429502817476,
+    "three_inst_ratio_change_20": -0.5364753231033816
   },
   {
     "date": "2026-02-18",
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -1.5465704971825243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.82447641949732
+    "three_inst_ratio": 25.323429502817476,
+    "three_inst_ratio_change_20": -0.5010469166798437
   },
   {
     "date": "2026-02-19",
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -1.5465704971825243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.827279801224435
+    "three_inst_ratio": 25.323429502817476,
+    "three_inst_ratio_change_20": -0.5038502984069595
   },
   {
     "date": "2026-02-20",
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -1.5465704971825243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.78391403748599
+    "three_inst_ratio": 25.323429502817476,
+    "three_inst_ratio_change_20": -0.46048453466851313
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.4704606188817073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.739539381118295,
-    "three_inst_ratio_change_20": 24.739539381118295
+    "three_inst_ratio_change_20": -0.5838901216991808
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.470310594314577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.679689405685423,
-    "three_inst_ratio_change_20": 24.679689405685423
+    "three_inst_ratio_change_20": -0.6437400971320528
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.4850333677283507,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.664966632271646,
-    "three_inst_ratio_change_20": 24.664966632271646
+    "three_inst_ratio_change_20": -0.6584628705458293
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.4825614954492539,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.657438504550747,
-    "three_inst_ratio_change_20": 24.657438504550747
+    "three_inst_ratio_change_20": -0.6659909982667287
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.1,
+    "trust_ratio": -1.3813791664330892,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.065876613987342
+    "three_inst_ratio": 24.718620833566913,
+    "three_inst_ratio_change_20": -0.34725578042042926
   },
   {
     "date": "2026-04-06",
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.1,
+    "trust_ratio": -1.3813791664330892,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.003252579372045
+    "three_inst_ratio": 24.718620833566913,
+    "three_inst_ratio_change_20": -0.2846317458051324
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.14,
+    "trust_ratio": -1.449740650903035,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 24.690259349096966,
+    "three_inst_ratio_change_20": -0.02836148446994713
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.4557147866919657,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.664285213308034,
-    "three_inst_ratio_change_20": 24.664285213308034
+    "three_inst_ratio_change_20": -0.05433562025887895
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.1137567137225868,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.386243286277413,
-    "three_inst_ratio_change_20": 24.386243286277413
+    "three_inst_ratio_change_20": -0.30401606281955296
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2885",
     "name": "元大金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.73,
+    "trust_ratio": -2.4381846451102844,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.34456853340685
+    "three_inst_ratio": 24.291815354889717,
+    "three_inst_ratio_change_20": -0.05275317851713268
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.965498494888807,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.494501505111195,
-    "three_inst_ratio_change_20": 23.494501505111195
+    "three_inst_ratio_change_20": -0.7973138497785222
   },
   {
     "date": "2026-07-21",

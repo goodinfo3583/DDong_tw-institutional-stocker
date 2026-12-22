@@ -785,11 +785,11 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.01,
+    "trust_ratio": 1.3170127023230904,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.68531614263935
+    "three_inst_ratio": 18.327012702323092,
+    "three_inst_ratio_change_20": 0.6416965596837407
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.7,
+    "trust_ratio": 1.424104118480914,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.817884134343107
+    "three_inst_ratio": 18.124104118480915,
+    "three_inst_ratio_change_20": 0.30621998413780815
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.4230525098933804,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.26305250989338,
-    "three_inst_ratio_change_20": 18.26305250989338
+    "three_inst_ratio_change_20": -0.06396019242971107
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.44036185848048,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.40036185848048,
-    "three_inst_ratio_change_20": 18.40036185848048
+    "three_inst_ratio_change_20": 0.27625773999956493
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.14,
+    "trust_ratio": 1.4635637561596817,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.20608347597257
+    "three_inst_ratio": 18.603563756159684,
+    "three_inst_ratio_change_20": 0.39748028018711423
   },
   {
     "date": "2026-02-18",
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.14,
+    "trust_ratio": 1.4635637561596817,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.219144121718795
+    "three_inst_ratio": 18.603563756159684,
+    "three_inst_ratio_change_20": 0.38441963444088856
   },
   {
     "date": "2026-02-19",
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.14,
+    "trust_ratio": 1.4635637561596817,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.234861118950676
+    "three_inst_ratio": 18.603563756159684,
+    "three_inst_ratio_change_20": 0.3687026372090081
   },
   {
     "date": "2026-02-20",
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.14,
+    "trust_ratio": 1.4635637561596817,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.242842000571034
+    "three_inst_ratio": 18.603563756159684,
+    "three_inst_ratio_change_20": 0.3607217555886493
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.6886787708173145,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.718678770817316,
-    "three_inst_ratio_change_20": 18.718678770817316
+    "three_inst_ratio_change_20": 0.11511501465763274
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.6873063451571326,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.717306345157134,
-    "three_inst_ratio_change_20": 18.717306345157134
+    "three_inst_ratio_change_20": 0.11374258899745016
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.6576739147125124,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.72767391471251,
-    "three_inst_ratio_change_20": 18.72767391471251
+    "three_inst_ratio_change_20": 0.1241101585528277
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.6618414900156828,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.751841490015682,
-    "three_inst_ratio_change_20": 18.751841490015682
+    "three_inst_ratio_change_20": 0.1482777338559984
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.1,
+    "trust_ratio": 1.6798467518236655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.79890533627464
+    "three_inst_ratio": 18.779846751823666,
+    "three_inst_ratio_change_20": -0.01905858445097408
   },
   {
     "date": "2026-04-06",
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.1,
+    "trust_ratio": 1.6798467518236655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.793997466474497
+    "three_inst_ratio": 18.779846751823666,
+    "three_inst_ratio_change_20": -0.01415071465083173
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.49,
+    "trust_ratio": 1.1203906599093432,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.610390659909342,
+    "three_inst_ratio_change_20": -0.16945609191432354
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.1191116454197494,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.50911164541975,
-    "three_inst_ratio_change_20": 18.50911164541975
+    "three_inst_ratio_change_20": -0.2707351064039152
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.8530245951671798,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.98302459516718,
-    "three_inst_ratio_change_20": 17.98302459516718
+    "three_inst_ratio_change_20": -0.6273660647421622
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2880",
     "name": "華南金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.09,
+    "trust_ratio": 2.981612308045361,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.439183313983524
+    "three_inst_ratio": 18.07161230804536,
+    "three_inst_ratio_change_20": -0.3675710059381636
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.822293291663512,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.282293291663514,
-    "three_inst_ratio_change_20": 18.282293291663514
+    "three_inst_ratio_change_20": 0.21068098361815402
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "6715",
     "name": "嘉基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.57
+    "three_inst_ratio": 1.52,
+    "three_inst_ratio_change_20": -0.050000000000000044
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6715",
     "name": "嘉基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.56,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.54
+    "three_inst_ratio": 1.56,
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.69,
-    "three_inst_ratio_change_20": 1.69
+    "three_inst_ratio_change_20": 0.16999999999999993
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.74,
-    "three_inst_ratio_change_20": 1.74
+    "three_inst_ratio_change_20": 0.17999999999999994
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6715",
     "name": "嘉基",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.47,
+    "trust_ratio": 4.355368662766896,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.969361104252943
+    "three_inst_ratio": 5.825368662766896,
+    "three_inst_ratio_change_20": 0.8560075585139524
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 6.225720633201326,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.285720633201326,
-    "three_inst_ratio_change_20": 9.285720633201326
+    "three_inst_ratio_change_20": 3.46035197043443
   },
   {
     "date": "2026-06-01",

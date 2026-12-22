@@ -785,11 +785,11 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 15.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.46
+    "three_inst_ratio": 15.04,
+    "three_inst_ratio_change_20": 1.5799999999999983
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.45,
+    "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.0
+    "three_inst_ratio": 14.449736912961525,
+    "three_inst_ratio_change_20": 0.44973691296152474
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.739736912961526,
-    "three_inst_ratio_change_20": 15.739736912961526
+    "three_inst_ratio_change_20": 0.6997369129615265
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.209736912961526,
-    "three_inst_ratio_change_20": 14.209736912961526
+    "three_inst_ratio_change_20": -0.23999999999999844
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.67,
+    "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.249736912961527
+    "three_inst_ratio": 14.669736912961525,
+    "three_inst_ratio_change_20": -1.5800000000000018
   },
   {
     "date": "2026-02-18",
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.67,
+    "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.179736912961527
+    "three_inst_ratio": 14.669736912961525,
+    "three_inst_ratio_change_20": -1.5100000000000016
   },
   {
     "date": "2026-02-19",
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.67,
+    "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.809736912961526
+    "three_inst_ratio": 14.669736912961525,
+    "three_inst_ratio_change_20": -3.1400000000000006
   },
   {
     "date": "2026-02-20",
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.67,
+    "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.879736912961526
+    "three_inst_ratio": 14.669736912961525,
+    "three_inst_ratio_change_20": -3.210000000000001
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.09973691296153,
-    "three_inst_ratio_change_20": 16.09973691296153
+    "three_inst_ratio_change_20": 1.4300000000000033
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.949736912961527,
-    "three_inst_ratio_change_20": 17.949736912961527
+    "three_inst_ratio_change_20": 3.280000000000001
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.66973691296153,
-    "three_inst_ratio_change_20": 17.66973691296153
+    "three_inst_ratio_change_20": 3.0000000000000036
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.00026308703847403793,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.209736912961526,
-    "three_inst_ratio_change_20": 14.209736912961526
+    "three_inst_ratio_change_20": -0.4599999999999991
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.82,
+    "trust_ratio": -0.0012196715103656398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.109736912961525
+    "three_inst_ratio": 13.818780328489634,
+    "three_inst_ratio_change_20": 0.7090434155281091
   },
   {
     "date": "2026-04-06",
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.82,
+    "trust_ratio": -0.0012196715103656398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.299736912961526
+    "three_inst_ratio": 13.818780328489634,
+    "three_inst_ratio_change_20": 0.5190434155281078
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.41,
+    "trust_ratio": -0.0017458455873137157,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 13.408254154412687,
+    "three_inst_ratio_change_20": -0.41052617407694747
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0017458455873137157,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.468254154412687,
-    "three_inst_ratio_change_20": 14.468254154412687
+    "three_inst_ratio_change_20": 0.649473825923053
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0017458455873137157,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.928254154412684,
-    "three_inst_ratio_change_20": 21.928254154412684
+    "three_inst_ratio_change_20": 8.519999999999998
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2369",
     "name": "菱生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.77,
+    "trust_ratio": -0.0017458455873137157,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.018254154412684
+    "three_inst_ratio": 18.768254154412684,
+    "three_inst_ratio_change_20": 1.75
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0017458455873137157,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.288254154412684,
-    "three_inst_ratio_change_20": 17.288254154412684
+    "three_inst_ratio_change_20": -1.4800000000000004
   },
   {
     "date": "2026-07-21",

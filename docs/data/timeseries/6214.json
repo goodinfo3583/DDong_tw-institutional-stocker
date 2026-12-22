@@ -785,11 +785,11 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.94,
+    "trust_ratio": -0.07104056049677313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.089284291413321
+    "three_inst_ratio": 11.868959439503227,
+    "three_inst_ratio_change_20": 0.7796751480899058
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.26,
+    "trust_ratio": -0.16298045952803072,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.208454518213514
+    "three_inst_ratio": 11.097019540471969,
+    "three_inst_ratio_change_20": -0.11143497774154554
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.16790289894839783,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.142097101051602,
-    "three_inst_ratio_change_20": 10.142097101051602
+    "three_inst_ratio_change_20": -1.7268623384516246
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1699830253895245,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.090016974610474,
-    "three_inst_ratio_change_20": 10.090016974610474
+    "three_inst_ratio_change_20": -1.0070025658614945
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.163504666745121
+    "foreign_ratio": 10.37,
+    "trust_ratio": -0.17120693167626905,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.198425749510182,
+    "three_inst_ratio_change_20": 0.03492108276506123
   },
   {
     "date": "2026-02-18",
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.10350466674512
+    "foreign_ratio": 10.37,
+    "trust_ratio": -0.17120693167626905,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.198425749510182,
+    "three_inst_ratio_change_20": 0.09492108276506173
   },
   {
     "date": "2026-02-19",
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.152892346282936
+    "foreign_ratio": 10.37,
+    "trust_ratio": -0.17120693167626905,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.198425749510182,
+    "three_inst_ratio_change_20": 0.04553340322724608
   },
   {
     "date": "2026-02-20",
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.132097101051603
+    "foreign_ratio": 10.37,
+    "trust_ratio": -0.17120693167626905,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.198425749510182,
+    "three_inst_ratio_change_20": 0.06632864845857966
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.20537235648088095,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 10.71426032470557,
-    "three_inst_ratio_change_20": 10.71426032470557
+    "three_inst_ratio_change_20": 0.5158345751953881
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.20537235648088095,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 10.80426032470557,
-    "three_inst_ratio_change_20": 10.80426032470557
+    "three_inst_ratio_change_20": 0.605834575195388
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.20389316361872004,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 10.965739517567732,
-    "three_inst_ratio_change_20": 10.965739517567732
+    "three_inst_ratio_change_20": 0.7673137680575497
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.20389316361872004,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 10.725739517567732,
-    "three_inst_ratio_change_20": 10.725739517567732
+    "three_inst_ratio_change_20": 0.5273137680575495
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.325541562186197
+    "foreign_ratio": 10.85,
+    "trust_ratio": -0.2048838224588611,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.64474885872759,
+    "three_inst_ratio_change_20": 0.3192072965413928
   },
   {
     "date": "2026-04-06",
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.365541562186197
+    "foreign_ratio": 10.85,
+    "trust_ratio": -0.2048838224588611,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 10.64474885872759,
+    "three_inst_ratio_change_20": 0.27920729654139365
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 11.41,
+    "trust_ratio": -0.2075208042213277,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 11.202111876965123,
+    "three_inst_ratio_change_20": 0.5573630182375329
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.20788812303487647,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 11.131744558151574,
-    "three_inst_ratio_change_20": 11.131744558151574
+    "three_inst_ratio_change_20": 0.4869956994239839
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.2130247093235425,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 12.346607971862909,
-    "three_inst_ratio_change_20": 12.346607971862909
+    "three_inst_ratio_change_20": 1.1444960948977858
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6214",
     "name": "精誠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.126010711472079
+    "foreign_ratio": 12.81,
+    "trust_ratio": -0.10631455348067524,
+    "dealer_ratio": -0.00036731881354877186,
+    "three_inst_ratio": 12.703318127705776,
+    "three_inst_ratio_change_20": 0.5773074162336975
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.07622453091238694,
     "dealer_ratio": -0.00036731881354877186,
     "three_inst_ratio": 13.845857212098839,
-    "three_inst_ratio_change_20": 13.845857212098839
+    "three_inst_ratio_change_20": 1.1425390843930625
   },
   {
     "date": "2026-07-21",

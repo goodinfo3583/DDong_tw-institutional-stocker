@@ -785,11 +785,11 @@
     "code": "00894",
     "name": "中信小資高價30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.49
+    "three_inst_ratio": 0.66,
+    "three_inst_ratio_change_20": 0.17000000000000004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00894",
     "name": "中信小資高價30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.51
+    "three_inst_ratio": 1.85,
+    "three_inst_ratio_change_20": 1.34
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0,
-    "three_inst_ratio_change_20": 1.0
+    "three_inst_ratio_change_20": 0.33999999999999997
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.72,
-    "three_inst_ratio_change_20": 0.72
+    "three_inst_ratio_change_20": -1.1300000000000001
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00894",
     "name": "中信小資高價30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.84,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.79
+    "three_inst_ratio": 0.84,
+    "three_inst_ratio_change_20": 0.04999999999999993
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.56,
-    "three_inst_ratio_change_20": 1.56
+    "three_inst_ratio_change_20": 0.7200000000000001
   },
   {
     "date": "2026-06-01",

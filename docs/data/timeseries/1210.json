@@ -785,11 +785,11 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.03,
+    "trust_ratio": 1.5445948018869202,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.405633116609629
+    "three_inst_ratio": 11.574594801886919,
+    "three_inst_ratio_change_20": -0.8310383147227096
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.99,
+    "trust_ratio": 1.4575330520992196,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.333392695290307
+    "three_inst_ratio": 11.44753305209922,
+    "three_inst_ratio_change_20": -0.8858596431910879
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.2259644441914972,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.645964444191497,
-    "three_inst_ratio_change_20": 11.645964444191497
+    "three_inst_ratio_change_20": 0.0713696423045782
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.1773484478402139,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.417348447840213,
-    "three_inst_ratio_change_20": 11.417348447840213
+    "three_inst_ratio_change_20": -0.03018460425900571
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.12,
+    "trust_ratio": 1.1334264097573301,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.55677278605094
+    "three_inst_ratio": 11.25342640975733,
+    "three_inst_ratio_change_20": -0.30334637629361083
   },
   {
     "date": "2026-02-18",
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.12,
+    "trust_ratio": 1.125044341420902,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.554479085824179
+    "three_inst_ratio": 11.2450443414209,
+    "three_inst_ratio_change_20": -0.3094347444032781
   },
   {
     "date": "2026-02-19",
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.12,
+    "trust_ratio": 1.1166622730844737,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.603739632161
+    "three_inst_ratio": 11.236662273084473,
+    "three_inst_ratio_change_20": -0.36707735907652683
   },
   {
     "date": "2026-02-20",
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.12,
+    "trust_ratio": 1.1082802047480456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.592174979404867
+    "three_inst_ratio": 11.228280204748044,
+    "three_inst_ratio_change_20": -0.3638947746568224
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8704529858157901,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.53045298581579,
-    "three_inst_ratio_change_20": 11.53045298581579
+    "three_inst_ratio_change_20": 0.2770265760584607
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.7522099418165767,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.512209941816577,
-    "three_inst_ratio_change_20": 11.512209941816577
+    "three_inst_ratio_change_20": 0.2671656003956766
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.7523536663483187,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.562353666348319,
-    "three_inst_ratio_change_20": 11.562353666348319
+    "three_inst_ratio_change_20": 0.32569139326384544
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.7520183836148615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.672018383614862,
-    "three_inst_ratio_change_20": 11.672018383614862
+    "three_inst_ratio_change_20": 0.443738178866818
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.43,
+    "trust_ratio": 0.5833711686859266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.119686268726548
+    "three_inst_ratio": 12.013371168685927,
+    "three_inst_ratio_change_20": 0.8936848999593785
   },
   {
     "date": "2026-04-06",
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.43,
+    "trust_ratio": 0.5749891003494985,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.189686268726549
+    "three_inst_ratio": 12.004989100349498,
+    "three_inst_ratio_change_20": 0.8153028316229491
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.41,
+    "trust_ratio": -0.4586875668988241,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.951312433101176,
+    "three_inst_ratio_change_20": -0.062058735584750835
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.47120478894789014,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.67879521105211,
-    "three_inst_ratio_change_20": 11.67879521105211
+    "three_inst_ratio_change_20": -0.3261938892973877
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.6101236015102931,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.229876398489706,
-    "three_inst_ratio_change_20": 11.229876398489706
+    "three_inst_ratio_change_20": -0.7214360346114699
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1210",
     "name": "大成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.47,
+    "trust_ratio": 3.920216692962407,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.364458595846955
+    "three_inst_ratio": 12.390216692962408,
+    "three_inst_ratio_change_20": 1.0257580971154532
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.301544921814314,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.731544921814313,
-    "three_inst_ratio_change_20": 12.731544921814313
+    "three_inst_ratio_change_20": 0.3413282288519053
   },
   {
     "date": "2026-07-21",

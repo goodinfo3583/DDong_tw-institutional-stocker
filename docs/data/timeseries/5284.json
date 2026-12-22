@@ -785,11 +785,11 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.22,
+    "trust_ratio": 0.42608454224186443,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -56.74717884515774
+    "three_inst_ratio": 56.646084542241866,
+    "three_inst_ratio_change_20": -0.10109430291587529
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 54.92,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -59.88426070404874
+    "three_inst_ratio": 55.13009698626673,
+    "three_inst_ratio_change_20": -4.7541637177820135
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.570096986266726,
-    "three_inst_ratio_change_20": 53.570096986266726
+    "three_inst_ratio_change_20": -3.0759875559751393
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.24009698626673,
-    "three_inst_ratio_change_20": 53.24009698626673
+    "three_inst_ratio_change_20": -1.8900000000000006
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.7,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.690096986266724
+    "three_inst_ratio": 52.91009698626673,
+    "three_inst_ratio_change_20": -0.779999999999994
   },
   {
     "date": "2026-02-18",
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.7,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.41009698626673
+    "three_inst_ratio": 52.91009698626673,
+    "three_inst_ratio_change_20": -0.5
   },
   {
     "date": "2026-02-19",
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.7,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.31009698626673
+    "three_inst_ratio": 52.91009698626673,
+    "three_inst_ratio_change_20": -0.3999999999999986
   },
   {
     "date": "2026-02-20",
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.7,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.14009698626673
+    "three_inst_ratio": 52.91009698626673,
+    "three_inst_ratio_change_20": -0.22999999999999687
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.35009698626673,
-    "three_inst_ratio_change_20": 53.35009698626673
+    "three_inst_ratio_change_20": 0.4399999999999977
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.21009698626673,
-    "three_inst_ratio_change_20": 53.21009698626673
+    "three_inst_ratio_change_20": 0.29999999999999716
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.73009698626673,
-    "three_inst_ratio_change_20": 53.73009698626673
+    "three_inst_ratio_change_20": 0.8200000000000003
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.71009698626673,
-    "three_inst_ratio_change_20": 53.71009698626673
+    "three_inst_ratio_change_20": 0.7999999999999972
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.91,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -54.080096986266724
+    "three_inst_ratio": 53.120096986266724,
+    "three_inst_ratio_change_20": -0.9600000000000009
   },
   {
     "date": "2026-04-06",
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.91,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.77009698626673
+    "three_inst_ratio": 53.120096986266724,
+    "three_inst_ratio_change_20": -0.6500000000000057
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.06,
+    "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 56.27009698626673,
+    "three_inst_ratio_change_20": 3.1500000000000057
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.21009698626672577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 55.42009698626673,
-    "three_inst_ratio_change_20": 55.42009698626673
+    "three_inst_ratio_change_20": 2.3000000000000043
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.7323941670793338,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 54.81239416707933,
-    "three_inst_ratio_change_20": 54.81239416707933
+    "three_inst_ratio_change_20": -1.4577028191873964
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "5284",
     "name": "jpp-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 51.28,
+    "trust_ratio": 0.7052015115209792,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -55.39239416707933
+    "three_inst_ratio": 51.985201511520984,
+    "three_inst_ratio_change_20": -3.4071926555583474
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.7052015115209792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 52.195201511520985,
-    "three_inst_ratio_change_20": 52.195201511520985
+    "three_inst_ratio_change_20": 0.21000000000000085
   },
   {
     "date": "2026-07-21",

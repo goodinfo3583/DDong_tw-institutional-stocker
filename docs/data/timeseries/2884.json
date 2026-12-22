@@ -774,11 +774,11 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.16574191912947
+    "foreign_ratio": 31.28,
+    "trust_ratio": 2.777258946457277,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.14125795721529,
+    "three_inst_ratio_change_20": 0.9755160380858214
   },
   {
     "date": "2025-12-26",
@@ -829,11 +829,11 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.138443266971684
+    "foreign_ratio": 30.67,
+    "trust_ratio": 3.2767855756151847,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.030784586373194,
+    "three_inst_ratio_change_20": 0.8923413194015097
   },
   {
     "date": "2026-01-02",
@@ -998,7 +998,7 @@
     "trust_ratio": 3.617737133671324,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.94173614442933,
-    "three_inst_ratio_change_20": 33.94173614442933
+    "three_inst_ratio_change_20": -0.19952181278596015
   },
   {
     "date": "2026-01-23",
@@ -1053,7 +1053,7 @@
     "trust_ratio": 3.5781925312229506,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 34.03219154198096,
-    "three_inst_ratio_change_20": 34.03219154198096
+    "three_inst_ratio_change_20": 0.0014069556077629386
   },
   {
     "date": "2026-01-30",
@@ -1159,44 +1159,44 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.759271441820204
+    "foreign_ratio": 30.55,
+    "trust_ratio": 3.5593178187214045,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.193316829479414,
+    "three_inst_ratio_change_20": 0.43404538765921075
   },
   {
     "date": "2026-02-18",
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.744644435513784
+    "foreign_ratio": 30.55,
+    "trust_ratio": 3.559936094967232,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.19393510572524,
+    "three_inst_ratio_change_20": 0.44929067021145386
   },
   {
     "date": "2026-02-19",
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.825671472734015
+    "foreign_ratio": 30.55,
+    "trust_ratio": 3.560554371213058,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.19455338197106,
+    "three_inst_ratio_change_20": 0.36888190923704656
   },
   {
     "date": "2026-02-20",
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.843084419438604
+    "foreign_ratio": 30.55,
+    "trust_ratio": 3.5611726474588843,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 34.19517165821689,
+    "three_inst_ratio_change_20": 0.35208723877828874
   },
   {
     "date": "2026-02-23",
@@ -1383,7 +1383,7 @@
     "trust_ratio": 3.5035699826882647,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.92756899344627,
-    "three_inst_ratio_change_20": 33.92756899344627
+    "three_inst_ratio_change_20": -0.26574783603314245
   },
   {
     "date": "2026-03-19",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.5007877395820453,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.82478675034005,
-    "three_inst_ratio_change_20": 33.82478675034005
+    "three_inst_ratio_change_20": -0.3691483553851853
   },
   {
     "date": "2026-03-20",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 3.444446667491035,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.80844567824904,
-    "three_inst_ratio_change_20": 33.80844567824904
+    "three_inst_ratio_change_20": -0.3861077037220184
   },
   {
     "date": "2026-03-23",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 3.4465585754915296,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.73055758624953,
-    "three_inst_ratio_change_20": 33.73055758624953
+    "three_inst_ratio_change_20": -0.46461407196736104
   },
   {
     "date": "2026-03-24",
@@ -1511,22 +1511,22 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.418472010634346
+    "foreign_ratio": 30.18,
+    "trust_ratio": 3.430434889328552,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 33.69443390008656,
+    "three_inst_ratio_change_20": -0.724038110547788
   },
   {
     "date": "2026-04-06",
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.365090058117964
+    "foreign_ratio": 30.18,
+    "trust_ratio": 3.4310531655743786,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 33.69505217633238,
+    "three_inst_ratio_change_20": -0.6700378817855821
   },
   {
     "date": "2026-04-07",
@@ -1731,11 +1731,11 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 30.58,
+    "trust_ratio": 2.809860553975516,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 33.47385956473352,
+    "three_inst_ratio_change_20": -0.22057433535303517
   },
   {
     "date": "2026-05-04",
@@ -1746,7 +1746,7 @@
     "trust_ratio": 2.731986113515519,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 33.25598512427353,
-    "three_inst_ratio_change_20": 33.25598512427353
+    "three_inst_ratio_change_20": -0.4390670520588529
   },
   {
     "date": "2026-05-05",
@@ -1955,7 +1955,7 @@
     "trust_ratio": 2.0238281192036602,
     "dealer_ratio": 0.08399901075800668,
     "three_inst_ratio": 32.417827129961665,
-    "three_inst_ratio_change_20": 32.417827129961665
+    "three_inst_ratio_change_20": -1.0560324347718577
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "2884",
     "name": "玉山金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.89103075306047
+    "foreign_ratio": 31.37,
+    "trust_ratio": 2.1028673859280325,
+    "dealer_ratio": 0.08399901075800668,
+    "three_inst_ratio": 33.55686639668604,
+    "three_inst_ratio_change_20": 0.6658356436255701
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": 2.757012561758893,
     "dealer_ratio": 0.08390563241106719,
     "three_inst_ratio": 34.40091819416996,
-    "three_inst_ratio_change_20": 34.40091819416996
+    "three_inst_ratio_change_20": 0.844051797483921
   },
   {
     "date": "2026-07-21",

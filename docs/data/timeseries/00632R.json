@@ -785,11 +785,11 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": 0.1354068982859766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.136056896907103
+    "three_inst_ratio": 1.1554068982859766,
+    "three_inst_ratio_change_20": -7.980649998621127
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.06,
+    "trust_ratio": 0.13376104996647784,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.026796747061818
+    "three_inst_ratio": 1.193761049966478,
+    "three_inst_ratio_change_20": -8.83303569709534
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.12284661407382161,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1028466140738216,
-    "three_inst_ratio_change_20": 1.1028466140738216
+    "three_inst_ratio_change_20": -0.052560284212155084
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.12104497397986128,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0210449739798613,
-    "three_inst_ratio_change_20": 1.0210449739798613
+    "three_inst_ratio_change_20": -0.17271607598661665
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.26,
+    "trust_ratio": 0.1207603420194159,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6141000111195973
+    "three_inst_ratio": 1.3807603420194159,
+    "three_inst_ratio_change_20": -0.23333966910018145
   },
   {
     "date": "2026-02-18",
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.26,
+    "trust_ratio": 0.1207603420194159,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6128466140738216
+    "three_inst_ratio": 1.3807603420194159,
+    "three_inst_ratio_change_20": -0.23208627205440568
   },
   {
     "date": "2026-02-19",
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.26,
+    "trust_ratio": 0.1207603420194159,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2128466140738217
+    "three_inst_ratio": 1.3807603420194159,
+    "three_inst_ratio_change_20": 0.16791372794559423
   },
   {
     "date": "2026-02-20",
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.26,
+    "trust_ratio": 0.1207603420194159,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1828466140738216
+    "three_inst_ratio": 1.3807603420194159,
+    "three_inst_ratio_change_20": 0.19791372794559425
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.12840825462201166,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0284082546220117,
-    "three_inst_ratio_change_20": 1.0284082546220117
+    "three_inst_ratio_change_20": -0.3523520873974042
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.13240384403070904,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.992403844030709,
-    "three_inst_ratio_change_20": 0.992403844030709
+    "three_inst_ratio_change_20": -0.38835649798870686
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.13373976702229892,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.023739767022299,
-    "three_inst_ratio_change_20": 1.023739767022299
+    "three_inst_ratio_change_20": -0.3570205749971169
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1269243458713902,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0169243458713901,
-    "three_inst_ratio_change_20": 1.0169243458713901
+    "three_inst_ratio_change_20": -0.36383599614802575
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.82,
+    "trust_ratio": 0.11411175089678333,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.016176906270116
+    "three_inst_ratio": 0.9341117508967833,
+    "three_inst_ratio_change_20": -0.0820651553733327
   },
   {
     "date": "2026-04-06",
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.82,
+    "trust_ratio": 0.11411175089678333,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0001901307498806
+    "three_inst_ratio": 0.9341117508967833,
+    "three_inst_ratio_change_20": -0.06607837985309728
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.86,
+    "trust_ratio": 0.035637265247589596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.8956372652475896,
+    "three_inst_ratio_change_20": -0.03847448564919376
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.03402976542040672,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8340297654204067,
-    "three_inst_ratio_change_20": 0.8340297654204067
+    "three_inst_ratio_change_20": -0.10008198547637659
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.03434682978951623,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8243468297895162,
-    "three_inst_ratio_change_20": 0.8243468297895162
+    "three_inst_ratio_change_20": -0.07129043545807334
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00632R",
     "name": "元大台灣50反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.67,
+    "trust_ratio": 0.03476646429254984,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9157078742418687
+    "three_inst_ratio": 0.7047664642925499,
+    "three_inst_ratio_change_20": -0.21094140994931887
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.03499902013532469,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7149990201353247,
-    "three_inst_ratio_change_20": 0.7149990201353247
+    "three_inst_ratio_change_20": 0.010232555842774826
   },
   {
     "date": "2026-07-21",

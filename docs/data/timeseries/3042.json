@@ -785,11 +785,11 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.26,
+    "trust_ratio": 0.49898311181426513,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.332021801723744
+    "three_inst_ratio": 12.758983111814265,
+    "three_inst_ratio_change_20": -0.5730386899094793
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.07,
+    "trust_ratio": -0.16983525881059527,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.142602854738968
+    "three_inst_ratio": 11.900164741189405,
+    "three_inst_ratio_change_20": -1.2424381135495626
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.4963930558215435,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.943606944178455,
-    "three_inst_ratio_change_20": 10.943606944178455
+    "three_inst_ratio_change_20": -1.8153761676358098
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.503681834925999,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.356318165074,
-    "three_inst_ratio_change_20": 11.356318165074
+    "three_inst_ratio_change_20": -0.5438465761154045
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.81,
+    "trust_ratio": -1.6092233563585185,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.876643584774804
+    "three_inst_ratio": 11.200776643641483,
+    "three_inst_ratio_change_20": 0.3241330588666784
   },
   {
     "date": "2026-02-18",
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.81,
+    "trust_ratio": -1.651498275164362,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.626352033610624
+    "three_inst_ratio": 11.158501724835638,
+    "three_inst_ratio_change_20": 0.5321496912250137
   },
   {
     "date": "2026-02-19",
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.81,
+    "trust_ratio": -1.6937731939702054,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.366931037312716
+    "three_inst_ratio": 11.116226806029795,
+    "three_inst_ratio_change_20": 0.7492957687170794
   },
   {
     "date": "2026-02-20",
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.81,
+    "trust_ratio": -1.7360481127760488,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.756931037312716
+    "three_inst_ratio": 11.073951887223952,
+    "three_inst_ratio_change_20": 0.3170208499112359
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -2.162879017132978,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.807120982867023,
-    "three_inst_ratio_change_20": 12.807120982867023
+    "three_inst_ratio_change_20": 1.60634433922554
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -2.164336772953869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.895663227046132,
-    "three_inst_ratio_change_20": 12.895663227046132
+    "three_inst_ratio_change_20": 1.737161502210494
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -2.1640280202710045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.955971979728995,
-    "three_inst_ratio_change_20": 12.955971979728995
+    "three_inst_ratio_change_20": 1.8397451736991997
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -2.1640280202710045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.945971979728995,
-    "three_inst_ratio_change_20": 12.945971979728995
+    "three_inst_ratio_change_20": 1.8720200925050428
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.46,
+    "trust_ratio": -2.226088184180311,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.083771218448671
+    "three_inst_ratio": 13.23391181581969,
+    "three_inst_ratio_change_20": 1.1501405973710188
   },
   {
     "date": "2026-04-06",
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.46,
+    "trust_ratio": -2.268363102986154,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.903771218448671
+    "three_inst_ratio": 13.191636897013847,
+    "three_inst_ratio_change_20": 1.2878656785651756
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.17,
+    "trust_ratio": -3.440261462384312,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.72973853761569,
+    "three_inst_ratio_change_20": 1.495826721796
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.440261462384312,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.74973853761569,
-    "three_inst_ratio_change_20": 14.74973853761569
+    "three_inst_ratio_change_20": 1.5581016406018424
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.9170319120038177,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.39296808799618,
-    "three_inst_ratio_change_20": 17.39296808799618
+    "three_inst_ratio_change_20": 2.663229550380491
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3042",
     "name": "晶技",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.47038015510819
+    "foreign_ratio": 17.99,
+    "trust_ratio": -0.3246874117429071,
+    "dealer_ratio": -0.0422749188058434,
+    "three_inst_ratio": 17.623037669451247,
+    "three_inst_ratio_change_20": -0.8473424856569451
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.447471438124602,
     "dealer_ratio": -0.0422749188058434,
     "three_inst_ratio": 16.620253643069553,
-    "three_inst_ratio_change_20": 16.620253643069553
+    "three_inst_ratio_change_20": -1.0027840263816934
   },
   {
     "date": "2026-07-21",

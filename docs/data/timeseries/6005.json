@@ -785,11 +785,11 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.96,
+    "trust_ratio": 1.9372773567945285,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.790822295173374
+    "three_inst_ratio": 18.89727735679453,
+    "three_inst_ratio_change_20": -0.8935449383788452
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.21,
+    "trust_ratio": 1.7365657280516378,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.887644382161056
+    "three_inst_ratio": 17.946565728051638,
+    "three_inst_ratio_change_20": -1.9410786541094183
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.088291670782782,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.138291670782785,
-    "three_inst_ratio_change_20": 20.138291670782785
+    "three_inst_ratio_change_20": 1.2410143139882557
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.1518790240156351,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.611879024015636,
-    "three_inst_ratio_change_20": 20.611879024015636
+    "three_inst_ratio_change_20": 2.6653132959639976
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.05,
+    "trust_ratio": 1.1656802531148327,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.53825815155638
+    "three_inst_ratio": 20.215680253114833,
+    "three_inst_ratio_change_20": 0.6774221015584523
   },
   {
     "date": "2026-02-18",
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.05,
+    "trust_ratio": 1.2043276744939055,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.81227954524507
+    "three_inst_ratio": 20.254327674493908,
+    "three_inst_ratio_change_20": 0.44204812924883896
   },
   {
     "date": "2026-02-19",
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.05,
+    "trust_ratio": 1.2429750958729784,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.93526286347441
+    "three_inst_ratio": 20.29297509587298,
+    "three_inst_ratio_change_20": 0.3577122323985691
   },
   {
     "date": "2026-02-20",
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.05,
+    "trust_ratio": 1.281622517252051,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.924544338244274
+    "three_inst_ratio": 20.33162251725205,
+    "three_inst_ratio_change_20": 0.407078179007776
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.6222906464197502,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.04229064641975,
-    "three_inst_ratio_change_20": 20.04229064641975
+    "three_inst_ratio_change_20": -0.17338960669508197
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.6318718903373275,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.471871890337326,
-    "three_inst_ratio_change_20": 19.471871890337326
+    "three_inst_ratio_change_20": -0.782455784156582
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.6318885653868378,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.39188856538684,
-    "three_inst_ratio_change_20": 19.39188856538684
+    "three_inst_ratio_change_20": -0.9010865304861397
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.6405485358508016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.330548535850802,
-    "three_inst_ratio_change_20": 19.330548535850802
+    "three_inst_ratio_change_20": -1.0010739814012481
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.62,
+    "trust_ratio": 1.752955919810179,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.82770603460972
+    "three_inst_ratio": 19.37295591981018,
+    "three_inst_ratio_change_20": -1.4547501147995376
   },
   {
     "date": "2026-04-06",
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.62,
+    "trust_ratio": 1.7916033411892518,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.659305764430062
+    "three_inst_ratio": 19.411603341189252,
+    "three_inst_ratio_change_20": -1.2477024232408098
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.14,
+    "trust_ratio": 1.9222371991549119,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 16.06223719915491,
+    "three_inst_ratio_change_20": -3.31071872065527
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.5478170193586045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.367817019358604,
-    "three_inst_ratio_change_20": 16.367817019358604
+    "three_inst_ratio_change_20": -3.0437863218306482
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.021304955315204207,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.491304955315204,
-    "three_inst_ratio_change_20": 17.491304955315204
+    "three_inst_ratio_change_20": 1.4290677561602934
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6005",
     "name": "群益證",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.59,
+    "trust_ratio": -2.388660582714663,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.50589542614802
+    "three_inst_ratio": 16.201339417285336,
+    "three_inst_ratio_change_20": -0.30455600886268286
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -5.240696930340852,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.689303069659147,
-    "three_inst_ratio_change_20": 13.689303069659147
+    "three_inst_ratio_change_20": -2.5120363476261893
   },
   {
     "date": "2026-07-21",

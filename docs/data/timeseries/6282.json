@@ -785,11 +785,11 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.01,
+    "trust_ratio": 0.03598452330696108,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.451984677227129
+    "three_inst_ratio": 10.045984523306961,
+    "three_inst_ratio_change_20": -1.4060001539201679
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.76,
+    "trust_ratio": 0.03399860956833683,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.035496976695796
+    "three_inst_ratio": 8.793998609568337,
+    "three_inst_ratio_change_20": -2.241498367127459
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.4191490564062292,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.04914905640623,
-    "three_inst_ratio_change_20": 16.04914905640623
+    "three_inst_ratio_change_20": 6.003164533099268
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.47966101620666235,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.839661016206662,
-    "three_inst_ratio_change_20": 15.839661016206662
+    "three_inst_ratio_change_20": 7.045662406638325
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.62,
+    "trust_ratio": 0.4741705488116424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.015886645504033
+    "three_inst_ratio": 14.094170548811642,
+    "three_inst_ratio_change_20": -3.921716096692391
   },
   {
     "date": "2026-02-18",
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.62,
+    "trust_ratio": 0.4741705488116424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.205302553227963
+    "three_inst_ratio": 14.094170548811642,
+    "three_inst_ratio_change_20": -3.111132004416321
   },
   {
     "date": "2026-02-19",
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.62,
+    "trust_ratio": 0.4741705488116424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.155510444811092
+    "three_inst_ratio": 14.094170548811642,
+    "three_inst_ratio_change_20": -4.061339895999451
   },
   {
     "date": "2026-02-20",
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.62,
+    "trust_ratio": 0.4741705488116424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.41852368048809
+    "three_inst_ratio": 14.094170548811642,
+    "three_inst_ratio_change_20": -5.324353131676448
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.38269235290329634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.732692352903296,
-    "three_inst_ratio_change_20": 12.732692352903296
+    "three_inst_ratio_change_20": -1.3614781959083455
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.3786037069708347,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.368603706970834,
-    "three_inst_ratio_change_20": 12.368603706970834
+    "three_inst_ratio_change_20": -1.7255668418408074
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.37796400911008726,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.237964009110087,
-    "three_inst_ratio_change_20": 12.237964009110087
+    "three_inst_ratio_change_20": -1.8562065397015548
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.37796400911008726,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.397964009110087,
-    "three_inst_ratio_change_20": 12.397964009110087
+    "three_inst_ratio_change_20": -1.6962065397015547
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.56,
+    "trust_ratio": 0.3250533093719212,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.946111776570685
+    "three_inst_ratio": 11.885053309371921,
+    "three_inst_ratio_change_20": -2.061058467198764
   },
   {
     "date": "2026-04-06",
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.56,
+    "trust_ratio": 0.3250533093719212,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.218564964130163
+    "three_inst_ratio": 11.885053309371921,
+    "three_inst_ratio_change_20": -2.333511654758242
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.77,
+    "trust_ratio": 0.0382639048707488,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.80826390487075,
+    "three_inst_ratio_change_20": -0.07678940450117189
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.03814708671152856,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.51814708671153,
-    "three_inst_ratio_change_20": 12.51814708671153
+    "three_inst_ratio_change_20": 0.6330937773396084
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0036738142893173245,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.006326185710684,
-    "three_inst_ratio_change_20": 20.006326185710684
+    "three_inst_ratio_change_20": 8.198062280839935
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6282",
     "name": "康舒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.93,
+    "trust_ratio": 0.037095723278546405,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.07403435636548
+    "three_inst_ratio": 17.967095723278547,
+    "three_inst_ratio_change_20": -1.1069386330869335
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.44876291637067184,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.538762916370672,
-    "three_inst_ratio_change_20": 13.538762916370672
+    "three_inst_ratio_change_20": -4.428332806907875
   },
   {
     "date": "2026-07-21",

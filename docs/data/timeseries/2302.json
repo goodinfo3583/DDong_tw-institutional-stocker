@@ -785,11 +785,11 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.69,
+    "trust_ratio": 0.16896881058843471,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.083779310534013
+    "three_inst_ratio": 1.8589688105884346,
+    "three_inst_ratio_change_20": -0.22481049994557845
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.63,
+    "trust_ratio": 0.16836749809523743,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.253779310534013
+    "three_inst_ratio": 1.7983674980952373,
+    "three_inst_ratio_change_20": -0.4554118124387756
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.029464312166666555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.2994643121666667,
-    "three_inst_ratio_change_20": 2.2994643121666667
+    "three_inst_ratio_change_20": 0.44049550157823214
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8730065624659864,
-    "three_inst_ratio_change_20": 2.8730065624659864
+    "three_inst_ratio_change_20": 1.074639064370749
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3333346857653057
+    "three_inst_ratio": 2.9230065624659862,
+    "three_inst_ratio_change_20": 0.5896718767006806
   },
   {
     "date": "2026-02-18",
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.680328123299319
+    "three_inst_ratio": 2.9230065624659862,
+    "three_inst_ratio_change_20": 0.2426784391666672
   },
   {
     "date": "2026-02-19",
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8260533111870743
+    "three_inst_ratio": 2.9230065624659862,
+    "three_inst_ratio_change_20": 0.09695325127891197
   },
   {
     "date": "2026-02-20",
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.92,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.066588999020408
+    "three_inst_ratio": 2.9230065624659862,
+    "three_inst_ratio_change_20": -0.14358243655442182
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.5430065624659863,
-    "three_inst_ratio_change_20": 2.5430065624659863
+    "three_inst_ratio_change_20": -0.3799999999999999
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.593006562465986,
-    "three_inst_ratio_change_20": 2.593006562465986
+    "three_inst_ratio_change_20": -0.33000000000000007
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.553006562465986,
-    "three_inst_ratio_change_20": 2.553006562465986
+    "three_inst_ratio_change_20": -0.3700000000000001
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.613006562465986,
-    "three_inst_ratio_change_20": 2.613006562465986
+    "three_inst_ratio_change_20": -0.31000000000000005
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.48,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6830065624659865
+    "three_inst_ratio": 2.4830065624659863,
+    "three_inst_ratio_change_20": -0.20000000000000018
   },
   {
     "date": "2026-04-06",
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.48,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.323006562465986
+    "three_inst_ratio": 2.4830065624659863,
+    "three_inst_ratio_change_20": 0.16000000000000014
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.83,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.8330065624659864,
+    "three_inst_ratio_change_20": 0.3500000000000001
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.073006562465986,
-    "three_inst_ratio_change_20": 3.073006562465986
+    "three_inst_ratio_change_20": 0.5899999999999999
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.9230065624659862,
-    "three_inst_ratio_change_20": 2.9230065624659862
+    "three_inst_ratio_change_20": 0.08999999999999986
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2302",
     "name": "麗正",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.99,
+    "trust_ratio": 0.003006562465986383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.143006562465986
+    "three_inst_ratio": 0.9930065624659864,
+    "three_inst_ratio_change_20": -4.15
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.05892862433333311,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.978928624333333,
-    "three_inst_ratio_change_20": 1.978928624333333
+    "three_inst_ratio_change_20": 0.9859220618673467
   },
   {
     "date": "2026-07-21",

@@ -774,11 +774,11 @@
     "code": "6916",
     "name": "華凌",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.42,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.51
+    "three_inst_ratio": 0.42,
+    "three_inst_ratio_change_20": -0.09000000000000002
   },
   {
     "date": "2025-12-26",
@@ -829,11 +829,11 @@
     "code": "6916",
     "name": "華凌",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.51
+    "three_inst_ratio": 0.43,
+    "three_inst_ratio_change_20": -0.08000000000000002
   },
   {
     "date": "2026-01-02",
@@ -998,7 +998,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.39,
-    "three_inst_ratio_change_20": 0.39
+    "three_inst_ratio_change_20": -0.02999999999999997
   },
   {
     "date": "2026-01-23",
@@ -1053,7 +1053,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.47,
-    "three_inst_ratio_change_20": 0.47
+    "three_inst_ratio_change_20": 0.03999999999999998
   },
   {
     "date": "2026-01-30",
@@ -1654,11 +1654,11 @@
     "code": "6916",
     "name": "華凌",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.51,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.39
+    "three_inst_ratio": 0.51,
+    "three_inst_ratio_change_20": 0.12
   },
   {
     "date": "2026-05-04",
@@ -1878,7 +1878,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.51,
-    "three_inst_ratio_change_20": 0.51
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-01",

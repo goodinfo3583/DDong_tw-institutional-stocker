@@ -785,11 +785,11 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.92,
+    "trust_ratio": 0.06893904810719174,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.088579077514558
+    "three_inst_ratio": 13.988939048107191,
+    "three_inst_ratio_change_20": 0.9003599705926337
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.34,
+    "trust_ratio": 0.06893904810719174,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.298579077514558
+    "three_inst_ratio": 13.408939048107191,
+    "three_inst_ratio_change_20": 0.1103599705926328
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.07235876873721854,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.82235876873722,
-    "three_inst_ratio_change_20": 12.82235876873722
+    "three_inst_ratio_change_20": -1.1665802793699722
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.07505854818197653,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.015058548181976,
-    "three_inst_ratio_change_20": 13.015058548181976
+    "three_inst_ratio_change_20": -0.39388049992521523
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.69,
+    "trust_ratio": 0.07667841584883132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.680738901070363
+    "three_inst_ratio": 12.766678415848832,
+    "three_inst_ratio_change_20": 0.0859395147784685
   },
   {
     "date": "2026-02-18",
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.69,
+    "trust_ratio": 0.07667841584883132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.720738901070364
+    "three_inst_ratio": 12.766678415848832,
+    "three_inst_ratio_change_20": 0.04593951477846758
   },
   {
     "date": "2026-02-19",
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.69,
+    "trust_ratio": 0.07667841584883132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.782538754033537
+    "three_inst_ratio": 12.766678415848832,
+    "three_inst_ratio_change_20": -0.015860338184705114
   },
   {
     "date": "2026-02-20",
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.69,
+    "trust_ratio": 0.07667841584883132,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.782538754033537
+    "three_inst_ratio": 12.766678415848832,
+    "three_inst_ratio_change_20": -0.015860338184705114
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.06857907751455734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.388579077514558,
-    "three_inst_ratio_change_20": 13.388579077514558
+    "three_inst_ratio_change_20": 0.6219006616657268
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.06839909221824014,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.44839909221824,
-    "three_inst_ratio_change_20": 13.44839909221824
+    "three_inst_ratio_change_20": 0.6817206763694088
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.06839909221824014,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.508399092218239,
-    "three_inst_ratio_change_20": 13.508399092218239
+    "three_inst_ratio_change_20": 0.7417206763694075
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.06839909221824014,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.848399092218239,
-    "three_inst_ratio_change_20": 13.848399092218239
+    "three_inst_ratio_change_20": 1.0817206763694074
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.3,
+    "trust_ratio": 0.06562299900784364,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.862977901219933
+    "three_inst_ratio": 13.365622999007844,
+    "three_inst_ratio_change_20": 0.5026450977879104
   },
   {
     "date": "2026-04-06",
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.3,
+    "trust_ratio": 0.06562299900784364,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.722977901219934
+    "three_inst_ratio": 13.365622999007844,
+    "three_inst_ratio_change_20": 0.6426450977879092
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.22,
+    "trust_ratio": 0.2504678983256078,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 15.470467898325609,
+    "three_inst_ratio_change_20": 2.104844899317765
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.24488835413977458,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.384888354139775,
-    "three_inst_ratio_change_20": 15.384888354139775
+    "three_inst_ratio_change_20": 2.0192653551319317
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.346179493708286,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.146179493708287,
-    "three_inst_ratio_change_20": 14.146179493708287
+    "three_inst_ratio_change_20": -1.324288404617322
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2388",
     "name": "威盛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.52,
+    "trust_ratio": 0.3443807867875393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.384740528171687
+    "three_inst_ratio": 14.864380786787539,
+    "three_inst_ratio_change_20": -1.5203597413841479
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.31218393290617413,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.522183932906175,
-    "three_inst_ratio_change_20": 15.522183932906175
+    "three_inst_ratio_change_20": 0.6578031461186367
   },
   {
     "date": "2026-07-21",

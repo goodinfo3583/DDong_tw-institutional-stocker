@@ -785,11 +785,11 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.93431458572029
+    "foreign_ratio": 12.06,
+    "trust_ratio": 5.107427925129174,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 17.699519182929052,
+    "three_inst_ratio_change_20": 0.7652045972087613
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.450356907529592
+    "foreign_ratio": 11.71,
+    "trust_ratio": 4.998676255491996,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 17.240767513291875,
+    "three_inst_ratio_change_20": -0.20958939423771739
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.7073158441891176,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 15.009407101988996,
-    "three_inst_ratio_change_20": 15.009407101988996
+    "three_inst_ratio_change_20": -2.6901120809400556
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.9275468750876168,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 14.179638132887495,
-    "three_inst_ratio_change_20": 14.179638132887495
+    "three_inst_ratio_change_20": -3.0611293804043793
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.610329175829152
+    "foreign_ratio": 11.85,
+    "trust_ratio": 1.721418735039673,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 14.103509992839552,
+    "three_inst_ratio_change_20": -1.5068191829896005
   },
   {
     "date": "2026-02-18",
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.35708700099347
+    "foreign_ratio": 11.85,
+    "trust_ratio": 1.721418735039673,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 14.103509992839552,
+    "three_inst_ratio_change_20": -1.2535770081539184
   },
   {
     "date": "2026-02-19",
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.506749877826932
+    "foreign_ratio": 11.85,
+    "trust_ratio": 1.721418735039673,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 14.103509992839552,
+    "three_inst_ratio_change_20": -1.4032398849873804
   },
   {
     "date": "2026-02-20",
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.333218838022296
+    "foreign_ratio": 11.85,
+    "trust_ratio": 1.721418735039673,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 14.103509992839552,
+    "three_inst_ratio_change_20": -1.2297088451827438
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.5982525124556244,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 16.5403437702555,
-    "three_inst_ratio_change_20": 16.5403437702555
+    "three_inst_ratio_change_20": 2.4368337774159485
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.5959071817967116,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 16.29799843959659,
-    "three_inst_ratio_change_20": 16.29799843959659
+    "three_inst_ratio_change_20": 2.1944884467570382
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.5949123825008096,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 16.067003640300687,
-    "three_inst_ratio_change_20": 16.067003640300687
+    "three_inst_ratio_change_20": 1.963493647461135
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.5941917042149927,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 16.18628296201487,
-    "three_inst_ratio_change_20": 16.18628296201487
+    "three_inst_ratio_change_20": 2.08277296917532
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.737490164090614
+    "foreign_ratio": 13.62,
+    "trust_ratio": 2.590560696657256,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 16.74265195445713,
+    "three_inst_ratio_change_20": 1.0051617903665164
   },
   {
     "date": "2026-04-06",
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.246594920280344
+    "foreign_ratio": 13.62,
+    "trust_ratio": 2.590560696657256,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 16.74265195445713,
+    "three_inst_ratio_change_20": 0.49605703417678626
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 20.48,
+    "trust_ratio": 0.7913182499777741,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 21.80340950777765,
+    "three_inst_ratio_change_20": 5.060757553320521
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7458516770637836,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 21.75794293486366,
-    "three_inst_ratio_change_20": 21.75794293486366
+    "three_inst_ratio_change_20": 5.0152909804065295
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.018825828025126414,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 25.100917085825003,
-    "three_inst_ratio_change_20": 25.100917085825003
+    "three_inst_ratio_change_20": 3.2975075780473517
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2458",
     "name": "義隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.91421543592059
+    "foreign_ratio": 24.12,
+    "trust_ratio": 0.14020516335256009,
+    "dealer_ratio": 0.5320912577998781,
+    "three_inst_ratio": 24.79229642115244,
+    "three_inst_ratio_change_20": -0.12191901476814948
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.068745245004159,
     "dealer_ratio": 0.5320912577998781,
     "three_inst_ratio": 27.200836502804037,
-    "three_inst_ratio_change_20": 27.200836502804037
+    "three_inst_ratio_change_20": 2.408540081651598
   },
   {
     "date": "2026-07-21",

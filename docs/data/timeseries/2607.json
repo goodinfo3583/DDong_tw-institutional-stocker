@@ -719,11 +719,11 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.47,
+    "trust_ratio": -1.4454456010293988,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.048841314080253
+    "three_inst_ratio": 8.024554398970603,
+    "three_inst_ratio_change_20": -1.0242869151096503
   },
   {
     "date": "2025-12-26",
@@ -774,11 +774,11 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.93,
+    "trust_ratio": -1.9443487010912541,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.887288400290956
+    "three_inst_ratio": 7.985651298908746,
+    "three_inst_ratio_change_20": -0.9016371013822102
   },
   {
     "date": "2026-01-02",
@@ -943,7 +943,7 @@
     "trust_ratio": -2.229971662959875,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.840028337040126,
-    "three_inst_ratio_change_20": 7.840028337040126
+    "three_inst_ratio_change_20": -0.18452606193047671
   },
   {
     "date": "2026-01-23",
@@ -998,7 +998,7 @@
     "trust_ratio": -2.2309087461681054,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.649091253831895,
-    "three_inst_ratio_change_20": 7.649091253831895
+    "three_inst_ratio_change_20": -0.3365600450768502
   },
   {
     "date": "2026-01-30",
@@ -1104,44 +1104,44 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.62,
+    "trust_ratio": -2.2327829125845655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.762277336739878
+    "three_inst_ratio": 7.387217087415434,
+    "three_inst_ratio_change_20": -0.37506024932444415
   },
   {
     "date": "2026-02-18",
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.62,
+    "trust_ratio": -2.2327829125845655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.701340253531647
+    "three_inst_ratio": 7.387217087415434,
+    "three_inst_ratio_change_20": -0.3141231661162136
   },
   {
     "date": "2026-02-19",
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.62,
+    "trust_ratio": -2.2327829125845655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.701340253531647
+    "three_inst_ratio": 7.387217087415434,
+    "three_inst_ratio_change_20": -0.3141231661162136
   },
   {
     "date": "2026-02-20",
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.62,
+    "trust_ratio": -2.2327829125845655,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.730965420248356
+    "three_inst_ratio": 7.387217087415434,
+    "three_inst_ratio_change_20": -0.3437483328329227
   },
   {
     "date": "2026-02-23",
@@ -1328,7 +1328,7 @@
     "trust_ratio": -2.2585527008109016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.241447299189098,
-    "three_inst_ratio_change_20": 7.241447299189098
+    "three_inst_ratio_change_20": -0.14576978822633535
   },
   {
     "date": "2026-03-19",
@@ -1339,7 +1339,7 @@
     "trust_ratio": -2.2585527008109016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.1514472991890985,
-    "three_inst_ratio_change_20": 7.1514472991890985
+    "three_inst_ratio_change_20": -0.2357697882263352
   },
   {
     "date": "2026-03-20",
@@ -1350,7 +1350,7 @@
     "trust_ratio": -2.2568001677948692,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.16319983220513,
-    "three_inst_ratio_change_20": 7.16319983220513
+    "three_inst_ratio_change_20": -0.22401725521030347
   },
   {
     "date": "2026-03-23",
@@ -1361,7 +1361,7 @@
     "trust_ratio": -2.256987584436515,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.183012415563485,
-    "three_inst_ratio_change_20": 7.183012415563485
+    "three_inst_ratio_change_20": -0.20420467185194902
   },
   {
     "date": "2026-03-24",
@@ -1456,22 +1456,22 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.43,
+    "trust_ratio": -2.2577372510030993,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.423468754582513
+    "three_inst_ratio": 7.1722627489969,
+    "three_inst_ratio_change_20": -0.2512060055856127
   },
   {
     "date": "2026-04-06",
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.43,
+    "trust_ratio": -2.2577372510030993,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.413468754582513
+    "three_inst_ratio": 7.1722627489969,
+    "three_inst_ratio_change_20": -0.2412060055856129
   },
   {
     "date": "2026-04-07",
@@ -1676,11 +1676,11 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.07,
+    "trust_ratio": -2.261673000477667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.8083269995223334,
+    "three_inst_ratio_change_20": -0.36393574947456653
   },
   {
     "date": "2026-05-04",
@@ -1691,7 +1691,7 @@
     "trust_ratio": -2.261673000477667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.788326999522334,
-    "three_inst_ratio_change_20": 6.788326999522334
+    "three_inst_ratio_change_20": -0.3839357494745661
   },
   {
     "date": "2026-05-05",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -2.28922324679964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.250776753200359,
-    "three_inst_ratio_change_20": 6.250776753200359
+    "three_inst_ratio_change_20": -0.5575502463219744
   },
   {
     "date": "2026-06-01",
@@ -2061,11 +2061,11 @@
     "code": "2607",
     "name": "榮運",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.12,
+    "trust_ratio": -2.28922324679964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.490776753200359
+    "three_inst_ratio": 5.830776753200359,
+    "three_inst_ratio_change_20": -0.6600000000000001
   },
   {
     "date": "2026-06-22",
@@ -2285,7 +2285,7 @@
     "trust_ratio": -2.28922324679964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.760776753200361,
-    "three_inst_ratio_change_20": 5.760776753200361
+    "three_inst_ratio_change_20": -0.06999999999999851
   },
   {
     "date": "2026-07-21",

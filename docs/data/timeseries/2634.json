@@ -785,11 +785,11 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.95,
+    "trust_ratio": 0.2569416637899958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3453292590161294
+    "three_inst_ratio": 3.206941663789996,
+    "three_inst_ratio_change_20": -0.13838759522613353
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.72,
+    "trust_ratio": 0.2797686634560559,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.565329259016129
+    "three_inst_ratio": 2.999768663456056,
+    "three_inst_ratio_change_20": -0.5655605955600733
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2788131146328255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.498813114632825,
-    "three_inst_ratio_change_20": 4.498813114632825
+    "three_inst_ratio_change_20": 1.2918714508428293
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.2787069425413554,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.608706942541356,
-    "three_inst_ratio_change_20": 4.608706942541356
+    "three_inst_ratio_change_20": 1.6089382790853
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.99,
+    "trust_ratio": 0.30227714684770585,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.458919286724295
+    "three_inst_ratio": 4.292277146847706,
+    "three_inst_ratio_change_20": -0.16664213987658894
   },
   {
     "date": "2026-02-18",
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.99,
+    "trust_ratio": 0.32690907206875675,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.179025458815765
+    "three_inst_ratio": 4.316909072068757,
+    "three_inst_ratio_change_20": 0.13788361325299192
   },
   {
     "date": "2026-02-19",
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.99,
+    "trust_ratio": 0.35154099728980764,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.459025458815765
+    "three_inst_ratio": 4.341540997289808,
+    "three_inst_ratio_change_20": -0.11748446152595715
   },
   {
     "date": "2026-02-20",
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.99,
+    "trust_ratio": 0.37617292251085854,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.199025458815766
+    "three_inst_ratio": 4.3661729225108585,
+    "three_inst_ratio_change_20": 0.16714746369509292
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.1867619113282947,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.366761911328295,
-    "three_inst_ratio_change_20": 3.366761911328295
+    "three_inst_ratio_change_20": -0.925515235519411
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.18347057649272325,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.253470576492723,
-    "three_inst_ratio_change_20": 3.253470576492723
+    "three_inst_ratio_change_20": -1.063438495576034
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.18344371495358133,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.1734437149535815,
-    "three_inst_ratio_change_20": 3.1734437149535815
+    "three_inst_ratio_change_20": -1.1680972823362268
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1833375428621113,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.0533375428621112,
-    "three_inst_ratio_change_20": 3.0533375428621112
+    "three_inst_ratio_change_20": -1.3128353796487473
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.91,
+    "trust_ratio": 0.20701391925993176,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.124784288393995
+    "three_inst_ratio": 3.1170139192599318,
+    "three_inst_ratio_change_20": -1.0077703691340631
   },
   {
     "date": "2026-04-06",
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.91,
+    "trust_ratio": 0.23164584448098266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.654784288393995
+    "three_inst_ratio": 3.141645844480983,
+    "three_inst_ratio_change_20": -0.5131384439130122
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": 0.2163570633092959,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.076357063309296,
+    "three_inst_ratio_change_20": -0.04065685595063595
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.21625089121782587,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.316250891217826,
-    "three_inst_ratio_change_20": 3.316250891217826
+    "three_inst_ratio_change_20": 0.17460504673684296
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.20627071461964144,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.1062707146196415,
-    "three_inst_ratio_change_20": 3.1062707146196415
+    "three_inst_ratio_change_20": 0.029913651310345735
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2634",
     "name": "漢翔",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.13,
+    "trust_ratio": 0.25096916512853124,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8983941564490423
+    "three_inst_ratio": 3.380969165128531,
+    "three_inst_ratio_change_20": 0.4825750086794889
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.3880373352163619,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.648037335216362,
-    "three_inst_ratio_change_20": 5.648037335216362
+    "three_inst_ratio_change_20": 2.2670681700878306
   },
   {
     "date": "2026-07-21",

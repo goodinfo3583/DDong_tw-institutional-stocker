@@ -785,11 +785,11 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.64,
+    "trust_ratio": 0.030334934422662666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.770334934422663
+    "three_inst_ratio": 5.670334934422662,
+    "three_inst_ratio_change_20": -0.10000000000000053
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.71,
+    "trust_ratio": 0.030334934422662666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.730334934422663
+    "three_inst_ratio": 5.740334934422663,
+    "three_inst_ratio_change_20": 0.009999999999999787
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.03378208606160161,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.733782086061602,
-    "three_inst_ratio_change_20": 5.733782086061602
+    "three_inst_ratio_change_20": 0.06344715163893966
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.03378208606160161,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.6337820860616015,
-    "three_inst_ratio_change_20": 5.6337820860616015
+    "three_inst_ratio_change_20": -0.10655284836106116
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.37,
+    "trust_ratio": 0.03309265573381382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.760334934422663
+    "three_inst_ratio": 5.403092655733814,
+    "three_inst_ratio_change_20": -0.35724227868884917
   },
   {
     "date": "2026-02-18",
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.37,
+    "trust_ratio": 0.03309265573381382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.760334934422663
+    "three_inst_ratio": 5.403092655733814,
+    "three_inst_ratio_change_20": -0.35724227868884917
   },
   {
     "date": "2026-02-19",
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.37,
+    "trust_ratio": 0.03309265573381382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.763782086061602
+    "three_inst_ratio": 5.403092655733814,
+    "three_inst_ratio_change_20": -0.36068943032778833
   },
   {
     "date": "2026-02-20",
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.37,
+    "trust_ratio": 0.03309265573381382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.743782086061602
+    "three_inst_ratio": 5.403092655733814,
+    "three_inst_ratio_change_20": -0.34068943032778787
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.481713795078239,
-    "three_inst_ratio_change_20": 5.481713795078239
+    "three_inst_ratio_change_20": 0.07862113934442494
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.471713795078239,
-    "three_inst_ratio_change_20": 5.471713795078239
+    "three_inst_ratio_change_20": 0.06862113934442515
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.481713795078239,
-    "three_inst_ratio_change_20": 5.481713795078239
+    "three_inst_ratio_change_20": 0.07862113934442494
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.451713795078238,
-    "three_inst_ratio_change_20": 5.451713795078238
+    "three_inst_ratio_change_20": 0.0486211393444238
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.36,
+    "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.543092655733814
+    "three_inst_ratio": 5.391713795078239,
+    "three_inst_ratio_change_20": -0.1513788606555746
   },
   {
     "date": "2026-04-06",
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.36,
+    "trust_ratio": 0.03171379507823824,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.543092655733814
+    "three_inst_ratio": 5.391713795078239,
+    "three_inst_ratio_change_20": -0.1513788606555746
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.05,
+    "three_inst_ratio_change_20": -0.3417137950782392
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.15,
-    "three_inst_ratio_change_20": 5.15
+    "three_inst_ratio_change_20": -0.24171379507823865
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.95,
-    "three_inst_ratio_change_20": 4.95
+    "three_inst_ratio_change_20": -0.09999999999999964
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2423",
     "name": "固緯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.19
+    "three_inst_ratio": 5.0,
+    "three_inst_ratio_change_20": -0.1900000000000004
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.031024364750450454,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.00102436475045,
-    "three_inst_ratio_change_20": 5.00102436475045
+    "three_inst_ratio_change_20": 0.0010243647504504239
   },
   {
     "date": "2026-07-21",

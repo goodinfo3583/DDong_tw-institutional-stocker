@@ -1169,6 +1169,13 @@
     "change": -2.7607760711880136
   },
   {
+    "code": "2601",
+    "name": "益航",
+    "market": "TWSE",
+    "three_inst_ratio": 10.040869087835,
+    "change": -2.7591309121650003
+  },
+  {
     "code": "6641",
     "name": "基士德-KY",
     "market": "TWSE",
@@ -1391,12 +1398,5 @@
     "market": "TPEX",
     "three_inst_ratio": -2.1498431981600374,
     "change": -2.297023914004231
-  },
-  {
-    "code": "3481",
-    "name": "群創",
-    "market": "TWSE",
-    "three_inst_ratio": 20.660070588945228,
-    "change": -2.2624250345710024
   }
 ]

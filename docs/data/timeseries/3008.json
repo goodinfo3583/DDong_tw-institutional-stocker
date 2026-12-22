@@ -785,11 +785,11 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.67,
+    "trust_ratio": 0.5795650330093243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.924951359910853
+    "three_inst_ratio": 31.249565033009326,
+    "three_inst_ratio_change_20": -0.6753863269015277
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.86819019867332
+    "foreign_ratio": 30.41,
+    "trust_ratio": 1.0375962447443565,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 31.75389243304156,
+    "three_inst_ratio_change_20": -0.1142977656317612
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.8792993809603948,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 31.225595569257596,
-    "three_inst_ratio_change_20": 31.225595569257596
+    "three_inst_ratio_change_20": -0.02396946375172959
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.7640524506373605,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 31.020348638934564,
-    "three_inst_ratio_change_20": 31.020348638934564
+    "three_inst_ratio_change_20": -0.7335437941069962
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.249321132733968
+    "foreign_ratio": 28.76,
+    "trust_ratio": 1.7464632417264165,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.812759430023622,
+    "three_inst_ratio_change_20": -0.4365617027103461
   },
   {
     "date": "2026-02-18",
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.228187529348286
+    "foreign_ratio": 28.76,
+    "trust_ratio": 1.7227871895205118,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.789083377817718,
+    "three_inst_ratio_change_20": -0.43910415153056803
   },
   {
     "date": "2026-02-19",
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.359833479281964
+    "foreign_ratio": 28.76,
+    "trust_ratio": 1.6991111373146068,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.76540732561181,
+    "three_inst_ratio_change_20": -0.5944261536701525
   },
   {
     "date": "2026-02-20",
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.261807732369384
+    "foreign_ratio": 28.76,
+    "trust_ratio": 1.6754350851087019,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.741731273405907,
+    "three_inst_ratio_change_20": -0.5200764589634765
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.9175264651248716,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 30.803822653422074,
-    "three_inst_ratio_change_20": 30.803822653422074
+    "three_inst_ratio_change_20": -0.008936776601547791
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.837213699680082,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 30.473509887977283,
-    "three_inst_ratio_change_20": 30.473509887977283
+    "three_inst_ratio_change_20": -0.31557348984043543
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.8458112534478908,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 30.492107441745095,
-    "three_inst_ratio_change_20": 30.492107441745095
+    "three_inst_ratio_change_20": -0.27329988386671644
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.803758538822548,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 30.650054727119752,
-    "three_inst_ratio_change_20": 30.650054727119752
+    "three_inst_ratio_change_20": -0.09167654628615551
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.799527543329294
+    "foreign_ratio": 28.78,
+    "trust_ratio": 1.3492045599447187,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.435500748241925,
+    "three_inst_ratio_change_20": -0.36402679508736924
   },
   {
     "date": "2026-04-06",
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.537688288918748
+    "foreign_ratio": 28.78,
+    "trust_ratio": 1.3255285077388137,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 30.411824696036017,
+    "three_inst_ratio_change_20": -0.1258635928827303
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 31.15,
+    "trust_ratio": 0.5211196492000263,
+    "dealer_ratio": 0.3062961882972016,
+    "three_inst_ratio": 31.97741583749723,
+    "three_inst_ratio_change_20": 1.5419150892553048
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.5001408687644143,
     "dealer_ratio": 0.3062961882972016,
     "three_inst_ratio": 32.25643705706162,
-    "three_inst_ratio_change_20": 32.25643705706162
+    "three_inst_ratio_change_20": 1.8446123610256002
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.1256661282571043,
     "dealer_ratio": 0.3125486508044144,
     "three_inst_ratio": 35.43821477906152,
-    "three_inst_ratio_change_20": 35.43821477906152
+    "three_inst_ratio_change_20": 3.4607989415642884
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3008",
     "name": "大立光",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.82278149361646
+    "foreign_ratio": 33.65,
+    "trust_ratio": 2.277256161260388,
+    "dealer_ratio": 0.3125486508044144,
+    "three_inst_ratio": 36.239804812064804,
+    "three_inst_ratio_change_20": 0.4170233184483436
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.0866419129615372,
     "dealer_ratio": 0.3125486508044144,
     "three_inst_ratio": 32.869190563765954,
-    "three_inst_ratio_change_20": 32.869190563765954
+    "three_inst_ratio_change_20": -3.3706142482988497
   },
   {
     "date": "2026-07-21",

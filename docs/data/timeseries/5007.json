@@ -785,11 +785,11 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.84,
+    "trust_ratio": 0.004407673836096255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.844407673836096
+    "three_inst_ratio": 2.844407673836096,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": -0.06679321120853554,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8544076738360964
+    "three_inst_ratio": 2.7932067887914642,
+    "three_inst_ratio_change_20": -0.06120088504463217
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.06611510754144381,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7638848924585564,
-    "three_inst_ratio_change_20": 2.7638848924585564
+    "three_inst_ratio_change_20": -0.08052278137753976
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.06611510754144381,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7838848924585564,
-    "three_inst_ratio_change_20": 2.7838848924585564
+    "three_inst_ratio_change_20": -0.009321896332907809
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.87,
+    "trust_ratio": -0.13731599258607563,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7832067887914644
+    "three_inst_ratio": 2.7326840074139245,
+    "three_inst_ratio_change_20": -0.05052278137753996
   },
   {
     "date": "2026-02-18",
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.87,
+    "trust_ratio": -0.20851687763070742,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7832067887914644
+    "three_inst_ratio": 2.6614831223692925,
+    "three_inst_ratio_change_20": -0.12172366642217192
   },
   {
     "date": "2026-02-19",
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.87,
+    "trust_ratio": -0.2797177626753392,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7838848924585564
+    "three_inst_ratio": 2.590282237324661,
+    "three_inst_ratio_change_20": -0.1936026551338954
   },
   {
     "date": "2026-02-20",
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.87,
+    "trust_ratio": -0.350918647719971,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.773884892458556
+    "three_inst_ratio": 2.519081352280029,
+    "three_inst_ratio_change_20": -0.25480354017852713
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.350918647719971,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.499081352280029,
-    "three_inst_ratio_change_20": 2.499081352280029
+    "three_inst_ratio_change_20": -0.23360265513389544
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.350918647719971,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.489081352280029,
-    "three_inst_ratio_change_20": 2.489081352280029
+    "three_inst_ratio_change_20": -0.17240177008926372
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.350918647719971,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.489081352280029,
-    "three_inst_ratio_change_20": 2.489081352280029
+    "three_inst_ratio_change_20": -0.1012008850446322
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.350918647719971,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.479081352280029,
-    "three_inst_ratio_change_20": 2.479081352280029
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.81,
+    "trust_ratio": -0.4221195327646028,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.579081352280029
+    "three_inst_ratio": 2.387880467235397,
+    "three_inst_ratio_change_20": -0.19120088504463206
   },
   {
     "date": "2026-04-06",
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.81,
+    "trust_ratio": -0.49332041780923463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.549081352280029
+    "three_inst_ratio": 2.3166795821907655,
+    "three_inst_ratio_change_20": -0.23240177008926333
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": -0.49026895130732184,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.4397310486926784,
+    "three_inst_ratio_change_20": 0.051850581457281386
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.49026895130732184,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.4397310486926784,
-    "three_inst_ratio_change_20": 2.4397310486926784
+    "three_inst_ratio_change_20": 0.1230514665019129
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.49026895130732184,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.449731048692678,
-    "three_inst_ratio_change_20": 2.449731048692678
+    "three_inst_ratio_change_20": 0.009999999999999787
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "5007",
     "name": "三星",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.41,
+    "trust_ratio": -0.6326707213965854,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.429731048692678
+    "three_inst_ratio": 2.777329278603415,
+    "three_inst_ratio_change_20": 0.34759822991073674
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.6357221878984982,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8342778121015018,
-    "three_inst_ratio_change_20": 2.8342778121015018
+    "three_inst_ratio_change_20": 0.05694853349808682
   },
   {
     "date": "2026-07-21",

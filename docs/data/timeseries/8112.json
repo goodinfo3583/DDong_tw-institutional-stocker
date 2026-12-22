@@ -785,11 +785,11 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.1,
+    "trust_ratio": 2.150302782816872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.294341900716656
+    "three_inst_ratio": 17.25030278281687,
+    "three_inst_ratio_change_20": -1.0440391178997857
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.94,
+    "trust_ratio": 2.0692238315177027,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.141267102378613
+    "three_inst_ratio": 17.0092238315177,
+    "three_inst_ratio_change_20": -1.1320432708609118
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.19787101223137932,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.77787101223138,
-    "three_inst_ratio_change_20": 15.77787101223138
+    "three_inst_ratio_change_20": -1.4724317705854908
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.02159790463697753,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.181597904636977,
-    "three_inst_ratio_change_20": 19.181597904636977
+    "three_inst_ratio_change_20": 2.1723740731192756
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.88,
+    "trust_ratio": -0.25979888987318434,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.618072345167732
+    "three_inst_ratio": 16.620201110126814,
+    "three_inst_ratio_change_20": 0.0021287649590817637
   },
   {
     "date": "2026-02-18",
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.88,
+    "trust_ratio": -0.25979888987318434,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.55349660538515
+    "three_inst_ratio": 16.620201110126814,
+    "three_inst_ratio_change_20": 0.066704504741665
   },
   {
     "date": "2026-02-19",
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.88,
+    "trust_ratio": -0.25979888987318434,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.128288110237754
+    "three_inst_ratio": 16.620201110126814,
+    "three_inst_ratio_change_20": -0.5080870001109403
   },
   {
     "date": "2026-02-20",
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.88,
+    "trust_ratio": -0.25979888987318434,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.551697137958575
+    "three_inst_ratio": 16.620201110126814,
+    "three_inst_ratio_change_20": 2.068503972168239
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.14637600459468902,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.41362399540531,
-    "three_inst_ratio_change_20": 28.41362399540531
+    "three_inst_ratio_change_20": 11.793422885278495
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.14752317673217824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.612476823267823,
-    "three_inst_ratio_change_20": 28.612476823267823
+    "three_inst_ratio_change_20": 11.992275713141009
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.14673599505469437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.903264004945306,
-    "three_inst_ratio_change_20": 27.903264004945306
+    "three_inst_ratio_change_20": 11.283062894818492
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.14883730372605278,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.911162696273944,
-    "three_inst_ratio_change_20": 27.911162696273944
+    "three_inst_ratio_change_20": 11.29096158614713
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -0.10105090219796316,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.547678486439736
+    "three_inst_ratio": 26.76894909780204,
+    "three_inst_ratio_change_20": 9.221270611362304
   },
   {
     "date": "2026-04-06",
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.87,
+    "trust_ratio": -0.10105090219796316,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.007104519630158
+    "three_inst_ratio": 26.76894909780204,
+    "three_inst_ratio_change_20": 8.761844578171882
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.76,
+    "trust_ratio": -2.0693713685914754,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 21.690628631408526,
+    "three_inst_ratio_change_20": -5.078320466393514
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -2.212396473092556,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.517603526907443,
-    "three_inst_ratio_change_20": 21.517603526907443
+    "three_inst_ratio_change_20": -5.251345570894596
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.246261657080291,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.50373834291971,
-    "three_inst_ratio_change_20": 17.50373834291971
+    "three_inst_ratio_change_20": -4.186890288488815
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8112",
     "name": "至上",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.56,
+    "trust_ratio": -2.346862904351479,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.431537215499645
+    "three_inst_ratio": 18.21313709564852,
+    "three_inst_ratio_change_20": -0.2184001198511254
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.4844485510981746,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.944448551098176,
-    "three_inst_ratio_change_20": 13.944448551098176
+    "three_inst_ratio_change_20": -4.2686885445503435
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 45.5,
+    "trust_ratio": 5.55493025653219,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.68318315227214
+    "three_inst_ratio": 51.05493025653219,
+    "three_inst_ratio_change_20": 0.3717471042600451
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 44.93,
+    "trust_ratio": 5.670091192725121,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.19810447956178
+    "three_inst_ratio": 50.600091192725124,
+    "three_inst_ratio_change_20": 0.4019867131633461
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.4306342721445473,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.890634272144545,
-    "three_inst_ratio_change_20": 48.890634272144545
+    "three_inst_ratio_change_20": -2.1642959843876426
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.0631175780182256,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.78311757801823,
-    "three_inst_ratio_change_20": 48.78311757801823
+    "three_inst_ratio_change_20": -1.816973614706896
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.12,
+    "trust_ratio": -0.3161993266773701,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.92398272676177
+    "three_inst_ratio": 48.80380067332263,
+    "three_inst_ratio_change_20": -0.12018205343914445
   },
   {
     "date": "2026-02-18",
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.12,
+    "trust_ratio": -0.2878443416493177,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.57071346710219
+    "three_inst_ratio": 48.83215565835068,
+    "three_inst_ratio_change_20": 0.26144219124849144
   },
   {
     "date": "2026-02-19",
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.12,
+    "trust_ratio": -0.2594893566212654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.71845944994835
+    "three_inst_ratio": 48.86051064337873,
+    "three_inst_ratio_change_20": 0.1420511934303832
   },
   {
     "date": "2026-02-20",
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.12,
+    "trust_ratio": -0.23113437159321298,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.68234988071831
+    "three_inst_ratio": 48.88886562840678,
+    "three_inst_ratio_change_20": 0.2065157476884707
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.1953600727372387,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.105360072737234,
-    "three_inst_ratio_change_20": 50.105360072737234
+    "three_inst_ratio_change_20": 1.3015593994146073
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.0049362420117562,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 49.78493624201176,
-    "three_inst_ratio_change_20": 49.78493624201176
+    "three_inst_ratio_change_20": 0.952780583661081
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.1252717051997165,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.04472829480029,
-    "three_inst_ratio_change_20": 50.04472829480029
+    "three_inst_ratio_change_20": 1.1842176514215552
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.8116810371449272,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.32831896285507,
-    "three_inst_ratio_change_20": 50.32831896285507
+    "three_inst_ratio_change_20": 1.439453334448288
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.25,
+    "trust_ratio": 0.7373677768382253,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.48843015048455
+    "three_inst_ratio": 50.98736777683823,
+    "three_inst_ratio_change_20": -0.5010623736463202
   },
   {
     "date": "2026-04-06",
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.25,
+    "trust_ratio": 0.7657227618662777,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -51.782272112789734
+    "three_inst_ratio": 51.01572276186628,
+    "three_inst_ratio_change_20": -0.7665493509234551
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.92,
+    "trust_ratio": 1.5693402865376103,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 52.48934028653761,
+    "three_inst_ratio_change_20": 1.5019725096993852
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.5585415515366758,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 52.858541551536675,
-    "three_inst_ratio_change_20": 52.858541551536675
+    "three_inst_ratio_change_20": 1.842818789670396
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -3.347752920165612,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 53.17224707983439,
-    "three_inst_ratio_change_20": 53.17224707983439
+    "three_inst_ratio_change_20": 0.6829067932967803
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "3665",
     "name": "貿聯-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 52.83,
+    "trust_ratio": -0.9207692671057055,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -53.50899716065446
+    "three_inst_ratio": 51.909230732894294,
+    "three_inst_ratio_change_20": -1.5997664277601658
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": -0.8117756550244503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 52.778224344975555,
-    "three_inst_ratio_change_20": 52.778224344975555
+    "three_inst_ratio_change_20": 0.8689936120812618
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.71,
+    "trust_ratio": 0.5155014416047863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.01999026437572
+    "three_inst_ratio": 16.225501441604788,
+    "three_inst_ratio_change_20": -1.7944888227709335
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.61,
+    "trust_ratio": 0.5239818657038277,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.19972140610216
+    "three_inst_ratio": 15.133981865703827,
+    "three_inst_ratio_change_20": -2.065739540398333
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.28464982478303186,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.14464982478303,
-    "three_inst_ratio_change_20": 11.14464982478303
+    "three_inst_ratio_change_20": -5.080851616821757
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.2404085075247374,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.700408507524738,
-    "three_inst_ratio_change_20": 11.700408507524738
+    "three_inst_ratio_change_20": -3.433573358179089
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.62,
+    "trust_ratio": 0.25180846402712315,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.704238981642971
+    "three_inst_ratio": 11.871808464027122,
+    "three_inst_ratio_change_20": -0.8324305176158493
   },
   {
     "date": "2026-02-18",
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.62,
+    "trust_ratio": 0.2617990578009343,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.378982127301034
+    "three_inst_ratio": 11.881799057800933,
+    "three_inst_ratio_change_20": -1.4971830695001014
   },
   {
     "date": "2026-02-19",
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.62,
+    "trust_ratio": 0.2717896515747455,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.707089656865307
+    "three_inst_ratio": 11.891789651574745,
+    "three_inst_ratio_change_20": -1.8153000052905615
   },
   {
     "date": "2026-02-20",
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.62,
+    "trust_ratio": 0.2817802453485567,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.834361555448275
+    "three_inst_ratio": 11.901780245348556,
+    "three_inst_ratio_change_20": -0.9325813100997191
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.21576927850575958,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.835769278505758,
-    "three_inst_ratio_change_20": 12.835769278505758
+    "three_inst_ratio_change_20": 0.9639608144786358
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.21652453559476126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.366524535594762,
-    "three_inst_ratio_change_20": 12.366524535594762
+    "three_inst_ratio_change_20": 0.4847254777938286
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.1913254490708433,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.261325449070844,
-    "three_inst_ratio_change_20": 12.261325449070844
+    "three_inst_ratio_change_20": 0.36953579749609844
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.19287388510478912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.87287388510479,
-    "three_inst_ratio_change_20": 11.87287388510479
+    "three_inst_ratio_change_20": -0.02890636024376647
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.85,
+    "trust_ratio": 0.2038533489103421,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.747623087802802
+    "three_inst_ratio": 14.053853348910343,
+    "three_inst_ratio_change_20": 1.3062302611075403
   },
   {
     "date": "2026-04-06",
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.85,
+    "trust_ratio": 0.21384394268415327,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.839968359816018
+    "three_inst_ratio": 14.063843942684153,
+    "three_inst_ratio_change_20": 1.2238755828681356
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.1,
+    "trust_ratio": 0.20863456353782664,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 12.308634563537826,
+    "three_inst_ratio_change_20": -1.7452187853725167
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.20854060690592996,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.18854060690593,
-    "three_inst_ratio_change_20": 12.18854060690593
+    "three_inst_ratio_change_20": -1.8753033357782236
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.21198332046996243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.181983320469962,
-    "three_inst_ratio_change_20": 14.181983320469962
+    "three_inst_ratio_change_20": 1.8733487569321365
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2409",
     "name": "友達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.92,
+    "trust_ratio": 0.22522329524314605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.599171670579228
+    "three_inst_ratio": 12.145223295243145,
+    "three_inst_ratio_change_20": -4.453948375336083
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.26488387225565063,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.18488387225565,
-    "three_inst_ratio_change_20": 11.18488387225565
+    "three_inst_ratio_change_20": -0.9603394229874951
   },
   {
     "date": "2026-07-21",

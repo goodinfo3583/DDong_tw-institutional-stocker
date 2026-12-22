@@ -3240,9 +3240,9 @@
     "market": "TPEX",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.10620382806817157
+    "dealer_ratio": -0.1048090429606608,
+    "three_inst_ratio": -0.1048090429606608,
+    "three_inst_ratio_change_20": 0.0013947851075107598
   },
   {
     "date": "2026-12-03",
@@ -3338,10 +3338,10 @@
     "name": "智崴",
     "market": "TPEX",
     "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.08999594372167508
+    "trust_ratio": 0.9032532076795373,
+    "dealer_ratio": -0.08916616693201154,
+    "three_inst_ratio": 0.8140870407475258,
+    "three_inst_ratio_change_20": 0.9040829844692009
   },
   {
     "date": "2026-12-16",

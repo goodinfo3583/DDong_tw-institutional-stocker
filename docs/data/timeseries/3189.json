@@ -785,11 +785,11 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.12,
+    "trust_ratio": 2.315147526778264,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.936857221076142
+    "three_inst_ratio": 24.435147526778266,
+    "three_inst_ratio_change_20": 0.49829030570212396
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.79,
+    "trust_ratio": 2.3318959680320597,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.705883051927675
+    "three_inst_ratio": 26.12189596803206,
+    "three_inst_ratio_change_20": 1.4160129161043855
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 5.536929733952645,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.88692973395265,
-    "three_inst_ratio_change_20": 22.88692973395265
+    "three_inst_ratio_change_20": -1.5482177928256178
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 6.482243682446437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.842243682446437,
-    "three_inst_ratio_change_20": 17.842243682446437
+    "three_inst_ratio_change_20": -8.279652285585623
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.10543362918182
+    "foreign_ratio": 12.42,
+    "trust_ratio": 7.632443576674791,
+    "dealer_ratio": 1.0808896163066386,
+    "three_inst_ratio": 21.13333319298143,
+    "three_inst_ratio_change_20": -2.9721004362003924
   },
   {
     "date": "2026-02-18",
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.71990339978756
+    "foreign_ratio": 12.42,
+    "trust_ratio": 7.6604555989095084,
+    "dealer_ratio": 1.0808896163066386,
+    "three_inst_ratio": 21.161345215216148,
+    "three_inst_ratio_change_20": -4.558558184571414
   },
   {
     "date": "2026-02-19",
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.188556918715868
+    "foreign_ratio": 12.42,
+    "trust_ratio": 7.688467621144227,
+    "dealer_ratio": 1.0808896163066386,
+    "three_inst_ratio": 21.189357237450867,
+    "three_inst_ratio_change_20": -2.999199681265001
   },
   {
     "date": "2026-02-20",
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.714279952311305
+    "foreign_ratio": 12.42,
+    "trust_ratio": 7.716479643378944,
+    "dealer_ratio": 1.0808896163066386,
+    "three_inst_ratio": 21.217369259685583,
+    "three_inst_ratio_change_20": -2.496910692625722
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 7.27552861506387,
     "dealer_ratio": 0.9373402289763821,
     "three_inst_ratio": 24.262868844040252,
-    "three_inst_ratio_change_20": 24.262868844040252
+    "three_inst_ratio_change_20": 3.1295356510588235
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 7.99327651270019,
     "dealer_ratio": 0.9373402289763821,
     "three_inst_ratio": 25.320616741676574,
-    "three_inst_ratio_change_20": 25.320616741676574
+    "three_inst_ratio_change_20": 4.159271526460426
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 8.110095391770033,
     "dealer_ratio": 0.9373402289763821,
     "three_inst_ratio": 25.307435620746418,
-    "three_inst_ratio_change_20": 25.307435620746418
+    "three_inst_ratio_change_20": 4.1180783832955505
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 8.044604407040412,
     "dealer_ratio": 0.9373402289763821,
     "three_inst_ratio": 25.141944636016795,
-    "three_inst_ratio_change_20": 25.141944636016795
+    "three_inst_ratio_change_20": 3.9245753763312123
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.617866664437276
+    "foreign_ratio": 17.39,
+    "trust_ratio": 6.704771577395807,
+    "dealer_ratio": 0.9373402289763821,
+    "three_inst_ratio": 25.03211180637219,
+    "three_inst_ratio_change_20": 6.414245141934913
   },
   {
     "date": "2026-04-06",
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.138978778093502
+    "foreign_ratio": 17.39,
+    "trust_ratio": 6.729063415285139,
+    "dealer_ratio": 0.9373402289763821,
+    "three_inst_ratio": 25.056403644261522,
+    "three_inst_ratio_change_20": 5.9174248661680195
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 18.09,
+    "trust_ratio": 7.263134463900772,
+    "dealer_ratio": 0.9373402289763821,
+    "three_inst_ratio": 26.290474692877154,
+    "three_inst_ratio_change_20": 1.2583628865049654
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 7.3658054349798965,
     "dealer_ratio": 0.9373402289763821,
     "three_inst_ratio": 26.53314566395628,
-    "three_inst_ratio_change_20": 26.53314566395628
+    "three_inst_ratio_change_20": 1.4767420196947576
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 6.8985165674300575,
     "dealer_ratio": 0.9373583739457708,
     "three_inst_ratio": 30.695874941375827,
-    "three_inst_ratio_change_20": 30.695874941375827
+    "three_inst_ratio_change_20": 4.4054002484986725
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3189",
     "name": "景碩",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.06272869531803
+    "foreign_ratio": 24.04,
+    "trust_ratio": 5.81504603316477,
+    "dealer_ratio": 0.9373583739457708,
+    "three_inst_ratio": 30.79240440711054,
+    "three_inst_ratio_change_20": 1.7296757117925097
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 9.127334130222257,
     "dealer_ratio": 0.9373583739457708,
     "three_inst_ratio": 31.304692504168024,
-    "three_inst_ratio_change_20": 31.304692504168024
+    "three_inst_ratio_change_20": 0.5122880970574855
   },
   {
     "date": "2026-07-21",

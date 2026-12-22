@@ -785,11 +785,11 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 9.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.52
+    "three_inst_ratio": 9.68,
+    "three_inst_ratio_change_20": 0.16000000000000014
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 9.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.64
+    "three_inst_ratio": 9.4,
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.66,
-    "three_inst_ratio_change_20": 9.66
+    "three_inst_ratio_change_20": -0.019999999999999574
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.05,
-    "three_inst_ratio_change_20": 10.05
+    "three_inst_ratio_change_20": 0.6500000000000004
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 10.57,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.2
+    "three_inst_ratio": 10.57,
+    "three_inst_ratio_change_20": 0.370000000000001
   },
   {
     "date": "2026-02-18",
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 10.57,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.05
+    "three_inst_ratio": 10.57,
+    "three_inst_ratio_change_20": 0.5199999999999996
   },
   {
     "date": "2026-02-19",
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 10.57,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.11
+    "three_inst_ratio": 10.57,
+    "three_inst_ratio_change_20": 0.46000000000000085
   },
   {
     "date": "2026-02-20",
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 10.57,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.04
+    "three_inst_ratio": 10.57,
+    "three_inst_ratio_change_20": 0.5300000000000011
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.0007371933956993827,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.649262806604302,
-    "three_inst_ratio_change_20": 11.649262806604302
+    "three_inst_ratio_change_20": 1.0792628066043015
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.0007371933956993827,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.309262806604302,
-    "three_inst_ratio_change_20": 11.309262806604302
+    "three_inst_ratio_change_20": 0.7392628066043017
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.309896854357385,
-    "three_inst_ratio_change_20": 11.309896854357385
+    "three_inst_ratio_change_20": 0.7398968543573847
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.389896854357385,
-    "three_inst_ratio_change_20": 11.389896854357385
+    "three_inst_ratio_change_20": 0.8198968543573848
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.81,
+    "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.79
+    "three_inst_ratio": 9.809896854357385,
+    "three_inst_ratio_change_20": -3.980103145642614
   },
   {
     "date": "2026-04-06",
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.81,
+    "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.67
+    "three_inst_ratio": 9.809896854357385,
+    "three_inst_ratio_change_20": -3.860103145642615
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.26,
+    "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.259896854357384,
+    "three_inst_ratio_change_20": 1.4499999999999993
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.939896854357384,
-    "three_inst_ratio_change_20": 10.939896854357384
+    "three_inst_ratio_change_20": 1.129999999999999
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.389896854357385,
-    "three_inst_ratio_change_20": 12.389896854357385
+    "three_inst_ratio_change_20": 1.1300000000000008
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.36,
+    "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.809896854357385
+    "three_inst_ratio": 12.359896854357384,
+    "three_inst_ratio_change_20": 0.5499999999999989
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.00010314564261493863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.509896854357384,
-    "three_inst_ratio_change_20": 13.509896854357384
+    "three_inst_ratio_change_20": 1.1500000000000004
   },
   {
     "date": "2026-07-21",

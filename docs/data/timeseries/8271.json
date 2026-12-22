@@ -785,11 +785,11 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.08,
+    "trust_ratio": 0.2536500911509163,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.991454709340175
+    "three_inst_ratio": 5.333650091150917,
+    "three_inst_ratio_change_20": -5.6578046181892585
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.95,
+    "trust_ratio": 0.2534456101543577,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.211454709340176
+    "three_inst_ratio": 5.203445610154358,
+    "three_inst_ratio_change_20": -2.008009099185818
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.296371010195282,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.826371010195282,
-    "three_inst_ratio_change_20": 5.826371010195282
+    "three_inst_ratio_change_20": 0.4927209190443653
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3143216320305776,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.374321632030577,
-    "three_inst_ratio_change_20": 7.374321632030577
+    "three_inst_ratio_change_20": 2.1708760218762198
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": 0.31041932293594815,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.520812217405506
+    "three_inst_ratio": 10.660419322935947,
+    "three_inst_ratio_change_20": 5.139607105530441
   },
   {
     "date": "2026-02-18",
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": 0.31041932293594815,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.356129446491951
+    "three_inst_ratio": 10.660419322935947,
+    "three_inst_ratio_change_20": 4.304289876443996
   },
   {
     "date": "2026-02-19",
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": 0.31041932293594815,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.581738682870469
+    "three_inst_ratio": 10.660419322935947,
+    "three_inst_ratio_change_20": 5.078680640065478
   },
   {
     "date": "2026-02-20",
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": 0.31041932293594815,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.823591613800394
+    "three_inst_ratio": 10.660419322935947,
+    "three_inst_ratio_change_20": 4.836827709135553
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2784203883599864,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.388420388359986,
-    "three_inst_ratio_change_20": 21.388420388359986
+    "three_inst_ratio_change_20": 10.728001065424039
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.2745180792653569,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.994518079265355,
-    "three_inst_ratio_change_20": 20.994518079265355
+    "three_inst_ratio_change_20": 10.334098756329407
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.27373761744643105,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.043737617446432,
-    "three_inst_ratio_change_20": 21.043737617446432
+    "three_inst_ratio_change_20": 10.383318294510484
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.2745180792653569,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.124518079265357,
-    "three_inst_ratio_change_20": 21.124518079265357
+    "three_inst_ratio_change_20": 10.46409875632941
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.93,
+    "trust_ratio": 0.2733965556315604,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.23154223563569
+    "three_inst_ratio": 21.20339655563156,
+    "three_inst_ratio_change_20": 9.97185431999587
   },
   {
     "date": "2026-04-06",
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.93,
+    "trust_ratio": 0.2733965556315604,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.57154223563569
+    "three_inst_ratio": 21.20339655563156,
+    "three_inst_ratio_change_20": 9.63185431999587
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.51,
+    "trust_ratio": 0.1666830408930449,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 17.676683040893046,
+    "three_inst_ratio_change_20": -3.526713514738514
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.1620539208238081,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.722053920823807,
-    "three_inst_ratio_change_20": 17.722053920823807
+    "three_inst_ratio_change_20": -3.4813426348077527
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.1493238406334068,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.759323840633407,
-    "three_inst_ratio_change_20": 12.759323840633407
+    "three_inst_ratio_change_20": -4.917359200259639
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8271",
     "name": "宇瞻",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.1,
+    "trust_ratio": 0.14469472056417,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.929323840633407
+    "three_inst_ratio": 10.24469472056417,
+    "three_inst_ratio_change_20": -2.6846291200692374
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.643096648018668,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.373096648018668,
-    "three_inst_ratio_change_20": 7.373096648018668
+    "three_inst_ratio_change_20": -2.871598072545501
   },
   {
     "date": "2026-07-21",

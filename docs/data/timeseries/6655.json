@@ -631,11 +631,11 @@
     "code": "6655",
     "name": "科定",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.46
+    "three_inst_ratio": 0.45,
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2025-12-26",
@@ -855,7 +855,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.43,
-    "three_inst_ratio_change_20": 0.43
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-29",
@@ -1434,11 +1434,11 @@
     "code": "6655",
     "name": "科定",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.49,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.43
+    "three_inst_ratio": 0.49,
+    "three_inst_ratio_change_20": 0.06
   },
   {
     "date": "2026-05-04",
@@ -1658,7 +1658,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.5,
-    "three_inst_ratio_change_20": 0.5
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-06-01",

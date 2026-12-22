@@ -785,11 +785,11 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.26,
+    "trust_ratio": 0.2001690990593539,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.385591286844257
+    "three_inst_ratio": 14.460169099059353,
+    "three_inst_ratio_change_20": -0.9254221877849034
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.2,
+    "trust_ratio": 0.2001690990593539,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.805591286844257
+    "three_inst_ratio": 14.400169099059353,
+    "three_inst_ratio_change_20": -0.4054221877849038
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2015246460055798,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.45152464600558,
-    "three_inst_ratio_change_20": 13.45152464600558
+    "three_inst_ratio_change_20": -1.0086444530537726
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.2055912868442574,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.515591286844257,
-    "three_inst_ratio_change_20": 13.515591286844257
+    "three_inst_ratio_change_20": -0.8845778122150953
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.17,
+    "trust_ratio": 0.2141764175036879,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.82152464600558
+    "three_inst_ratio": 13.384176417503689,
+    "three_inst_ratio_change_20": -0.43734822850189126
   },
   {
     "date": "2026-02-18",
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.17,
+    "trust_ratio": 0.2141764175036879,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.81152464600558
+    "three_inst_ratio": 13.384176417503689,
+    "three_inst_ratio_change_20": -0.42734822850189147
   },
   {
     "date": "2026-02-19",
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.17,
+    "trust_ratio": 0.2141764175036879,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.021524646005581
+    "three_inst_ratio": 13.384176417503689,
+    "three_inst_ratio_change_20": -0.6373482285018923
   },
   {
     "date": "2026-02-20",
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.17,
+    "trust_ratio": 0.2141764175036879,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.591524646005581
+    "three_inst_ratio": 13.384176417503689,
+    "three_inst_ratio_change_20": -0.2073482285018926
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.22637634001972076,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.01637634001972,
-    "three_inst_ratio_change_20": 13.01637634001972
+    "three_inst_ratio_change_20": -0.3678000774839685
   },
   {
     "date": "2026-03-20",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.22637634001972076,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.046376340019721,
-    "three_inst_ratio_change_20": 13.046376340019721
+    "three_inst_ratio_change_20": -0.33780007748396734
   },
   {
     "date": "2026-03-23",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.22637634001972076,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.026376340019722,
-    "three_inst_ratio_change_20": 13.026376340019722
+    "three_inst_ratio_change_20": -0.3578000774839669
   },
   {
     "date": "2026-03-24",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.22321339714519375,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.003213397145194,
-    "three_inst_ratio_change_20": 13.003213397145194
+    "three_inst_ratio_change_20": -0.38096302035849483
   },
   {
     "date": "2026-03-25",
@@ -1511,22 +1511,22 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.96,
+    "trust_ratio": 0.2231573678714164,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.408635584930098
+    "three_inst_ratio": 13.183157367871416,
+    "three_inst_ratio_change_20": -0.2254782170586811
   },
   {
     "date": "2026-04-06",
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.96,
+    "trust_ratio": 0.2231573678714164,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.358635584930099
+    "three_inst_ratio": 13.183157367871416,
+    "three_inst_ratio_change_20": -0.17547821705868216
   },
   {
     "date": "2026-04-07",
@@ -1731,11 +1731,11 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.04,
+    "trust_ratio": 0.21427691455369124,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 13.25427691455369,
+    "three_inst_ratio_change_20": 0.07111954668227405
   },
   {
     "date": "2026-05-04",
@@ -1746,7 +1746,7 @@
     "trust_ratio": 0.2138247352608938,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.413824735260894,
-    "three_inst_ratio_change_20": 13.413824735260894
+    "three_inst_ratio_change_20": 0.23066736738947746
   },
   {
     "date": "2026-05-05",
@@ -1955,7 +1955,7 @@
     "trust_ratio": 0.21201601808970394,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.232016018089704,
-    "three_inst_ratio_change_20": 14.232016018089704
+    "three_inst_ratio_change_20": 0.9777391035360132
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "3545",
     "name": "敦泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.19,
+    "trust_ratio": 0.2138247352608938,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.932016018089705
+    "three_inst_ratio": 14.403824735260894,
+    "three_inst_ratio_change_20": -0.5281912828288107
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": 0.2305516430717702,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.66055164307177,
-    "three_inst_ratio_change_20": 14.66055164307177
+    "three_inst_ratio_change_20": 0.2567269078108758
   },
   {
     "date": "2026-07-21",

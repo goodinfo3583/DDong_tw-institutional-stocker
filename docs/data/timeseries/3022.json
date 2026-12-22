@@ -785,11 +785,11 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.4,
+    "trust_ratio": 0.05152952367070958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.999264489663204
+    "three_inst_ratio": 15.45152952367071,
+    "three_inst_ratio_change_20": -0.547734965992495
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.33,
+    "trust_ratio": 0.03990706791970613,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.979264489663205
+    "three_inst_ratio": 15.369907067919707,
+    "three_inst_ratio_change_20": -0.609357421743498
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.06496570540322164,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.724965705403221,
-    "three_inst_ratio_change_20": 15.724965705403221
+    "three_inst_ratio_change_20": 0.27343618173251194
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.06007209943000985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.480072099430009,
-    "three_inst_ratio_change_20": 15.480072099430009
+    "three_inst_ratio_change_20": 0.11016503151030221
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.87,
+    "trust_ratio": -0.06808522349005613,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.677361735953774
+    "three_inst_ratio": 14.801914776509943,
+    "three_inst_ratio_change_20": -0.8754469594438312
   },
   {
     "date": "2026-02-18",
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.87,
+    "trust_ratio": -0.20058971292902364,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.655096701946269
+    "three_inst_ratio": 14.669410287070976,
+    "three_inst_ratio_change_20": -0.9856864148752926
   },
   {
     "date": "2026-02-19",
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.87,
+    "trust_ratio": -0.33309420236799114,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.906188823767273
+    "three_inst_ratio": 14.536905797632008,
+    "three_inst_ratio_change_20": -1.3692830261352658
   },
   {
     "date": "2026-02-20",
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.87,
+    "trust_ratio": -0.4655986918069587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.864965705403222
+    "three_inst_ratio": 14.40440130819304,
+    "three_inst_ratio_change_20": -1.460564397210181
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.4986053336228047,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.231394666377195,
-    "three_inst_ratio_change_20": 14.231394666377195
+    "three_inst_ratio_change_20": -0.5705201101327475
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.4991715921246806,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.21082840787532,
-    "three_inst_ratio_change_20": 14.21082840787532
+    "three_inst_ratio_change_20": -0.4585818791956555
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.4991715921246806,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.93082840787532,
-    "three_inst_ratio_change_20": 13.93082840787532
+    "three_inst_ratio_change_20": -0.6060773897566882
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.4991715921246806,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.82082840787532,
-    "three_inst_ratio_change_20": 13.82082840787532
+    "three_inst_ratio_change_20": -0.583572900317721
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.94,
+    "trust_ratio": -0.6341410048223141,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.276396111752021
+    "three_inst_ratio": 13.305858995177685,
+    "three_inst_ratio_change_20": -0.9705371165743362
   },
   {
     "date": "2026-04-06",
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.94,
+    "trust_ratio": -0.7666454942612816,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.16092617976703
+    "three_inst_ratio": 13.173354505738718,
+    "three_inst_ratio_change_20": -0.9875716740283114
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.99,
+    "trust_ratio": -0.9335586815667398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 14.05644131843326,
+    "three_inst_ratio_change_20": 0.7505823232555748
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.9341249400686157,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.245875059931384,
-    "three_inst_ratio_change_20": 14.245875059931384
+    "three_inst_ratio_change_20": 1.072520554192666
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.9515798583889413,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.03842014161106,
-    "three_inst_ratio_change_20": 15.03842014161106
+    "three_inst_ratio_change_20": 0.9819788231777995
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3022",
     "name": "威強電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.54,
+    "trust_ratio": -1.2770420286686486,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.563993257786521
+    "three_inst_ratio": 17.26295797133135,
+    "three_inst_ratio_change_20": 2.6989647135448287
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.2547892020619285,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.525210797938072,
-    "three_inst_ratio_change_20": 17.525210797938072
+    "three_inst_ratio_change_20": 0.2622528266067228
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.74,
+    "trust_ratio": 8.74020349995864,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.247496106207088
+    "three_inst_ratio": 17.48020349995864,
+    "three_inst_ratio_change_20": 2.2327073937515536
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.4,
+    "trust_ratio": 8.947306599854075,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.438639328333185
+    "three_inst_ratio": 21.347306599854075,
+    "three_inst_ratio_change_20": 7.9086672715208906
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 5.804545351714084,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.464545351714083,
-    "three_inst_ratio_change_20": 12.464545351714083
+    "three_inst_ratio_change_20": -5.015658148244558
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 6.264019988640565,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.184019988640564,
-    "three_inst_ratio_change_20": 13.184019988640564
+    "three_inst_ratio_change_20": -8.163286611213511
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.43,
+    "trust_ratio": 6.48017677596312,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.270957010975797
+    "three_inst_ratio": 25.91017677596312,
+    "three_inst_ratio_change_20": 11.639219764987322
   },
   {
     "date": "2026-02-18",
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.43,
+    "trust_ratio": 6.48017677596312,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.704614825297728
+    "three_inst_ratio": 25.91017677596312,
+    "three_inst_ratio_change_20": 12.205561950665391
   },
   {
     "date": "2026-02-19",
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.43,
+    "trust_ratio": 6.48017677596312,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.380447267097484
+    "three_inst_ratio": 25.91017677596312,
+    "three_inst_ratio_change_20": 13.529729508865636
   },
   {
     "date": "2026-02-20",
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.43,
+    "trust_ratio": 6.48017677596312,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.488349922800905
+    "three_inst_ratio": 25.91017677596312,
+    "three_inst_ratio_change_20": 12.421826853162214
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 8.01590850578882,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.34590850578882,
-    "three_inst_ratio_change_20": 21.34590850578882
+    "three_inst_ratio_change_20": -4.564268270174299
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 8.01251337300365,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.33251337300365,
-    "three_inst_ratio_change_20": 21.33251337300365
+    "three_inst_ratio_change_20": -4.57766340295947
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 7.96993142663376,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.70993142663376,
-    "three_inst_ratio_change_20": 20.70993142663376
+    "three_inst_ratio_change_20": -5.200245349329361
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 7.96993142663376,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.69993142663376,
-    "three_inst_ratio_change_20": 20.69993142663376
+    "three_inst_ratio_change_20": -5.210245349329359
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.92,
+    "trust_ratio": 10.991732945313835,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.924664978086057
+    "three_inst_ratio": 23.911732945313837,
+    "three_inst_ratio_change_20": -0.01293203277221977
   },
   {
     "date": "2026-04-06",
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.92,
+    "trust_ratio": 10.991732945313835,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.504664978086055
+    "three_inst_ratio": 23.911732945313837,
+    "three_inst_ratio_change_20": 0.40706796722778193
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.99,
+    "trust_ratio": 9.77740602704648,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 23.76740602704648,
+    "three_inst_ratio_change_20": -0.14432691826735677
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 9.49933301159837,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.579333011598372,
-    "three_inst_ratio_change_20": 22.579333011598372
+    "three_inst_ratio_change_20": -1.3323999337154646
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 8.115695507312205,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.645695507312205,
-    "three_inst_ratio_change_20": 17.645695507312205
+    "three_inst_ratio_change_20": -6.121710519734275
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3167",
     "name": "大量",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.55,
+    "trust_ratio": 7.353237239148029,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.698270444373797
+    "three_inst_ratio": 16.90323723914803,
+    "three_inst_ratio_change_20": -0.7950332052257671
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 8.703715957184599,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.9437159571846,
-    "three_inst_ratio_change_20": 17.9437159571846
+    "three_inst_ratio_change_20": 1.0404787180365709
   },
   {
     "date": "2026-07-21",

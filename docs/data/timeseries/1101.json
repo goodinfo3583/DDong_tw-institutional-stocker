@@ -785,11 +785,11 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.18,
+    "trust_ratio": 1.6456910354681276,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.837752743271214
+    "three_inst_ratio": 19.82569103546813,
+    "three_inst_ratio_change_20": -0.012061707803084687
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.42,
+    "trust_ratio": 1.6480350394405856,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.91524825879896
+    "three_inst_ratio": 20.068035039440588,
+    "three_inst_ratio_change_20": 0.15278678064162676
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.6366328506254086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.876632850625406,
-    "three_inst_ratio_change_20": 19.876632850625406
+    "three_inst_ratio_change_20": 0.05094181515727669
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.6364871780621488,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.12648717806215,
-    "three_inst_ratio_change_20": 20.12648717806215
+    "three_inst_ratio_change_20": 0.05845213862156129
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.22,
+    "trust_ratio": 1.6373744564020056,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.30056600983343
+    "three_inst_ratio": 19.857374456402006,
+    "three_inst_ratio_change_20": -0.4431915534314257
   },
   {
     "date": "2026-02-18",
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.22,
+    "trust_ratio": 1.6392814426846833,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.250155478064244
+    "three_inst_ratio": 19.859281442684683,
+    "three_inst_ratio_change_20": -0.3908740353795608
   },
   {
     "date": "2026-02-19",
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.22,
+    "trust_ratio": 1.641188428967361,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.58987737589802
+    "three_inst_ratio": 19.86118842896736,
+    "three_inst_ratio_change_20": -0.7286889469306601
   },
   {
     "date": "2026-02-20",
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.22,
+    "trust_ratio": 1.6430954152500385,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.419572787811205
+    "three_inst_ratio": 19.863095415250037,
+    "three_inst_ratio_change_20": -0.5564773725611687
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.6571593147084709,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.59715931470847,
-    "three_inst_ratio_change_20": 19.59715931470847
+    "three_inst_ratio_change_20": -0.26021514169353566
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.627451139674993,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.467451139674992,
-    "three_inst_ratio_change_20": 19.467451139674992
+    "three_inst_ratio_change_20": -0.3918303030096908
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.649341438972245,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.469341438972243,
-    "three_inst_ratio_change_20": 19.469341438972243
+    "three_inst_ratio_change_20": -0.39184698999511625
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.649341438972245,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.449341438972247,
-    "three_inst_ratio_change_20": 19.449341438972247
+    "three_inst_ratio_change_20": -0.4137539762777891
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.65,
+    "trust_ratio": 1.6503782343425408,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.843968590248636
+    "three_inst_ratio": 19.30037823434254,
+    "three_inst_ratio_change_20": -0.5435903559060975
   },
   {
     "date": "2026-04-06",
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.65,
+    "trust_ratio": 1.6522923181030869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.72533769182736
+    "three_inst_ratio": 19.302292318103085,
+    "three_inst_ratio_change_20": -0.42304537372427475
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.62,
+    "trust_ratio": 1.643054205508784,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.263054205508784,
+    "three_inst_ratio_change_20": -1.0373240288337549
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.642947867522087,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.152947867522087,
-    "three_inst_ratio_change_20": 18.152947867522087
+    "three_inst_ratio_change_20": -1.1493444505809975
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.6485374041625804,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.61853740416258,
-    "three_inst_ratio_change_20": 16.61853740416258
+    "three_inst_ratio_change_20": -1.644516801346203
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1101",
     "name": "台泥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.36,
+    "trust_ratio": 1.6727564521995035,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.80849073507867
+    "three_inst_ratio": 16.032756452199504,
+    "three_inst_ratio_change_20": -0.7757342828791671
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.6178730113682265,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.397873011368226,
-    "three_inst_ratio_change_20": 15.397873011368226
+    "three_inst_ratio_change_20": -0.6348834408312776
   },
   {
     "date": "2026-07-21",

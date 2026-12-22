@@ -785,11 +785,11 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.97,
+    "trust_ratio": -8.456591889757826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.442871417439762
+    "three_inst_ratio": 3.5134081102421746,
+    "three_inst_ratio_change_20": -3.9294633071975875
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.5,
+    "trust_ratio": -8.457411088817185,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.142871417439761
+    "three_inst_ratio": 4.042588911182815,
+    "three_inst_ratio_change_20": -3.1002825062569466
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -8.49318278107584,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.78681721892416,
-    "three_inst_ratio_change_20": 3.78681721892416
+    "three_inst_ratio_change_20": 0.2734091086819852
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -8.49318278107584,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.5468172189241596,
-    "three_inst_ratio_change_20": 3.5468172189241596
+    "three_inst_ratio_change_20": -0.49577169225865525
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.95,
+    "trust_ratio": -8.486629188600972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.7625889111828155
+    "three_inst_ratio": 3.4633708113990274,
+    "three_inst_ratio_change_20": -0.2992180997837881
   },
   {
     "date": "2026-02-18",
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.95,
+    "trust_ratio": -8.486629188600972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.6820427784765766
+    "three_inst_ratio": 3.4633708113990274,
+    "three_inst_ratio_change_20": -0.2186719670775492
   },
   {
     "date": "2026-02-19",
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.95,
+    "trust_ratio": -8.486629188600972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.806817218924161
+    "three_inst_ratio": 3.4633708113990274,
+    "three_inst_ratio_change_20": -0.3434464075251338
   },
   {
     "date": "2026-02-20",
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.95,
+    "trust_ratio": -8.486629188600972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.85681721892416
+    "three_inst_ratio": 3.4633708113990274,
+    "three_inst_ratio_change_20": -0.3934464075251327
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.356713763858739,
-    "three_inst_ratio_change_20": 2.356713763858739
+    "three_inst_ratio_change_20": -1.1066570475402884
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3267137638587396,
-    "three_inst_ratio_change_20": 2.3267137638587396
+    "three_inst_ratio_change_20": -1.1366570475402877
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3267137638587396,
-    "three_inst_ratio_change_20": 2.3267137638587396
+    "three_inst_ratio_change_20": -1.1366570475402877
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.21671376385874,
-    "three_inst_ratio_change_20": 2.21671376385874
+    "three_inst_ratio_change_20": -1.2466570475402872
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.5,
+    "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.051186280574072
+    "three_inst_ratio": 1.9967137638587396,
+    "three_inst_ratio_change_20": -1.0544725167153324
   },
   {
     "date": "2026-04-06",
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.5,
+    "trust_ratio": -8.50328623614126,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8911862805740736
+    "three_inst_ratio": 1.9967137638587396,
+    "three_inst_ratio_change_20": -0.894472516715334
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": -8.628077559516873,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.3519224404831274,
+    "three_inst_ratio_change_20": -1.6447913233756122
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -8.628077559516873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.3319224404831278,
-    "three_inst_ratio_change_20": 0.3319224404831278
+    "three_inst_ratio_change_20": -1.6647913233756118
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -8.628077559516873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": -0.09807755951687369,
-    "three_inst_ratio_change_20": -0.09807755951687369
+    "three_inst_ratio_change_20": -0.45000000000000107
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1442",
     "name": "名軒",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.58,
+    "trust_ratio": -8.628077559516873,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.011922440483127517
+    "three_inst_ratio": -0.04807755951687298,
+    "three_inst_ratio_change_20": -0.0600000000000005
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -8.628077559516873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": -0.11807755951687327,
-    "three_inst_ratio_change_20": -0.11807755951687327
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-07-21",

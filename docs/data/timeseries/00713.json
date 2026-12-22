@@ -785,11 +785,11 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.29,
+    "trust_ratio": 0.07507645894104943,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8303310861689701
+    "three_inst_ratio": 0.3650764589410494,
+    "three_inst_ratio_change_20": -0.4652546272279207
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.41,
+    "trust_ratio": 0.07312333494886383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.625186006629821
+    "three_inst_ratio": 0.48312333494886384,
+    "three_inst_ratio_change_20": -0.1420626716809572
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.039208294369835806,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8492082943698358,
-    "three_inst_ratio_change_20": 0.8492082943698358
+    "three_inst_ratio_change_20": 0.4841318354287864
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.035325685384713736,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9053256853847137,
-    "three_inst_ratio_change_20": 0.9053256853847137
+    "three_inst_ratio_change_20": 0.42220235043584986
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.84,
+    "trust_ratio": 0.010365930022779659,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8356502203501021
+    "three_inst_ratio": 0.8503659300227796,
+    "three_inst_ratio_change_20": 0.014715709672677546
   },
   {
     "date": "2026-02-18",
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.84,
+    "trust_ratio": 0.010365930022779659,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8356236541222314
+    "three_inst_ratio": 0.8503659300227796,
+    "three_inst_ratio_change_20": 0.014742275900548218
   },
   {
     "date": "2026-02-19",
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.84,
+    "trust_ratio": 0.010365930022779659,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8622680445539775
+    "three_inst_ratio": 0.8503659300227796,
+    "three_inst_ratio_change_20": -0.011902114531197938
   },
   {
     "date": "2026-02-20",
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.84,
+    "trust_ratio": 0.010365930022779659,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.8724044749430303
+    "three_inst_ratio": 0.8503659300227796,
+    "three_inst_ratio_change_20": -0.022038544920250702
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.0077024241069149285,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.3077024241069149,
-    "three_inst_ratio_change_20": 0.3077024241069149
+    "three_inst_ratio_change_20": -0.5426635059158647
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.007707512666746531,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.23770751266674653,
-    "three_inst_ratio_change_20": 0.23770751266674653
+    "three_inst_ratio_change_20": -0.6126584173560331
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.007707512666746531,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.2477075126667465,
-    "three_inst_ratio_change_20": 0.2477075126667465
+    "three_inst_ratio_change_20": -0.6026584173560331
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.007709210347786708,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.27770921034778673,
-    "three_inst_ratio_change_20": 0.27770921034778673
+    "three_inst_ratio_change_20": -0.5726567196749929
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.44,
+    "trust_ratio": 0.0019867444410890537,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.5076770817613594
+    "three_inst_ratio": 0.44198674444108904,
+    "three_inst_ratio_change_20": -0.06569033732027035
   },
   {
     "date": "2026-04-06",
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.44,
+    "trust_ratio": 0.0019867444410890537,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.3876787660617847
+    "three_inst_ratio": 0.44198674444108904,
+    "three_inst_ratio_change_20": 0.054307978379304345
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.6,
+    "trust_ratio": 0.052209506306908356,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.6522095063069083,
+    "three_inst_ratio_change_20": 0.21022276186581929
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.05247711509622595,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.722477115096226,
-    "three_inst_ratio_change_20": 0.722477115096226
+    "three_inst_ratio_change_20": 0.280490370655137
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.1824865303664133,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9024865303664132,
-    "three_inst_ratio_change_20": 0.9024865303664132
+    "three_inst_ratio_change_20": 0.2502770240595049
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00713",
     "name": "元大台灣高息低波",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.47,
+    "trust_ratio": 0.22625877806588618,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7773706988638888
+    "three_inst_ratio": 0.6962587780658862,
+    "three_inst_ratio_change_20": -0.08111192079800256
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.2603450149478732,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0203450149478732,
-    "three_inst_ratio_change_20": 1.0203450149478732
+    "three_inst_ratio_change_20": 0.324086236881987
   },
   {
     "date": "2026-07-21",

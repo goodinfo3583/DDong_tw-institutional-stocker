@@ -785,11 +785,11 @@
     "code": "3447",
     "name": "展達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.38
+    "three_inst_ratio": 0.73,
+    "three_inst_ratio_change_20": -1.65
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3447",
     "name": "展達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.29
+    "three_inst_ratio": 0.58,
+    "three_inst_ratio_change_20": -1.71
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.63,
-    "three_inst_ratio_change_20": 0.63
+    "three_inst_ratio_change_20": -0.09999999999999998
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.87,
-    "three_inst_ratio_change_20": 0.87
+    "three_inst_ratio_change_20": 0.29000000000000004
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "3447",
     "name": "展達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.98
+    "three_inst_ratio": 1.09,
+    "three_inst_ratio_change_20": 0.1100000000000001
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.49,
-    "three_inst_ratio_change_20": 1.49
+    "three_inst_ratio_change_20": 0.3999999999999999
   },
   {
     "date": "2026-06-01",

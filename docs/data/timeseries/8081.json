@@ -785,11 +785,11 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.35,
+    "trust_ratio": 0.3646703539866141,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.601370618545648
+    "three_inst_ratio": 22.714670353986616,
+    "three_inst_ratio_change_20": -0.8867002645590318
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.34,
+    "trust_ratio": 0.4195674904973853,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.052386394515384
+    "three_inst_ratio": 22.759567490497385,
+    "three_inst_ratio_change_20": -0.2928189040179987
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.0084810308379262,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.168481030837928,
-    "three_inst_ratio_change_20": 24.168481030837928
+    "three_inst_ratio_change_20": 1.4538106768513117
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.0191573436925132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.34915734369251,
-    "three_inst_ratio_change_20": 25.34915734369251
+    "three_inst_ratio_change_20": 2.5895898531951254
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.94,
+    "trust_ratio": 0.8747950263978798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.412604897791013
+    "three_inst_ratio": 24.81479502639788,
+    "three_inst_ratio_change_20": 1.4021901286068683
   },
   {
     "date": "2026-02-18",
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.94,
+    "trust_ratio": 0.8747950263978798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.38144442900247
+    "three_inst_ratio": 24.81479502639788,
+    "three_inst_ratio_change_20": 1.4333505973954104
   },
   {
     "date": "2026-02-19",
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.94,
+    "trust_ratio": 0.8747950263978798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.64161429656699
+    "three_inst_ratio": 24.81479502639788,
+    "three_inst_ratio_change_20": 1.173180729830893
   },
   {
     "date": "2026-02-20",
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.94,
+    "trust_ratio": 0.8747950263978798,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.889641499626467
+    "three_inst_ratio": 24.81479502639788,
+    "three_inst_ratio_change_20": 0.9251535267714139
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8155995134943488,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.085599513494348,
-    "three_inst_ratio_change_20": 24.085599513494348
+    "three_inst_ratio_change_20": -0.7291955129035337
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8132785759172647,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.773278575917267,
-    "three_inst_ratio_change_20": 23.773278575917267
+    "three_inst_ratio_change_20": -1.0415164504806143
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8109576383401805,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.71095763834018,
-    "three_inst_ratio_change_20": 23.71095763834018
+    "three_inst_ratio_change_20": -1.103837388057702
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.8109576383401805,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.72095763834018,
-    "three_inst_ratio_change_20": 23.72095763834018
+    "three_inst_ratio_change_20": -1.0938373880577004
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.41,
+    "trust_ratio": 0.8580100058404073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.487468986935816
+    "three_inst_ratio": 23.268010005840406,
+    "three_inst_ratio_change_20": -1.2194589810954106
   },
   {
     "date": "2026-04-06",
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.41,
+    "trust_ratio": 0.8580100058404073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.242110862089984
+    "three_inst_ratio": 23.268010005840406,
+    "three_inst_ratio_change_20": -0.9741008562495779
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.6,
+    "trust_ratio": 0.8158594585029824,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.415859458502982,
+    "three_inst_ratio_change_20": -0.8521505473374233
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.8158594585029824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.735859458502983,
-    "three_inst_ratio_change_20": 22.735859458502983
+    "three_inst_ratio_change_20": -0.5321505473374231
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5320192370446889,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.85201923704469,
-    "three_inst_ratio_change_20": 20.85201923704469
+    "three_inst_ratio_change_20": -1.5638402214582925
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8081",
     "name": "致新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.02,
+    "trust_ratio": 1.3212610229448818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.54820133650726
+    "three_inst_ratio": 21.34126102294488,
+    "three_inst_ratio_change_20": -0.20694031356238085
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.586069881202346,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.566069881202345,
-    "three_inst_ratio_change_20": 20.566069881202345
+    "three_inst_ratio_change_20": -0.7751911417425355
   },
   {
     "date": "2026-07-21",

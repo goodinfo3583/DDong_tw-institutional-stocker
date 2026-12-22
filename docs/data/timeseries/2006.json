@@ -785,11 +785,11 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.23,
+    "trust_ratio": 0.7911581317131415,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.36974197617827
+    "three_inst_ratio": 16.021158131713143,
+    "three_inst_ratio_change_20": -0.348583844465125
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.84,
+    "trust_ratio": 0.8000389551653211,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.159745999903826
+    "three_inst_ratio": 15.640038955165322,
+    "three_inst_ratio_change_20": -1.5197070447385048
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.4643074283757254,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.024307428375726,
-    "three_inst_ratio_change_20": 15.024307428375726
+    "three_inst_ratio_change_20": -0.996850703337417
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3814933285746176,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.931493328574618,
-    "three_inst_ratio_change_20": 14.931493328574618
+    "three_inst_ratio_change_20": -0.7085456265907037
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.6,
+    "trust_ratio": 0.30706786762011123,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.157009264675406
+    "three_inst_ratio": 14.90706786762011,
+    "three_inst_ratio_change_20": -0.24994139705529506
   },
   {
     "date": "2026-02-18",
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.6,
+    "trust_ratio": 0.30706786762011123,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.11903836399327
+    "three_inst_ratio": 14.90706786762011,
+    "three_inst_ratio_change_20": -0.21197049637316034
   },
   {
     "date": "2026-02-19",
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.6,
+    "trust_ratio": 0.30706786762011123,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.119353307855372
+    "three_inst_ratio": 14.90706786762011,
+    "three_inst_ratio_change_20": -0.2122854402352612
   },
   {
     "date": "2026-02-20",
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.6,
+    "trust_ratio": 0.30706786762011123,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.048196901855944
+    "three_inst_ratio": 14.90706786762011,
+    "three_inst_ratio_change_20": -0.14112903423583312
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.030602817214833915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.109397182785166,
-    "three_inst_ratio_change_20": 16.109397182785166
+    "three_inst_ratio_change_20": 1.2023293151650556
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.26532858626348266,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.784671413736518,
-    "three_inst_ratio_change_20": 15.784671413736518
+    "three_inst_ratio_change_20": 0.8776035461164078
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.27031356451268906,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.74968643548731,
-    "three_inst_ratio_change_20": 16.74968643548731
+    "three_inst_ratio_change_20": 1.8426185678671985
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.27766771184272493,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.522332288157276,
-    "three_inst_ratio_change_20": 17.522332288157276
+    "three_inst_ratio_change_20": 2.615264420537166
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.41,
+    "trust_ratio": -0.4492612874658036,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.819647082219417
+    "three_inst_ratio": 18.960738712534198,
+    "three_inst_ratio_change_20": 3.141091630314781
   },
   {
     "date": "2026-04-06",
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.41,
+    "trust_ratio": -0.4492612874658036,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.999271575767414
+    "three_inst_ratio": 18.960738712534198,
+    "three_inst_ratio_change_20": 2.9614671367667835
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.83,
+    "trust_ratio": -0.6386482815092387,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.19135171849076,
+    "three_inst_ratio_change_20": -0.7693869940434368
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.6059341648886737,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.214065835111327,
-    "three_inst_ratio_change_20": 18.214065835111327
+    "three_inst_ratio_change_20": -0.7466728774228706
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.8723722891806465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.077627710819353,
-    "three_inst_ratio_change_20": 18.077627710819353
+    "three_inst_ratio_change_20": -0.11372400767140789
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2006",
     "name": "東和鋼鐵",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.68,
+    "trust_ratio": -1.3612745684853638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.569369365097387
+    "three_inst_ratio": 18.318725431514636,
+    "three_inst_ratio_change_20": 0.7493560664172492
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -4.47056125141691,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.07943874858309,
-    "three_inst_ratio_change_20": 20.07943874858309
+    "three_inst_ratio_change_20": 1.7607133170684541
   },
   {
     "date": "2026-07-21",

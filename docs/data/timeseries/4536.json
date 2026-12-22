@@ -785,11 +785,11 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.21,
+    "trust_ratio": 0.3281215591279454,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.2703237172429
+    "three_inst_ratio": 15.538121559127946,
+    "three_inst_ratio_change_20": -1.7322021581149531
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.08,
+    "trust_ratio": 0.32261616384056374,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.8803237172429
+    "three_inst_ratio": 15.402616163840564,
+    "three_inst_ratio_change_20": -1.4777075534023343
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.32041400572561113,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.85041400572561,
-    "three_inst_ratio_change_20": 14.85041400572561
+    "three_inst_ratio_change_20": -0.6877075534023351
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.32041400572561113,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.640414005725612,
-    "three_inst_ratio_change_20": 14.640414005725612
+    "three_inst_ratio_change_20": -0.7622021581149525
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.61,
+    "trust_ratio": 0.168465095793878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.062616163840564
+    "three_inst_ratio": 14.778465095793877,
+    "three_inst_ratio_change_20": -0.2841510680466879
   },
   {
     "date": "2026-02-18",
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.61,
+    "trust_ratio": 0.1640607795639727,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.091515084783087
+    "three_inst_ratio": 14.774060779563973,
+    "three_inst_ratio_change_20": -0.31745430521911366
   },
   {
     "date": "2026-02-19",
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.61,
+    "trust_ratio": 0.15965646333406738,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.920414005725611
+    "three_inst_ratio": 14.769656463334067,
+    "three_inst_ratio_change_20": -0.1507575423915437
   },
   {
     "date": "2026-02-20",
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.61,
+    "trust_ratio": 0.15525214710416207,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.890414005725612
+    "three_inst_ratio": 14.765252147104162,
+    "three_inst_ratio_change_20": -0.1251618586214498
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.005505395287381634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.334494604712619,
-    "three_inst_ratio_change_20": 13.334494604712619
+    "three_inst_ratio_change_20": -1.4439704910812576
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.005505395287381634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.06449460471262,
-    "three_inst_ratio_change_20": 13.06449460471262
+    "three_inst_ratio_change_20": -1.7095661748513535
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.005505395287381634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.97449460471262,
-    "three_inst_ratio_change_20": 12.97449460471262
+    "three_inst_ratio_change_20": -1.795161858621448
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.005505395287381634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.96449460471262,
-    "three_inst_ratio_change_20": 12.96449460471262
+    "three_inst_ratio_change_20": -1.8007575423915423
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.73,
+    "trust_ratio": -0.00990971151728694,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.061010790574764
+    "three_inst_ratio": 12.720090288482714,
+    "three_inst_ratio_change_20": -1.3409205020920503
   },
   {
     "date": "2026-04-06",
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.73,
+    "trust_ratio": -0.014314027747192249,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.971010790574764
+    "three_inst_ratio": 12.715685972252809,
+    "three_inst_ratio_change_20": -1.2553248183219559
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.51,
+    "trust_ratio": -0.38647874917419067,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 12.123521250825808,
+    "three_inst_ratio_change_20": -0.5965690376569057
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.38537767011671437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.154622329883285,
-    "three_inst_ratio_change_20": 12.154622329883285
+    "three_inst_ratio_change_20": -0.5610636423695237
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.569257872715261,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.85074212728474,
-    "three_inst_ratio_change_20": 10.85074212728474
+    "three_inst_ratio_change_20": -1.2727791235410688
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4536",
     "name": "拓凱",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.11,
+    "trust_ratio": -0.5791675842325479,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.89074212728474
+    "three_inst_ratio": 11.53083241576745,
+    "three_inst_ratio_change_20": 0.6400902884827104
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.448139176392865,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.491860823607135,
-    "three_inst_ratio_change_20": 12.491860823607135
+    "three_inst_ratio_change_20": 0.9610284078396845
   },
   {
     "date": "2026-07-21",

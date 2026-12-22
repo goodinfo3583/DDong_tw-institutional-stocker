@@ -785,11 +785,11 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.02,
+    "trust_ratio": 1.6425294024479187,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.928168867682338
+    "three_inst_ratio": 14.662529402447918,
+    "three_inst_ratio_change_20": 1.73436053476558
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.237010764358862
+    "foreign_ratio": 12.64,
+    "trust_ratio": 1.6751543016348371,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 14.314306696416184,
+    "three_inst_ratio_change_20": 1.0772959320573214
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.395770670436494,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 14.51492306521784,
-    "three_inst_ratio_change_20": 14.51492306521784
+    "three_inst_ratio_change_20": -0.1476063372300782
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.5817596929583053,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 15.670912087739651,
-    "three_inst_ratio_change_20": 15.670912087739651
+    "three_inst_ratio_change_20": 1.356605391323468
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.454531886312804
+    "foreign_ratio": 14.37,
+    "trust_ratio": 1.6989573997124703,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 16.068109794493818,
+    "three_inst_ratio_change_20": 1.6135779081810142
   },
   {
     "date": "2026-02-18",
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.36343736490569
+    "foreign_ratio": 14.37,
+    "trust_ratio": 1.6989573997124703,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 16.068109794493818,
+    "three_inst_ratio_change_20": 1.7046724295881273
   },
   {
     "date": "2026-02-19",
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.326313997908786
+    "foreign_ratio": 14.37,
+    "trust_ratio": 1.6989573997124703,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 16.068109794493818,
+    "three_inst_ratio_change_20": 1.7417957965850324
   },
   {
     "date": "2026-02-20",
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.134290769262712
+    "foreign_ratio": 14.37,
+    "trust_ratio": 1.6989573997124703,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 16.068109794493818,
+    "three_inst_ratio_change_20": 1.9338190252311058
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.4632707276855004,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 18.272423122466847,
-    "three_inst_ratio_change_20": 18.272423122466847
+    "three_inst_ratio_change_20": 2.204313327973029
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.4621170749254142,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 18.50126946970676,
-    "three_inst_ratio_change_20": 18.50126946970676
+    "three_inst_ratio_change_20": 2.4331596752129414
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.4627981656127087,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 18.431950560394057,
-    "three_inst_ratio_change_20": 18.431950560394057
+    "three_inst_ratio_change_20": 2.363840765900239
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.4610674937474275,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 18.460219888528776,
-    "three_inst_ratio_change_20": 18.460219888528776
+    "three_inst_ratio_change_20": 2.3921100940349582
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.99574128929434
+    "foreign_ratio": 17.04,
+    "trust_ratio": 1.4357171981492511,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 18.4748695929306,
+    "three_inst_ratio_change_20": 1.4791283036362586
   },
   {
     "date": "2026-04-06",
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.158632937475485
+    "foreign_ratio": 17.04,
+    "trust_ratio": 1.4357171981492511,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 18.4748695929306,
+    "three_inst_ratio_change_20": 1.3162366554551141
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 18.25,
+    "trust_ratio": 0.9927361234932203,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 19.241888518274568,
+    "three_inst_ratio_change_20": 0.7670189253439688
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.9279804724092032,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 19.25713286719055,
-    "three_inst_ratio_change_20": 19.25713286719055
+    "three_inst_ratio_change_20": 0.7822632742599502
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.6151297331095454,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 18.95428212789089,
-    "three_inst_ratio_change_20": 18.95428212789089
+    "three_inst_ratio_change_20": -0.28760639038367586
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3010",
     "name": "華立",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.30662158324275
+    "foreign_ratio": 18.39,
+    "trust_ratio": -0.6728698032091567,
+    "dealer_ratio": -0.0008476052186532954,
+    "three_inst_ratio": 17.71628259157219,
+    "three_inst_ratio_change_20": -0.5903389916705599
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.679157137516068,
     "dealer_ratio": -0.0008476052186532954,
     "three_inst_ratio": 16.61999525726528,
-    "three_inst_ratio_change_20": 16.61999525726528
+    "three_inst_ratio_change_20": -1.0962873343069113
   },
   {
     "date": "2026-07-21",

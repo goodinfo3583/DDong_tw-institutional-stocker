@@ -785,11 +785,11 @@
     "code": "6598",
     "name": "ABC-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 23.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.46
+    "three_inst_ratio": 23.35,
+    "three_inst_ratio_change_20": -0.10999999999999943
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6598",
     "name": "ABC-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 23.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.45
+    "three_inst_ratio": 23.35,
+    "three_inst_ratio_change_20": -0.09999999999999787
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.45,
-    "three_inst_ratio_change_20": 23.45
+    "three_inst_ratio_change_20": 0.09999999999999787
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.44,
-    "three_inst_ratio_change_20": 23.44
+    "three_inst_ratio_change_20": 0.08999999999999986
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6598",
     "name": "ABC-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 23.29,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.96
+    "three_inst_ratio": 23.29,
+    "three_inst_ratio_change_20": -0.6700000000000017
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.83,
-    "three_inst_ratio_change_20": 23.83
+    "three_inst_ratio_change_20": 0.5399999999999991
   },
   {
     "date": "2026-06-01",

@@ -785,11 +785,11 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.65,
+    "trust_ratio": 0.3216086295681631,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.247222239451776
+    "three_inst_ratio": 11.971608629568163,
+    "three_inst_ratio_change_20": -0.2756136098836137
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.41,
+    "trust_ratio": 0.6132971439986484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.26427342868911
+    "three_inst_ratio": 12.023297143998649,
+    "three_inst_ratio_change_20": -0.24097628469046128
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.5384268802542856,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.168426880254286,
-    "three_inst_ratio_change_20": 12.168426880254286
+    "three_inst_ratio_change_20": 0.1968182506861229
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.5038932165495037,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.233893216549504,
-    "three_inst_ratio_change_20": 12.233893216549504
+    "three_inst_ratio_change_20": 0.21059607255085488
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.65,
+    "trust_ratio": 0.5027162846945741,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.078926813351352
+    "three_inst_ratio": 12.152716284694574,
+    "three_inst_ratio_change_20": 0.07378947134322189
   },
   {
     "date": "2026-02-18",
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.65,
+    "trust_ratio": 0.5023112143607488,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.053907991915253
+    "three_inst_ratio": 12.152311214360749,
+    "three_inst_ratio_change_20": 0.09840322244549604
   },
   {
     "date": "2026-02-19",
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.65,
+    "trust_ratio": 0.5019061440269234,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.074585687991572
+    "three_inst_ratio": 12.151906144026924,
+    "three_inst_ratio_change_20": 0.07732045603535198
   },
   {
     "date": "2026-02-20",
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.65,
+    "trust_ratio": 0.5015010736930979,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.099258795305577
+    "three_inst_ratio": 12.151501073693098,
+    "three_inst_ratio_change_20": 0.05224227838752071
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.5006458689508091,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.89064586895081,
-    "three_inst_ratio_change_20": 10.89064586895081
+    "three_inst_ratio_change_20": -1.2620704157437643
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.5006458689508091,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.670645868950809,
-    "three_inst_ratio_change_20": 10.670645868950809
+    "three_inst_ratio_change_20": -1.4816653454099402
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.5006884013358608,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.69068840133586,
-    "three_inst_ratio_change_20": 10.69068840133586
+    "three_inst_ratio_change_20": -1.4612177426910637
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.5002701662161861,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.660270166216186,
-    "three_inst_ratio_change_20": 10.660270166216186
+    "three_inst_ratio_change_20": -1.4912309074769112
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.2,
+    "trust_ratio": 0.5079665025588683,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.692299438652215
+    "three_inst_ratio": 10.707966502558868,
+    "three_inst_ratio_change_20": -0.984332936093347
   },
   {
     "date": "2026-04-06",
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.2,
+    "trust_ratio": 0.5075614322250429,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.67208130827745
+    "three_inst_ratio": 10.707561432225042,
+    "three_inst_ratio_change_20": -0.9645198760524085
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 0.9287455651975786,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 10.328745565197579,
+    "three_inst_ratio_change_20": -0.37922093736128915
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.9572017561488115,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.347201756148813,
-    "three_inst_ratio_change_20": 10.347201756148813
+    "three_inst_ratio_change_20": -0.36035967607622865
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.1713578846010337,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.581357884601033,
-    "three_inst_ratio_change_20": 9.581357884601033
+    "three_inst_ratio_change_20": -0.747387680596546
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9910",
     "name": "豐泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.41,
+    "trust_ratio": 4.3063663149400115,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.081196043741645
+    "three_inst_ratio": 9.71636631494001,
+    "three_inst_ratio_change_20": -0.36482972880163445
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.6106719915214405,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.83067199152144,
-    "three_inst_ratio_change_20": 8.83067199152144
+    "three_inst_ratio_change_20": -0.885694323418571
   },
   {
     "date": "2026-07-21",

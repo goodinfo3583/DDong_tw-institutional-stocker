@@ -785,11 +785,11 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.22,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.34
+    "three_inst_ratio": 2.22,
+    "three_inst_ratio_change_20": -1.1199999999999997
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.37,
+    "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.78
+    "three_inst_ratio": 2.368237464317465,
+    "three_inst_ratio_change_20": -0.41176253568253474
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2820057092055829,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.232005709205583,
-    "three_inst_ratio_change_20": 6.232005709205583
+    "three_inst_ratio_change_20": 4.012005709205583
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3472195294593739,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.707219529459373,
-    "three_inst_ratio_change_20": 8.707219529459373
+    "three_inst_ratio_change_20": 6.3389820651419075
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.69,
+    "trust_ratio": 0.3436944580943041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.238237464317465
+    "three_inst_ratio": 7.033694458094304,
+    "three_inst_ratio_change_20": 0.7954569937768392
   },
   {
     "date": "2026-02-18",
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.69,
+    "trust_ratio": 0.3436944580943041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.0182374643174645
+    "three_inst_ratio": 7.033694458094304,
+    "three_inst_ratio_change_20": 1.0154569937768398
   },
   {
     "date": "2026-02-19",
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.69,
+    "trust_ratio": 0.3436944580943041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.614026498666465
+    "three_inst_ratio": 7.033694458094304,
+    "three_inst_ratio_change_20": 0.41966795942783897
   },
   {
     "date": "2026-02-20",
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.69,
+    "trust_ratio": 0.3436944580943041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.308052997332931
+    "three_inst_ratio": 7.033694458094304,
+    "three_inst_ratio_change_20": 0.7256414607613735
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.30668120876107136,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.836681208761072,
-    "three_inst_ratio_change_20": 7.836681208761072
+    "three_inst_ratio_change_20": 0.8029867506667676
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.30315613739600156,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.483156137396001,
-    "three_inst_ratio_change_20": 7.483156137396001
+    "three_inst_ratio_change_20": 0.449461679301697
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.3013936017134667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.011393601713467,
-    "three_inst_ratio_change_20": 7.011393601713467
+    "three_inst_ratio_change_20": -0.022300856380837786
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.3013936017134667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.9313936017134665,
-    "three_inst_ratio_change_20": 6.9313936017134665
+    "three_inst_ratio_change_20": -0.10230085638083786
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.88,
+    "trust_ratio": 0.2925809233007922,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.850206280126141
+    "three_inst_ratio": 7.172580923300792,
+    "three_inst_ratio_change_20": 0.32237464317465125
   },
   {
     "date": "2026-04-06",
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.88,
+    "trust_ratio": 0.2925809233007922,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.8702062801261405
+    "three_inst_ratio": 7.172580923300792,
+    "three_inst_ratio_change_20": 0.3023746431746517
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.42,
+    "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.418237464317465,
+    "three_inst_ratio_change_20": 0.24565654101667267
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.538237464317465,
-    "three_inst_ratio_change_20": 7.538237464317465
+    "three_inst_ratio_change_20": 0.3656565410166728
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.218237464317466,
-    "three_inst_ratio_change_20": 8.218237464317466
+    "three_inst_ratio_change_20": 0.8000000000000016
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3025",
     "name": "星通",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.44,
+    "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.038237464317465
+    "three_inst_ratio": 6.438237464317465,
+    "three_inst_ratio_change_20": -1.5999999999999996
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.001762535682534893,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.918237464317465,
-    "three_inst_ratio_change_20": 3.918237464317465
+    "three_inst_ratio_change_20": -2.5200000000000005
   },
   {
     "date": "2026-07-21",

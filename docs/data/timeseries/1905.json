@@ -785,11 +785,11 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.73,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.010095843865776
+    "three_inst_ratio": 2.7300958438657763,
+    "three_inst_ratio_change_20": -0.2799999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.64,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.1200958438657764
+    "three_inst_ratio": 2.6400958438657764,
+    "three_inst_ratio_change_20": -0.48
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.9700958438657765,
-    "three_inst_ratio_change_20": 2.9700958438657765
+    "three_inst_ratio_change_20": 0.2400000000000002
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.0000958438657763,
-    "three_inst_ratio_change_20": 3.0000958438657763
+    "three_inst_ratio_change_20": 0.3599999999999999
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.0,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.9700958438657765
+    "three_inst_ratio": 3.0000958438657763,
+    "three_inst_ratio_change_20": 0.029999999999999805
   },
   {
     "date": "2026-02-18",
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.0,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.9400958438657763
+    "three_inst_ratio": 3.0000958438657763,
+    "three_inst_ratio_change_20": 0.06000000000000005
   },
   {
     "date": "2026-02-19",
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.0,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.110095843865776
+    "three_inst_ratio": 3.0000958438657763,
+    "three_inst_ratio_change_20": -0.10999999999999988
   },
   {
     "date": "2026-02-20",
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.0,
+    "trust_ratio": 9.584386577623889e-05,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0200958438657763
+    "three_inst_ratio": 3.0000958438657763,
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.013596136959400745,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.526403863040599,
-    "three_inst_ratio_change_20": 2.526403863040599
+    "three_inst_ratio_change_20": -0.47369198082517716
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.013596136959400745,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.586403863040599,
-    "three_inst_ratio_change_20": 2.586403863040599
+    "three_inst_ratio_change_20": -0.4136919808251771
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.013885754090232634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.5861142459097675,
-    "three_inst_ratio_change_20": 2.5861142459097675
+    "three_inst_ratio_change_20": -0.41398159795600886
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.013885754090232634,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.6261142459097675,
-    "three_inst_ratio_change_20": 2.6261142459097675
+    "three_inst_ratio_change_20": -0.3739815979560088
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.4,
+    "trust_ratio": -0.013885754090232634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7700958438657763
+    "three_inst_ratio": 2.3861142459097673,
+    "three_inst_ratio_change_20": -0.38398159795600906
   },
   {
     "date": "2026-04-06",
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.4,
+    "trust_ratio": -0.013885754090232634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7200958438657765
+    "three_inst_ratio": 2.3861142459097673,
+    "three_inst_ratio_change_20": -0.33398159795600924
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.64,
+    "trust_ratio": 0.07289057471569037,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.7128905747156904,
+    "three_inst_ratio_change_20": 0.3267763288059231
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.07026098899429876,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.6502609889942987,
-    "three_inst_ratio_change_20": 2.6502609889942987
+    "three_inst_ratio_change_20": 0.26414674308453145
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.06336966089685869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.283369660896859,
-    "three_inst_ratio_change_20": 2.283369660896859
+    "three_inst_ratio_change_20": -0.4295209138188314
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1905",
     "name": "華紙",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.58,
+    "trust_ratio": 0.06074007517546709,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.333369660896859
+    "three_inst_ratio": 2.6407400751754673,
+    "three_inst_ratio_change_20": 0.30737041427860845
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.026736811536782524,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.346736811536782,
-    "three_inst_ratio_change_20": 2.346736811536782
+    "three_inst_ratio_change_20": -0.2940032636386851
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "00892",
     "name": "富邦台灣半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.4
+    "three_inst_ratio": 0.26,
+    "three_inst_ratio_change_20": -0.14
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00892",
     "name": "富邦台灣半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.56,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.44
+    "three_inst_ratio": 0.56,
+    "three_inst_ratio_change_20": 0.12000000000000005
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.29,
-    "three_inst_ratio_change_20": 0.29
+    "three_inst_ratio_change_20": 0.02999999999999997
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.47,
-    "three_inst_ratio_change_20": 0.47
+    "three_inst_ratio_change_20": -0.09000000000000008
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00892",
     "name": "富邦台灣半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.79,
+    "trust_ratio": 0.6185005675020706,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.3712407238640802
+    "three_inst_ratio": 1.4085005675020708,
+    "three_inst_ratio_change_20": 1.0372598436379905
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.4938280590410201,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4338280590410202,
-    "three_inst_ratio_change_20": 1.4338280590410202
+    "three_inst_ratio_change_20": 0.02532749153894942
   },
   {
     "date": "2026-06-01",

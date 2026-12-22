@@ -785,11 +785,11 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 7.48,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.5
+    "three_inst_ratio": 7.48,
+    "three_inst_ratio_change_20": 0.9800000000000004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.59,
+    "trust_ratio": -0.001595335506993915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.54
+    "three_inst_ratio": 6.588404664493006,
+    "three_inst_ratio_change_20": 3.048404664493006
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2544560133655294,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8844560133655293,
-    "three_inst_ratio_change_20": 2.8844560133655293
+    "three_inst_ratio_change_20": -4.595543986634471
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.31348342712430427,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.093483427124304,
-    "three_inst_ratio_change_20": 4.093483427124304
+    "three_inst_ratio_change_20": -2.494921237368702
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.88,
+    "trust_ratio": 0.3094950883568195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.188404664493006
+    "three_inst_ratio": 4.18949508835682,
+    "three_inst_ratio_change_20": 2.0010904238638134
   },
   {
     "date": "2026-02-18",
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.88,
+    "trust_ratio": 0.3094950883568195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.888404664493006
+    "three_inst_ratio": 4.18949508835682,
+    "three_inst_ratio_change_20": 2.3010904238638137
   },
   {
     "date": "2026-02-19",
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.88,
+    "trust_ratio": 0.3094950883568195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6870040912937445
+    "three_inst_ratio": 4.18949508835682,
+    "three_inst_ratio_change_20": 1.502490997063075
   },
   {
     "date": "2026-02-20",
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.88,
+    "trust_ratio": 0.3094950883568195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.774008182587489
+    "three_inst_ratio": 4.18949508835682,
+    "three_inst_ratio_change_20": 1.4154869057693307
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2767907104634443,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.846790710463445,
-    "three_inst_ratio_change_20": 8.846790710463445
+    "three_inst_ratio_change_20": 4.657295622106625
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.27280237169595944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.32280237169596,
-    "three_inst_ratio_change_20": 7.32280237169596
+    "three_inst_ratio_change_20": 3.13330728333914
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.2712070361889655,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.091207036188965,
-    "three_inst_ratio_change_20": 7.091207036188965
+    "three_inst_ratio_change_20": 2.901711947832146
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.2712070361889655,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2112070361889655,
-    "three_inst_ratio_change_20": 7.2112070361889655
+    "three_inst_ratio_change_20": 3.021711947832146
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.95,
+    "trust_ratio": 0.2648256941609899,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.829981381477432
+    "three_inst_ratio": 6.21482569416099,
+    "three_inst_ratio_change_20": -0.6151556873164417
   },
   {
     "date": "2026-04-06",
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.95,
+    "trust_ratio": 0.2648256941609899,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.099981381477432
+    "three_inst_ratio": 6.21482569416099,
+    "three_inst_ratio_change_20": -0.8851556873164421
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.79,
+    "trust_ratio": -0.0015622612791534455,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.788437738720846,
+    "three_inst_ratio_change_20": 2.573612044559856
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0015622612791534455,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.098437738720847,
-    "three_inst_ratio_change_20": 8.098437738720847
+    "three_inst_ratio_change_20": 1.8836120445598565
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0015622612791534455,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.7284377387208467,
-    "three_inst_ratio_change_20": 3.7284377387208467
+    "three_inst_ratio_change_20": -5.06
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1727",
     "name": "中華化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.8,
+    "trust_ratio": -0.0015622612791534455,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.138437738720848
+    "three_inst_ratio": 4.798437738720846,
+    "three_inst_ratio_change_20": -4.340000000000002
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0015622612791534455,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.318437738720847,
-    "three_inst_ratio_change_20": 4.318437738720847
+    "three_inst_ratio_change_20": -0.47999999999999954
   },
   {
     "date": "2026-07-21",

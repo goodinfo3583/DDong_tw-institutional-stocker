@@ -785,11 +785,11 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.41,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.500214132533966
+    "three_inst_ratio": 4.410214132533966,
+    "three_inst_ratio_change_20": -0.08999999999999986
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.39,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.500214132533966
+    "three_inst_ratio": 4.390214132533965,
+    "three_inst_ratio_change_20": -0.11000000000000032
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.310214132533965,
-    "three_inst_ratio_change_20": 4.310214132533965
+    "three_inst_ratio_change_20": -0.10000000000000053
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.330214132533966,
-    "three_inst_ratio_change_20": 4.330214132533966
+    "three_inst_ratio_change_20": -0.05999999999999961
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.380214132533966
+    "three_inst_ratio": 4.540214132533966,
+    "three_inst_ratio_change_20": 0.16000000000000014
   },
   {
     "date": "2026-02-18",
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.340214132533966
+    "three_inst_ratio": 4.540214132533966,
+    "three_inst_ratio_change_20": 0.20000000000000018
   },
   {
     "date": "2026-02-19",
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.320214132533966
+    "three_inst_ratio": 4.540214132533966,
+    "three_inst_ratio_change_20": 0.21999999999999975
   },
   {
     "date": "2026-02-20",
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.00021413253396573465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.310214132533965
+    "three_inst_ratio": 4.540214132533966,
+    "three_inst_ratio_change_20": 0.23000000000000043
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.816445421263769,
-    "three_inst_ratio_change_20": 3.816445421263769
+    "three_inst_ratio_change_20": -0.7237687112701967
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.796445421263769,
-    "three_inst_ratio_change_20": 3.796445421263769
+    "three_inst_ratio_change_20": -0.7437687112701967
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.776445421263769,
-    "three_inst_ratio_change_20": 3.776445421263769
+    "three_inst_ratio_change_20": -0.7637687112701967
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.7464454212637692,
-    "three_inst_ratio_change_20": 3.7464454212637692
+    "three_inst_ratio_change_20": -0.7937687112701965
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.72,
+    "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.950214132533966
+    "three_inst_ratio": 3.6964454212637694,
+    "three_inst_ratio_change_20": -0.2537687112701965
   },
   {
     "date": "2026-04-06",
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.72,
+    "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.970214132533966
+    "three_inst_ratio": 3.6964454212637694,
+    "three_inst_ratio_change_20": -0.27376871127019653
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.69,
+    "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.666445421263769,
+    "three_inst_ratio_change_20": -0.03000000000000025
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.646445421263769,
-    "three_inst_ratio_change_20": 3.646445421263769
+    "three_inst_ratio_change_20": -0.050000000000000266
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.1764454212637694,
-    "three_inst_ratio_change_20": 3.1764454212637694
+    "three_inst_ratio_change_20": -0.48999999999999977
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2608",
     "name": "嘉里大榮",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3264454212637693
+    "three_inst_ratio": 2.9064454212637694,
+    "three_inst_ratio_change_20": -0.41999999999999993
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.023554578736230812,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.226445421263769,
-    "three_inst_ratio_change_20": 3.226445421263769
+    "three_inst_ratio_change_20": 0.31999999999999984
   },
   {
     "date": "2026-07-21",

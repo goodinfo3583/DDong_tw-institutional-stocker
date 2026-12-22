@@ -785,11 +785,11 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.73,
+    "trust_ratio": 1.308866653628759,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.78755886258972
+    "three_inst_ratio": 42.03886665362876,
+    "three_inst_ratio_change_20": -0.7486922089609607
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 39.74,
+    "trust_ratio": 1.2194486024103195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.52176809165766
+    "three_inst_ratio": 40.95944860241032,
+    "three_inst_ratio_change_20": -1.5623194892473435
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.114856676385512,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 40.63485667638552,
-    "three_inst_ratio_change_20": 40.63485667638552
+    "three_inst_ratio_change_20": -1.4040099772432413
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.11449097035046,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 40.94449097035046,
-    "three_inst_ratio_change_20": 40.94449097035046
+    "three_inst_ratio_change_20": -0.014957632059861226
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.01,
+    "trust_ratio": 1.1119310281050976,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.52119961603499
+    "three_inst_ratio": 41.121931028105095,
+    "three_inst_ratio_change_20": 0.6007314120701039
   },
   {
     "date": "2026-02-18",
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.01,
+    "trust_ratio": 1.0376927029895873,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.418639673789635
+    "three_inst_ratio": 41.047692702989586,
+    "three_inst_ratio_change_20": 0.6290530291999517
   },
   {
     "date": "2026-02-19",
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.01,
+    "trust_ratio": 0.9634543778740768,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.38485667638552
+    "three_inst_ratio": 40.97345437787408,
+    "three_inst_ratio_change_20": 0.5885977014885597
   },
   {
     "date": "2026-02-20",
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.01,
+    "trust_ratio": 0.8892160527585666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.583267915191705
+    "three_inst_ratio": 40.89921605275856,
+    "three_inst_ratio_change_20": 0.31594813756685625
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8334405872533818,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.083440587253385,
-    "three_inst_ratio_change_20": 33.083440587253385
+    "three_inst_ratio_change_20": -8.03849044085171
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8334405872533818,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.09344058725338,
-    "three_inst_ratio_change_20": 32.09344058725338
+    "three_inst_ratio_change_20": -8.954252115736203
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8345247721774967,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.824524772177494,
-    "three_inst_ratio_change_20": 31.824524772177494
+    "three_inst_ratio_change_20": -9.148929605696583
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.8345247721774967,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.454524772177496,
-    "three_inst_ratio_change_20": 31.454524772177496
+    "three_inst_ratio_change_20": -9.444691280581065
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.78,
+    "trust_ratio": 0.7632275030260381,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.50799299759981
+    "three_inst_ratio": 29.54322750302604,
+    "three_inst_ratio_change_20": -8.964765494573768
   },
   {
     "date": "2026-04-06",
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.78,
+    "trust_ratio": 0.6924819100992258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.56799299759981
+    "three_inst_ratio": 29.472481910099226,
+    "three_inst_ratio_change_20": -9.095511087500583
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.93,
+    "trust_ratio": -0.46370739059588734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 29.466292609404114,
+    "three_inst_ratio_change_20": -0.07693489362192452
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.46405589105365486,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.865944108946344,
-    "three_inst_ratio_change_20": 29.865944108946344
+    "three_inst_ratio_change_20": 0.39346219884711786
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.5946628186454255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.434662818645425,
-    "three_inst_ratio_change_20": 31.434662818645425
+    "three_inst_ratio_change_20": 1.9683702092413107
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2421",
     "name": "建準",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.66,
+    "trust_ratio": 1.46746015156027,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.60751576606487
+    "three_inst_ratio": 30.12746015156027,
+    "three_inst_ratio_change_20": 0.5199443854953998
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.6709844188965186,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.28098441889652,
-    "three_inst_ratio_change_20": 30.28098441889652
+    "three_inst_ratio_change_20": 0.15352426733624824
   },
   {
     "date": "2026-07-21",

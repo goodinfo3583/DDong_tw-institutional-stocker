@@ -785,11 +785,11 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.03,
+    "trust_ratio": 1.3094063758725338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.087070640618903
+    "three_inst_ratio": 7.339406375872534,
+    "three_inst_ratio_change_20": 0.25233573525363173
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.65,
+    "trust_ratio": 1.3077110238891603,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.126422000115619
+    "three_inst_ratio": 7.957711023889161,
+    "three_inst_ratio_change_20": 0.8312890237735413
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.0086933178216537,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.458693317821654,
-    "three_inst_ratio_change_20": 8.458693317821654
+    "three_inst_ratio_change_20": 1.1192869419491194
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.0807457771150288,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.080745777115029,
-    "three_inst_ratio_change_20": 8.080745777115029
+    "three_inst_ratio_change_20": 0.12303475322586799
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.81,
+    "trust_ratio": 1.0197131057135818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.766442979609
+    "three_inst_ratio": 7.829713105713582,
+    "three_inst_ratio_change_20": -0.936729873895418
   },
   {
     "date": "2026-02-18",
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.81,
+    "trust_ratio": 1.0197131057135818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.396442979608999
+    "three_inst_ratio": 7.829713105713582,
+    "three_inst_ratio_change_20": -0.566729873895417
   },
   {
     "date": "2026-02-19",
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.81,
+    "trust_ratio": 1.0197131057135818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.438350250590295
+    "three_inst_ratio": 7.829713105713582,
+    "three_inst_ratio_change_20": -0.6086371448767132
   },
   {
     "date": "2026-02-20",
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.81,
+    "trust_ratio": 1.0197131057135818,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.43035001927647
+    "three_inst_ratio": 7.829713105713582,
+    "three_inst_ratio_change_20": -0.6006369135628891
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8703102121787895,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.720310212178789,
-    "three_inst_ratio_change_20": 7.720310212178789
+    "three_inst_ratio_change_20": -0.10940289353479304
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8654360752265906,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.71543607522659,
-    "three_inst_ratio_change_20": 7.71543607522659
+    "three_inst_ratio_change_20": -0.114277030486992
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.0173819967364433,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.007381996736443,
-    "three_inst_ratio_change_20": 8.007381996736443
+    "three_inst_ratio_change_20": 0.17766889102286143
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.0173819967364433,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.957381996736443,
-    "three_inst_ratio_change_20": 7.957381996736443
+    "three_inst_ratio_change_20": 0.1276688910228616
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.79,
+    "trust_ratio": 1.009329074815419,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.970759817193671
+    "three_inst_ratio": 7.799329074815419,
+    "three_inst_ratio_change_20": -0.17143074237825218
   },
   {
     "date": "2026-04-06",
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.79,
+    "trust_ratio": 1.009329074815419,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.980759817193671
+    "three_inst_ratio": 7.799329074815419,
+    "three_inst_ratio_change_20": -0.18143074237825196
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 0.6831857370139359,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.4131857370139365,
+    "three_inst_ratio_change_20": -0.38614333780148247
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.6831857370139359,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.403185737013936,
-    "three_inst_ratio_change_20": 7.403185737013936
+    "three_inst_ratio_change_20": -0.39614333780148314
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.18706217097946445,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.697062170979464,
-    "three_inst_ratio_change_20": 6.697062170979464
+    "three_inst_ratio_change_20": -0.7161235660344722
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6177",
     "name": "達麗",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.41,
+    "trust_ratio": 0.10653001353747843,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.122501864532217
+    "three_inst_ratio": 7.516530013537478,
+    "three_inst_ratio_change_20": 0.39402814900526106
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.6259533098615782,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.545953309861578,
-    "three_inst_ratio_change_20": 7.545953309861578
+    "three_inst_ratio_change_20": 0.0294232963240999
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.06523550587343
+    "foreign_ratio": 28.84,
+    "trust_ratio": 1.762621831536917,
+    "dealer_ratio": -0.05308034711832194,
+    "three_inst_ratio": 30.549541484418597,
+    "three_inst_ratio_change_20": -0.5156940214548342
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.087061195538453
+    "foreign_ratio": 29.77,
+    "trust_ratio": 1.0272991255650434,
+    "dealer_ratio": -0.37830018286804057,
+    "three_inst_ratio": 30.418998942697,
+    "three_inst_ratio_change_20": -0.6680622528414517
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.5772122924440722,
     "dealer_ratio": -0.37830018286804057,
     "three_inst_ratio": 29.764487524687883,
-    "three_inst_ratio_change_20": 29.764487524687883
+    "three_inst_ratio_change_20": -0.785053959730714
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.9446798117785352,
     "dealer_ratio": -0.37830018286804057,
     "three_inst_ratio": 29.607020005353423,
-    "three_inst_ratio_change_20": 29.607020005353423
+    "three_inst_ratio_change_20": -0.8119789373435786
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.773399205266248
+    "foreign_ratio": 30.59,
+    "trust_ratio": -0.9347524721838892,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 29.28840333280555,
+    "three_inst_ratio_change_20": -0.4849958724606971
   },
   {
     "date": "2026-02-18",
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.6689421087641
+    "foreign_ratio": 30.59,
+    "trust_ratio": -0.9350811430638787,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 29.28807466192556,
+    "three_inst_ratio_change_20": -0.3808674468385398
   },
   {
     "date": "2026-02-19",
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.852983435715654
+    "foreign_ratio": 30.59,
+    "trust_ratio": -0.9354098139438682,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 29.287745991045572,
+    "three_inst_ratio_change_20": -0.5652374446700819
   },
   {
     "date": "2026-02-20",
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.874082264191475
+    "foreign_ratio": 30.59,
+    "trust_ratio": -0.935738484823858,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 29.28741732016558,
+    "three_inst_ratio_change_20": -0.5866649440258946
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.1490113754947155,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 30.284144429494724,
-    "three_inst_ratio_change_20": 30.284144429494724
+    "three_inst_ratio_change_20": 0.9957410966891729
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.2170462476525647,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 30.316109557336873,
-    "three_inst_ratio_change_20": 30.316109557336873
+    "three_inst_ratio_change_20": 1.028034895411313
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -3.4368722802166283,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 30.66628352477281,
-    "three_inst_ratio_change_20": 30.66628352477281
+    "three_inst_ratio_change_20": 1.3785375337272363
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -3.4355957225187486,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 30.48756008247069,
-    "three_inst_ratio_change_20": 30.48756008247069
+    "three_inst_ratio_change_20": 1.2001427623051093
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.71860341076004
+    "foreign_ratio": 34.62,
+    "trust_ratio": -3.4384155543336195,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 30.814740250655817,
+    "three_inst_ratio_change_20": 1.0961368398957774
   },
   {
     "date": "2026-04-06",
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.859495046575695
+    "foreign_ratio": 34.62,
+    "trust_ratio": -3.438744225213609,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 30.81441157977583,
+    "three_inst_ratio_change_20": 0.9549165332001337
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 34.62,
+    "trust_ratio": -3.6403325374299556,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 30.61282326755948,
+    "three_inst_ratio_change_20": -0.20191698309633566
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.6495596437147846,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 30.623596161274655,
-    "three_inst_ratio_change_20": 30.623596161274655
+    "three_inst_ratio_change_20": -0.1908154185011739
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -3.107996473933345,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 33.355159331056086,
-    "three_inst_ratio_change_20": 33.355159331056086
+    "three_inst_ratio_change_20": 2.742336063496605
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3034",
     "name": "聯詠",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.874027416449564
+    "foreign_ratio": 37.51,
+    "trust_ratio": -2.979850984534196,
+    "dealer_ratio": -0.3668441950105627,
+    "three_inst_ratio": 34.16330482045524,
+    "three_inst_ratio_change_20": 0.2892774040056736
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.9404658599787212,
     "dealer_ratio": -0.3668441950105627,
     "three_inst_ratio": 35.77268994501071,
-    "three_inst_ratio_change_20": 35.77268994501071
+    "three_inst_ratio_change_20": 1.6093851245554731
   },
   {
     "date": "2026-07-21",

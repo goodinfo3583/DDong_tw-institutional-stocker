@@ -785,11 +785,11 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.17,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.08
+    "three_inst_ratio": 4.17,
+    "three_inst_ratio_change_20": 0.08999999999999986
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.98,
+    "trust_ratio": 0.05335164554562792,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.34
+    "three_inst_ratio": 4.033351645545628,
+    "three_inst_ratio_change_20": -0.30664835445437166
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.05335164554562792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.853351645545628,
-    "three_inst_ratio_change_20": 4.853351645545628
+    "three_inst_ratio_change_20": 0.6833516455456277
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.05335164554562792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.033351645545628,
-    "three_inst_ratio_change_20": 5.033351645545628
+    "three_inst_ratio_change_20": 1.0
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.86,
+    "trust_ratio": 0.10670329109125584,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.843351645545628
+    "three_inst_ratio": 4.966703291091256,
+    "three_inst_ratio_change_20": 0.12335164554562805
   },
   {
     "date": "2026-02-18",
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.86,
+    "trust_ratio": 0.16005493663688375,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.663351645545628
+    "three_inst_ratio": 5.020054936636884,
+    "three_inst_ratio_change_20": 0.35670329109125554
   },
   {
     "date": "2026-02-19",
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.86,
+    "trust_ratio": 0.21340658218251168,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.933351645545628
+    "three_inst_ratio": 5.073406582182512,
+    "three_inst_ratio_change_20": 0.14005493663688462
   },
   {
     "date": "2026-02-20",
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.86,
+    "trust_ratio": 0.26675822772813956,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.8133516455456276
+    "three_inst_ratio": 5.12675822772814,
+    "three_inst_ratio_change_20": 0.3134065821825125
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.43886031013339094,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.648860310133391,
-    "three_inst_ratio_change_20": 4.648860310133391
+    "three_inst_ratio_change_20": -0.3178429809578649
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.43886031013339094,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.858860310133391,
-    "three_inst_ratio_change_20": 4.858860310133391
+    "three_inst_ratio_change_20": -0.1611946265034927
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.47328072661444115,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.813280726614441,
-    "three_inst_ratio_change_20": 4.813280726614441
+    "three_inst_ratio_change_20": -0.260125855568071
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.47328072661444115,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.133280726614442,
-    "three_inst_ratio_change_20": 5.133280726614442
+    "three_inst_ratio_change_20": 0.00652249888630152
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.59,
+    "trust_ratio": 0.5266323721600691,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.13675822772814
+    "three_inst_ratio": 4.116632372160069,
+    "three_inst_ratio_change_20": -1.0201258555680708
   },
   {
     "date": "2026-04-06",
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.59,
+    "trust_ratio": 0.5799840177056971,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.35675822772814
+    "three_inst_ratio": 4.169984017705697,
+    "three_inst_ratio_change_20": -0.18677421002244277
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.89,
+    "trust_ratio": 0.37346151881939543,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.263461518819396,
+    "three_inst_ratio_change_20": 0.14682914665932678
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.37346151881939543,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.073461518819395,
-    "three_inst_ratio_change_20": 4.073461518819395
+    "three_inst_ratio_change_20": -0.09652249888630138
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.37346151881939543,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.703461518819395,
-    "three_inst_ratio_change_20": 4.703461518819395
+    "three_inst_ratio_change_20": 0.4399999999999995
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1305",
     "name": "華夏",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.57,
+    "trust_ratio": 0.48016480991065125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.633461518819395
+    "three_inst_ratio": 5.050164809910651,
+    "three_inst_ratio_change_20": 0.41670329109125603
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.48016480991065125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9801648099106512,
-    "three_inst_ratio_change_20": 3.9801648099106512
+    "three_inst_ratio_change_20": -1.0699999999999998
   },
   {
     "date": "2026-07-21",

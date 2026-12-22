@@ -708,11 +708,11 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.79,
+    "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.731666666666667
+    "three_inst_ratio": 6.911666666666667,
+    "three_inst_ratio_change_20": 0.17999999999999972
   },
   {
     "date": "2025-12-26",
@@ -763,11 +763,11 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.82,
+    "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.931666666666667
+    "three_inst_ratio": 6.941666666666667,
+    "three_inst_ratio_change_20": 0.010000000000000675
   },
   {
     "date": "2026-01-02",
@@ -932,7 +932,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.138333333333334,
-    "three_inst_ratio_change_20": 7.138333333333334
+    "three_inst_ratio_change_20": 0.22666666666666657
   },
   {
     "date": "2026-01-23",
@@ -987,7 +987,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.1883333333333335,
-    "three_inst_ratio_change_20": 7.1883333333333335
+    "three_inst_ratio_change_20": 0.24666666666666615
   },
   {
     "date": "2026-01-30",
@@ -1093,44 +1093,44 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.99,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.091666666666667
+    "three_inst_ratio": 7.128333333333334,
+    "three_inst_ratio_change_20": 0.03666666666666707
   },
   {
     "date": "2026-02-18",
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.99,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.091666666666667
+    "three_inst_ratio": 7.128333333333334,
+    "three_inst_ratio_change_20": 0.03666666666666707
   },
   {
     "date": "2026-02-19",
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.99,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.118333333333334
+    "three_inst_ratio": 7.128333333333334,
+    "three_inst_ratio_change_20": 0.009999999999999787
   },
   {
     "date": "2026-02-20",
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.99,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.128333333333334
+    "three_inst_ratio": 7.128333333333334,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-23",
@@ -1317,7 +1317,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.9783333333333335,
-    "three_inst_ratio_change_20": 6.9783333333333335
+    "three_inst_ratio_change_20": -0.15000000000000036
   },
   {
     "date": "2026-03-19",
@@ -1328,7 +1328,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.948333333333333,
-    "three_inst_ratio_change_20": 6.948333333333333
+    "three_inst_ratio_change_20": -0.1800000000000006
   },
   {
     "date": "2026-03-20",
@@ -1339,7 +1339,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.908333333333333,
-    "three_inst_ratio_change_20": 6.908333333333333
+    "three_inst_ratio_change_20": -0.22000000000000064
   },
   {
     "date": "2026-03-23",
@@ -1350,7 +1350,7 @@
     "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.888333333333334,
-    "three_inst_ratio_change_20": 6.888333333333334
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-03-24",
@@ -1445,22 +1445,22 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.71,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.138333333333334
+    "three_inst_ratio": 6.848333333333334,
+    "three_inst_ratio_change_20": -0.29000000000000004
   },
   {
     "date": "2026-04-06",
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.71,
+    "trust_ratio": 0.13833333333333334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.108333333333333
+    "three_inst_ratio": 6.848333333333334,
+    "three_inst_ratio_change_20": -0.2599999999999998
   },
   {
     "date": "2026-04-07",
@@ -1665,11 +1665,11 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.63,
+    "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.751666666666667,
+    "three_inst_ratio_change_20": -0.09666666666666668
   },
   {
     "date": "2026-05-04",
@@ -1680,7 +1680,7 @@
     "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.791666666666667,
-    "three_inst_ratio_change_20": 6.791666666666667
+    "three_inst_ratio_change_20": -0.05666666666666664
   },
   {
     "date": "2026-05-05",
@@ -1889,7 +1889,7 @@
     "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.661666666666667,
-    "three_inst_ratio_change_20": 6.661666666666667
+    "three_inst_ratio_change_20": -0.08999999999999986
   },
   {
     "date": "2026-06-01",
@@ -2050,11 +2050,11 @@
     "code": "9927",
     "name": "泰銘",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.55,
+    "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.541666666666667
+    "three_inst_ratio": 6.671666666666667,
+    "three_inst_ratio_change_20": 0.1299999999999999
   },
   {
     "date": "2026-06-22",
@@ -2274,7 +2274,7 @@
     "trust_ratio": 0.12166666666666667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.631666666666667,
-    "three_inst_ratio_change_20": 6.631666666666667
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-07-21",

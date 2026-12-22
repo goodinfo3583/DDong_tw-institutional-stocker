@@ -785,11 +785,11 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.98,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.97
+    "three_inst_ratio": 2.98,
+    "three_inst_ratio_change_20": 0.009999999999999787
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.99,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.02
+    "three_inst_ratio": 2.99,
+    "three_inst_ratio_change_20": -0.029999999999999805
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.95,
-    "three_inst_ratio_change_20": 2.95
+    "three_inst_ratio_change_20": -0.029999999999999805
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.97,
-    "three_inst_ratio_change_20": 2.97
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.98
+    "three_inst_ratio": 2.86,
+    "three_inst_ratio_change_20": -0.1200000000000001
   },
   {
     "date": "2026-02-18",
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.97
+    "three_inst_ratio": 2.86,
+    "three_inst_ratio_change_20": -0.11000000000000032
   },
   {
     "date": "2026-02-19",
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.98
+    "three_inst_ratio": 2.86,
+    "three_inst_ratio_change_20": -0.1200000000000001
   },
   {
     "date": "2026-02-20",
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.95
+    "three_inst_ratio": 2.86,
+    "three_inst_ratio_change_20": -0.0900000000000003
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.030097156986552492,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8700971569865525,
-    "three_inst_ratio_change_20": 2.8700971569865525
+    "three_inst_ratio_change_20": 0.010097156986552669
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.030097156986552492,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.8700971569865525,
-    "three_inst_ratio_change_20": 2.8700971569865525
+    "three_inst_ratio_change_20": 0.010097156986552669
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.030097156986552492,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.900097156986553,
-    "three_inst_ratio_change_20": 2.900097156986553
+    "three_inst_ratio_change_20": 0.04009715698655292
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.030097156986552492,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.9100971569865526,
-    "three_inst_ratio_change_20": 2.9100971569865526
+    "three_inst_ratio_change_20": 0.050097156986552704
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": 0.029876444501984442,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.89
+    "three_inst_ratio": 2.889876444501984,
+    "three_inst_ratio_change_20": -0.0001235554980159037
   },
   {
     "date": "2026-04-06",
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": 0.029876444501984442,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.84
+    "three_inst_ratio": 2.889876444501984,
+    "three_inst_ratio_change_20": 0.04987644450198436
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.03,
+    "trust_ratio": 0.030078862636227333,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.060078862636227,
+    "three_inst_ratio_change_20": 0.17020241813424297
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.030078862636227333,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.1100788626362275,
-    "three_inst_ratio_change_20": 3.1100788626362275
+    "three_inst_ratio_change_20": 0.22020241813424324
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.028898581970088016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.418898581970088,
-    "three_inst_ratio_change_20": 3.418898581970088
+    "three_inst_ratio_change_20": 0.3588197193338609
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6579",
     "name": "研揚",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.42,
+    "trust_ratio": 0.028308441637018362,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.5294887223031575
+    "three_inst_ratio": 3.4483084416370184,
+    "three_inst_ratio_change_20": -0.08118028066613903
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.026538020637809395,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.126538020637809,
-    "three_inst_ratio_change_20": 4.126538020637809
+    "three_inst_ratio_change_20": 0.6782295790007904
   },
   {
     "date": "2026-07-21",

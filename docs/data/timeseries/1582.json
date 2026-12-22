@@ -785,11 +785,11 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.11,
+    "trust_ratio": -0.510159507747091,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.4264328488269
+    "three_inst_ratio": 7.599840492252908,
+    "three_inst_ratio_change_20": -0.8265923565739923
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.88,
+    "trust_ratio": -0.008808569326698414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.053813218016582
+    "three_inst_ratio": 7.871191430673301,
+    "three_inst_ratio_change_20": -0.18262178734328138
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.014417551305896049,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.755582448694104,
-    "three_inst_ratio_change_20": 5.755582448694104
+    "three_inst_ratio_change_20": -1.8442580435588045
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.020362018613557804,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.839637981386442,
-    "three_inst_ratio_change_20": 4.839637981386442
+    "three_inst_ratio_change_20": -3.031553449286859
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.65,
+    "trust_ratio": -0.023336331721903955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.949195154338639
+    "three_inst_ratio": 4.626663668278097,
+    "three_inst_ratio_change_20": -2.3225314860605426
   },
   {
     "date": "2026-02-18",
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.65,
+    "trust_ratio": -0.023336331721903955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.9791951543386395
+    "three_inst_ratio": 4.626663668278097,
+    "three_inst_ratio_change_20": -2.352531486060543
   },
   {
     "date": "2026-02-19",
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.65,
+    "trust_ratio": -0.023336331721903955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.957067872369514
+    "three_inst_ratio": 4.626663668278097,
+    "three_inst_ratio_change_20": -2.3304042040914172
   },
   {
     "date": "2026-02-20",
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.65,
+    "trust_ratio": -0.023336331721903955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.615582448694104
+    "three_inst_ratio": 4.626663668278097,
+    "three_inst_ratio_change_20": -1.9889187804160073
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.029727881750349506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9802721182496503,
-    "three_inst_ratio_change_20": 3.9802721182496503
+    "three_inst_ratio_change_20": -0.6463915500284463
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.029727881750349506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8702721182496505,
-    "three_inst_ratio_change_20": 3.8702721182496505
+    "three_inst_ratio_change_20": -0.7563915500284462
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.029727881750349506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8702721182496505,
-    "three_inst_ratio_change_20": 3.8702721182496505
+    "three_inst_ratio_change_20": -0.7563915500284462
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.029727881750349506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.4702721182496505,
-    "three_inst_ratio_change_20": 4.4702721182496505
+    "three_inst_ratio_change_20": -0.15639155002844607
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.51,
+    "trust_ratio": 0.7824717011887077,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.141752689864525
+    "three_inst_ratio": 5.292471701188708,
+    "three_inst_ratio_change_20": -0.849280988675817
   },
   {
     "date": "2026-04-06",
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.51,
+    "trust_ratio": 0.7824717011887077,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.701752689864525
+    "three_inst_ratio": 5.292471701188708,
+    "three_inst_ratio_change_20": -0.4092809886758175
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.01,
+    "trust_ratio": 0.30207889167625135,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 5.312078891676251,
+    "three_inst_ratio_change_20": 0.01960719048754278
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.2972268311406132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.567226831140613,
-    "three_inst_ratio_change_20": 5.567226831140613
+    "three_inst_ratio_change_20": 0.2747551299519051
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.770522406940321,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.80052240694032,
-    "three_inst_ratio_change_20": 9.80052240694032
+    "three_inst_ratio_change_20": 4.48844351526407
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1582",
     "name": "信錦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.27535859430649234,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.771916202363752
+    "three_inst_ratio": 4.105358594306493,
+    "three_inst_ratio_change_20": -5.666557608057259
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.08841494023190244,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.818414940231903,
-    "three_inst_ratio_change_20": 4.818414940231903
+    "three_inst_ratio_change_20": 0.71305634592541
   },
   {
     "date": "2026-07-21",

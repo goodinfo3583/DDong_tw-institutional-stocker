@@ -785,11 +785,11 @@
     "code": "0053",
     "name": "元大電子",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2
+    "three_inst_ratio": 1.13,
+    "three_inst_ratio_change_20": -0.07000000000000006
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "0053",
     "name": "元大電子",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.18
+    "three_inst_ratio": 1.09,
+    "three_inst_ratio_change_20": -0.08999999999999986
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.17,
-    "three_inst_ratio_change_20": 1.17
+    "three_inst_ratio_change_20": 0.040000000000000036
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.35,
-    "three_inst_ratio_change_20": 1.35
+    "three_inst_ratio_change_20": 0.26
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "0053",
     "name": "元大電子",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.38
+    "three_inst_ratio": 1.06,
+    "three_inst_ratio_change_20": -0.31999999999999984
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.36,
-    "three_inst_ratio_change_20": 1.36
+    "three_inst_ratio_change_20": 0.30000000000000004
   },
   {
     "date": "2026-06-01",

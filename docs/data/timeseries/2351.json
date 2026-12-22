@@ -785,11 +785,11 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.12,
+    "trust_ratio": 0.008235412042288358,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.7082354120422885
+    "three_inst_ratio": 6.128235412042288,
+    "three_inst_ratio_change_20": -0.5800000000000001
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.56,
+    "trust_ratio": 0.08839342258722838,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.718235412042288
+    "three_inst_ratio": 5.648393422587228,
+    "three_inst_ratio_change_20": -1.0698419894550604
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08839342258722838,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.8283934225872285,
-    "three_inst_ratio_change_20": 6.8283934225872285
+    "three_inst_ratio_change_20": 0.7001580105449401
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.08839342258722838,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.88839342258723,
-    "three_inst_ratio_change_20": 10.88839342258723
+    "three_inst_ratio_change_20": 5.240000000000002
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.25,
+    "trust_ratio": 0.32282815205770365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.928393422587228
+    "three_inst_ratio": 10.572828152057703,
+    "three_inst_ratio_change_20": 4.644434729470475
   },
   {
     "date": "2026-02-18",
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.25,
+    "trust_ratio": 0.40298616260264364,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.018393422587228
+    "three_inst_ratio": 10.652986162602645,
+    "three_inst_ratio_change_20": 4.6345927400154165
   },
   {
     "date": "2026-02-19",
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.25,
+    "trust_ratio": 0.4831441731475836,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.218393422587228
+    "three_inst_ratio": 10.733144173147583,
+    "three_inst_ratio_change_20": 4.514750750560355
   },
   {
     "date": "2026-02-20",
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.25,
+    "trust_ratio": 0.5633021836925237,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.348393422587228
+    "three_inst_ratio": 10.813302183692524,
+    "three_inst_ratio_change_20": 4.464908761105296
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.4090254647669884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.70902546476699,
-    "three_inst_ratio_change_20": 13.70902546476699
+    "three_inst_ratio_change_20": 3.136197312709287
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.4090254647669884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.81902546476699,
-    "three_inst_ratio_change_20": 13.81902546476699
+    "three_inst_ratio_change_20": 3.1660393021643447
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.4090254647669884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.159025464766989,
-    "three_inst_ratio_change_20": 14.159025464766989
+    "three_inst_ratio_change_20": 3.4258812916194064
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.4090254647669884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.339025464766989,
-    "three_inst_ratio_change_20": 14.339025464766989
+    "three_inst_ratio_change_20": 3.5257232810744643
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.1,
+    "trust_ratio": 0.4891137488233038,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.75518427719949
+    "three_inst_ratio": 15.589113748823303,
+    "three_inst_ratio_change_20": 4.833929471623813
   },
   {
     "date": "2026-04-06",
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.1,
+    "trust_ratio": 0.5692717593682437,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.625184277199489
+    "three_inst_ratio": 15.669271759368243,
+    "three_inst_ratio_change_20": 5.044087482168754
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.51,
+    "trust_ratio": 0.7367251375614403,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 13.246725137561441,
+    "three_inst_ratio_change_20": -2.342388611261862
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7317838903360674,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.721783890336068,
-    "three_inst_ratio_change_20": 13.721783890336068
+    "three_inst_ratio_change_20": -1.9474878690321749
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.5794823032222824,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.059482303222282,
-    "three_inst_ratio_change_20": 18.059482303222282
+    "three_inst_ratio_change_20": 4.812757165660841
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2351",
     "name": "順德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.41,
+    "trust_ratio": 2.594085066832208,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.432853468592764
+    "three_inst_ratio": 18.004085066832207,
+    "three_inst_ratio_change_20": 1.571231598239443
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.7849256481471047,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.294925648147107,
-    "three_inst_ratio_change_20": 22.294925648147107
+    "three_inst_ratio_change_20": 4.2908405813148995
   },
   {
     "date": "2026-07-21",

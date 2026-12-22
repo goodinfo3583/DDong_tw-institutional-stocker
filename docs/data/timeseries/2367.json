@@ -785,11 +785,11 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 7.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.02
+    "three_inst_ratio": 7.58,
+    "three_inst_ratio_change_20": -2.4399999999999995
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.83,
+    "trust_ratio": 0.5407409318903239,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.9
+    "three_inst_ratio": 7.370740931890324,
+    "three_inst_ratio_change_20": -2.5292590681096767
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8414829427138504,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.39148294271385,
-    "three_inst_ratio_change_20": 8.39148294271385
+    "three_inst_ratio_change_20": 0.8114829427138499
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.9301197123821779,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.410119712382178,
-    "three_inst_ratio_change_20": 9.410119712382178
+    "three_inst_ratio_change_20": 2.0393787804918544
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.71,
+    "trust_ratio": 1.471568605691578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.070740931890324
+    "three_inst_ratio": 11.181568605691579,
+    "three_inst_ratio_change_20": 1.1108276738012552
   },
   {
     "date": "2026-02-18",
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.71,
+    "trust_ratio": 2.013867052703869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.720740931890323
+    "three_inst_ratio": 11.72386705270387,
+    "three_inst_ratio_change_20": 4.003126120813547
   },
   {
     "date": "2026-02-19",
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.71,
+    "trust_ratio": 2.5561654997161605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.340882164529738
+    "three_inst_ratio": 12.26616549971616,
+    "three_inst_ratio_change_20": 4.925283335186423
   },
   {
     "date": "2026-02-20",
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.71,
+    "trust_ratio": 3.098463946728452,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.919324289763369
+    "three_inst_ratio": 12.808463946728452,
+    "three_inst_ratio_change_20": 4.8891396569650825
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.036446526417386,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.416446526417387,
-    "three_inst_ratio_change_20": 15.416446526417387
+    "three_inst_ratio_change_20": 4.234877920725808
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 3.0317739810514834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.531773981051483,
-    "three_inst_ratio_change_20": 11.531773981051483
+    "three_inst_ratio_change_20": -0.19209307165238698
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 3.0310507276657552,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.411050727665756,
-    "three_inst_ratio_change_20": 11.411050727665756
+    "three_inst_ratio_change_20": -0.8551147720504044
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 3.0310507276657552,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.561050727665755,
-    "three_inst_ratio_change_20": 10.561050727665755
+    "three_inst_ratio_change_20": -2.2474132190626968
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.58,
+    "trust_ratio": 3.565677987925506,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.069703148945134
+    "three_inst_ratio": 10.145677987925506,
+    "three_inst_ratio_change_20": -2.924025161019628
   },
   {
     "date": "2026-04-06",
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.58,
+    "trust_ratio": 4.107976434937797,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.019703148945137
+    "three_inst_ratio": 10.687976434937797,
+    "three_inst_ratio_change_20": -2.33172671400734
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.88,
+    "trust_ratio": 3.7958768822526,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.6758768822526,
+    "three_inst_ratio_change_20": 1.5301988943270945
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 3.7958768822526,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.6158768822526,
-    "three_inst_ratio_change_20": 10.6158768822526
+    "three_inst_ratio_change_20": -0.07209955268519685
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 3.839062528816242,
     "dealer_ratio": 0.00014159228381521968,
     "three_inst_ratio": 11.479204121100057,
-    "three_inst_ratio_change_20": 11.479204121100057
+    "three_inst_ratio_change_20": -0.19667276115254317
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2367",
     "name": "燿華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.29920412110006
+    "foreign_ratio": 6.16,
+    "trust_ratio": 4.923659422840824,
+    "dealer_ratio": 0.00014159228381521968,
+    "three_inst_ratio": 11.08380101512464,
+    "three_inst_ratio_change_20": -2.215403105975419
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.923659422840824,
     "dealer_ratio": 0.00014159228381521968,
     "three_inst_ratio": 12.383801015124641,
-    "three_inst_ratio_change_20": 12.383801015124641
+    "three_inst_ratio_change_20": 1.3000000000000007
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.33,
+    "trust_ratio": 0.17041667358836127,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.69479254320696
+    "three_inst_ratio": 9.500416673588362,
+    "three_inst_ratio_change_20": -0.19437586961859843
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.21,
+    "trust_ratio": 0.16893052918959178,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.893911865044727
+    "three_inst_ratio": 9.378930529189592,
+    "three_inst_ratio_change_20": -0.5149813358551345
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.16466474434127204,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.344664744341271,
-    "three_inst_ratio_change_20": 9.344664744341271
+    "three_inst_ratio_change_20": -0.15575192924709036
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.1639767145270269,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.373976714527029,
-    "three_inst_ratio_change_20": 9.373976714527029
+    "three_inst_ratio_change_20": -0.004953814662563616
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.64,
+    "trust_ratio": 0.16309603636479314,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.595738070851494
+    "three_inst_ratio": 9.803096036364794,
+    "three_inst_ratio_change_20": 0.20735796551329955
   },
   {
     "date": "2026-02-18",
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.64,
+    "trust_ratio": 0.16309603636479314,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.555242689385238
+    "three_inst_ratio": 9.803096036364794,
+    "three_inst_ratio_change_20": 0.2478533469795554
   },
   {
     "date": "2026-02-19",
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.64,
+    "trust_ratio": 0.16309603636479314,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.425187647000097
+    "three_inst_ratio": 9.803096036364794,
+    "three_inst_ratio_change_20": 0.3779083893646966
   },
   {
     "date": "2026-02-20",
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.64,
+    "trust_ratio": 0.16309603636479314,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.37493995626697
+    "three_inst_ratio": 9.803096036364794,
+    "three_inst_ratio_change_20": 0.428156080097823
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.09956063871933392,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.429560638719334,
-    "three_inst_ratio_change_20": 9.429560638719334
+    "three_inst_ratio_change_20": -0.37353539764546007
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.09956063871933392,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.359560638719334,
-    "three_inst_ratio_change_20": 9.359560638719334
+    "three_inst_ratio_change_20": -0.44353539764546035
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.10003466374015625,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.330034663740157,
-    "three_inst_ratio_change_20": 9.330034663740157
+    "three_inst_ratio_change_20": -0.47306137262463643
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.10003466374015625,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.320034663740158,
-    "three_inst_ratio_change_20": 9.320034663740158
+    "three_inst_ratio_change_20": -0.4830613726246362
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": 0.10000714254758646,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.661940146276862
+    "three_inst_ratio": 8.800007142547585,
+    "three_inst_ratio_change_20": -0.861933003729277
   },
   {
     "date": "2026-04-06",
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": 0.10000714254758646,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.641664934351164
+    "three_inst_ratio": 8.800007142547585,
+    "three_inst_ratio_change_20": -0.8416577918035788
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.63,
+    "trust_ratio": 0.0986861253042358,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.728686125304236,
+    "three_inst_ratio_change_20": -0.07132101724334916
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.0986861253042358,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.718686125304234,
-    "three_inst_ratio_change_20": 8.718686125304234
+    "three_inst_ratio_change_20": -0.08132101724335072
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.09794305310485109,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.557943053104852,
-    "three_inst_ratio_change_20": 8.557943053104852
+    "three_inst_ratio_change_20": -0.17074307219938412
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2889",
     "name": "國票金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.84,
+    "trust_ratio": 0.09761279879401341,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.577943053104852
+    "three_inst_ratio": 8.937612798794014,
+    "three_inst_ratio_change_20": 0.3596697456891622
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.15023331898748055,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.47023331898748,
-    "three_inst_ratio_change_20": 9.47023331898748
+    "three_inst_ratio_change_20": 0.5326205201934666
   },
   {
     "date": "2026-07-21",

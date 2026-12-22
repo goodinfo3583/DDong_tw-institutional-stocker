@@ -785,11 +785,11 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.05,
+    "trust_ratio": 2.0745860739817448,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.229293435976764
+    "three_inst_ratio": 22.124586073981746,
+    "three_inst_ratio_change_20": -0.10470736199501829
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.01,
+    "trust_ratio": 1.8789088077781635,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.6800633959304
+    "three_inst_ratio": 21.888908807778165,
+    "three_inst_ratio_change_20": 0.20884541184776495
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.275327908139944,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.615327908139943,
-    "three_inst_ratio_change_20": 23.615327908139943
+    "three_inst_ratio_change_20": 1.4907418341581966
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.1050893481847224,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.755089348184722,
-    "three_inst_ratio_change_20": 23.755089348184722
+    "three_inst_ratio_change_20": 1.8661805404065568
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.84,
+    "trust_ratio": 1.8477783983634033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.436268197637208
+    "three_inst_ratio": 23.687778398363402,
+    "three_inst_ratio_change_20": 0.25151020072619446
   },
   {
     "date": "2026-02-18",
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.84,
+    "trust_ratio": 1.8477783983634033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.607640016182813
+    "three_inst_ratio": 23.687778398363402,
+    "three_inst_ratio_change_20": 0.08013838218058922
   },
   {
     "date": "2026-02-19",
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.84,
+    "trust_ratio": 1.8477783983634033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.279752205043494
+    "three_inst_ratio": 23.687778398363402,
+    "three_inst_ratio_change_20": 0.40802619331990897
   },
   {
     "date": "2026-02-20",
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.84,
+    "trust_ratio": 1.8477783983634033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.669923735293047
+    "three_inst_ratio": 23.687778398363402,
+    "three_inst_ratio_change_20": 0.01785466307035577
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.4514865611793795,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.11148656117938,
-    "three_inst_ratio_change_20": 23.11148656117938
+    "three_inst_ratio_change_20": -0.5762918371840229
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.4438887595222458,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.113888759522247,
-    "three_inst_ratio_change_20": 23.113888759522247
+    "three_inst_ratio_change_20": -0.5738896388411554
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.4459363670688432,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.09593636706884,
-    "three_inst_ratio_change_20": 23.09593636706884
+    "three_inst_ratio_change_20": -0.5918420312945614
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.4467832053785445,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.926783205378545,
-    "three_inst_ratio_change_20": 22.926783205378545
+    "three_inst_ratio_change_20": -0.7609951929848577
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.96,
+    "trust_ratio": 0.9166241179221366,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.580750199464454
+    "three_inst_ratio": 22.876624117922137,
+    "three_inst_ratio_change_20": -0.7041260815423165
   },
   {
     "date": "2026-04-06",
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.96,
+    "trust_ratio": 0.9166241179221366,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.498737075933608
+    "three_inst_ratio": 22.876624117922137,
+    "three_inst_ratio_change_20": -0.6221129580114706
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.35,
+    "trust_ratio": 0.8904218326072346,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.240421832607236,
+    "three_inst_ratio_change_20": -0.6362022853149014
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.9011853849548408,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.62118538495484,
-    "three_inst_ratio_change_20": 22.62118538495484
+    "three_inst_ratio_change_20": -0.25543873296729913
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5985826731550711,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.45858267315507,
-    "three_inst_ratio_change_20": 20.45858267315507
+    "three_inst_ratio_change_20": -1.781839159452165
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1519",
     "name": "華城",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.27,
+    "trust_ratio": 0.6680398764541734,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.916818133105913
+    "three_inst_ratio": 19.938039876454173,
+    "three_inst_ratio_change_20": -0.97877825665174
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.3455274419869538,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.58552744198695,
-    "three_inst_ratio_change_20": 18.58552744198695
+    "three_inst_ratio_change_20": -1.3525124344672221
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.75,
+    "trust_ratio": 4.272024996042789,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.45815606726608
+    "three_inst_ratio": 32.02202499604279,
+    "three_inst_ratio_change_20": 9.563868928776706
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.4,
+    "trust_ratio": 4.860633336832168,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.458605490858545
+    "three_inst_ratio": 32.260633336832164,
+    "three_inst_ratio_change_20": 7.802027845973619
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 5.376094273152581,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.34609427315258,
-    "three_inst_ratio_change_20": 32.34609427315258
+    "three_inst_ratio_change_20": 0.3240692771097926
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 5.236631696221437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.41663169622144,
-    "three_inst_ratio_change_20": 33.41663169622144
+    "three_inst_ratio_change_20": 1.1559983593892724
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -33.14496661264459
+    "foreign_ratio": 30.49,
+    "trust_ratio": 4.458656908976007,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.612992919048494,
+    "three_inst_ratio_change_20": 1.4680263064039067
   },
   {
     "date": "2026-02-18",
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.42701751278671
+    "foreign_ratio": 30.49,
+    "trust_ratio": 4.479165910397239,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.633501920469726,
+    "three_inst_ratio_change_20": 2.206484407683014
   },
   {
     "date": "2026-02-19",
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.16644353707153
+    "foreign_ratio": 30.49,
+    "trust_ratio": 4.499674911818472,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.65401092189096,
+    "three_inst_ratio_change_20": 2.487567384819428
   },
   {
     "date": "2026-02-20",
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.24719214474619
+    "foreign_ratio": 30.49,
+    "trust_ratio": 4.520183913239705,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.67451992331219,
+    "three_inst_ratio_change_20": 2.427327778566003
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.5781371146244125,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 36.4724731246969,
-    "three_inst_ratio_change_20": 36.4724731246969
+    "three_inst_ratio_change_20": 1.8594802056484028
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.9334708366169955,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 35.36780684668949,
-    "three_inst_ratio_change_20": 35.36780684668949
+    "three_inst_ratio_change_20": 0.7343049262197638
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.933019638585728,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 35.557355648658216,
-    "three_inst_ratio_change_20": 35.557355648658216
+    "three_inst_ratio_change_20": 0.9033447267672585
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.399785601633676,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 34.584121611706166,
-    "three_inst_ratio_change_20": 34.584121611706166
+    "three_inst_ratio_change_20": -0.09039831160602319
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.10266394605192
+    "foreign_ratio": 32.92,
+    "trust_ratio": 2.3293713634207767,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.91370737349327,
+    "three_inst_ratio_change_20": -3.188956572558652
   },
   {
     "date": "2026-04-06",
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.041980312671214
+    "foreign_ratio": 32.92,
+    "trust_ratio": 2.3498803648420092,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 34.9342163749145,
+    "three_inst_ratio_change_20": -3.1077639377567152
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 39.03,
+    "trust_ratio": 1.5882444153954949,
+    "dealer_ratio": -0.33566398992750984,
+    "three_inst_ratio": 40.282580425467984,
+    "three_inst_ratio_change_20": 5.368873051974717
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.7393273925319097,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 40.2336634026044,
-    "three_inst_ratio_change_20": 40.2336634026044
+    "three_inst_ratio_change_20": 5.299447027689901
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.3899907349902447,
     "dealer_ratio": -0.33566398992750984,
     "three_inst_ratio": 39.85432674506273,
-    "three_inst_ratio_change_20": 39.85432674506273
+    "three_inst_ratio_change_20": -0.42825368040525547
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1560",
     "name": "中砂",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.10758517446399
+    "foreign_ratio": 38.74,
+    "trust_ratio": 1.8495432485562517,
+    "dealer_ratio": -0.3281702111277372,
+    "three_inst_ratio": 40.26137303742852,
+    "three_inst_ratio_change_20": 0.15378786296452773
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.040697383754893,
     "dealer_ratio": -0.3281702111277372,
     "three_inst_ratio": 40.75252717262716,
-    "three_inst_ratio_change_20": 40.75252717262716
+    "three_inst_ratio_change_20": 0.4911541351986415
   },
   {
     "date": "2026-07-21",

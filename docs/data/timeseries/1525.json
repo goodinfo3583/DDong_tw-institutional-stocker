@@ -785,11 +785,11 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.26
+    "three_inst_ratio": 0.25,
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.25,
+    "trust_ratio": -0.017711139087142006,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.26
+    "three_inst_ratio": 0.232288860912858,
+    "three_inst_ratio_change_20": -0.02771113908714201
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.017711139087142006,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.252288860912858,
-    "three_inst_ratio_change_20": 0.252288860912858
+    "three_inst_ratio_change_20": 0.002288860912858015
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.017711139087142006,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.262288860912858,
-    "three_inst_ratio_change_20": 0.262288860912858
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.27,
+    "trust_ratio": -0.03542227817428401,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.252288860912858
+    "three_inst_ratio": 0.234577721825716,
+    "three_inst_ratio_change_20": -0.017711139087142003
   },
   {
     "date": "2026-02-18",
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.27,
+    "trust_ratio": -0.05313341726142602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.252288860912858
+    "three_inst_ratio": 0.216866582738574,
+    "three_inst_ratio_change_20": -0.035422278174284005
   },
   {
     "date": "2026-02-19",
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.27,
+    "trust_ratio": -0.07084455634856802,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.252288860912858
+    "three_inst_ratio": 0.199155443651432,
+    "three_inst_ratio_change_20": -0.05313341726142601
   },
   {
     "date": "2026-02-20",
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.27,
+    "trust_ratio": -0.08855569543571003,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.262288860912858
+    "three_inst_ratio": 0.18144430456429,
+    "three_inst_ratio_change_20": -0.08084455634856802
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.08855569543571003,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.18144430456429,
-    "three_inst_ratio_change_20": 0.18144430456429
+    "three_inst_ratio_change_20": -0.05313341726142601
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.08855569543571003,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.17144430456429,
-    "three_inst_ratio_change_20": 0.17144430456429
+    "three_inst_ratio_change_20": -0.045422278174284014
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.08855569543571003,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.17144430456429,
-    "three_inst_ratio_change_20": 0.17144430456429
+    "three_inst_ratio_change_20": -0.02771113908714201
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.08855569543571003,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.16144430456429,
-    "three_inst_ratio_change_20": 0.16144430456429
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.22,
+    "trust_ratio": -0.10626683452285204,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.25144430456429
+    "three_inst_ratio": 0.11373316547714796,
+    "three_inst_ratio_change_20": -0.13771113908714205
   },
   {
     "date": "2026-04-06",
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.22,
+    "trust_ratio": -0.12397797360999405,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.23144430456429
+    "three_inst_ratio": 0.09602202639000595,
+    "three_inst_ratio_change_20": -0.13542227817428404
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.29,
+    "trust_ratio": -0.12397797360999405,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.16602202639000593,
+    "three_inst_ratio_change_20": 0.052288860912857976
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.12397797360999405,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.16602202639000593,
-    "three_inst_ratio_change_20": 0.16602202639000593
+    "three_inst_ratio_change_20": 0.06999999999999998
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.12397797360999405,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.16602202639000593,
-    "three_inst_ratio_change_20": 0.16602202639000593
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1525",
     "name": "江申",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.29,
+    "trust_ratio": -0.15940025178427805,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.14602202639000597
+    "three_inst_ratio": 0.13059974821572193,
+    "three_inst_ratio_change_20": -0.015422278174284043
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.15940025178427805,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.16059974821572195,
-    "three_inst_ratio_change_20": 0.16059974821572195
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-07-21",

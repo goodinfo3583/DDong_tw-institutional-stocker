@@ -785,11 +785,11 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.21,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.02
+    "three_inst_ratio": 6.041462269164687,
+    "three_inst_ratio_change_20": 0.02146226916468752
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.92,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.0136342464681745
+    "three_inst_ratio": 5.751462269164687,
+    "three_inst_ratio_change_20": -0.2621719773034874
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.431462269164687,
-    "three_inst_ratio_change_20": 6.431462269164687
+    "three_inst_ratio_change_20": 0.3899999999999997
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.831462269164687,
-    "three_inst_ratio_change_20": 6.831462269164687
+    "three_inst_ratio_change_20": 1.08
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.17,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.901462269164687
+    "three_inst_ratio": 6.001462269164687,
+    "three_inst_ratio_change_20": 0.09999999999999964
   },
   {
     "date": "2026-02-18",
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.17,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.841462269164687
+    "three_inst_ratio": 6.001462269164687,
+    "three_inst_ratio_change_20": 0.16000000000000014
   },
   {
     "date": "2026-02-19",
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.17,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.301462269164687
+    "three_inst_ratio": 6.001462269164687,
+    "three_inst_ratio_change_20": -0.2999999999999998
   },
   {
     "date": "2026-02-20",
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.17,
+    "trust_ratio": -0.1685377308353125,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.2714622691646875
+    "three_inst_ratio": 6.001462269164687,
+    "three_inst_ratio_change_20": -0.27000000000000046
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.18644371100072904,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.053556288999271,
-    "three_inst_ratio_change_20": 6.053556288999271
+    "three_inst_ratio_change_20": 0.05209401983458406
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.18625911326706496,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.483740886732935,
-    "three_inst_ratio_change_20": 6.483740886732935
+    "three_inst_ratio_change_20": 0.4822786175682481
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.18625911326706496,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.513740886732935,
-    "three_inst_ratio_change_20": 6.513740886732935
+    "three_inst_ratio_change_20": 0.5122786175682483
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.18625911326706496,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.3437408867329355,
-    "three_inst_ratio_change_20": 6.3437408867329355
+    "three_inst_ratio_change_20": 0.3422786175682484
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.1858899177997368,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.301462269164687
+    "three_inst_ratio": 6.474110082200263,
+    "three_inst_ratio_change_20": 0.1726478130355762
   },
   {
     "date": "2026-04-06",
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.1858899177997368,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.161462269164687
+    "three_inst_ratio": 6.474110082200263,
+    "three_inst_ratio_change_20": 0.31264781303557587
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.67,
+    "trust_ratio": -0.1855207223324086,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.4844792776675915,
+    "three_inst_ratio_change_20": 0.010369195467328396
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.1855207223324086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.444479277667591,
-    "three_inst_ratio_change_20": 6.444479277667591
+    "three_inst_ratio_change_20": -0.02963080453267164
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.18625911326706496,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.733740886732935,
-    "three_inst_ratio_change_20": 6.733740886732935
+    "three_inst_ratio_change_20": 0.24926160906534367
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3380",
     "name": "明泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.1871821019353854,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.5939254844666
+    "three_inst_ratio": 6.472817898064615,
+    "three_inst_ratio_change_20": 0.878892413598015
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.18847428607103403,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.651525713928966,
-    "three_inst_ratio_change_20": 4.651525713928966
+    "three_inst_ratio_change_20": -1.8212921841356486
   },
   {
     "date": "2026-07-21",

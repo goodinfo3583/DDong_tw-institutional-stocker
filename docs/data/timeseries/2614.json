@@ -785,11 +785,11 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.62,
+    "trust_ratio": 0.3122852027054557,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.421452087324989
+    "three_inst_ratio": 5.932285202705456,
+    "three_inst_ratio_change_20": 0.5108331153804668
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.31136851424350226,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.881452087324989
+    "three_inst_ratio": 5.961368514243502,
+    "three_inst_ratio_change_20": 0.07991642691851286
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.05530687053785467,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.385306870537855,
-    "three_inst_ratio_change_20": 5.385306870537855
+    "three_inst_ratio_change_20": -0.5469783321676012
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.296722382054325,
-    "three_inst_ratio_change_20": 5.296722382054325
+    "three_inst_ratio_change_20": -0.6646461321891772
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.963562297564249
+    "three_inst_ratio": 5.066722382054325,
+    "three_inst_ratio_change_20": -0.8968399155099247
   },
   {
     "date": "2026-02-18",
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.668062166792529
+    "three_inst_ratio": 5.066722382054325,
+    "three_inst_ratio_change_20": -0.6013397847382045
   },
   {
     "date": "2026-02-19",
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.834810662917745
+    "three_inst_ratio": 5.066722382054325,
+    "three_inst_ratio_change_20": -0.7680882808634202
   },
   {
     "date": "2026-02-20",
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.06,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.841031606483146
+    "three_inst_ratio": 5.066722382054325,
+    "three_inst_ratio_change_20": -0.774309224428821
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.676722382054325,
-    "three_inst_ratio_change_20": 4.676722382054325
+    "three_inst_ratio_change_20": -0.3899999999999997
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.506722382054325,
-    "three_inst_ratio_change_20": 4.506722382054325
+    "three_inst_ratio_change_20": -0.5599999999999996
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.446722382054325,
-    "three_inst_ratio_change_20": 4.446722382054325
+    "three_inst_ratio_change_20": -0.6199999999999992
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.436722382054325,
-    "three_inst_ratio_change_20": 4.436722382054325
+    "three_inst_ratio_change_20": -0.6299999999999999
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.48,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.936722382054325
+    "three_inst_ratio": 4.486722382054325,
+    "three_inst_ratio_change_20": -0.4499999999999993
   },
   {
     "date": "2026-04-06",
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.48,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.796722382054325
+    "three_inst_ratio": 4.486722382054325,
+    "three_inst_ratio_change_20": -0.3099999999999996
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.41,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.416722382054325,
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.416722382054325,
-    "three_inst_ratio_change_20": 4.416722382054325
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.086722382054325,
-    "three_inst_ratio_change_20": 3.086722382054325
+    "three_inst_ratio_change_20": -1.33
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2614",
     "name": "東森",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.06,
+    "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.486722382054325
+    "three_inst_ratio": 3.066722382054325,
+    "three_inst_ratio_change_20": -0.41999999999999993
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.006722382054324878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.046722382054325,
-    "three_inst_ratio_change_20": 3.046722382054325
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-07-21",

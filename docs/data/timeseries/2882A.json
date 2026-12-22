@@ -48,10 +48,10 @@
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.02,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -59,10 +59,10 @@
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.02,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -70,10 +70,10 @@
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.02,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -81,10 +81,10 @@
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.02,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -272,7 +272,7 @@
     "trust_ratio": 0.048001920076803074,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.06800192007680307,
-    "three_inst_ratio_change_20": 0.06800192007680307
+    "three_inst_ratio_change_20": 0.04800192007680307
   },
   {
     "date": "2026-03-31",
@@ -283,29 +283,29 @@
     "trust_ratio": 0.048001920076803074,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.06800192007680307,
-    "three_inst_ratio_change_20": 0.06800192007680307
+    "three_inst_ratio_change_20": 0.04800192007680307
   },
   {
     "date": "2026-04-03",
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.02,
+    "trust_ratio": 0.048001920076803074,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.06800192007680307,
+    "three_inst_ratio_change_20": 0.04800192007680307
   },
   {
     "date": "2026-04-06",
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.02,
+    "trust_ratio": 0.048001920076803074,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.06800192007680307,
+    "three_inst_ratio_change_20": 0.04800192007680307
   },
   {
     "date": "2026-04-08",
@@ -514,7 +514,7 @@
     "trust_ratio": 0.054002160086403454,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.07400216008640345,
-    "three_inst_ratio_change_20": 0.07400216008640345
+    "three_inst_ratio_change_20": 0.00600024000960038
   },
   {
     "date": "2026-05-25",
@@ -525,7 +525,7 @@
     "trust_ratio": 0.054002160086403454,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.07400216008640345,
-    "three_inst_ratio_change_20": 0.07400216008640345
+    "three_inst_ratio_change_20": 0.00600024000960038
   },
   {
     "date": "2026-05-28",
@@ -653,11 +653,11 @@
     "code": "2882A",
     "name": "國泰特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.02,
+    "trust_ratio": 0.054002160086403454,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.07400216008640345
+    "three_inst_ratio": 0.07400216008640345,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-23",
@@ -877,7 +877,7 @@
     "trust_ratio": 0.054002160086403454,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.07400216008640345,
-    "three_inst_ratio_change_20": 0.07400216008640345
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-29",

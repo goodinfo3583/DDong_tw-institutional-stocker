@@ -785,11 +785,11 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.26,
+    "trust_ratio": 0.17818692290365445,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.289826484718952
+    "three_inst_ratio": 5.438186922903654,
+    "three_inst_ratio_change_20": 0.14836043818470213
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.34,
+    "trust_ratio": 0.31533713542300473,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.293410048044435
+    "three_inst_ratio": 5.655337135423005,
+    "three_inst_ratio_change_20": 0.3619270873785698
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2751527088133243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.155152708813324,
-    "three_inst_ratio_change_20": 6.155152708813324
+    "three_inst_ratio_change_20": 0.7169657859096699
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.26784442457834945,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.13784442457835,
-    "three_inst_ratio_change_20": 6.13784442457835
+    "three_inst_ratio_change_20": 0.482507289155345
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.2641883171639182,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.949593624807309
+    "three_inst_ratio": 6.094188317163918,
+    "three_inst_ratio_change_20": 0.14459469235660904
   },
   {
     "date": "2026-02-18",
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.2641883171639182,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.999593624807309
+    "three_inst_ratio": 6.094188317163918,
+    "three_inst_ratio_change_20": 0.09459469235660922
   },
   {
     "date": "2026-02-19",
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.2641883171639182,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.046979124773086
+    "three_inst_ratio": 6.094188317163918,
+    "three_inst_ratio_change_20": 0.04720919239083177
   },
   {
     "date": "2026-02-20",
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.83,
+    "trust_ratio": 0.2641883171639182,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.045152708813324
+    "three_inst_ratio": 6.094188317163918,
+    "three_inst_ratio_change_20": 0.04903560835059384
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.24978138036797276,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.619781380367973,
-    "three_inst_ratio_change_20": 6.619781380367973
+    "three_inst_ratio_change_20": 0.5255930632040551
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.24978138036797276,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.639781380367973,
-    "three_inst_ratio_change_20": 6.639781380367973
+    "three_inst_ratio_change_20": 0.5455930632040547
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.24978138036797276,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.6897813803679735,
-    "three_inst_ratio_change_20": 6.6897813803679735
+    "three_inst_ratio_change_20": 0.5955930632040554
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.24978138036797276,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.729781380367974,
-    "three_inst_ratio_change_20": 6.729781380367974
+    "three_inst_ratio_change_20": 0.6355930632040554
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.43,
+    "trust_ratio": 0.24797134188274192,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.378152235150557
+    "three_inst_ratio": 6.677971341882742,
+    "three_inst_ratio_change_20": 0.29981910673218515
   },
   {
     "date": "2026-04-06",
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.43,
+    "trust_ratio": 0.24797134188274192,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.358152235150556
+    "three_inst_ratio": 6.677971341882742,
+    "three_inst_ratio_change_20": 0.3198191067321856
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.27,
+    "trust_ratio": 0.25208274308915124,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.52208274308915,
+    "three_inst_ratio_change_20": 0.8441114012064084
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.25208274308915124,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.532082743089152,
-    "three_inst_ratio_change_20": 7.532082743089152
+    "three_inst_ratio_change_20": 0.8541114012064099
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.3507694740226002,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.0807694740226,
-    "three_inst_ratio_change_20": 8.0807694740226
+    "three_inst_ratio_change_20": 0.5586867309334504
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2420",
     "name": "新巨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.6,
+    "trust_ratio": 0.3759501686644041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.146205882621146
+    "three_inst_ratio": 7.975950168664403,
+    "three_inst_ratio_change_20": -0.17025571395674266
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.232715396807079,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.542715396807079,
-    "three_inst_ratio_change_20": 7.542715396807079
+    "three_inst_ratio_change_20": -0.4332347718573244
   },
   {
     "date": "2026-07-21",

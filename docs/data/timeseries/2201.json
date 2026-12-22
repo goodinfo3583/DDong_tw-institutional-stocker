@@ -785,11 +785,11 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.72,
+    "trust_ratio": 0.02841641537482651,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.376173439034606
+    "three_inst_ratio": 5.748416415374826,
+    "three_inst_ratio_change_20": -0.6277570236597798
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.47,
+    "trust_ratio": 0.027855668366877456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.306173439034605
+    "three_inst_ratio": 5.497855668366877,
+    "three_inst_ratio_change_20": -0.8083177706677285
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.026734174350979332,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.986734174350979,
-    "three_inst_ratio_change_20": 4.986734174350979
+    "three_inst_ratio_change_20": -0.7616822410238466
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.026360343012346625,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.946360343012347,
-    "three_inst_ratio_change_20": 4.946360343012347
+    "three_inst_ratio_change_20": -0.55149532535453
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.93,
+    "trust_ratio": 0.026079969508372096,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.857014547854954
+    "three_inst_ratio": 4.956079969508372,
+    "three_inst_ratio_change_20": 0.09906542165341836
   },
   {
     "date": "2026-02-18",
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.93,
+    "trust_ratio": 0.026079969508372096,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.887014547854954
+    "three_inst_ratio": 4.956079969508372,
+    "three_inst_ratio_change_20": 0.06906542165341811
   },
   {
     "date": "2026-02-19",
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.93,
+    "trust_ratio": 0.026079969508372096,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.056827632185637
+    "three_inst_ratio": 4.956079969508372,
+    "three_inst_ratio_change_20": -0.1007476626772652
   },
   {
     "date": "2026-02-20",
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.93,
+    "trust_ratio": 0.026079969508372096,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.0167341743509795
+    "three_inst_ratio": 4.956079969508372,
+    "three_inst_ratio_change_20": -0.06065420484260731
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.03112669257991363,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.451126692579914,
-    "three_inst_ratio_change_20": 4.451126692579914
+    "three_inst_ratio_change_20": -0.5049532769284584
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.031220150414571803,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.391220150414572,
-    "three_inst_ratio_change_20": 4.391220150414572
+    "three_inst_ratio_change_20": -0.5648598190938001
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.01967221999070354,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.509672219990704,
-    "three_inst_ratio_change_20": 4.509672219990704
+    "three_inst_ratio_change_20": -0.44640774951766815
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.01967221999070354,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.479672219990704,
-    "three_inst_ratio_change_20": 4.479672219990704
+    "three_inst_ratio_change_20": -0.4764077495176684
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.01976567782536172,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.615332306831107
+    "three_inst_ratio": 4.559765677825362,
+    "three_inst_ratio_change_20": -0.05556662900574505
   },
   {
     "date": "2026-04-06",
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.01976567782536172,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.425332306831107
+    "three_inst_ratio": 4.559765677825362,
+    "three_inst_ratio_change_20": 0.13443337099425445
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.46,
+    "trust_ratio": 0.017522689793565485,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.477522689793566,
+    "three_inst_ratio_change_20": -0.08224298803179586
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.01733577412424913,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.467335774124249,
-    "three_inst_ratio_change_20": 4.467335774124249
+    "three_inst_ratio_change_20": -0.09242990370111226
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.00939185817830413,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.339391858178304,
-    "three_inst_ratio_change_20": 4.339391858178304
+    "three_inst_ratio_change_20": -0.1381308316152614
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2201",
     "name": "裕隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.47,
+    "trust_ratio": 0.00041990605111918696,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.3565881114469835
+    "three_inst_ratio": 4.470419906051119,
+    "three_inst_ratio_change_20": 0.11383179460413562
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.05182302352280148,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.8781769764771985,
-    "three_inst_ratio_change_20": 4.8781769764771985
+    "three_inst_ratio_change_20": 0.40775707042607934
   },
   {
     "date": "2026-07-21",

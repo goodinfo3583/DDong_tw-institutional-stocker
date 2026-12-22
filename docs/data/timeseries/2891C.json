@@ -654,10 +654,10 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "trust_ratio": 0.021600864034561382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.021600864034561382
+    "three_inst_ratio": 0.021600864034561382,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -709,10 +709,10 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "trust_ratio": 0.021600864034561382,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.021600864034561382
+    "three_inst_ratio": 0.021600864034561382,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-06",
@@ -877,7 +877,7 @@
     "trust_ratio": 0.020400816032641305,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.020400816032641305,
-    "three_inst_ratio_change_20": 0.020400816032641305
+    "three_inst_ratio_change_20": -0.0012000480019200774
   },
   {
     "date": "2026-01-30",
@@ -932,7 +932,7 @@
     "trust_ratio": 0.020400816032641305,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.020400816032641305,
-    "three_inst_ratio_change_20": 0.020400816032641305
+    "three_inst_ratio_change_20": -0.0012000480019200774
   },
   {
     "date": "2026-02-06",
@@ -1379,11 +1379,11 @@
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.14400576023040923,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.006000240009600384
+    "three_inst_ratio": 0.15400576023040924,
+    "three_inst_ratio_change_20": 0.14800552022080884
   },
   {
     "date": "2026-05-04",
@@ -1603,7 +1603,7 @@
     "trust_ratio": 0.2376095043801752,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.2476095043801752,
-    "three_inst_ratio_change_20": 0.2476095043801752
+    "three_inst_ratio_change_20": 0.09360374414976597
   },
   {
     "date": "2026-06-04",

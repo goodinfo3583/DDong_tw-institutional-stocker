@@ -785,11 +785,11 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.58,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.48
+    "three_inst_ratio": 12.583393484237616,
+    "three_inst_ratio_change_20": 0.10339348423761585
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.3,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.54
+    "three_inst_ratio": 12.303393484237617,
+    "three_inst_ratio_change_20": -0.23660651576238223
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.953393484237615,
-    "three_inst_ratio_change_20": 11.953393484237615
+    "three_inst_ratio_change_20": -0.6300000000000008
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.073393484237616,
-    "three_inst_ratio_change_20": 12.073393484237616
+    "three_inst_ratio_change_20": -0.23000000000000043
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.89,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.943393484237616
+    "three_inst_ratio": 11.893393484237617,
+    "three_inst_ratio_change_20": -0.049999999999998934
   },
   {
     "date": "2026-02-18",
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.89,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.633393484237617
+    "three_inst_ratio": 11.893393484237617,
+    "three_inst_ratio_change_20": 0.2599999999999998
   },
   {
     "date": "2026-02-19",
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.89,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.893393484237617
+    "three_inst_ratio": 11.893393484237617,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-20",
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.89,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.963393484237617
+    "three_inst_ratio": 11.893393484237617,
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.353393484237616,
-    "three_inst_ratio_change_20": 11.353393484237616
+    "three_inst_ratio_change_20": -0.5400000000000009
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.273393484237616,
-    "three_inst_ratio_change_20": 11.273393484237616
+    "three_inst_ratio_change_20": -0.620000000000001
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.333393484237616,
-    "three_inst_ratio_change_20": 11.333393484237616
+    "three_inst_ratio_change_20": -0.5600000000000005
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.053393484237617,
-    "three_inst_ratio_change_20": 11.053393484237617
+    "three_inst_ratio_change_20": -0.8399999999999999
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.78,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.883393484237617
+    "three_inst_ratio": 10.783393484237616,
+    "three_inst_ratio_change_20": -1.1000000000000014
   },
   {
     "date": "2026-04-06",
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.78,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.603393484237616
+    "three_inst_ratio": 10.783393484237616,
+    "three_inst_ratio_change_20": -0.8200000000000003
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.73,
+    "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.733393484237617,
+    "three_inst_ratio_change_20": -1.049999999999999
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.803393484237617,
-    "three_inst_ratio_change_20": 9.803393484237617
+    "three_inst_ratio_change_20": -0.9799999999999986
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.003393484237616073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.403393484237617,
-    "three_inst_ratio_change_20": 11.403393484237617
+    "three_inst_ratio_change_20": 1.67
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2332",
     "name": "友訊",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.09,
+    "trust_ratio": 0.0033938899880084274,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.223393484237617
+    "three_inst_ratio": 12.093393889988008,
+    "three_inst_ratio_change_20": 0.8700004057503907
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.0033938899880084274,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.683393889988007,
-    "three_inst_ratio_change_20": 11.683393889988007
+    "three_inst_ratio_change_20": -0.41000000000000014
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.15,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.17
+    "three_inst_ratio": 1.15,
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.16,
+    "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.16
+    "three_inst_ratio": 1.1596127822994673,
+    "three_inst_ratio_change_20": -0.00038721770053262716
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1196127822994675,
-    "three_inst_ratio_change_20": 1.1196127822994675
+    "three_inst_ratio_change_20": -0.030387217700532432
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1296127822994673,
-    "three_inst_ratio_change_20": 1.1296127822994673
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.14,
+    "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1296127822994673
+    "three_inst_ratio": 1.1396127822994673,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-18",
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.14,
+    "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1296127822994673
+    "three_inst_ratio": 1.1396127822994673,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-19",
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.14,
+    "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1296127822994673
+    "three_inst_ratio": 1.1396127822994673,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-20",
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.14,
+    "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1196127822994675
+    "three_inst_ratio": 1.1396127822994673,
+    "three_inst_ratio_change_20": 0.019999999999999796
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1696127822994673,
-    "three_inst_ratio_change_20": 1.1696127822994673
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1596127822994673,
-    "three_inst_ratio_change_20": 1.1596127822994673
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1496127822994673,
-    "three_inst_ratio_change_20": 1.1496127822994673
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.00038721770053269964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1296127822994673,
-    "three_inst_ratio_change_20": 1.1296127822994673
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": -0.0022144980293465092,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2296127822994674
+    "three_inst_ratio": 1.1277855019706533,
+    "three_inst_ratio_change_20": -0.10182728032881405
   },
   {
     "date": "2026-04-06",
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": -0.0022144980293465092,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2296127822994674
+    "three_inst_ratio": 1.1277855019706533,
+    "three_inst_ratio_change_20": -0.10182728032881405
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.25,
+    "trust_ratio": -0.003376151130944608,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.2466238488690553,
+    "three_inst_ratio_change_20": 0.118838346898402
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.003376151130944608,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2166238488690553,
-    "three_inst_ratio_change_20": 1.2166238488690553
+    "three_inst_ratio_change_20": 0.08883834689840198
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.003376151130944608,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1666238488690552,
-    "three_inst_ratio_change_20": 1.1666238488690552
+    "three_inst_ratio_change_20": -0.08000000000000007
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2450",
     "name": "神腦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.39,
+    "trust_ratio": -0.003376151130944608,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1666238488690552
+    "three_inst_ratio": 1.3866238488690552,
+    "three_inst_ratio_change_20": 0.21999999999999997
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.003376151130944608,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3366238488690554,
-    "three_inst_ratio_change_20": 1.3366238488690554
+    "three_inst_ratio_change_20": -0.04999999999999982
   },
   {
     "date": "2026-07-21",

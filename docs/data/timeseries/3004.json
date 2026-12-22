@@ -785,11 +785,11 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.72,
+    "trust_ratio": -1.043367919812596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.190353043558995
+    "three_inst_ratio": 2.676632080187404,
+    "three_inst_ratio_change_20": -1.5137209633715907
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.34,
+    "trust_ratio": -0.9042681221907476,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0943809187222673
+    "three_inst_ratio": 2.4357318778092525,
+    "three_inst_ratio_change_20": 0.3413509590869852
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.8575761365354593,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.6024238634645407,
-    "three_inst_ratio_change_20": 2.6024238634645407
+    "three_inst_ratio_change_20": -0.07420821672286326
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.8575761365354593,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.862423863464541,
-    "three_inst_ratio_change_20": 2.862423863464541
+    "three_inst_ratio_change_20": 0.42669198565528843
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.05,
+    "trust_ratio": -0.8108841508801711,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6224238634645407
+    "three_inst_ratio": 3.2391158491198286,
+    "three_inst_ratio_change_20": 0.6166919856552879
   },
   {
     "date": "2026-02-18",
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.05,
+    "trust_ratio": -0.8108841508801711,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.5624238634645407
+    "three_inst_ratio": 3.2391158491198286,
+    "three_inst_ratio_change_20": 0.676691985655288
   },
   {
     "date": "2026-02-19",
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.05,
+    "trust_ratio": -0.8108841508801711,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6624238634645407
+    "three_inst_ratio": 3.2391158491198286,
+    "three_inst_ratio_change_20": 0.5766919856552879
   },
   {
     "date": "2026-02-20",
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.05,
+    "trust_ratio": -0.8108841508801711,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.552423863464541
+    "three_inst_ratio": 3.2391158491198286,
+    "three_inst_ratio_change_20": 0.6866919856552878
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.865807834775117,
-    "three_inst_ratio_change_20": 2.865807834775117
+    "three_inst_ratio_change_20": -0.37330801434471184
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7858078347751167,
-    "three_inst_ratio_change_20": 2.7858078347751167
+    "three_inst_ratio_change_20": -0.4533080143447119
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.705807834775117,
-    "three_inst_ratio_change_20": 2.705807834775117
+    "three_inst_ratio_change_20": -0.5333080143447115
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.675807834775117,
-    "three_inst_ratio_change_20": 2.675807834775117
+    "three_inst_ratio_change_20": -0.5633080143447118
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.155807834775117
+    "three_inst_ratio": 2.165807834775117,
+    "three_inst_ratio_change_20": -0.9899999999999998
   },
   {
     "date": "2026-04-06",
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.93,
+    "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0558078347751167
+    "three_inst_ratio": 2.165807834775117,
+    "three_inst_ratio_change_20": -0.8899999999999997
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.27,
+    "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.505807834775117,
+    "three_inst_ratio_change_20": 0.33999999999999986
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.764192165224883,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3058078347751167,
-    "three_inst_ratio_change_20": 2.3058078347751167
+    "three_inst_ratio_change_20": 0.13999999999999968
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.11341557930774704,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.146584420692253,
-    "three_inst_ratio_change_20": 2.146584420692253
+    "three_inst_ratio_change_20": -0.35922341408286407
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3004",
     "name": "豐達科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.25,
+    "trust_ratio": -0.11030830316232931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.523366136329721
+    "three_inst_ratio": 5.139691696837671,
+    "three_inst_ratio_change_20": 2.61632556050795
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0170900187997975,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.5529099812002025,
-    "three_inst_ratio_change_20": 5.5529099812002025
+    "three_inst_ratio_change_20": 0.4132182843625314
   },
   {
     "date": "2026-07-21",

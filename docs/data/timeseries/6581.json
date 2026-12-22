@@ -708,11 +708,11 @@
     "code": "6581",
     "name": "鋼聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.89
+    "three_inst_ratio": 0.88,
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2025-12-26",
@@ -752,11 +752,11 @@
     "code": "6581",
     "name": "鋼聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9
+    "three_inst_ratio": 0.88,
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-02",
@@ -932,7 +932,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.86,
-    "three_inst_ratio_change_20": 0.86
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-26",
@@ -976,7 +976,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.86,
-    "three_inst_ratio_change_20": 0.86
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-30",
@@ -1588,11 +1588,11 @@
     "code": "6581",
     "name": "鋼聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.98,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.85
+    "three_inst_ratio": 0.98,
+    "three_inst_ratio_change_20": 0.13
   },
   {
     "date": "2026-05-04",
@@ -1812,7 +1812,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0,
-    "three_inst_ratio_change_20": 1.0
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-06-01",

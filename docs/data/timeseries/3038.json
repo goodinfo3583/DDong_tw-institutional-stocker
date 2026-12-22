@@ -785,11 +785,11 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.77,
+    "trust_ratio": 0.014243911712447587,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.7716476201597455
+    "three_inst_ratio": 7.784243911712447,
+    "three_inst_ratio_change_20": 0.012596291552701366
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.33,
+    "trust_ratio": 0.013627677184055716,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.9301089397187505
+    "three_inst_ratio": 8.343627677184056,
+    "three_inst_ratio_change_20": 0.41351873746530554
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.005485757889344138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.744514242110656,
-    "three_inst_ratio_change_20": 8.744514242110656
+    "three_inst_ratio_change_20": 0.9602703303982087
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.010986762818566012,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.719013237181434,
-    "three_inst_ratio_change_20": 8.719013237181434
+    "three_inst_ratio_change_20": 0.3753855599973779
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.57,
+    "trust_ratio": -0.014682899402260766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.622517032166483
+    "three_inst_ratio": 8.555317100597739,
+    "three_inst_ratio_change_20": -0.06719993156874438
   },
   {
     "date": "2026-02-18",
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.57,
+    "trust_ratio": -0.014682899402260766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.621592680373894
+    "three_inst_ratio": 8.555317100597739,
+    "three_inst_ratio_change_20": -0.06627557977615517
   },
   {
     "date": "2026-02-19",
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.57,
+    "trust_ratio": -0.014682899402260766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.659126471673671
+    "three_inst_ratio": 8.555317100597739,
+    "three_inst_ratio_change_20": -0.10380937107593269
   },
   {
     "date": "2026-02-20",
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.57,
+    "trust_ratio": -0.014682899402260766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.645736546474188
+    "three_inst_ratio": 8.555317100597739,
+    "three_inst_ratio_change_20": -0.09041944587644934
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.02866443497014563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.151335565029854,
-    "three_inst_ratio_change_20": 8.151335565029854
+    "three_inst_ratio_change_20": -0.4039815355678851
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.02866443497014563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.151335565029854,
-    "three_inst_ratio_change_20": 8.151335565029854
+    "three_inst_ratio_change_20": -0.4039815355678851
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.02866443497014563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.101335565029855,
-    "three_inst_ratio_change_20": 8.101335565029855
+    "three_inst_ratio_change_20": -0.453981535567884
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.02866443497014563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.081335565029853,
-    "three_inst_ratio_change_20": 8.081335565029853
+    "three_inst_ratio_change_20": -0.47398153556788536
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.13,
+    "trust_ratio": -0.02927304597859863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.754086385141129
+    "three_inst_ratio": 8.100726954021402,
+    "three_inst_ratio_change_20": -0.6533594311197266
   },
   {
     "date": "2026-04-06",
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.13,
+    "trust_ratio": -0.02927304597859863,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.46408638514113
+    "three_inst_ratio": 8.100726954021402,
+    "three_inst_ratio_change_20": -0.36335943111972746
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.52,
+    "trust_ratio": 0.1391038271512209,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.65910382715122,
+    "three_inst_ratio_change_20": 0.5583768731298182
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.13636571290651062,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.766365712906511,
-    "three_inst_ratio_change_20": 8.766365712906511
+    "three_inst_ratio_change_20": 0.6656387588851089
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.12149286079910639,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.061492860799106,
-    "three_inst_ratio_change_20": 9.061492860799106
+    "three_inst_ratio_change_20": 0.4023890336478857
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3038",
     "name": "全台",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.1,
+    "trust_ratio": 0.1187496642077702,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.873549940595945
+    "three_inst_ratio": 9.21874966420777,
+    "three_inst_ratio_change_20": 0.3451997236118256
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.034567580576142815,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.614567580576143,
-    "three_inst_ratio_change_20": 8.614567580576143
+    "three_inst_ratio_change_20": -0.6041820836316276
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.17,
+    "trust_ratio": 2.1910405969527464,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.4244867450958845
+    "three_inst_ratio": 8.361040596952746,
+    "three_inst_ratio_change_20": 1.9365538518568615
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.38,
+    "trust_ratio": 2.7516213169689236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.662567193436385
+    "three_inst_ratio": 8.131621316968923,
+    "three_inst_ratio_change_20": 2.469054123532538
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.2852302496999397,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.375230249699939,
-    "three_inst_ratio_change_20": 7.375230249699939
+    "three_inst_ratio_change_20": -0.9858103472528068
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.0160885900910448,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.336088590091045,
-    "three_inst_ratio_change_20": 6.336088590091045
+    "three_inst_ratio_change_20": -1.7955327268778785
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.56,
+    "trust_ratio": 0.915187635305354,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.5385931233800525
+    "three_inst_ratio": 5.475187635305353,
+    "three_inst_ratio_change_20": -2.0634054880746993
   },
   {
     "date": "2026-02-18",
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.56,
+    "trust_ratio": 0.915187635305354,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.013165288524784
+    "three_inst_ratio": 5.475187635305353,
+    "three_inst_ratio_change_20": -1.5379776532194311
   },
   {
     "date": "2026-02-19",
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.56,
+    "trust_ratio": 0.915187635305354,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.150793767646965
+    "three_inst_ratio": 5.475187635305353,
+    "three_inst_ratio_change_20": -1.6756061323416116
   },
   {
     "date": "2026-02-20",
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.56,
+    "trust_ratio": 0.915187635305354,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.800827500637677
+    "three_inst_ratio": 5.475187635305353,
+    "three_inst_ratio_change_20": -1.3256398653323238
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.10640193081859314,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.156401930818593,
-    "three_inst_ratio_change_20": 7.156401930818593
+    "three_inst_ratio_change_20": 1.6812142955132394
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.10201060865262251,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.322010608652622,
-    "three_inst_ratio_change_20": 7.322010608652622
+    "three_inst_ratio_change_20": 1.846822973347269
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.10160026971091796,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.901600269710918,
-    "three_inst_ratio_change_20": 6.901600269710918
+    "three_inst_ratio_change_20": 1.4264126344055645
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.09970784215095502,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.809707842150955,
-    "three_inst_ratio_change_20": 6.809707842150955
+    "three_inst_ratio_change_20": 1.3345202068456015
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.09244901582117429,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.68653057729299
+    "three_inst_ratio": 6.382449015821174,
+    "three_inst_ratio_change_20": -0.30408156147181575
   },
   {
     "date": "2026-04-06",
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.29,
+    "trust_ratio": 0.09244901582117429,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.47589942036147
+    "three_inst_ratio": 6.382449015821174,
+    "three_inst_ratio_change_20": -0.09345040454029618
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.22,
+    "trust_ratio": 0.5149204281504337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.734920428150435,
+    "three_inst_ratio_change_20": 2.352471412329261
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.4390640586033558,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.349064058603355,
-    "three_inst_ratio_change_20": 9.349064058603355
+    "three_inst_ratio_change_20": 2.9666150427821814
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 3.4692474435970873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.079247443597087,
-    "three_inst_ratio_change_20": 16.079247443597087
+    "three_inst_ratio_change_20": 7.344327015446652
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3090",
     "name": "日電貿",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.0,
+    "trust_ratio": 8.245892828857539,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.262770891946456
+    "three_inst_ratio": 17.24589282885754,
+    "three_inst_ratio_change_20": 1.9831219369110826
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.422009954892275,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.212009954892274,
-    "three_inst_ratio_change_20": 18.212009954892274
+    "three_inst_ratio_change_20": 0.9661171260347352
   },
   {
     "date": "2026-07-21",

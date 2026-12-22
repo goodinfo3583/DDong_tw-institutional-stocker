@@ -763,11 +763,11 @@
     "code": "1516",
     "name": "川飛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.39,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.05
+    "three_inst_ratio": 1.39,
+    "three_inst_ratio_change_20": 0.33999999999999986
   },
   {
     "date": "2025-12-26",
@@ -818,11 +818,11 @@
     "code": "1516",
     "name": "川飛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.06
+    "three_inst_ratio": 1.61,
+    "three_inst_ratio_change_20": 0.55
   },
   {
     "date": "2026-01-02",
@@ -987,7 +987,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.06,
-    "three_inst_ratio_change_20": 2.06
+    "three_inst_ratio_change_20": 0.6700000000000002
   },
   {
     "date": "2026-01-23",
@@ -1042,7 +1042,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.15,
-    "three_inst_ratio_change_20": 2.15
+    "three_inst_ratio_change_20": 0.5399999999999998
   },
   {
     "date": "2026-01-30",
@@ -1654,11 +1654,11 @@
     "code": "1516",
     "name": "川飛",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 6.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.05
+    "three_inst_ratio": 6.02,
+    "three_inst_ratio_change_20": -0.03000000000000025
   },
   {
     "date": "2026-05-04",
@@ -1878,7 +1878,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.71,
-    "three_inst_ratio_change_20": 5.71
+    "three_inst_ratio_change_20": -0.3099999999999996
   },
   {
     "date": "2026-06-01",

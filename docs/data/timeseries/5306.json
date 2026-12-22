@@ -785,11 +785,11 @@
     "code": "5306",
     "name": "桂盟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 12.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.68
+    "three_inst_ratio": 12.33,
+    "three_inst_ratio_change_20": -0.34999999999999964
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "5306",
     "name": "桂盟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 12.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.64
+    "three_inst_ratio": 12.43,
+    "three_inst_ratio_change_20": -0.21000000000000085
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.005555521516963404,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.604444478483035,
-    "three_inst_ratio_change_20": 12.604444478483035
+    "three_inst_ratio_change_20": 0.2744444784830353
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.005555521516963404,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.564444478483036,
-    "three_inst_ratio_change_20": 12.564444478483036
+    "three_inst_ratio_change_20": 0.13444447848303653
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "5306",
     "name": "桂盟",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.24,
+    "trust_ratio": -0.037301358756754284,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.232698641243246
+    "three_inst_ratio": 12.202698641243247,
+    "three_inst_ratio_change_20": -0.02999999999999936
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.037301358756754284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.532698641243247,
-    "three_inst_ratio_change_20": 12.532698641243247
+    "three_inst_ratio_change_20": 0.33000000000000007
   },
   {
     "date": "2026-06-01",

@@ -785,11 +785,11 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.56,
+    "trust_ratio": 3.315769527751892,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.24336880102734
+    "three_inst_ratio": 8.875769527751892,
+    "three_inst_ratio_change_20": -0.3675992732754487
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.46,
+    "trust_ratio": 3.276363324373796,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.372706311890486
+    "three_inst_ratio": 8.736363324373796,
+    "three_inst_ratio_change_20": -0.6363429875166897
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 3.176884257835836,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.696884257835835,
-    "three_inst_ratio_change_20": 11.696884257835835
+    "three_inst_ratio_change_20": 2.821114730083943
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.6210109167603286,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.621010916760328,
-    "three_inst_ratio_change_20": 11.621010916760328
+    "three_inst_ratio_change_20": 2.884647592386532
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.756884257835836
+    "foreign_ratio": 8.56,
+    "trust_ratio": 2.583864090978953,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 11.102397866850906,
+    "three_inst_ratio_change_20": -1.65448639098493
   },
   {
     "date": "2026-02-18",
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.386884257835836
+    "foreign_ratio": 8.56,
+    "trust_ratio": 2.583864090978953,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 11.102397866850906,
+    "three_inst_ratio_change_20": -0.2844863909849309
   },
   {
     "date": "2026-02-19",
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.156884257835836
+    "foreign_ratio": 8.56,
+    "trust_ratio": 2.583864090978953,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 11.102397866850906,
+    "three_inst_ratio_change_20": -0.054486390984930466
   },
   {
     "date": "2026-02-20",
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.576884257835836
+    "foreign_ratio": 8.56,
+    "trust_ratio": 2.583864090978953,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 11.102397866850906,
+    "three_inst_ratio_change_20": -0.4744863909849304
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.8465095670609821,
     "dealer_ratio": -0.04146622412804739,
     "three_inst_ratio": 10.065043342932935,
-    "three_inst_ratio_change_20": 10.065043342932935
+    "three_inst_ratio_change_20": -1.037354523917971
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.8465095670609821,
     "dealer_ratio": -0.04146622412804739,
     "three_inst_ratio": 9.955043342932935,
-    "three_inst_ratio_change_20": 9.955043342932935
+    "three_inst_ratio_change_20": -1.1473545239179703
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.8471746879540876,
     "dealer_ratio": -0.04146622412804739,
     "three_inst_ratio": 9.73570846382604,
-    "three_inst_ratio_change_20": 9.73570846382604
+    "three_inst_ratio_change_20": -1.366689403024866
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.8471746879540876,
     "dealer_ratio": -0.04146622412804739,
     "three_inst_ratio": 9.69570846382604,
-    "three_inst_ratio_change_20": 9.69570846382604
+    "three_inst_ratio_change_20": -1.4066894030248651
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.902563135623929
+    "foreign_ratio": 7.54,
+    "trust_ratio": 1.629405840887542,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 9.127939616759495,
+    "three_inst_ratio_change_20": -1.7746235188644341
   },
   {
     "date": "2026-04-06",
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.846115127285849
+    "foreign_ratio": 7.54,
+    "trust_ratio": 1.629405840887542,
+    "dealer_ratio": -0.04146622412804739,
+    "three_inst_ratio": 9.127939616759495,
+    "three_inst_ratio_change_20": -1.718175510526354
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 5.27,
+    "trust_ratio": 1.3460081618723294,
+    "dealer_ratio": -0.041440283318822733,
+    "three_inst_ratio": 6.574567878553506,
+    "three_inst_ratio_change_20": -2.553371738205988
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.3456096976096483,
     "dealer_ratio": -0.041440283318822733,
     "three_inst_ratio": 6.534169414290826,
-    "three_inst_ratio_change_20": 6.534169414290826
+    "three_inst_ratio_change_20": -2.5937702024686686
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.03559202333545388,
     "dealer_ratio": -0.041440283318822733,
     "three_inst_ratio": 11.264151740016631,
-    "three_inst_ratio_change_20": 11.264151740016631
+    "three_inst_ratio_change_20": 4.689583861463125
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2312",
     "name": "金寶",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.982332718733863
+    "foreign_ratio": 8.27,
+    "trust_ratio": 0.07882539583634106,
+    "dealer_ratio": -0.041440283318822733,
+    "three_inst_ratio": 8.307385112517519,
+    "three_inst_ratio_change_20": -3.674947606216344
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.08041925288706502,
     "dealer_ratio": -0.041440283318822733,
     "three_inst_ratio": 7.418978969568243,
-    "three_inst_ratio_change_20": 7.418978969568243
+    "three_inst_ratio_change_20": -0.8884061429492762
   },
   {
     "date": "2026-07-21",

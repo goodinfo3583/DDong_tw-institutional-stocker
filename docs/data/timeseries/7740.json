@@ -785,11 +785,11 @@
     "code": "7740",
     "name": "熙特爾-創",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.46
+    "three_inst_ratio": 5.18,
+    "three_inst_ratio_change_20": -0.28000000000000025
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "7740",
     "name": "熙特爾-創",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.3,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.29
+    "three_inst_ratio": 5.3,
+    "three_inst_ratio_change_20": 0.009999999999999787
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.18,
-    "three_inst_ratio_change_20": 5.18
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.08,
-    "three_inst_ratio_change_20": 5.08
+    "three_inst_ratio_change_20": -0.21999999999999975
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "7740",
     "name": "熙特爾-創",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.95,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.81
+    "three_inst_ratio": 4.95,
+    "three_inst_ratio_change_20": 0.14000000000000057
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.2,
-    "three_inst_ratio_change_20": 6.2
+    "three_inst_ratio_change_20": 1.25
   },
   {
     "date": "2026-06-01",

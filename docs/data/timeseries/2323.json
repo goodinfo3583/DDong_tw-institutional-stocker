@@ -785,11 +785,11 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.12,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.763310710291007
+    "three_inst_ratio": 10.842311043929008,
+    "three_inst_ratio_change_20": 0.07900033363800141
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.44,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.949419300894176
+    "three_inst_ratio": 11.162311043929009,
+    "three_inst_ratio_change_20": 0.21289174303483271
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.94231104392901,
-    "three_inst_ratio_change_20": 10.94231104392901
+    "three_inst_ratio_change_20": 0.10000000000000142
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.902311043929009,
-    "three_inst_ratio_change_20": 10.902311043929009
+    "three_inst_ratio_change_20": -0.2599999999999998
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.06,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.60231104392901
+    "three_inst_ratio": 10.78231104392901,
+    "three_inst_ratio_change_20": 0.17999999999999972
   },
   {
     "date": "2026-02-18",
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.06,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.72231104392901
+    "three_inst_ratio": 10.78231104392901,
+    "three_inst_ratio_change_20": 0.0600000000000005
   },
   {
     "date": "2026-02-19",
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.06,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.14231104392901
+    "three_inst_ratio": 10.78231104392901,
+    "three_inst_ratio_change_20": -0.35999999999999943
   },
   {
     "date": "2026-02-20",
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.06,
+    "trust_ratio": -0.2776889560709915,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.85231104392901
+    "three_inst_ratio": 10.78231104392901,
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.722224753807122,
-    "three_inst_ratio_change_20": 12.722224753807122
+    "three_inst_ratio_change_20": 1.9399137098781125
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.122224753807123,
-    "three_inst_ratio_change_20": 13.122224753807123
+    "three_inst_ratio_change_20": 2.339913709878113
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.832224753807122,
-    "three_inst_ratio_change_20": 12.832224753807122
+    "three_inst_ratio_change_20": 2.049913709878112
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.542224753807123,
-    "three_inst_ratio_change_20": 11.542224753807123
+    "three_inst_ratio_change_20": 0.7599137098781128
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.58,
+    "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.652311043929009
+    "three_inst_ratio": 11.302224753807122,
+    "three_inst_ratio_change_20": -1.3500862901218866
   },
   {
     "date": "2026-04-06",
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.58,
+    "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.39231104392901
+    "three_inst_ratio": 11.302224753807122,
+    "three_inst_ratio_change_20": -1.0900862901218868
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.58,
+    "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 10.302224753807122,
+    "three_inst_ratio_change_20": -1.0
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.277775246192878,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.482224753807122,
-    "three_inst_ratio_change_20": 10.482224753807122
+    "three_inst_ratio_change_20": -0.8200000000000003
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.09740318800948304,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.137403188009483,
-    "three_inst_ratio_change_20": 10.137403188009483
+    "three_inst_ratio_change_20": -0.16482156579763974
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2323",
     "name": "中環",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.62,
+    "trust_ratio": 0.1157627884108709,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.33249601837182
+    "three_inst_ratio": 11.73576278841087,
+    "three_inst_ratio_change_20": 1.4032667700390498
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.12035268851121787,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.880352688511218,
-    "three_inst_ratio_change_20": 10.880352688511218
+    "three_inst_ratio_change_20": -0.8554100998996521
   },
   {
     "date": "2026-07-21",

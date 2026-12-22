@@ -719,11 +719,11 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.51,
+    "trust_ratio": 0.05125836439028534,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.758386830992713
+    "three_inst_ratio": 11.561258364390286,
+    "three_inst_ratio_change_20": -0.1971284666024271
   },
   {
     "date": "2025-12-26",
@@ -774,11 +774,11 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.51,
+    "trust_ratio": 0.0506647124307457,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.756905685936118
+    "three_inst_ratio": 11.560664712430745,
+    "three_inst_ratio_change_20": -0.19624097350537362
   },
   {
     "date": "2026-01-02",
@@ -943,7 +943,7 @@
     "trust_ratio": 0.032263491579852865,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.322263491579852,
-    "three_inst_ratio_change_20": 11.322263491579852
+    "three_inst_ratio_change_20": -0.23899487281043363
   },
   {
     "date": "2026-01-23",
@@ -998,7 +998,7 @@
     "trust_ratio": 0.026967054823513043,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.256967054823514,
-    "three_inst_ratio_change_20": 11.256967054823514
+    "three_inst_ratio_change_20": -0.30369765760723055
   },
   {
     "date": "2026-01-30",
@@ -1104,44 +1104,44 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.21,
+    "trust_ratio": 0.023408459557669195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.349967701088293
+    "three_inst_ratio": 11.23340845955767,
+    "three_inst_ratio_change_20": -0.1165592415306218
   },
   {
     "date": "2026-02-18",
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.21,
+    "trust_ratio": 0.023408459557669195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.349077554798123
+    "three_inst_ratio": 11.23340845955767,
+    "three_inst_ratio_change_20": -0.11566909524045244
   },
   {
     "date": "2026-02-19",
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.21,
+    "trust_ratio": 0.023408459557669195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.346703610258242
+    "three_inst_ratio": 11.23340845955767,
+    "three_inst_ratio_change_20": -0.11329515070057106
   },
   {
     "date": "2026-02-20",
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.21,
+    "trust_ratio": 0.023408459557669195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.31344018272647
+    "three_inst_ratio": 11.23340845955767,
+    "three_inst_ratio_change_20": -0.08003172316879947
   },
   {
     "date": "2026-02-23",
@@ -1328,7 +1328,7 @@
     "trust_ratio": 0.00994483109427713,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.009944831094277,
-    "three_inst_ratio_change_20": 11.009944831094277
+    "three_inst_ratio_change_20": -0.22346362846339396
   },
   {
     "date": "2026-03-19",
@@ -1339,7 +1339,7 @@
     "trust_ratio": 0.00994483109427713,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.999944831094277,
-    "three_inst_ratio_change_20": 10.999944831094277
+    "three_inst_ratio_change_20": -0.23346362846339375
   },
   {
     "date": "2026-03-20",
@@ -1350,7 +1350,7 @@
     "trust_ratio": 0.00994483109427713,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.979944831094278,
-    "three_inst_ratio_change_20": 10.979944831094278
+    "three_inst_ratio_change_20": -0.2534636284633933
   },
   {
     "date": "2026-03-23",
@@ -1361,7 +1361,7 @@
     "trust_ratio": 0.00994483109427713,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.969944831094278,
-    "three_inst_ratio_change_20": 10.969944831094278
+    "three_inst_ratio_change_20": -0.2634636284633931
   },
   {
     "date": "2026-03-24",
@@ -1456,22 +1456,22 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.69,
+    "trust_ratio": 0.00935913871408326,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.162594707718144
+    "three_inst_ratio": 10.699359138714083,
+    "three_inst_ratio_change_20": -0.4632355690040608
   },
   {
     "date": "2026-04-06",
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.69,
+    "trust_ratio": 0.00935913871408326,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.092594707718144
+    "three_inst_ratio": 10.699359138714083,
+    "three_inst_ratio_change_20": -0.39323556900406054
   },
   {
     "date": "2026-04-07",
@@ -1676,11 +1676,11 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.77,
+    "trust_ratio": -0.012024271198362958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 10.757975728801636,
+    "three_inst_ratio_change_20": 0.05861659008755282
   },
   {
     "date": "2026-05-04",
@@ -1691,7 +1691,7 @@
     "trust_ratio": -0.014660218558374785,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.765339781441625,
-    "three_inst_ratio_change_20": 10.765339781441625
+    "three_inst_ratio_change_20": 0.065980642727542
   },
   {
     "date": "2026-05-05",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.028980165099717344,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.561019834900282,
-    "three_inst_ratio_change_20": 10.561019834900282
+    "three_inst_ratio_change_20": -0.19695589390135382
   },
   {
     "date": "2026-06-01",
@@ -2061,11 +2061,11 @@
     "code": "9924",
     "name": "福興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.16,
+    "trust_ratio": -0.031618102354565615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.703001106859105
+    "three_inst_ratio": 10.128381897645435,
+    "three_inst_ratio_change_20": -0.5746192092136706
   },
   {
     "date": "2026-06-22",
@@ -2285,7 +2285,7 @@
     "trust_ratio": -0.11266784563955937,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.14733215436044,
-    "three_inst_ratio_change_20": 10.14733215436044
+    "three_inst_ratio_change_20": 0.018950256715005054
   },
   {
     "date": "2026-07-21",

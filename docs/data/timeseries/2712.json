@@ -576,11 +576,11 @@
     "code": "2712",
     "name": "遠雄來",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.15
+    "three_inst_ratio": 0.13,
+    "three_inst_ratio_change_20": -0.01999999999999999
   },
   {
     "date": "2025-12-26",
@@ -609,11 +609,11 @@
     "code": "2712",
     "name": "遠雄來",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.15
+    "three_inst_ratio": 0.13,
+    "three_inst_ratio_change_20": -0.01999999999999999
   },
   {
     "date": "2026-01-02",
@@ -800,7 +800,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.13,
-    "three_inst_ratio_change_20": 0.13
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-03",
@@ -833,7 +833,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.13,
-    "three_inst_ratio_change_20": 0.13
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-06",
@@ -1368,11 +1368,11 @@
     "code": "2712",
     "name": "遠雄來",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.18
+    "three_inst_ratio": 0.26,
+    "three_inst_ratio_change_20": 0.08000000000000002
   },
   {
     "date": "2026-05-04",
@@ -1592,7 +1592,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.31,
-    "three_inst_ratio_change_20": 0.31
+    "three_inst_ratio_change_20": 0.04999999999999999
   },
   {
     "date": "2026-06-03",

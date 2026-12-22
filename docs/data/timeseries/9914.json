@@ -785,11 +785,11 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.53,
+    "trust_ratio": 0.2251011593270271,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.68510115932703
+    "three_inst_ratio": 23.75510115932703,
+    "three_inst_ratio_change_20": -1.9299999999999997
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.57,
+    "trust_ratio": 0.2251011593270271,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.425101159327028
+    "three_inst_ratio": 23.79510115932703,
+    "three_inst_ratio_change_20": -1.629999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.747005991628978,
-    "three_inst_ratio_change_20": 26.747005991628978
+    "three_inst_ratio_change_20": 2.991904832301948
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.907005991628978,
-    "three_inst_ratio_change_20": 26.907005991628978
+    "three_inst_ratio_change_20": 3.111904832301949
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.22,
+    "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.087005991628978
+    "three_inst_ratio": 26.417005991628976,
+    "three_inst_ratio_change_20": 1.3299999999999983
   },
   {
     "date": "2026-02-18",
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.22,
+    "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.657005991628978
+    "three_inst_ratio": 26.417005991628976,
+    "three_inst_ratio_change_20": 0.759999999999998
   },
   {
     "date": "2026-02-19",
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.22,
+    "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.827005991628976
+    "three_inst_ratio": 26.417005991628976,
+    "three_inst_ratio_change_20": 0.5899999999999999
   },
   {
     "date": "2026-02-20",
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.22,
+    "trust_ratio": 0.1970059916289779,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.977005991628978
+    "three_inst_ratio": 26.417005991628976,
+    "three_inst_ratio_change_20": 0.4399999999999977
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.20770891265680613,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.977708912656805,
-    "three_inst_ratio_change_20": 23.977708912656805
+    "three_inst_ratio_change_20": -2.439297078972171
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.20770891265680613,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.757708912656806,
-    "three_inst_ratio_change_20": 23.757708912656806
+    "three_inst_ratio_change_20": -2.6592970789721697
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.20743632263687867,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.79743632263688,
-    "three_inst_ratio_change_20": 23.79743632263688
+    "three_inst_ratio_change_20": -2.6195696689920958
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.20743632263687867,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.85743632263688,
-    "three_inst_ratio_change_20": 23.85743632263688
+    "three_inst_ratio_change_20": -2.559569668992097
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.3,
+    "trust_ratio": 0.20777078891899828,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.757005991628976
+    "three_inst_ratio": 23.507770788919,
+    "three_inst_ratio_change_20": -1.2492352027099756
   },
   {
     "date": "2026-04-06",
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.3,
+    "trust_ratio": 0.20777078891899828,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.717005991628977
+    "three_inst_ratio": 23.507770788919,
+    "three_inst_ratio_change_20": -1.2092352027099764
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.85,
+    "trust_ratio": 0.20810525520111792,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.05810525520112,
+    "three_inst_ratio_change_20": -1.44966553371788
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.20810525520111792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.04810525520112,
-    "three_inst_ratio_change_20": 22.04810525520112
+    "three_inst_ratio_change_20": -1.4596655337178817
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.20743632263687867,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.79743632263688,
-    "three_inst_ratio_change_20": 22.79743632263688
+    "three_inst_ratio_change_20": 0.73933106743576
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9914",
     "name": "美利達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.9,
+    "trust_ratio": 0.20643292379051975,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.007770788919
+    "three_inst_ratio": 23.106432923790518,
+    "three_inst_ratio_change_20": 0.09866213487151754
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.31680679688999874,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.17680679689,
-    "three_inst_ratio_change_20": 25.17680679689
+    "three_inst_ratio_change_20": 2.0703738730994807
   },
   {
     "date": "2026-07-21",

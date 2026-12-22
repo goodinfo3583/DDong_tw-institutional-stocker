@@ -785,11 +785,11 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.08,
+    "trust_ratio": 0.0803499325556739,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.895673362001638
+    "three_inst_ratio": 10.160349932555674,
+    "three_inst_ratio_change_20": 0.2646765705540357
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.11,
+    "trust_ratio": 0.05860403157563935,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.875097856115586
+    "three_inst_ratio": 10.168604031575638,
+    "three_inst_ratio_change_20": 0.29350617546005253
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.049478152525416916,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.039478152525417,
-    "three_inst_ratio_change_20": 10.039478152525417
+    "three_inst_ratio_change_20": -0.12087178003025656
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.04818326428180427,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.898183264281803,
-    "three_inst_ratio_change_20": 9.898183264281803
+    "three_inst_ratio_change_20": -0.27042076729383524
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.67,
+    "trust_ratio": 0.024505307827173084,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.132828418933494
+    "three_inst_ratio": 9.694505307827173,
+    "three_inst_ratio_change_20": -0.43832311110632105
   },
   {
     "date": "2026-02-18",
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.67,
+    "trust_ratio": 0.0030882673534528638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.102746203806916
+    "three_inst_ratio": 9.673088267353453,
+    "three_inst_ratio_change_20": -0.42965793645346295
   },
   {
     "date": "2026-02-19",
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.67,
+    "trust_ratio": -0.018328773120267358,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.100526395389295
+    "three_inst_ratio": 9.651671226879733,
+    "three_inst_ratio_change_20": -0.44885516850956186
   },
   {
     "date": "2026-02-20",
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.67,
+    "trust_ratio": -0.03974581359398758,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.079868674376664
+    "three_inst_ratio": 9.630254186406013,
+    "three_inst_ratio_change_20": -0.44961448797065096
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.02334389584156077,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.326656104158438,
-    "three_inst_ratio_change_20": 9.326656104158438
+    "three_inst_ratio_change_20": -0.36784920366873486
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.023446664749783994,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.286553335250217,
-    "three_inst_ratio_change_20": 9.286553335250217
+    "three_inst_ratio_change_20": -0.38653493210323653
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.02529533353224831,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.25470466646775,
-    "three_inst_ratio_change_20": 9.25470466646775
+    "three_inst_ratio_change_20": -0.3969665604119825
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.02529533353224831,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.224704666467751,
-    "three_inst_ratio_change_20": 9.224704666467751
+    "three_inst_ratio_change_20": -0.40554951993826194
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.5,
+    "trust_ratio": -0.04737009501859717,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.346205091422018
+    "three_inst_ratio": 9.452629904981404,
+    "three_inst_ratio_change_20": 0.10642481355938571
   },
   {
     "date": "2026-04-06",
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.5,
+    "trust_ratio": -0.06878713549231741,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.306205091422017
+    "three_inst_ratio": 9.431212864507682,
+    "three_inst_ratio_change_20": 0.1250077730856649
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.21,
+    "trust_ratio": -0.07369948930538758,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.136300510694614,
+    "three_inst_ratio_change_20": -0.3163293942867895
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.07369948930538758,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.056300510694614,
-    "three_inst_ratio_change_20": 9.056300510694614
+    "three_inst_ratio_change_20": -0.37491235381306787
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.07795412210582912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.43204587789417,
-    "three_inst_ratio_change_20": 8.43204587789417
+    "three_inst_ratio_change_20": -0.7042546328004438
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2845",
     "name": "遠東銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.66,
+    "trust_ratio": 0.28212757852670883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.53323799722956
+    "three_inst_ratio": 9.942127578526708,
+    "three_inst_ratio_change_20": 1.4088895812971494
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.8349206456751563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.034920645675156,
-    "three_inst_ratio_change_20": 11.034920645675156
+    "three_inst_ratio_change_20": 1.0927930671484472
   },
   {
     "date": "2026-07-21",

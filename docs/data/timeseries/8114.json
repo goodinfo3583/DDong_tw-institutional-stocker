@@ -785,11 +785,11 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.64,
+    "trust_ratio": 0.05367562005683541,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.95539719932659
+    "three_inst_ratio": 21.693675620056837,
+    "three_inst_ratio_change_20": -1.2617215792697536
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.7,
+    "trust_ratio": 0.05367562005683541,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.284984781521636
+    "three_inst_ratio": 21.753675620056836,
+    "three_inst_ratio_change_20": -0.5313091614648009
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.2266842925184092,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.44668429251841,
-    "three_inst_ratio_change_20": 17.44668429251841
+    "three_inst_ratio_change_20": -4.246991327538428
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.2266842925184092,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.68668429251841,
-    "three_inst_ratio_change_20": 17.68668429251841
+    "three_inst_ratio_change_20": -4.066991327538425
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.07,
+    "trust_ratio": 0.8719015355573753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.41950464000861
+    "three_inst_ratio": 16.941901535557374,
+    "three_inst_ratio_change_20": -2.477603104451237
   },
   {
     "date": "2026-02-18",
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.07,
+    "trust_ratio": 0.8719015355573753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.958195478543814
+    "three_inst_ratio": 16.941901535557374,
+    "three_inst_ratio_change_20": -2.01629394298644
   },
   {
     "date": "2026-02-19",
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.07,
+    "trust_ratio": 0.8719015355573753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.231649671219806
+    "three_inst_ratio": 16.941901535557374,
+    "three_inst_ratio_change_20": -1.2897481356624318
   },
   {
     "date": "2026-02-20",
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.07,
+    "trust_ratio": 0.8719015355573753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.67668429251841
+    "three_inst_ratio": 16.941901535557374,
+    "three_inst_ratio_change_20": -0.7347827569610352
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8496457906557606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.26964579065576,
-    "three_inst_ratio_change_20": 15.26964579065576
+    "three_inst_ratio_change_20": -1.672255744901614
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8496457906557606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.90964579065576,
-    "three_inst_ratio_change_20": 14.90964579065576
+    "three_inst_ratio_change_20": -2.0322557449016134
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8496457906557606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.88964579065576,
-    "three_inst_ratio_change_20": 14.88964579065576
+    "three_inst_ratio_change_20": -2.0522557449016148
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.8496457906557606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.96964579065576,
-    "three_inst_ratio_change_20": 14.96964579065576
+    "three_inst_ratio_change_20": -1.9722557449016147
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.37,
+    "trust_ratio": 0.8495528401917597,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.521901535557376
+    "three_inst_ratio": 14.219552840191758,
+    "three_inst_ratio_change_20": -1.3023486953656178
   },
   {
     "date": "2026-04-06",
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.37,
+    "trust_ratio": 0.8495528401917597,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.331901535557376
+    "three_inst_ratio": 14.219552840191758,
+    "three_inst_ratio_change_20": -1.1123486953656183
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.76,
+    "trust_ratio": 0.7678218899442418,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 13.527821889944242,
+    "three_inst_ratio_change_20": -0.691730950247516
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7691310514090426,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.519131051409042,
-    "three_inst_ratio_change_20": 13.519131051409042
+    "three_inst_ratio_change_20": -0.700421788782716
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.2247192411597432,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.234719241159743,
-    "three_inst_ratio_change_20": 13.234719241159743
+    "three_inst_ratio_change_20": -0.2931026487844992
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8114",
     "name": "振樺電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.76,
+    "trust_ratio": 2.0506532730486646,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.076512728479441
+    "three_inst_ratio": 13.810653273048665,
+    "three_inst_ratio_change_20": 0.7341405445692235
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.446795024961637,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.896795024961637,
-    "three_inst_ratio_change_20": 14.896795024961637
+    "three_inst_ratio_change_20": 1.0861417519129724
   },
   {
     "date": "2026-07-21",

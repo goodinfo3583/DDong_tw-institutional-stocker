@@ -785,11 +785,11 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.73,
+    "trust_ratio": 0.08662615170396618,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.564783695844124
+    "three_inst_ratio": 19.816626151703968,
+    "three_inst_ratio_change_20": 0.251842455859844
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.74,
+    "trust_ratio": 0.08690601203437556,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.724763115608773
+    "three_inst_ratio": 19.826906012034375,
+    "three_inst_ratio_change_20": 0.10214289642560104
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0788509593689045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.338850959368905,
-    "three_inst_ratio_change_20": 19.338850959368905
+    "three_inst_ratio_change_20": -0.4777751923350628
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.07759665576501724,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.127596655765018,
-    "three_inst_ratio_change_20": 19.127596655765018
+    "three_inst_ratio_change_20": -0.6993093562693566
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.91,
+    "trust_ratio": 0.07596962351870291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.54195540555054
+    "three_inst_ratio": 18.985969623518702,
+    "three_inst_ratio_change_20": -0.5559857820318364
   },
   {
     "date": "2026-02-18",
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.91,
+    "trust_ratio": 0.07596962351870291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.541682069154735
+    "three_inst_ratio": 18.985969623518702,
+    "three_inst_ratio_change_20": -0.5557124456360327
   },
   {
     "date": "2026-02-19",
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.91,
+    "trust_ratio": 0.07596962351870291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.609785137411922
+    "three_inst_ratio": 18.985969623518702,
+    "three_inst_ratio_change_20": -0.62381551389322
   },
   {
     "date": "2026-02-20",
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.91,
+    "trust_ratio": 0.07596962351870291,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -19.54935864290464
+    "three_inst_ratio": 18.985969623518702,
+    "three_inst_ratio_change_20": -0.5633890193859372
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.11218866652018568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.652188666520185,
-    "three_inst_ratio_change_20": 17.652188666520185
+    "three_inst_ratio_change_20": -1.3337809569985168
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.11214750604948533,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.552147506049486,
-    "three_inst_ratio_change_20": 17.552147506049486
+    "three_inst_ratio_change_20": -1.4338221174692158
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.11120995284787263,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.431209952847873,
-    "three_inst_ratio_change_20": 17.431209952847873
+    "three_inst_ratio_change_20": -1.5547596706708298
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.11120995284787263,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.33120995284787,
-    "three_inst_ratio_change_20": 17.33120995284787
+    "three_inst_ratio_change_20": -1.6547596706708312
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.99,
+    "trust_ratio": 0.11082921849389436,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.712541954450778
+    "three_inst_ratio": 17.100829218493892,
+    "three_inst_ratio_change_20": -1.6117127359568855
   },
   {
     "date": "2026-04-06",
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.99,
+    "trust_ratio": 0.11082921849389436,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.4325316643331
+    "three_inst_ratio": 17.100829218493892,
+    "three_inst_ratio_change_20": -1.331702445839209
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.88,
+    "trust_ratio": 0.1068460065529266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 17.986846006552927,
+    "three_inst_ratio_change_20": 0.8860167880590346
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.1068460065529266,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.786846006552928,
-    "three_inst_ratio_change_20": 17.786846006552928
+    "three_inst_ratio_change_20": 0.6860167880590353
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.09612390973783769,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.10612390973784,
-    "three_inst_ratio_change_20": 16.10612390973784
+    "three_inst_ratio_change_20": -1.880722096815088
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2834",
     "name": "臺企銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.54,
+    "trust_ratio": 0.09030734869117008,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.32485785291692
+    "three_inst_ratio": 17.63030734869117,
+    "three_inst_ratio_change_20": 1.3054494957742477
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.08529623631540237,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.3852962363154,
-    "three_inst_ratio_change_20": 18.3852962363154
+    "three_inst_ratio_change_20": 0.7549888876242328
   },
   {
     "date": "2026-07-21",

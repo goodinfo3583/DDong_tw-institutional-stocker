@@ -785,11 +785,11 @@
     "code": "00927",
     "name": "群益半導體收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.26
+    "three_inst_ratio": 0.26,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00927",
     "name": "群益半導體收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.28
+    "three_inst_ratio": 1.0,
+    "three_inst_ratio_change_20": 0.72
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.3,
-    "three_inst_ratio_change_20": 0.3
+    "three_inst_ratio_change_20": 0.03999999999999998
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.23,
-    "three_inst_ratio_change_20": 0.23
+    "three_inst_ratio_change_20": -0.77
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00927",
     "name": "群益半導體收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.39
+    "three_inst_ratio": 3.74,
+    "three_inst_ratio_change_20": 3.35
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.4,
-    "three_inst_ratio_change_20": 3.4
+    "three_inst_ratio_change_20": -0.3400000000000003
   },
   {
     "date": "2026-06-01",

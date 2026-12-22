@@ -664,11 +664,11 @@
     "code": "2881B",
     "name": "富邦金乙特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.02
+    "three_inst_ratio": 0.02,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -888,7 +888,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.02,
-    "three_inst_ratio_change_20": 0.02
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-28",
@@ -1368,11 +1368,11 @@
     "code": "2881B",
     "name": "富邦金乙特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.02,
+    "trust_ratio": 0.04590045900459005,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.05090030900309003
+    "three_inst_ratio": 0.06590045900459005,
+    "three_inst_ratio_change_20": 0.015000150001500012
   },
   {
     "date": "2026-05-04",
@@ -1592,7 +1592,7 @@
     "trust_ratio": 0.04590045900459005,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.06590045900459005,
-    "three_inst_ratio_change_20": 0.06590045900459005
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-03",

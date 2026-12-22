@@ -785,11 +785,11 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.28,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.531747572815534
+    "three_inst_ratio": 4.362128397917871,
+    "three_inst_ratio_change_20": -0.16961917489766254
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.98,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.501747572815534
+    "three_inst_ratio": 4.0621283979178715,
+    "three_inst_ratio_change_20": -0.4396191748976621
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.382128397917871,
-    "three_inst_ratio_change_20": 4.382128397917871
+    "three_inst_ratio_change_20": 0.019999999999999574
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.202128397917871,
-    "three_inst_ratio_change_20": 4.202128397917871
+    "three_inst_ratio_change_20": 0.13999999999999968
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.452128397917871
+    "three_inst_ratio": 4.262128397917872,
+    "three_inst_ratio_change_20": -0.1899999999999995
   },
   {
     "date": "2026-02-18",
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.432128397917872
+    "three_inst_ratio": 4.262128397917872,
+    "three_inst_ratio_change_20": -0.16999999999999993
   },
   {
     "date": "2026-02-19",
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.422128397917872
+    "three_inst_ratio": 4.262128397917872,
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-02-20",
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.18,
+    "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.422128397917872
+    "three_inst_ratio": 4.262128397917872,
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.372128397917871,
-    "three_inst_ratio_change_20": 4.372128397917871
+    "three_inst_ratio_change_20": 0.10999999999999943
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.5221283979178715,
-    "three_inst_ratio_change_20": 4.5221283979178715
+    "three_inst_ratio_change_20": 0.2599999999999998
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.5621283979178715,
-    "three_inst_ratio_change_20": 4.5621283979178715
+    "three_inst_ratio_change_20": 0.2999999999999998
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.0821283979178715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.422128397917872,
-    "three_inst_ratio_change_20": 3.422128397917872
+    "three_inst_ratio_change_20": -0.8399999999999999
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.55,
+    "trust_ratio": 1.9417475728155338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.1521283979178714
+    "three_inst_ratio": 2.491747572815534,
+    "three_inst_ratio_change_20": -0.6603808251023375
   },
   {
     "date": "2026-04-06",
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.55,
+    "trust_ratio": 1.9417475728155338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.1221283979178716
+    "three_inst_ratio": 2.491747572815534,
+    "three_inst_ratio_change_20": -0.6303808251023377
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.05,
+    "trust_ratio": 2.2443890274314215,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.2943890274314214,
+    "three_inst_ratio_change_20": 0.8026414546158875
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 2.2443890274314215,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.3943890274314215,
-    "three_inst_ratio_change_20": 3.3943890274314215
+    "three_inst_ratio_change_20": 0.9026414546158876
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.2443890274314215,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.254389027431421,
-    "three_inst_ratio_change_20": 4.254389027431421
+    "three_inst_ratio_change_20": 0.96
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "00647L",
     "name": "元大S&P500正2",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.88,
+    "trust_ratio": 2.2443890274314215,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.7843890274314216
+    "three_inst_ratio": 6.124389027431421,
+    "three_inst_ratio_change_20": 2.34
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.2443890274314215,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.654389027431422,
-    "three_inst_ratio_change_20": 6.654389027431422
+    "three_inst_ratio_change_20": 0.5300000000000002
   },
   {
     "date": "2026-07-21",

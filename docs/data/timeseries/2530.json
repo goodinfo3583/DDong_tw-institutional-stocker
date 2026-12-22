@@ -785,11 +785,11 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.32,
+    "trust_ratio": 0.11167064291394638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.511670642913947
+    "three_inst_ratio": 4.4316706429139465,
+    "three_inst_ratio_change_20": -0.08000000000000007
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.28,
+    "trust_ratio": 0.12952804087677441,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.511670642913947
+    "three_inst_ratio": 4.409528040876775,
+    "three_inst_ratio_change_20": -0.10214260203717185
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.40810344909689183,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.428103449096891,
-    "three_inst_ratio_change_20": 4.428103449096891
+    "three_inst_ratio_change_20": -0.00356719381705517
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3919127416105945,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.291912741610594,
-    "three_inst_ratio_change_20": 4.291912741610594
+    "three_inst_ratio_change_20": -0.11761529926618053
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.38441263446620666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.5019133130473294
+    "three_inst_ratio": 4.214412634466207,
+    "three_inst_ratio_change_20": -0.2875006785811225
   },
   {
     "date": "2026-02-18",
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.38441263446620666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.50596084705972
+    "three_inst_ratio": 4.214412634466207,
+    "three_inst_ratio_change_20": -0.29154821259351316
   },
   {
     "date": "2026-02-19",
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.38441263446620666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.541198874269632
+    "three_inst_ratio": 4.214412634466207,
+    "three_inst_ratio_change_20": -0.32678623980342536
   },
   {
     "date": "2026-02-20",
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.38441263446620666,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.455841654880784
+    "three_inst_ratio": 4.214412634466207,
+    "three_inst_ratio_change_20": -0.2414290204145768
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3702457654156964,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.250245765415697,
-    "three_inst_ratio_change_20": 4.250245765415697
+    "three_inst_ratio_change_20": 0.0358331309494897
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.3669123844626352,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.196912384462635,
-    "three_inst_ratio_change_20": 4.196912384462635
+    "three_inst_ratio_change_20": -0.017500250003571693
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.366780834964309,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.196780834964309,
-    "three_inst_ratio_change_20": 4.196780834964309
+    "three_inst_ratio_change_20": -0.017631799501898193
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.366780834964309,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.2067808349643085,
-    "three_inst_ratio_change_20": 4.2067808349643085
+    "three_inst_ratio_change_20": -0.007631799501898406
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.3671379829235656,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.366555093644195
+    "three_inst_ratio": 4.197137982923565,
+    "three_inst_ratio_change_20": -0.16941711072062926
   },
   {
     "date": "2026-04-06",
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.83,
+    "trust_ratio": 0.3671379829235656,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.346555093644195
+    "three_inst_ratio": 4.197137982923565,
+    "three_inst_ratio_change_20": -0.1494171107206297
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.79,
+    "trust_ratio": 0.313922936994338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.103922936994338,
+    "three_inst_ratio_change_20": -0.09321504592922736
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.3086847669252418,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.0786847669252415,
-    "three_inst_ratio_change_20": 4.0786847669252415
+    "three_inst_ratio_change_20": -0.11845321599832381
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.2745794072932146,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.124579407293215,
-    "three_inst_ratio_change_20": 3.124579407293215
+    "three_inst_ratio_change_20": -0.979343529701123
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2530",
     "name": "華建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.07,
+    "trust_ratio": 0.26316789513794114,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.16850211459659
+    "three_inst_ratio": 3.333167895137941,
+    "three_inst_ratio_change_20": 0.16466578054135095
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.5145258261545205,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.79452582615452,
-    "three_inst_ratio_change_20": 3.79452582615452
+    "three_inst_ratio_change_20": 0.46135793101657896
   },
   {
     "date": "2026-07-21",

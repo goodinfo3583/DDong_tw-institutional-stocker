@@ -433,11 +433,11 @@
     "code": "2945",
     "name": "三商家購",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.21,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.21
+    "three_inst_ratio": 0.21,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-02",
@@ -657,7 +657,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.2,
-    "three_inst_ratio_change_20": 0.2
+    "three_inst_ratio_change_20": -0.009999999999999981
   },
   {
     "date": "2026-01-30",
@@ -1247,11 +1247,11 @@
     "code": "2945",
     "name": "三商家購",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.25
+    "three_inst_ratio": 0.33,
+    "three_inst_ratio_change_20": 0.08000000000000002
   },
   {
     "date": "2026-05-04",
@@ -1471,7 +1471,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.39,
-    "three_inst_ratio_change_20": 0.39
+    "three_inst_ratio_change_20": 0.06
   },
   {
     "date": "2026-06-01",

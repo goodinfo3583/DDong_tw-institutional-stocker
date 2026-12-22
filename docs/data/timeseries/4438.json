@@ -785,11 +785,11 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.38
+    "three_inst_ratio": 1.46,
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.41,
+    "trust_ratio": -0.04143690673314909,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.34
+    "three_inst_ratio": 1.3685630932668509,
+    "three_inst_ratio_change_20": 0.028563093266850803
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.04143690673314909,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.408563093266851,
-    "three_inst_ratio_change_20": 1.408563093266851
+    "three_inst_ratio_change_20": -0.051436906733149046
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.04143690673314909,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.498563093266851,
-    "three_inst_ratio_change_20": 1.498563093266851
+    "three_inst_ratio_change_20": 0.13000000000000012
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.47,
+    "trust_ratio": -0.08183877243428293,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.478563093266851
+    "three_inst_ratio": 1.3881612275657171,
+    "three_inst_ratio_change_20": -0.09040186570113384
   },
   {
     "date": "2026-02-18",
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.47,
+    "trust_ratio": -0.12327567916743203,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.488563093266851
+    "three_inst_ratio": 1.3467243208325679,
+    "three_inst_ratio_change_20": -0.1418387724342831
   },
   {
     "date": "2026-02-19",
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.47,
+    "trust_ratio": -0.16471258590058113,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.498563093266851
+    "three_inst_ratio": 1.3052874140994188,
+    "three_inst_ratio_change_20": -0.19327567916743216
   },
   {
     "date": "2026-02-20",
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.47,
+    "trust_ratio": -0.20614949263373025,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.458563093266851
+    "three_inst_ratio": 1.2638505073662698,
+    "three_inst_ratio_change_20": -0.19471258590058116
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.20614949263373025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0138505073662698,
-    "three_inst_ratio_change_20": 1.0138505073662698
+    "three_inst_ratio_change_20": -0.37431072019944733
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.20614949263373025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9538505073662696,
-    "three_inst_ratio_change_20": 0.9538505073662696
+    "three_inst_ratio_change_20": -0.39287381346629824
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.20614949263373025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9638505073662696,
-    "three_inst_ratio_change_20": 0.9638505073662696
+    "three_inst_ratio_change_20": -0.3414369067331492
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.20614949263373025,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9638505073662696,
-    "three_inst_ratio_change_20": 0.9638505073662696
+    "three_inst_ratio_change_20": -0.30000000000000016
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.2,
+    "trust_ratio": -0.24758639936687932,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2438505073662698
+    "three_inst_ratio": 0.9524136006331206,
+    "three_inst_ratio_change_20": -0.29143690673314915
   },
   {
     "date": "2026-04-06",
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.2,
+    "trust_ratio": -0.2890233061000284,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.1838505073662697
+    "three_inst_ratio": 0.9109766938999715,
+    "three_inst_ratio_change_20": -0.27287381346629824
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.37,
+    "trust_ratio": -0.2890233061000284,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.0809766938999716,
+    "three_inst_ratio_change_20": 0.128563093266851
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.2890233061000284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0509766938999716,
-    "three_inst_ratio_change_20": 1.0509766938999716
+    "three_inst_ratio_change_20": 0.14000000000000012
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.2890233061000284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5409766938999716,
-    "three_inst_ratio_change_20": 1.5409766938999716
+    "three_inst_ratio_change_20": 0.45999999999999996
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4438",
     "name": "廣越",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.89,
+    "trust_ratio": -0.3718971195663266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.5209766938999716
+    "three_inst_ratio": 1.5181028804336734,
+    "three_inst_ratio_change_20": -0.002873813466298225
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.3718971195663266,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4481028804336735,
-    "three_inst_ratio_change_20": 1.4481028804336735
+    "three_inst_ratio_change_20": -0.06999999999999984
   },
   {
     "date": "2026-07-21",

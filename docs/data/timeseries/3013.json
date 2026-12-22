@@ -785,11 +785,11 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.61,
+    "trust_ratio": 0.9583748925667108,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.798645647610622
+    "three_inst_ratio": 9.56837489256671,
+    "three_inst_ratio_change_20": 1.769729244956089
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.92,
+    "trust_ratio": 0.9583748925667108,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.868645647610622
+    "three_inst_ratio": 7.878374892566711,
+    "three_inst_ratio_change_20": -0.9902707550439107
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.04679755324842535,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.576797553248426,
-    "three_inst_ratio_change_20": 4.576797553248426
+    "three_inst_ratio_change_20": -4.991577339318285
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.016574133442150644,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.606574133442151,
-    "three_inst_ratio_change_20": 4.606574133442151
+    "three_inst_ratio_change_20": -3.2718007591245604
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.3,
+    "trust_ratio": -0.03997291006636332,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.048165017727254
+    "three_inst_ratio": 4.2600270899336365,
+    "three_inst_ratio_change_20": -1.7881379277936178
   },
   {
     "date": "2026-02-18",
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.3,
+    "trust_ratio": -0.03997291006636332,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.596465629415148
+    "three_inst_ratio": 4.2600270899336365,
+    "three_inst_ratio_change_20": -1.3364385394815113
   },
   {
     "date": "2026-02-19",
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.3,
+    "trust_ratio": -0.03997291006636332,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.351475824213376
+    "three_inst_ratio": 4.2600270899336365,
+    "three_inst_ratio_change_20": -1.0914487342797399
   },
   {
     "date": "2026-02-20",
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.3,
+    "trust_ratio": -0.03997291006636332,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.002112293361382
+    "three_inst_ratio": 4.2600270899336365,
+    "three_inst_ratio_change_20": -0.7420852034277452
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.16622880893451086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.123771191065489,
-    "three_inst_ratio_change_20": 4.123771191065489
+    "three_inst_ratio_change_20": -0.13625589886814726
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.16622880893451086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9437711910654896,
-    "three_inst_ratio_change_20": 3.9437711910654896
+    "three_inst_ratio_change_20": -0.316255898868147
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.16622880893451086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.043771191065489,
-    "three_inst_ratio_change_20": 4.043771191065489
+    "three_inst_ratio_change_20": -0.21625589886814733
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.16622880893451086,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.1137711910654895,
-    "three_inst_ratio_change_20": 4.1137711910654895
+    "three_inst_ratio_change_20": -0.14625589886814705
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.65,
+    "trust_ratio": -0.16574133442150643,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.8351794347372286
+    "three_inst_ratio": 3.4842586655784933,
+    "three_inst_ratio_change_20": -1.3509207691587353
   },
   {
     "date": "2026-04-06",
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.65,
+    "trust_ratio": -0.16574133442150643,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.735179434737229
+    "three_inst_ratio": 3.4842586655784933,
+    "three_inst_ratio_change_20": -1.2509207691587356
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.59,
+    "trust_ratio": -0.16525385990850203,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.424746140091498,
+    "three_inst_ratio_change_20": -0.05951252548699548
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.16525385990850203,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.804746140091498,
-    "three_inst_ratio_change_20": 3.804746140091498
+    "three_inst_ratio_change_20": 0.32048747451300486
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.16574133442150643,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.2642586655784935,
-    "three_inst_ratio_change_20": 4.2642586655784935
+    "three_inst_ratio_change_20": 0.8395125254869957
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3013",
     "name": "晟銘電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.16,
+    "trust_ratio": -0.16622880893451086,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.714258665578494
+    "three_inst_ratio": 2.9937711910654894,
+    "three_inst_ratio_change_20": -1.7204874745130043
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.16769123247352416,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.0023087675264755,
-    "three_inst_ratio_change_20": 4.0023087675264755
+    "three_inst_ratio_change_20": 1.008537576460986
   },
   {
     "date": "2026-07-21",

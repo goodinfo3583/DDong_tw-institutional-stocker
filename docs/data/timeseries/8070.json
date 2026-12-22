@@ -785,11 +785,11 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.21,
+    "trust_ratio": 0.4261002664161946,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.708621014910037
+    "three_inst_ratio": 3.6361002664161948,
+    "three_inst_ratio_change_20": -1.072520748493842
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.46,
+    "trust_ratio": -0.005962942482940999,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.797518552699186
+    "three_inst_ratio": 4.454037057517059,
+    "three_inst_ratio_change_20": -0.343481495182127
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.9621577710104819,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.857842228989519,
-    "three_inst_ratio_change_20": 6.857842228989519
+    "three_inst_ratio_change_20": 3.221741962573324
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.141911064910901,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.088088935089099,
-    "three_inst_ratio_change_20": 7.088088935089099
+    "three_inst_ratio_change_20": 2.6340518775720403
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.94,
+    "trust_ratio": -1.2649997304824414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.104943402173991
+    "three_inst_ratio": 6.675000269517559,
+    "three_inst_ratio_change_20": 0.5700568673435686
   },
   {
     "date": "2026-02-18",
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.94,
+    "trust_ratio": -1.2649997304824414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.200018067081807
+    "three_inst_ratio": 6.675000269517559,
+    "three_inst_ratio_change_20": 0.4749822024357524
   },
   {
     "date": "2026-02-19",
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.94,
+    "trust_ratio": -1.2649997304824414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.3383832321395905
+    "three_inst_ratio": 6.675000269517559,
+    "three_inst_ratio_change_20": 0.33661703737796866
   },
   {
     "date": "2026-02-20",
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.94,
+    "trust_ratio": -1.2649997304824414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.102696074368408
+    "three_inst_ratio": 6.675000269517559,
+    "three_inst_ratio_change_20": 0.572304195149151
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.943469582664515,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.186530417335486,
-    "three_inst_ratio_change_20": 6.186530417335486
+    "three_inst_ratio_change_20": -0.4884698521820736
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.9433317748881584,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.1766682251118405,
-    "three_inst_ratio_change_20": 6.1766682251118405
+    "three_inst_ratio_change_20": -0.49833204440571865
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.9155134837295287,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.164486516270472,
-    "three_inst_ratio_change_20": 6.164486516270472
+    "three_inst_ratio_change_20": -0.5105137532470874
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.8539134076982222,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.246086592301777,
-    "three_inst_ratio_change_20": 6.246086592301777
+    "three_inst_ratio_change_20": -0.4289136772157818
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.06,
+    "trust_ratio": -1.7050469707125606,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.317635015222351
+    "three_inst_ratio": 6.35495302928744,
+    "three_inst_ratio_change_20": 0.0373180140650895
   },
   {
     "date": "2026-04-06",
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.06,
+    "trust_ratio": -1.7050469707125606,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.267635015222351
+    "three_inst_ratio": 6.35495302928744,
+    "three_inst_ratio_change_20": 0.08731801406508932
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.45,
+    "trust_ratio": -1.99449663267043,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.45550336732957,
+    "three_inst_ratio_change_20": 1.1005503380421295
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.9515703371820725,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.488429662817927,
-    "three_inst_ratio_change_20": 7.488429662817927
+    "three_inst_ratio_change_20": 1.1334766335304867
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.1218108980883863,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.108189101911615,
-    "three_inst_ratio_change_20": 8.108189101911615
+    "three_inst_ratio_change_20": 0.6526857345820449
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8070",
     "name": "長華*",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.3,
+    "trust_ratio": -7.02860147342283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.039483721976643
+    "three_inst_ratio": 6.271398526577171,
+    "three_inst_ratio_change_20": -0.7680851953994718
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -5.853862666874968,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.566137333125032,
-    "three_inst_ratio_change_20": 5.566137333125032
+    "three_inst_ratio_change_20": -0.7052611934521389
   },
   {
     "date": "2026-07-21",

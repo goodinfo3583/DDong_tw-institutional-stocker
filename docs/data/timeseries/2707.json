@@ -785,11 +785,11 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.56,
+    "trust_ratio": 0.39468934062727673,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.386289539203078
+    "three_inst_ratio": 7.954689340627277,
+    "three_inst_ratio_change_20": -0.43160019857580156
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.53,
+    "trust_ratio": 0.3931195218130955,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.295474250034367
+    "three_inst_ratio": 7.923119521813096,
+    "three_inst_ratio_change_20": -0.37235472822127136
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.3923346124060049,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.722334612406005,
-    "three_inst_ratio_change_20": 7.722334612406005
+    "three_inst_ratio_change_20": -0.23235472822127168
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3923346124060049,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.612334612406005,
-    "three_inst_ratio_change_20": 7.612334612406005
+    "three_inst_ratio_change_20": -0.3107849094070909
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.16,
+    "trust_ratio": 0.3970440688485484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.843119521813096
+    "three_inst_ratio": 7.5570440688485485,
+    "three_inst_ratio_change_20": -0.28607545296454706
   },
   {
     "date": "2026-02-18",
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.16,
+    "trust_ratio": 0.3970440688485484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.8031195218130955
+    "three_inst_ratio": 7.5570440688485485,
+    "three_inst_ratio_change_20": -0.24607545296454703
   },
   {
     "date": "2026-02-19",
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.16,
+    "trust_ratio": 0.3970440688485484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.792334612406005
+    "three_inst_ratio": 7.5570440688485485,
+    "three_inst_ratio_change_20": -0.23529054355745682
   },
   {
     "date": "2026-02-20",
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.16,
+    "trust_ratio": 0.3970440688485484,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.742334612406005
+    "three_inst_ratio": 7.5570440688485485,
+    "three_inst_ratio_change_20": -0.1852905435574561
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3821307901138274,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.212130790113828,
-    "three_inst_ratio_change_20": 7.212130790113828
+    "three_inst_ratio_change_20": -0.34491327873472066
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.3821307901138274,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.212130790113828,
-    "three_inst_ratio_change_20": 7.212130790113828
+    "three_inst_ratio_change_20": -0.34491327873472066
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.38184115854261097,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2218411585426106,
-    "three_inst_ratio_change_20": 7.2218411585426106
+    "three_inst_ratio_change_20": -0.33520291030593796
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.38184115854261097,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.2218411585426106,
-    "three_inst_ratio_change_20": 7.2218411585426106
+    "three_inst_ratio_change_20": -0.33520291030593796
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.74,
+    "trust_ratio": 0.38184115854261097,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.333904431220186
+    "three_inst_ratio": 7.121841158542611,
+    "three_inst_ratio_change_20": -0.2120632726775753
   },
   {
     "date": "2026-04-06",
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.74,
+    "trust_ratio": 0.38184115854261097,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.303904431220186
+    "three_inst_ratio": 7.121841158542611,
+    "three_inst_ratio_change_20": -0.18206327267757505
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.78,
+    "trust_ratio": 0.29314639554137545,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.073146395541376,
+    "three_inst_ratio_change_20": -1.0486947630012349
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.29314639554137545,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.053146395541376,
-    "three_inst_ratio_change_20": 6.053146395541376
+    "three_inst_ratio_change_20": -1.0686947630012353
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.2923614861342849,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.9923614861342855,
-    "three_inst_ratio_change_20": 5.9923614861342855
+    "three_inst_ratio_change_20": -0.08078490940709049
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2707",
     "name": "晶華",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.15,
+    "trust_ratio": 0.29157657672719434,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.8723614861342845
+    "three_inst_ratio": 6.441576576727194,
+    "three_inst_ratio_change_20": 0.5692150905929099
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.29393130494846603,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.1139313049484665,
-    "three_inst_ratio_change_20": 7.1139313049484665
+    "three_inst_ratio_change_20": 0.6723547282212721
   },
   {
     "date": "2026-07-21",

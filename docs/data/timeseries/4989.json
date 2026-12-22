@@ -785,11 +785,11 @@
     "code": "4989",
     "name": "榮科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.93,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.62
+    "three_inst_ratio": 1.93,
+    "three_inst_ratio_change_20": -1.6900000000000002
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4989",
     "name": "榮科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.74,
+    "trust_ratio": 0.013268590797414654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.33
+    "three_inst_ratio": 2.753268590797415,
+    "three_inst_ratio_change_20": 1.4232685907974147
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.013268590797414654,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.0832685907974144,
-    "three_inst_ratio_change_20": 3.0832685907974144
+    "three_inst_ratio_change_20": 1.1532685907974145
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.013268590797414654,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.713268590797415,
-    "three_inst_ratio_change_20": 2.713268590797415
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "4989",
     "name": "榮科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.31,
+    "trust_ratio": 0.013268590797414654,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3432685907974147
+    "three_inst_ratio": 15.323268590797415,
+    "three_inst_ratio_change_20": 12.98
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.013268590797414654,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.263268590797415,
-    "three_inst_ratio_change_20": 4.263268590797415
+    "three_inst_ratio_change_20": -11.06
   },
   {
     "date": "2026-06-01",

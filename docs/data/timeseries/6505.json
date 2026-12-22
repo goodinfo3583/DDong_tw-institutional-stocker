@@ -785,11 +785,11 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.99,
+    "trust_ratio": 0.077550559417381,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.085025942383657
+    "three_inst_ratio": 6.0675505594173815,
+    "three_inst_ratio_change_20": -0.01747538296627571
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.99,
+    "trust_ratio": 0.0754730364461552,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.074863544047268
+    "three_inst_ratio": 6.065473036446155,
+    "three_inst_ratio_change_20": -0.00939050760111293
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.06480915546082348,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.0948091554608235,
-    "three_inst_ratio_change_20": 6.0948091554608235
+    "three_inst_ratio_change_20": 0.02725859604344194
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.09175213122139309,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.201752131221394,
-    "three_inst_ratio_change_20": 6.201752131221394
+    "three_inst_ratio_change_20": 0.13627909477523836
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.19,
+    "trust_ratio": 0.09691074009600477,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.097338769366436
+    "three_inst_ratio": 6.286910740096006,
+    "three_inst_ratio_change_20": 0.18957197072956955
   },
   {
     "date": "2026-02-18",
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.19,
+    "trust_ratio": 0.09804448413802708,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.07704955965942
+    "three_inst_ratio": 6.288044484138028,
+    "three_inst_ratio_change_20": 0.2109949244786078
   },
   {
     "date": "2026-02-19",
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.19,
+    "trust_ratio": 0.0991782281800494,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.106506884675602
+    "three_inst_ratio": 6.28917822818005,
+    "three_inst_ratio_change_20": 0.18267134350444802
   },
   {
     "date": "2026-02-20",
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.19,
+    "trust_ratio": 0.10031197222207172,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.066224886840409
+    "three_inst_ratio": 6.290311972222072,
+    "three_inst_ratio_change_20": 0.22408708538166255
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.06935829293180802,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.799358292931808,
-    "three_inst_ratio_change_20": 5.799358292931808
+    "three_inst_ratio_change_20": -0.4875524471641972
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.06995665784287536,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.729956657842876,
-    "three_inst_ratio_change_20": 5.729956657842876
+    "three_inst_ratio_change_20": -0.5580878262951519
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.06436300618502767,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.7043630061850275,
-    "three_inst_ratio_change_20": 5.7043630061850275
+    "three_inst_ratio_change_20": -0.5848152219950222
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.06489450119287572,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.6448945011928755,
-    "three_inst_ratio_change_20": 5.6448945011928755
+    "three_inst_ratio_change_20": -0.6454174710291962
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.71,
+    "trust_ratio": 0.10515853904437679,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.270725913673018
+    "three_inst_ratio": 5.8151585390443765,
+    "three_inst_ratio_change_20": -0.4555673746286413
   },
   {
     "date": "2026-04-06",
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.71,
+    "trust_ratio": 0.10629228308639911,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.230668932537276
+    "three_inst_ratio": 5.8162922830863995,
+    "three_inst_ratio_change_20": -0.41437664945087693
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.03,
+    "trust_ratio": 0.0722262769458138,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.102226276945814,
+    "three_inst_ratio_change_20": 0.28706773790143725
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.07221577931579508,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.062215779315795,
-    "three_inst_ratio_change_20": 6.062215779315795
+    "three_inst_ratio_change_20": 0.2459234962293957
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.04941069637022645,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.029410696370227,
-    "three_inst_ratio_change_20": 6.029410696370227
+    "three_inst_ratio_change_20": -0.07281558057558701
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6505",
     "name": "台塑化",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.24,
+    "trust_ratio": 0.03893775677730532,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.062578073157684
+    "three_inst_ratio": 6.278937756777306,
+    "three_inst_ratio_change_20": 0.216359683619622
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.17022658705672208,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.170226587056722,
-    "three_inst_ratio_change_20": 7.170226587056722
+    "three_inst_ratio_change_20": 0.8912888302794162
   },
   {
     "date": "2026-07-21",

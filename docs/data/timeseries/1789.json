@@ -785,11 +785,11 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.27,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.3801264639431277
+    "three_inst_ratio": 2.270126463943128,
+    "three_inst_ratio_change_20": -0.10999999999999988
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.16,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.390126463943128
+    "three_inst_ratio": 2.160126463943128,
+    "three_inst_ratio_change_20": -0.22999999999999998
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.1301264639431277,
-    "three_inst_ratio_change_20": 2.1301264639431277
+    "three_inst_ratio_change_20": -0.14000000000000012
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.0101264639431276,
-    "three_inst_ratio_change_20": 2.0101264639431276
+    "three_inst_ratio_change_20": -0.15000000000000036
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.94,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.1901264639431277
+    "three_inst_ratio": 1.940126463943128,
+    "three_inst_ratio_change_20": -0.24999999999999978
   },
   {
     "date": "2026-02-18",
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.94,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.200126463943128
+    "three_inst_ratio": 1.940126463943128,
+    "three_inst_ratio_change_20": -0.26
   },
   {
     "date": "2026-02-19",
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.94,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.220126463943128
+    "three_inst_ratio": 1.940126463943128,
+    "three_inst_ratio_change_20": -0.28
   },
   {
     "date": "2026-02-20",
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.94,
+    "trust_ratio": 0.00012646394312789002,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.220126463943128
+    "three_inst_ratio": 1.940126463943128,
+    "three_inst_ratio_change_20": -0.28
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.730271624872049,
-    "three_inst_ratio_change_20": 1.730271624872049
+    "three_inst_ratio_change_20": -0.20985483907107882
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7402716248720491,
-    "three_inst_ratio_change_20": 1.7402716248720491
+    "three_inst_ratio_change_20": -0.19985483907107882
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.710271624872049,
-    "three_inst_ratio_change_20": 1.710271624872049
+    "three_inst_ratio_change_20": -0.22985483907107884
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.710271624872049,
-    "three_inst_ratio_change_20": 1.710271624872049
+    "three_inst_ratio_change_20": -0.22985483907107884
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.69,
+    "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.910126463943128
+    "three_inst_ratio": 1.670271624872049,
+    "three_inst_ratio_change_20": -0.23985483907107885
   },
   {
     "date": "2026-04-06",
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.69,
+    "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.840126463943128
+    "three_inst_ratio": 1.670271624872049,
+    "three_inst_ratio_change_20": -0.169854839071079
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.76,
+    "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.7402716248720491,
+    "three_inst_ratio_change_20": 0.07000000000000006
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7502716248720491,
-    "three_inst_ratio_change_20": 1.7502716248720491
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.700271624872049,
-    "three_inst_ratio_change_20": 1.700271624872049
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1789",
     "name": "神隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.75,
+    "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.650271624872049
+    "three_inst_ratio": 1.730271624872049,
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.019728375127950844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8402716248720492,
-    "three_inst_ratio_change_20": 1.8402716248720492
+    "three_inst_ratio_change_20": 0.1100000000000001
   },
   {
     "date": "2026-07-21",

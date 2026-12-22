@@ -785,11 +785,11 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 38.15,
+    "trust_ratio": 0.23820238105413247,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -39.24744549869595
+    "three_inst_ratio": 38.38820238105413,
+    "three_inst_ratio_change_20": -0.8592431176418245
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 38.32,
+    "trust_ratio": 0.12907694120384072,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -39.01198077617913
+    "three_inst_ratio": 38.44907694120384,
+    "three_inst_ratio_change_20": -0.5629038349752875
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1038595826867607,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.67614041731324,
-    "three_inst_ratio_change_20": 37.67614041731324
+    "three_inst_ratio_change_20": -0.7120619637408865
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1264371593940196,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.68356284060598,
-    "three_inst_ratio_change_20": 37.68356284060598
+    "three_inst_ratio_change_20": -0.7655141005978621
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.92,
+    "trust_ratio": -0.12860818613376337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.128511863505004
+    "three_inst_ratio": 37.79139181386624,
+    "three_inst_ratio_change_20": -0.33712004963876296
   },
   {
     "date": "2026-02-18",
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.92,
+    "trust_ratio": -0.13130078148267552,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.139481542618874
+    "three_inst_ratio": 37.78869921851732,
+    "three_inst_ratio_change_20": -0.3507823241015515
   },
   {
     "date": "2026-02-19",
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.92,
+    "trust_ratio": -0.1339933768315877,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.99072119245512
+    "three_inst_ratio": 37.78600662316841,
+    "three_inst_ratio_change_20": -0.20471456928670761
   },
   {
     "date": "2026-02-20",
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.92,
+    "trust_ratio": -0.13668597218049985,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.750830852317854
+    "three_inst_ratio": 37.7833140278195,
+    "three_inst_ratio_change_20": 0.032483175501646144
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.033965321520539805,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.00603467847946,
-    "three_inst_ratio_change_20": 37.00603467847946
+    "three_inst_ratio_change_20": -0.7853571353867821
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.03428972197082098,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 36.74571027802918,
-    "three_inst_ratio_change_20": 36.74571027802918
+    "three_inst_ratio_change_20": -1.0429889404881436
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.04235570642943247,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 36.717644293570565,
-    "three_inst_ratio_change_20": 36.717644293570565
+    "three_inst_ratio_change_20": -1.0683623295978464
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.039531983119259845,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 36.54046801688074,
-    "three_inst_ratio_change_20": 36.54046801688074
+    "three_inst_ratio_change_20": -1.242846010938763
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 36.33,
+    "trust_ratio": -0.04638368584824821,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.15924935252252
+    "three_inst_ratio": 36.28361631415175,
+    "three_inst_ratio_change_20": -1.875633038370772
   },
   {
     "date": "2026-04-06",
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 36.33,
+    "trust_ratio": -0.049076281197160385,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.97206800409017
+    "three_inst_ratio": 36.28092371880284,
+    "three_inst_ratio_change_20": -1.6911442852873293
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 37.2,
+    "trust_ratio": -0.04166027923015531,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 37.158339720769845,
+    "three_inst_ratio_change_20": 0.8747234066180951
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.03943864458793612,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.35056135541206,
-    "three_inst_ratio_change_20": 37.35056135541206
+    "three_inst_ratio_change_20": 1.0696376366092224
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.06586814059106365,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 41.39413185940894,
-    "three_inst_ratio_change_20": 41.39413185940894
+    "three_inst_ratio_change_20": 4.235792138639091
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2317",
     "name": "鴻海",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 41.12,
+    "trust_ratio": -0.05296398960502413,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -39.851861113184306
+    "three_inst_ratio": 41.06703601039497,
+    "three_inst_ratio_change_20": 1.215174897210666
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.02017847959178046,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 39.920178479591776,
-    "three_inst_ratio_change_20": 39.920178479591776
+    "three_inst_ratio_change_20": -1.1468575308031959
   },
   {
     "date": "2026-07-21",

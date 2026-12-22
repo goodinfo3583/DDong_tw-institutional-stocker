@@ -785,11 +785,11 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -41.95153133038594
+    "foreign_ratio": 43.27,
+    "trust_ratio": 2.8924496144007756,
+    "dealer_ratio": -0.006014643576827416,
+    "three_inst_ratio": 46.15643497082395,
+    "three_inst_ratio_change_20": 4.204903640438012
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.824164669913415
+    "foreign_ratio": 43.25,
+    "trust_ratio": 2.885799837537547,
+    "dealer_ratio": -0.006014643576827416,
+    "three_inst_ratio": 46.12978519396072,
+    "three_inst_ratio_change_20": 2.305620524047306
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 3.857219307011803,
     "dealer_ratio": -0.005839044712939954,
     "three_inst_ratio": 46.61138026229886,
-    "three_inst_ratio_change_20": 46.61138026229886
+    "three_inst_ratio_change_20": 0.4549452914749068
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 4.203945209331552,
     "dealer_ratio": -0.005839044712939954,
     "three_inst_ratio": 46.958106164618606,
-    "three_inst_ratio_change_20": 46.958106164618606
+    "three_inst_ratio_change_20": 0.8283209706578845
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.65231507625916
+    "foreign_ratio": 39.42,
+    "trust_ratio": 5.942453623595225,
+    "dealer_ratio": -0.005839044712939954,
+    "three_inst_ratio": 45.35661457888229,
+    "three_inst_ratio_change_20": -0.29570049737687043
   },
   {
     "date": "2026-02-18",
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -46.37899699158898
+    "foreign_ratio": 39.42,
+    "trust_ratio": 5.942453623595225,
+    "dealer_ratio": -0.005839044712939954,
+    "three_inst_ratio": 45.35661457888229,
+    "three_inst_ratio_change_20": -1.0223824127066905
   },
   {
     "date": "2026-02-19",
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.91116223918573
+    "foreign_ratio": 39.42,
+    "trust_ratio": 5.942453623595225,
+    "dealer_ratio": -0.005839044712939954,
+    "three_inst_ratio": 45.35661457888229,
+    "three_inst_ratio_change_20": -0.5545476603034416
   },
   {
     "date": "2026-02-20",
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -46.1200630227644
+    "foreign_ratio": 39.42,
+    "trust_ratio": 5.942453623595225,
+    "dealer_ratio": -0.005839044712939954,
+    "three_inst_ratio": 45.35661457888229,
+    "three_inst_ratio_change_20": -0.7634484438821119
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 6.84729576954229,
     "dealer_ratio": -0.005839300432462335,
     "three_inst_ratio": 46.73145646910983,
-    "three_inst_ratio_change_20": 46.73145646910983
+    "three_inst_ratio_change_20": 1.3748418902275432
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 6.839806232031089,
     "dealer_ratio": -0.005839300432462335,
     "three_inst_ratio": 46.80396693159862,
-    "three_inst_ratio_change_20": 46.80396693159862
+    "three_inst_ratio_change_20": 1.4473523527163366
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 6.828144704772862,
     "dealer_ratio": -0.005839300432462335,
     "three_inst_ratio": 46.7823054043404,
-    "three_inst_ratio_change_20": 46.7823054043404
+    "three_inst_ratio_change_20": 1.425690825458112
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 6.813863806976079,
     "dealer_ratio": -0.005839300432462335,
     "three_inst_ratio": 46.84802450654362,
-    "three_inst_ratio_change_20": 46.84802450654362
+    "three_inst_ratio_change_20": 1.49140992766133
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.356814278448084
+    "foreign_ratio": 40.07,
+    "trust_ratio": 6.844902544954176,
+    "dealer_ratio": -0.005839300432462335,
+    "three_inst_ratio": 46.90906324452171,
+    "three_inst_ratio_change_20": 1.552248966073627
   },
   {
     "date": "2026-04-06",
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -45.23752594184271
+    "foreign_ratio": 40.07,
+    "trust_ratio": 6.844902544954176,
+    "dealer_ratio": -0.005839300432462335,
+    "three_inst_ratio": 46.90906324452171,
+    "three_inst_ratio_change_20": 1.671537302678999
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 39.03,
+    "trust_ratio": 8.562234074251721,
+    "dealer_ratio": -0.005839300432462335,
+    "three_inst_ratio": 47.58639477381926,
+    "three_inst_ratio_change_20": 0.6773315292975468
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 8.628687851999416,
     "dealer_ratio": -0.005839300432462335,
     "three_inst_ratio": 47.56284855156695,
-    "three_inst_ratio_change_20": 47.56284855156695
+    "three_inst_ratio_change_20": 0.65378530704524
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 9.176302013683951,
     "dealer_ratio": -0.005788971409802396,
     "three_inst_ratio": 47.75051304227415,
-    "three_inst_ratio_change_20": 47.75051304227415
+    "three_inst_ratio_change_20": 0.1641182684548923
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3037",
     "name": "欣興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -46.975579781862564
+    "foreign_ratio": 38.59,
+    "trust_ratio": 8.859552267437548,
+    "dealer_ratio": -0.006311329022331222,
+    "three_inst_ratio": 47.44324093841522,
+    "three_inst_ratio_change_20": 0.4676611565526585
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 10.057048163614022,
     "dealer_ratio": -0.006109645979674309,
     "three_inst_ratio": 46.59093851763434,
-    "three_inst_ratio_change_20": 46.59093851763434
+    "three_inst_ratio_change_20": -0.8523024207808803
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.92,
+    "trust_ratio": 0.3294671684394965,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.667963065778775
+    "three_inst_ratio": 13.249467168439496,
+    "three_inst_ratio_change_20": 0.5815041026607215
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.98,
+    "trust_ratio": 0.33518269483491797,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.437078590244395
+    "three_inst_ratio": 13.315182694834919,
+    "three_inst_ratio_change_20": 0.8781041045905233
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8368694221703391,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.88686942217034,
-    "three_inst_ratio_change_20": 13.88686942217034
+    "three_inst_ratio_change_20": 0.6374022537308441
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.8368694221703391,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.54686942217034,
-    "three_inst_ratio_change_20": 13.54686942217034
+    "three_inst_ratio_change_20": 0.23168672733542195
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.66,
+    "trust_ratio": 0.8667490851828685,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.90361909556618
+    "three_inst_ratio": 13.52674908518287,
+    "three_inst_ratio_change_20": -1.3768700103833105
   },
   {
     "date": "2026-02-18",
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.66,
+    "trust_ratio": 0.8667490851828685,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.196296546062273
+    "three_inst_ratio": 13.52674908518287,
+    "three_inst_ratio_change_20": -0.6695474608794036
   },
   {
     "date": "2026-02-19",
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.66,
+    "trust_ratio": 0.8667490851828685,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.376211239698161
+    "three_inst_ratio": 13.52674908518287,
+    "three_inst_ratio_change_20": -0.8494621545152921
   },
   {
     "date": "2026-02-20",
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.66,
+    "trust_ratio": 0.8667490851828685,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.29695472853445
+    "three_inst_ratio": 13.52674908518287,
+    "three_inst_ratio_change_20": -0.7702056433515807
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.2842997664167581,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.464299766416758,
-    "three_inst_ratio_change_20": 12.464299766416758
+    "three_inst_ratio_change_20": -1.0624493187661113
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.2868589573400813,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 12.507483942055847,
-    "three_inst_ratio_change_20": 12.507483942055847
+    "three_inst_ratio_change_20": -1.019265143127022
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.2910766745944458,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 14.141701659310213,
-    "three_inst_ratio_change_20": 14.141701659310213
+    "three_inst_ratio_change_20": 0.6149525741273436
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.2910766745944458,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 12.971701659310213,
-    "three_inst_ratio_change_20": 12.971701659310213
+    "three_inst_ratio_change_20": -0.5550474258726563
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.423878253860588
+    "foreign_ratio": 11.4,
+    "trust_ratio": 1.314791843817239,
+    "dealer_ratio": 0.030624984715765375,
+    "three_inst_ratio": 12.745416828533006,
+    "three_inst_ratio_change_20": -0.6784614253275816
   },
   {
     "date": "2026-04-06",
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.133878253860587
+    "foreign_ratio": 11.4,
+    "trust_ratio": 1.314791843817239,
+    "dealer_ratio": 0.030624984715765375,
+    "three_inst_ratio": 12.745416828533006,
+    "three_inst_ratio_change_20": -0.38846142532758066
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 10.45,
+    "trust_ratio": 0.367425514746044,
+    "dealer_ratio": 0.030624984715765375,
+    "three_inst_ratio": 10.84805049946181,
+    "three_inst_ratio_change_20": -1.8973663290711968
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.367425514746044,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 10.99805049946181,
-    "three_inst_ratio_change_20": 10.99805049946181
+    "three_inst_ratio_change_20": -1.7473663290711965
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5876365573506757,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 13.188261542066442,
-    "three_inst_ratio_change_20": 13.188261542066442
+    "three_inst_ratio_change_20": 2.3402110426046328
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1717",
     "name": "長興",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.181278555534432
+    "foreign_ratio": 10.32,
+    "trust_ratio": 0.5273766535810145,
+    "dealer_ratio": 0.030624984715765375,
+    "three_inst_ratio": 10.878001638296782,
+    "three_inst_ratio_change_20": -3.3032769172376497
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.6218445799718215,
     "dealer_ratio": 0.030624984715765375,
     "three_inst_ratio": 11.612469564687588,
-    "three_inst_ratio_change_20": 11.612469564687588
+    "three_inst_ratio_change_20": 0.7344679263908063
   },
   {
     "date": "2026-07-21",

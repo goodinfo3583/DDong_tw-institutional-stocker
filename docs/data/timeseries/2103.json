@@ -785,11 +785,11 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.58,
+    "trust_ratio": 0.4375628363788526,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.107805052175355
+    "three_inst_ratio": 21.01756283637885,
+    "three_inst_ratio_change_20": -1.0902422157965042
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.63,
+    "trust_ratio": 0.43707840478585086,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.507805052175353
+    "three_inst_ratio": 21.06707840478585,
+    "three_inst_ratio_change_20": -0.4407266473895035
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.4365939731928491,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.266593973192847,
-    "three_inst_ratio_change_20": 21.266593973192847
+    "three_inst_ratio_change_20": 0.24903113681399702
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.4365939731928491,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.97659397319285,
-    "three_inst_ratio_change_20": 21.97659397319285
+    "three_inst_ratio_change_20": 0.9095155684069987
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.65,
+    "trust_ratio": 0.4362306494980977,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.377078404785852
+    "three_inst_ratio": 23.086230649498095,
+    "three_inst_ratio_change_20": 1.709152244712243
   },
   {
     "date": "2026-02-18",
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.65,
+    "trust_ratio": 0.4362306494980977,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.33683618898935
+    "three_inst_ratio": 23.086230649498095,
+    "three_inst_ratio_change_20": 1.7493944605087464
   },
   {
     "date": "2026-02-19",
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.65,
+    "trust_ratio": 0.4362306494980977,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.52683618898935
+    "three_inst_ratio": 23.086230649498095,
+    "three_inst_ratio_change_20": 1.559394460508745
   },
   {
     "date": "2026-02-20",
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.65,
+    "trust_ratio": 0.4362306494980977,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.39683618898935
+    "three_inst_ratio": 23.086230649498095,
+    "three_inst_ratio_change_20": 1.689394460508744
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.4358673258033464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.225867325803346,
-    "three_inst_ratio_change_20": 21.225867325803346
+    "three_inst_ratio_change_20": -1.8603633236947488
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.4358673258033464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.055867325803348,
-    "three_inst_ratio_change_20": 21.055867325803348
+    "three_inst_ratio_change_20": -2.030363323694747
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.4358673258033464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.675867325803345,
-    "three_inst_ratio_change_20": 20.675867325803345
+    "three_inst_ratio_change_20": -2.4103633236947495
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.4358673258033464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.735867325803348,
-    "three_inst_ratio_change_20": 20.735867325803348
+    "three_inst_ratio_change_20": -2.350363323694747
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.43,
+    "trust_ratio": 0.43562511000684556,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.756109541599848
+    "three_inst_ratio": 20.865625110006846,
+    "three_inst_ratio_change_20": -0.8904844315930021
   },
   {
     "date": "2026-04-06",
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.43,
+    "trust_ratio": 0.43562511000684556,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.60610954159985
+    "three_inst_ratio": 20.865625110006846,
+    "three_inst_ratio_change_20": -0.7404844315930035
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.73,
+    "trust_ratio": 0.43453513892259155,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 21.16453513892259,
+    "three_inst_ratio_change_20": 0.2989100289157456
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.43453513892259155,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.15453513892259,
-    "three_inst_ratio_change_20": 21.15453513892259
+    "three_inst_ratio_change_20": 0.288910028915744
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.43368738363483844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.313687383634836,
-    "three_inst_ratio_change_20": 21.313687383634836
+    "three_inst_ratio_change_20": 0.1491522447122442
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2103",
     "name": "台橡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.07,
+    "trust_ratio": 0.4330818441435862,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.453687383634836
+    "three_inst_ratio": 23.503081844143587,
+    "three_inst_ratio_change_20": 2.0493944605087506
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.3827009584714017,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.422700958471403,
-    "three_inst_ratio_change_20": 24.422700958471403
+    "three_inst_ratio_change_20": 0.9196191143278156
   },
   {
     "date": "2026-07-21",

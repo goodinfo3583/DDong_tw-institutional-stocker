@@ -785,11 +785,11 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 42.99,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -42.97
+    "three_inst_ratio": 42.99,
+    "three_inst_ratio_change_20": 0.020000000000003126
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.02,
+    "trust_ratio": 0.05172413793103448,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.05
+    "three_inst_ratio": 43.071724137931035,
+    "three_inst_ratio_change_20": 0.021724137931038
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.05172413793103448,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.08172413793103,
-    "three_inst_ratio_change_20": 43.08172413793103
+    "three_inst_ratio_change_20": 0.09172413793103118
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.05172413793103448,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.09172413793103,
-    "three_inst_ratio_change_20": 43.09172413793103
+    "three_inst_ratio_change_20": 0.01999999999999602
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.99,
+    "trust_ratio": 0.10344827586206896,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.08172413793103
+    "three_inst_ratio": 43.09344827586207,
+    "three_inst_ratio_change_20": 0.01172413793103999
   },
   {
     "date": "2026-02-18",
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.99,
+    "trust_ratio": 0.15517241379310345,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.12172413793103
+    "three_inst_ratio": 43.145172413793105,
+    "three_inst_ratio_change_20": 0.023448275862072876
   },
   {
     "date": "2026-02-19",
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.99,
+    "trust_ratio": 0.20689655172413793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.141724137931035
+    "three_inst_ratio": 43.19689655172414,
+    "three_inst_ratio_change_20": 0.05517241379310178
   },
   {
     "date": "2026-02-20",
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.99,
+    "trust_ratio": 0.25862068965517243,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.111724137931034
+    "three_inst_ratio": 43.248620689655176,
+    "three_inst_ratio_change_20": 0.13689655172414206
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.25862068965517243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.15862068965517,
-    "three_inst_ratio_change_20": 43.15862068965517
+    "three_inst_ratio_change_20": 0.06517241379309979
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.25862068965517243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.148620689655175,
-    "three_inst_ratio_change_20": 43.148620689655175
+    "three_inst_ratio_change_20": 0.0034482758620697496
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.25862068965517243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.178620689655176,
-    "three_inst_ratio_change_20": 43.178620689655176
+    "three_inst_ratio_change_20": -0.018275862068961146
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.25862068965517243,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.188620689655174,
-    "three_inst_ratio_change_20": 43.188620689655174
+    "three_inst_ratio_change_20": -0.060000000000002274
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.87,
+    "trust_ratio": 0.3103448275862069,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.31862068965518
+    "three_inst_ratio": 43.180344827586204,
+    "three_inst_ratio_change_20": -0.1382758620689728
   },
   {
     "date": "2026-04-06",
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.87,
+    "trust_ratio": 0.3620689655172414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.27862068965518
+    "three_inst_ratio": 43.232068965517236,
+    "three_inst_ratio_change_20": -0.04655172413794162
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.96,
+    "trust_ratio": 0.3620689655172414,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 43.32206896551724,
+    "three_inst_ratio_change_20": 0.14172413793103544
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.3620689655172414,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.31206896551724,
-    "three_inst_ratio_change_20": 43.31206896551724
+    "three_inst_ratio_change_20": 0.0800000000000054
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.3620689655172414,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.022068965517235,
-    "three_inst_ratio_change_20": 43.022068965517235
+    "three_inst_ratio_change_20": -0.30000000000000426
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4552",
     "name": "力達-KY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 42.79,
+    "trust_ratio": 0.4655172413793103,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -43.13206896551724
+    "three_inst_ratio": 43.25551724137931,
+    "three_inst_ratio_change_20": 0.12344827586206719
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.4655172413793103,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 43.03551724137931,
-    "three_inst_ratio_change_20": 43.03551724137931
+    "three_inst_ratio_change_20": -0.21999999999999886
   },
   {
     "date": "2026-07-21",

@@ -1489,11 +1489,11 @@
     "code": "1315",
     "name": "達新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.16
+    "three_inst_ratio": 1.31,
+    "three_inst_ratio_change_20": 0.15000000000000013
   },
   {
     "date": "2026-05-04",
@@ -1713,7 +1713,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.25,
-    "three_inst_ratio_change_20": 1.25
+    "three_inst_ratio_change_20": -0.06000000000000005
   },
   {
     "date": "2026-06-01",

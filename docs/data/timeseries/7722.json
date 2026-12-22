@@ -785,11 +785,11 @@
     "code": "7722",
     "name": "LINEPAY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.85,
+    "trust_ratio": 0.0661764705882353,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.91617647058823
+    "three_inst_ratio": 58.91617647058823,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "7722",
     "name": "LINEPAY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.91,
+    "trust_ratio": 0.04852941176470588,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.986176470588234
+    "three_inst_ratio": 58.9585294117647,
+    "three_inst_ratio_change_20": -0.02764705882353269
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.04852941176470588,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 58.7085294117647,
-    "three_inst_ratio_change_20": 58.7085294117647
+    "three_inst_ratio_change_20": -0.2076470588235324
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.04852941176470588,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 58.648529411764706,
-    "three_inst_ratio_change_20": 58.648529411764706
+    "three_inst_ratio_change_20": -0.30999999999999517
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "7722",
     "name": "LINEPAY",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 59.44,
+    "trust_ratio": -0.10588235294117646,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -59.09117647058823
+    "three_inst_ratio": 59.33411764705882,
+    "three_inst_ratio_change_20": 0.24294117647058755
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.10588235294117646,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 59.50411764705882,
-    "three_inst_ratio_change_20": 59.50411764705882
+    "three_inst_ratio_change_20": 0.1700000000000017
   },
   {
     "date": "2026-06-01",

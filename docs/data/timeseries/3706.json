@@ -785,11 +785,11 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.013652240885971
+    "foreign_ratio": 7.38,
+    "trust_ratio": 0.5691431614851286,
+    "dealer_ratio": 0.0018083012764464174,
+    "three_inst_ratio": 7.950951462761575,
+    "three_inst_ratio_change_20": -2.0627007781243965
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.97155075595628
+    "foreign_ratio": 8.02,
+    "trust_ratio": 0.5859874878752269,
+    "dealer_ratio": 0.0018083012764464174,
+    "three_inst_ratio": 8.607795789151673,
+    "three_inst_ratio_change_20": -2.3637549668046063
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.4680787100622686,
     "dealer_ratio": 0.0018083012764464174,
     "three_inst_ratio": 8.409887011338714,
-    "three_inst_ratio_change_20": 8.409887011338714
+    "three_inst_ratio_change_20": 0.4589355485771396
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.4716086648456651,
     "dealer_ratio": 0.0018083012764464174,
     "three_inst_ratio": 7.813416966122111,
-    "three_inst_ratio_change_20": 7.813416966122111
+    "three_inst_ratio_change_20": -0.7943788230295619
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.430980657845959
+    "foreign_ratio": 7.54,
+    "trust_ratio": 0.5910959389811881,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 8.129664367137334,
+    "three_inst_ratio_change_20": -1.301316290708625
   },
   {
     "date": "2026-02-18",
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.726451238913466
+    "foreign_ratio": 7.54,
+    "trust_ratio": 0.726793880601188,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 8.265362308757334,
+    "three_inst_ratio_change_20": -0.46108893015613184
   },
   {
     "date": "2026-02-19",
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.657807464870801
+    "foreign_ratio": 7.54,
+    "trust_ratio": 0.8624918222211878,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 8.401060250377334,
+    "three_inst_ratio_change_20": -0.25674721449346727
   },
   {
     "date": "2026-02-20",
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.4378074648708
+    "foreign_ratio": 7.54,
+    "trust_ratio": 0.9981897638411877,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 8.536758191997334,
+    "three_inst_ratio_change_20": 0.09895072712653352
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.0082620019509942,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 9.68683043010714,
-    "three_inst_ratio_change_20": 9.68683043010714
+    "three_inst_ratio_change_20": 1.5571660629698059
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.0089401149296617,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 9.597508543085807,
-    "three_inst_ratio_change_20": 9.597508543085807
+    "three_inst_ratio_change_20": 1.332146234328473
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.0078873068573373,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 9.546455735013483,
-    "three_inst_ratio_change_20": 9.546455735013483
+    "three_inst_ratio_change_20": 1.1453954846361487
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.0091681869281535,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 9.4977366150843,
-    "three_inst_ratio_change_20": 9.4977366150843
+    "three_inst_ratio_change_20": 0.9609784230869653
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.852065462302452
+    "foreign_ratio": 8.15,
+    "trust_ratio": 1.1377158792634248,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 9.286284307419571,
+    "three_inst_ratio_change_20": 0.43421884511711895
   },
   {
     "date": "2026-04-06",
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.654365018759
+    "foreign_ratio": 8.15,
+    "trust_ratio": 1.2734138208834247,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 9.421982249039571,
+    "three_inst_ratio_change_20": 0.767617230280571
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 10.7,
+    "trust_ratio": 1.2683829006946912,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 11.966951328850836,
+    "three_inst_ratio_change_20": 2.6806670214312653
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.2860138381400437,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 12.114582266296189,
-    "three_inst_ratio_change_20": 12.114582266296189
+    "three_inst_ratio_change_20": 2.692600017256618
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.485466102477874,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 14.00403453063402,
-    "three_inst_ratio_change_20": 14.00403453063402
+    "three_inst_ratio_change_20": 2.037083201783183
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3706",
     "name": "神達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.452298929458218
+    "foreign_ratio": 10.35,
+    "trust_ratio": 2.799822326563617,
+    "dealer_ratio": -0.0014315718438534138,
+    "three_inst_ratio": 13.148390754719761,
+    "three_inst_ratio_change_20": 0.6960918252615436
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 6.130487240118362,
     "dealer_ratio": -0.0014315718438534138,
     "three_inst_ratio": 13.769055668274508,
-    "three_inst_ratio_change_20": 13.769055668274508
+    "three_inst_ratio_change_20": 0.6206649135547462
   },
   {
     "date": "2026-07-21",

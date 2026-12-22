@@ -785,11 +785,11 @@
     "code": "00929",
     "name": "復華台灣科技優息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.33
+    "three_inst_ratio": 0.55,
+    "three_inst_ratio_change_20": 0.22000000000000003
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00929",
     "name": "復華台灣科技優息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.75,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.42
+    "three_inst_ratio": 0.75,
+    "three_inst_ratio_change_20": 0.33
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.05,
-    "three_inst_ratio_change_20": 1.05
+    "three_inst_ratio_change_20": 0.5
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.83,
-    "three_inst_ratio_change_20": 0.83
+    "three_inst_ratio_change_20": 0.07999999999999996
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00929",
     "name": "復華台灣科技優息",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.33
+    "three_inst_ratio": 0.58,
+    "three_inst_ratio_change_20": 0.24999999999999994
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.64,
-    "three_inst_ratio_change_20": 1.64
+    "three_inst_ratio_change_20": 1.06
   },
   {
     "date": "2026-06-01",

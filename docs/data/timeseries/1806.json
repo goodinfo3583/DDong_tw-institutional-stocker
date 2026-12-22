@@ -785,11 +785,11 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.45,
+    "trust_ratio": -0.006272222660087872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.4058523185233796
+    "three_inst_ratio": 7.443727777339912,
+    "three_inst_ratio_change_20": 0.03787545881653287
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.47,
+    "trust_ratio": -0.2334728392933195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.449883115400469
+    "three_inst_ratio": 7.236527160706681,
+    "three_inst_ratio_change_20": -0.21335595469378887
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.414095136147088,
-    "three_inst_ratio_change_20": 6.414095136147088
+    "three_inst_ratio_change_20": -1.0296326411928245
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.434095136147088,
-    "three_inst_ratio_change_20": 6.434095136147088
+    "three_inst_ratio_change_20": -0.8024320245595922
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.294095136147088
+    "three_inst_ratio": 6.5140951361470885,
+    "three_inst_ratio_change_20": 0.22000000000000064
   },
   {
     "date": "2026-02-18",
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.384095136147089
+    "three_inst_ratio": 6.5140951361470885,
+    "three_inst_ratio_change_20": 0.1299999999999999
   },
   {
     "date": "2026-02-19",
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.484095136147088
+    "three_inst_ratio": 6.5140951361470885,
+    "three_inst_ratio_change_20": 0.03000000000000025
   },
   {
     "date": "2026-02-20",
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.404095136147088
+    "three_inst_ratio": 6.5140951361470885,
+    "three_inst_ratio_change_20": 0.11000000000000032
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.334095136147088,
-    "three_inst_ratio_change_20": 6.334095136147088
+    "three_inst_ratio_change_20": -0.1800000000000006
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.314095136147088,
-    "three_inst_ratio_change_20": 6.314095136147088
+    "three_inst_ratio_change_20": -0.20000000000000018
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.284095136147088,
-    "three_inst_ratio_change_20": 6.284095136147088
+    "three_inst_ratio_change_20": -0.23000000000000043
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.274095136147088,
-    "three_inst_ratio_change_20": 6.274095136147088
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.31,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.534095136147088
+    "three_inst_ratio": 6.214095136147088,
+    "three_inst_ratio_change_20": -0.3200000000000003
   },
   {
     "date": "2026-04-06",
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.31,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.5540951361470885
+    "three_inst_ratio": 6.214095136147088,
+    "three_inst_ratio_change_20": -0.34000000000000075
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.57,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.474095136147088,
+    "three_inst_ratio_change_20": 2.2600000000000007
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.404095136147088,
-    "three_inst_ratio_change_20": 8.404095136147088
+    "three_inst_ratio_change_20": 2.1900000000000004
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.234095136147088,
-    "three_inst_ratio_change_20": 8.234095136147088
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1806",
     "name": "冠軍",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.6,
+    "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.294095136147089
+    "three_inst_ratio": 8.504095136147088,
+    "three_inst_ratio_change_20": 0.20999999999999908
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.095904863852912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.474095136147088,
-    "three_inst_ratio_change_20": 8.474095136147088
+    "three_inst_ratio_change_20": -0.02999999999999936
   },
   {
     "date": "2026-07-21",

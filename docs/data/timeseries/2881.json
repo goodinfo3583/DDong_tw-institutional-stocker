@@ -785,11 +785,11 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.18,
+    "trust_ratio": 1.7205584835254033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.655006316736966
+    "three_inst_ratio": 17.9005584835254,
+    "three_inst_ratio_change_20": 0.2455521667884355
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.26,
+    "trust_ratio": 1.6813882897109227,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.66624138129474
+    "three_inst_ratio": 17.941388289710925,
+    "three_inst_ratio_change_20": 0.27514690841618616
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.2332793397757114,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.763279339775714,
-    "three_inst_ratio_change_20": 17.763279339775714
+    "three_inst_ratio_change_20": -0.1372791437496872
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.1096352849563422,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.699635284956344,
-    "three_inst_ratio_change_20": 17.699635284956344
+    "three_inst_ratio_change_20": -0.24175300475458172
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.75,
+    "trust_ratio": 1.0853238529941602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.783547852536884
+    "three_inst_ratio": 17.83532385299416,
+    "three_inst_ratio_change_20": 0.05177600045727715
   },
   {
     "date": "2026-02-18",
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.75,
+    "trust_ratio": 1.0853238529941602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.802681615242317
+    "three_inst_ratio": 17.83532385299416,
+    "three_inst_ratio_change_20": 0.03264223775184405
   },
   {
     "date": "2026-02-19",
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.75,
+    "trust_ratio": 1.0853238529941602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.815197698685623
+    "three_inst_ratio": 17.83532385299416,
+    "three_inst_ratio_change_20": 0.020126154308538702
   },
   {
     "date": "2026-02-20",
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.75,
+    "trust_ratio": 1.0853238529941602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.798336889977534
+    "three_inst_ratio": 17.83532385299416,
+    "three_inst_ratio_change_20": 0.03698696301662707
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.0995356123566216,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.379535612356623,
-    "three_inst_ratio_change_20": 17.379535612356623
+    "three_inst_ratio_change_20": -0.4557882406375384
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.1531574036481205,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.24315740364812,
-    "three_inst_ratio_change_20": 17.24315740364812
+    "three_inst_ratio_change_20": -0.5921664493460419
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.2296236129366183,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.249623612936617,
-    "three_inst_ratio_change_20": 17.249623612936617
+    "three_inst_ratio_change_20": -0.5857002400575446
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.2850390463646713,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.20503904636467,
-    "three_inst_ratio_change_20": 17.20503904636467
+    "three_inst_ratio_change_20": -0.6302848066294899
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.8,
+    "trust_ratio": 1.3717469606770334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.477618759797128
+    "three_inst_ratio": 17.171746960677034,
+    "three_inst_ratio_change_20": -0.3058717991200943
   },
   {
     "date": "2026-04-06",
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.8,
+    "trust_ratio": 1.3717469606770334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.441378496274364
+    "three_inst_ratio": 17.171746960677034,
+    "three_inst_ratio_change_20": -0.26963153559733044
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.82,
+    "trust_ratio": 1.0708918666289349,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 16.890891866628934,
+    "three_inst_ratio_change_20": -0.28085509404809983
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.9974596826653739,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.94745968266537,
-    "three_inst_ratio_change_20": 16.94745968266537
+    "three_inst_ratio_change_20": -0.22428727801166204
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.5461599255974037,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.663840074402597,
-    "three_inst_ratio_change_20": 17.663840074402597
+    "three_inst_ratio_change_20": 0.7729482077736627
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.68,
+    "trust_ratio": -0.12878075970616004,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.170367425354993
+    "three_inst_ratio": 17.55121924029384,
+    "three_inst_ratio_change_20": 0.3808518149388469
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.49465720524477985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.82534279475522,
-    "three_inst_ratio_change_20": 17.82534279475522
+    "three_inst_ratio_change_20": 0.27412355446137937
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.26,
+    "trust_ratio": 0.05642768700076502,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.624889085300953
+    "three_inst_ratio": 26.31642768700077,
+    "three_inst_ratio_change_20": -0.30846139830018515
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.94,
+    "trust_ratio": 0.05617262700971141,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.584889085300954
+    "three_inst_ratio": 25.996172627009713,
+    "three_inst_ratio_change_20": -0.5887164582912412
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.014597848467971707,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.744597848467972,
-    "three_inst_ratio_change_20": 26.744597848467972
+    "three_inst_ratio_change_20": 0.42817016146720377
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.014597848467971707,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.904597848467972,
-    "three_inst_ratio_change_20": 26.904597848467972
+    "three_inst_ratio_change_20": 0.9084252214582591
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.45,
+    "trust_ratio": -0.023661150190070958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.904597848467972
+    "three_inst_ratio": 26.426338849809927,
+    "three_inst_ratio_change_20": 0.5217410013419546
   },
   {
     "date": "2026-02-18",
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.45,
+    "trust_ratio": -0.023661150190070958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.154597848467972
+    "three_inst_ratio": 26.426338849809927,
+    "three_inst_ratio_change_20": 0.27174100134195456
   },
   {
     "date": "2026-02-19",
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.45,
+    "trust_ratio": -0.023661150190070958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.30459784846797
+    "three_inst_ratio": 26.426338849809927,
+    "three_inst_ratio_change_20": 0.12174100134195598
   },
   {
     "date": "2026-02-20",
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.45,
+    "trust_ratio": -0.023661150190070958,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.46459784846797
+    "three_inst_ratio": 26.426338849809927,
+    "three_inst_ratio_change_20": -0.03825899865804416
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.04279064951909229,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.88720935048091,
-    "three_inst_ratio_change_20": 26.88720935048091
+    "three_inst_ratio_change_20": 0.4608705006709819
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.04279064951909229,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.65720935048091,
-    "three_inst_ratio_change_20": 26.65720935048091
+    "three_inst_ratio_change_20": 0.23087050067098147
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.041641349199404695,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.828358650800595,
-    "three_inst_ratio_change_20": 26.828358650800595
+    "three_inst_ratio_change_20": 0.4020198009906686
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.041641349199404695,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.008358650800595,
-    "three_inst_ratio_change_20": 27.008358650800595
+    "three_inst_ratio_change_20": 0.5820198009906683
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.7,
+    "trust_ratio": -0.041641349199404695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.278484650436177
+    "three_inst_ratio": 26.658358650800594,
+    "three_inst_ratio_change_20": 0.379874000364417
   },
   {
     "date": "2026-04-06",
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.7,
+    "trust_ratio": -0.041641349199404695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.508484650436177
+    "three_inst_ratio": 26.658358650800594,
+    "three_inst_ratio_change_20": 0.14987400036441656
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.74,
+    "trust_ratio": -0.04266158916361916,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 26.69733841083638,
+    "three_inst_ratio_change_20": 0.038979760035786626
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.04266158916361916,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.85733841083638,
-    "three_inst_ratio_change_20": 26.85733841083638
+    "three_inst_ratio_change_20": 0.19897976003578677
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.04419194910994087,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.73580805089006,
-    "three_inst_ratio_change_20": 26.73580805089006
+    "three_inst_ratio_change_20": 0.038469640053680365
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9921",
     "name": "巨大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.48,
+    "trust_ratio": -0.04878293326550791,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.25580805089006
+    "three_inst_ratio": 27.431217066734494,
+    "three_inst_ratio_change_20": 0.17540901584443347
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.034876579709362004,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.884876579709363,
-    "three_inst_ratio_change_20": 27.884876579709363
+    "three_inst_ratio_change_20": 0.4536595129748697
   },
   {
     "date": "2026-07-21",

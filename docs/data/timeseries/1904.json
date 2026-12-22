@@ -785,11 +785,11 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.66,
+    "trust_ratio": -0.01648679964872458,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.824912099549286
+    "three_inst_ratio": 8.643513200351276,
+    "three_inst_ratio_change_20": -0.18139889919801
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.66,
+    "trust_ratio": -0.11808617576431121,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.903569020762891
+    "three_inst_ratio": 8.541913824235689,
+    "three_inst_ratio_change_20": -0.36165519652720235
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.448591269663781,
-    "three_inst_ratio_change_20": 8.448591269663781
+    "three_inst_ratio_change_20": -0.19492193068749408
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.448591269663781,
-    "three_inst_ratio_change_20": 8.448591269663781
+    "three_inst_ratio_change_20": -0.09332255457190719
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.89,
+    "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.618591269663781
+    "three_inst_ratio": 8.658591269663782,
+    "three_inst_ratio_change_20": 0.040000000000000924
   },
   {
     "date": "2026-02-18",
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.89,
+    "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.598591269663782
+    "three_inst_ratio": 8.658591269663782,
+    "three_inst_ratio_change_20": 0.0600000000000005
   },
   {
     "date": "2026-02-19",
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.89,
+    "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.628591269663781
+    "three_inst_ratio": 8.658591269663782,
+    "three_inst_ratio_change_20": 0.030000000000001137
   },
   {
     "date": "2026-02-20",
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.89,
+    "trust_ratio": -0.23140873033621898,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.558591269663781
+    "three_inst_ratio": 8.658591269663782,
+    "three_inst_ratio_change_20": 0.10000000000000142
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.21994947565888373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.490050524341116,
-    "three_inst_ratio_change_20": 8.490050524341116
+    "three_inst_ratio_change_20": -0.16854074532266594
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.21976901495530365,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.460230985044696,
-    "three_inst_ratio_change_20": 8.460230985044696
+    "three_inst_ratio_change_20": -0.1983602846190866
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.22005847392384612,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.519941526076154,
-    "three_inst_ratio_change_20": 8.519941526076154
+    "three_inst_ratio_change_20": -0.13864974358762794
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.22005847392384612,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.579941526076155,
-    "three_inst_ratio_change_20": 8.579941526076155
+    "three_inst_ratio_change_20": -0.07864974358762744
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.72,
+    "trust_ratio": -0.21969755251668596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.628591269663781
+    "three_inst_ratio": 8.500302447483314,
+    "three_inst_ratio_change_20": -0.12828882218046722
   },
   {
     "date": "2026-04-06",
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.72,
+    "trust_ratio": -0.21969755251668596,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.668591269663782
+    "three_inst_ratio": 8.500302447483314,
+    "three_inst_ratio_change_20": -0.16828882218046815
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.78,
+    "trust_ratio": -0.21933663110952575,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.560663368890474,
+    "three_inst_ratio_change_20": 0.06036092140715965
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.21933663110952575,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.550663368890474,
-    "three_inst_ratio_change_20": 8.550663368890474
+    "three_inst_ratio_change_20": 0.050360921407159864
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.21996824357205605,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.940031756427944,
-    "three_inst_ratio_change_20": 8.940031756427944
+    "three_inst_ratio_change_20": 0.37936838753747004
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1904",
     "name": "正隆",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.93,
+    "trust_ratio": -0.22078031673816645,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.850212217131524
+    "three_inst_ratio": 9.709219683261834,
+    "three_inst_ratio_change_20": 0.8590074661303095
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.22213377201501708,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.167866227984984,
-    "three_inst_ratio_change_20": 10.167866227984984
+    "three_inst_ratio_change_20": 0.45864654472315003
   },
   {
     "date": "2026-07-21",

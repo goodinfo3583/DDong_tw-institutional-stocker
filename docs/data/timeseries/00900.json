@@ -785,11 +785,11 @@
     "code": "00900",
     "name": "富邦特選高股息30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.9,
+    "trust_ratio": 0.03291155961917702,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.41
+    "three_inst_ratio": 0.932911559619177,
+    "three_inst_ratio_change_20": 0.5229115596191771
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00900",
     "name": "富邦特選高股息30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.31,
+    "trust_ratio": 0.0486048088955971,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.67
+    "three_inst_ratio": 1.358604808895597,
+    "three_inst_ratio_change_20": 0.688604808895597
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08902974861341209,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1090297486134122,
-    "three_inst_ratio_change_20": 1.1090297486134122
+    "three_inst_ratio_change_20": 0.17611818899423515
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.09069087326128657,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4206908732612866,
-    "three_inst_ratio_change_20": 1.4206908732612866
+    "three_inst_ratio_change_20": 0.06208606436568953
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00900",
     "name": "富邦特選高股息30",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.96,
+    "trust_ratio": 0.43904391730478687,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.42
+    "three_inst_ratio": 2.3990439173047866,
+    "three_inst_ratio_change_20": 1.9790439173047867
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.48390999274135016,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.37390999274135,
-    "three_inst_ratio_change_20": 2.37390999274135
+    "three_inst_ratio_change_20": -0.02513392456343677
   },
   {
     "date": "2026-06-01",

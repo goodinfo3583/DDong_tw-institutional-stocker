@@ -785,11 +785,11 @@
     "code": "00739",
     "name": "元大MSCI A股",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.62
+    "three_inst_ratio": 1.07,
+    "three_inst_ratio_change_20": 0.45000000000000007
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00739",
     "name": "元大MSCI A股",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.22,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.99
+    "three_inst_ratio": 1.22,
+    "three_inst_ratio_change_20": 0.22999999999999998
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.39,
-    "three_inst_ratio_change_20": 0.39
+    "three_inst_ratio_change_20": -0.68
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.44,
-    "three_inst_ratio_change_20": 0.44
+    "three_inst_ratio_change_20": -0.78
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00739",
     "name": "元大MSCI A股",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.21,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.93
+    "three_inst_ratio": 2.21,
+    "three_inst_ratio_change_20": 1.2799999999999998
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.83,
-    "three_inst_ratio_change_20": 0.83
+    "three_inst_ratio_change_20": -1.38
   },
   {
     "date": "2026-06-01",

@@ -785,11 +785,11 @@
     "code": "00943",
     "name": "兆豐電子高息等權",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4
+    "three_inst_ratio": 1.08,
+    "three_inst_ratio_change_20": -0.31999999999999984
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00943",
     "name": "兆豐電子高息等權",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.21,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4
+    "three_inst_ratio": 1.21,
+    "three_inst_ratio_change_20": -0.18999999999999995
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.56,
-    "three_inst_ratio_change_20": 1.56
+    "three_inst_ratio_change_20": 0.48
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.06,
-    "three_inst_ratio_change_20": 2.06
+    "three_inst_ratio_change_20": 0.8500000000000001
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00943",
     "name": "兆豐電子高息等權",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 24.37,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.52
+    "three_inst_ratio": 24.37,
+    "three_inst_ratio_change_20": 16.85
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.15,
-    "three_inst_ratio_change_20": 31.15
+    "three_inst_ratio_change_20": 6.779999999999998
   },
   {
     "date": "2026-06-01",

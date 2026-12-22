@@ -785,11 +785,11 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.89,
+    "trust_ratio": 0.38264500814046265,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.502231939981912
+    "three_inst_ratio": 5.272645008140462,
+    "three_inst_ratio_change_20": 1.7704130681585504
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.86,
+    "trust_ratio": 0.3026804475125412,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.502231939981912
+    "three_inst_ratio": 5.162680447512542,
+    "three_inst_ratio_change_20": 1.6604485075306297
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.014363042465041742,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.135636957534959,
-    "three_inst_ratio_change_20": 5.135636957534959
+    "three_inst_ratio_change_20": -0.13700805060550358
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.041998794618051394,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.018001205381948,
-    "three_inst_ratio_change_20": 5.018001205381948
+    "three_inst_ratio_change_20": -0.1446792421305938
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.03,
+    "trust_ratio": -0.06426092829686472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.16305766876123
+    "three_inst_ratio": 4.965739071703135,
+    "three_inst_ratio_change_20": -0.19731859705809462
   },
   {
     "date": "2026-02-18",
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.03,
+    "trust_ratio": -0.06426092829686472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.16305766876123
+    "three_inst_ratio": 4.965739071703135,
+    "three_inst_ratio_change_20": -0.19731859705809462
   },
   {
     "date": "2026-02-19",
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.03,
+    "trust_ratio": -0.06426092829686472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.160754689415145
+    "three_inst_ratio": 4.965739071703135,
+    "three_inst_ratio_change_20": -0.19501561771201015
   },
   {
     "date": "2026-02-20",
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.03,
+    "trust_ratio": -0.06426092829686472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.140754689415146
+    "three_inst_ratio": 4.965739071703135,
+    "three_inst_ratio_change_20": -0.17501561771201057
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.1954028077266559,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.984597192273344,
-    "three_inst_ratio_change_20": 4.984597192273344
+    "three_inst_ratio_change_20": 0.018858120570208747
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.1954028077266559,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.934597192273344,
-    "three_inst_ratio_change_20": 4.934597192273344
+    "three_inst_ratio_change_20": -0.031141879429791075
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.19513412680294606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.974865873197054,
-    "three_inst_ratio_change_20": 4.974865873197054
+    "three_inst_ratio_change_20": 0.009126801493918535
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.19513412680294606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.974865873197054,
-    "three_inst_ratio_change_20": 4.974865873197054
+    "three_inst_ratio_change_20": 0.009126801493918535
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.17,
+    "trust_ratio": -0.17338376631215147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.940145006007008
+    "three_inst_ratio": 4.996616233687848,
+    "three_inst_ratio_change_20": 0.05647122768084056
   },
   {
     "date": "2026-04-06",
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.17,
+    "trust_ratio": -0.17338376631215147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.960145006007009
+    "three_inst_ratio": 4.996616233687848,
+    "three_inst_ratio_change_20": 0.03647122768083921
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.58,
+    "trust_ratio": -0.09802516437639827,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.4819748356236015,
+    "three_inst_ratio_change_20": -0.5146413980642466
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.09815310767340293,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.501846892326597,
-    "three_inst_ratio_change_20": 4.501846892326597
+    "three_inst_ratio_change_20": -0.49476934136125106
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.14753922031720723,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.392460779682793,
-    "three_inst_ratio_change_20": 4.392460779682793
+    "three_inst_ratio_change_20": -0.08951405594080875
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "5522",
     "name": "遠雄",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.69,
+    "trust_ratio": -0.2304464767762362,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.273228439464821
+    "three_inst_ratio": 4.459553523223764,
+    "three_inst_ratio_change_20": 0.18632508375894385
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.3903674096610708,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.459632590338929,
-    "three_inst_ratio_change_20": 4.459632590338929
+    "three_inst_ratio_change_20": 7.906711516447729e-05
   },
   {
     "date": "2026-07-21",

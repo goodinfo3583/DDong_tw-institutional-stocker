@@ -785,11 +785,11 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.73,
+    "trust_ratio": 0.47279277351580634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -62.49000895322962
+    "three_inst_ratio": 59.2027927735158,
+    "three_inst_ratio_change_20": -3.287216179713816
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.04,
+    "trust_ratio": 0.8124066839866568,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -61.310209455636574
+    "three_inst_ratio": 58.85240668398666,
+    "three_inst_ratio_change_20": -2.4578027716499165
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.3164561632533847,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 57.426456163253384,
-    "three_inst_ratio_change_20": 57.426456163253384
+    "three_inst_ratio_change_20": -1.776336610262419
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.1829769840829505,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 57.57297698408295,
-    "three_inst_ratio_change_20": 57.57297698408295
+    "three_inst_ratio_change_20": -1.2794296999037087
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.36,
+    "trust_ratio": 1.180429767245724,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.23852368100973
+    "three_inst_ratio": 57.540429767245726,
+    "three_inst_ratio_change_20": -0.698093913764005
   },
   {
     "date": "2026-02-18",
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.36,
+    "trust_ratio": 1.1815699717386634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.26274284423053
+    "three_inst_ratio": 57.54156997173866,
+    "three_inst_ratio_change_20": -0.72117287249187
   },
   {
     "date": "2026-02-19",
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.36,
+    "trust_ratio": 1.1827101762316028,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.35046243524465
+    "three_inst_ratio": 57.5427101762316,
+    "three_inst_ratio_change_20": -0.8077522590130499
   },
   {
     "date": "2026-02-20",
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.36,
+    "trust_ratio": 1.183850380724542,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.14903831983297
+    "three_inst_ratio": 57.54385038072454,
+    "three_inst_ratio_change_20": -0.6051879391084256
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.1278047690786028,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 56.6978047690786,
-    "three_inst_ratio_change_20": 56.6978047690786
+    "three_inst_ratio_change_20": -0.8426249981671248
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.1278047690786028,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 56.1078047690786,
-    "three_inst_ratio_change_20": 56.1078047690786
+    "three_inst_ratio_change_20": -1.4337652026600622
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.129676984856009,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 56.33967698485601,
-    "three_inst_ratio_change_20": 56.33967698485601
+    "three_inst_ratio_change_20": -1.2030331913755887
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.1286234359045333,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 56.418623435904536,
-    "three_inst_ratio_change_20": 56.418623435904536
+    "three_inst_ratio_change_20": -1.1252269448200067
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 54.88,
+    "trust_ratio": 1.1507639267484289,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -57.25367478923263
+    "three_inst_ratio": 56.030763926748435,
+    "three_inst_ratio_change_20": -1.2229108624841984
   },
   {
     "date": "2026-04-06",
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 54.88,
+    "trust_ratio": 1.1519041312413683,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -57.514814993725565
+    "three_inst_ratio": 56.03190413124137,
+    "three_inst_ratio_change_20": -1.4829108624841965
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 53.29,
+    "trust_ratio": 1.5962155974364827,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 54.88621559743648,
+    "three_inst_ratio_change_20": -1.1445483293119523
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.5571578925308465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 55.11715789253085,
-    "three_inst_ratio_change_20": 55.11715789253085
+    "three_inst_ratio_change_20": -0.9147462387105207
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.5266209358009457,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 52.46662093580095,
-    "three_inst_ratio_change_20": 52.46662093580095
+    "three_inst_ratio_change_20": -2.4195946616355357
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6409",
     "name": "旭隼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 53.41,
+    "trust_ratio": 1.9057847475534302,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -52.46358416463933
+    "three_inst_ratio": 55.31578474755343,
+    "three_inst_ratio_change_20": 2.852200582914101
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 5.528025915689345,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 57.648025915689345,
-    "three_inst_ratio_change_20": 57.648025915689345
+    "three_inst_ratio_change_20": 2.3322411681359156
   },
   {
     "date": "2026-07-21",

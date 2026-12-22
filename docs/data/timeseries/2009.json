@@ -785,11 +785,11 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.33
+    "three_inst_ratio": 1.61,
+    "three_inst_ratio_change_20": 0.28
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.42,
+    "trust_ratio": -0.0008342088703014176,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.48
+    "three_inst_ratio": 1.4191657911296984,
+    "three_inst_ratio_change_20": -1.0608342088703016
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.11734538108906607,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 1.9996119638510046,
-    "three_inst_ratio_change_20": 1.9996119638510046
+    "three_inst_ratio_change_20": 0.3896119638510045
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.15377250175889465,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 4.676039084520834,
-    "three_inst_ratio_change_20": 4.676039084520834
+    "three_inst_ratio_change_20": 3.256873293391136
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.619165791129699
+    "foreign_ratio": 2.2,
+    "trust_ratio": 0.15243887984490612,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.394705462606845,
+    "three_inst_ratio_change_20": -0.2244603285228539
   },
   {
     "date": "2026-02-18",
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.2591657911296985
+    "foreign_ratio": 2.2,
+    "trust_ratio": 0.15243887984490612,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.394705462606845,
+    "three_inst_ratio_change_20": 0.1355396714771464
   },
   {
     "date": "2026-02-19",
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.9333788612556737
+    "foreign_ratio": 2.2,
+    "trust_ratio": 0.15243887984490612,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.394705462606845,
+    "three_inst_ratio_change_20": -0.5386733986488288
   },
   {
     "date": "2026-02-20",
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8648112351473105
+    "foreign_ratio": 2.2,
+    "trust_ratio": 0.15243887984490612,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.394705462606845,
+    "three_inst_ratio_change_20": -0.4701057725404656
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.118236316162548,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 3.5505028989244867,
-    "three_inst_ratio_change_20": 3.5505028989244867
+    "three_inst_ratio_change_20": 1.1557974363176418
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.11573368955164375,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 3.0680002723135824,
-    "three_inst_ratio_change_20": 3.0680002723135824
+    "three_inst_ratio_change_20": 0.6732948097067375
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.11489948068134231,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 3.0871660634432807,
-    "three_inst_ratio_change_20": 3.0871660634432807
+    "three_inst_ratio_change_20": 0.6924606008364358
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.11489948068134231,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 3.1071660634432807,
-    "three_inst_ratio_change_20": 3.1071660634432807
+    "three_inst_ratio_change_20": 0.7124606008364358
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3260747978367795
+    "foreign_ratio": 2.65,
+    "trust_ratio": 0.11072843632983524,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.8029950190917736,
+    "three_inst_ratio_change_20": -0.5230797787450059
   },
   {
     "date": "2026-04-06",
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.2760747978367797
+    "foreign_ratio": 2.65,
+    "trust_ratio": 0.11072843632983524,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.8029950190917736,
+    "three_inst_ratio_change_20": -0.47307977874500606
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 2.03,
+    "trust_ratio": -0.05388878074297784,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 2.0183778020189607,
+    "three_inst_ratio_change_20": -0.784617217072813
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.05388878074297784,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 2.0983778020189603,
-    "three_inst_ratio_change_20": 2.0983778020189603
+    "three_inst_ratio_change_20": -0.7046172170728133
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.05388878074297784,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 2.4683778020189604,
-    "three_inst_ratio_change_20": 2.4683778020189604
+    "three_inst_ratio_change_20": 0.44999999999999973
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2009",
     "name": "第一銅",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.1883778020189606
+    "foreign_ratio": 1.32,
+    "trust_ratio": -0.05388878074297784,
+    "dealer_ratio": 0.042266582761938495,
+    "three_inst_ratio": 1.3083778020189607,
+    "three_inst_ratio_change_20": -0.8799999999999999
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.05388878074297784,
     "dealer_ratio": 0.042266582761938495,
     "three_inst_ratio": 0.7883778020189607,
-    "three_inst_ratio_change_20": 0.7883778020189607
+    "three_inst_ratio_change_20": -0.52
   },
   {
     "date": "2026-07-21",

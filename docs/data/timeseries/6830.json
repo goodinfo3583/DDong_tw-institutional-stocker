@@ -785,11 +785,11 @@
     "code": "6830",
     "name": "汎銓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.95,
+    "trust_ratio": 0.1741884597934187,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9538060864033313
+    "three_inst_ratio": 3.124188459793419,
+    "three_inst_ratio_change_20": 1.1703823733900878
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6830",
     "name": "汎銓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.08,
+    "trust_ratio": 0.1741884597934187,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8438060864033314
+    "three_inst_ratio": 3.254188459793419,
+    "three_inst_ratio_change_20": 0.41038237339008754
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.37889340600178684,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.148893406001787,
-    "three_inst_ratio_change_20": 4.148893406001787
+    "three_inst_ratio_change_20": 1.024704946208368
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.37889340600178684,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.308893406001787,
-    "three_inst_ratio_change_20": 4.308893406001787
+    "three_inst_ratio_change_20": 1.0547049462083682
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6830",
     "name": "汎銓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.36,
+    "trust_ratio": 2.462627945709393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.8370877291628425
+    "three_inst_ratio": 6.822627945709393,
+    "three_inst_ratio_change_20": -0.014459783453449226
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 2.5879860395239476,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.447986039523948,
-    "three_inst_ratio_change_20": 7.447986039523948
+    "three_inst_ratio_change_20": 0.6253580938145546
   },
   {
     "date": "2026-06-01",

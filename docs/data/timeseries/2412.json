@@ -785,11 +785,11 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.29,
+    "trust_ratio": 0.01989719157001294,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.596714017846963
+    "three_inst_ratio": 17.309897191570013,
+    "three_inst_ratio_change_20": -0.2868168262769508
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.29,
+    "trust_ratio": 0.013337713563323046,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.380984353428115
+    "three_inst_ratio": 17.303337713563323,
+    "three_inst_ratio_change_20": -0.07764663986479192
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.02765995211894818,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.87234004788105,
-    "three_inst_ratio_change_20": 16.87234004788105
+    "three_inst_ratio_change_20": -0.4375571436889629
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.024901157730117494,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.964901157730118,
-    "three_inst_ratio_change_20": 16.964901157730118
+    "three_inst_ratio_change_20": -0.338436555833205
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.84,
+    "trust_ratio": 0.0975945880655759,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.983186705813132
+    "three_inst_ratio": 16.937594588065576,
+    "three_inst_ratio_change_20": -0.04559211774755667
   },
   {
     "date": "2026-02-18",
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.84,
+    "trust_ratio": 0.09720786287416178,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.91713006079116
+    "three_inst_ratio": 16.93720786287416,
+    "three_inst_ratio_change_20": 0.020077802083001473
   },
   {
     "date": "2026-02-19",
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.84,
+    "trust_ratio": 0.09682113768274764,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.937399449105712
+    "three_inst_ratio": 16.93682113768275,
+    "three_inst_ratio_change_20": -0.0005783114229629405
   },
   {
     "date": "2026-02-20",
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.84,
+    "trust_ratio": 0.09643441249133351,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.918643668501105
+    "three_inst_ratio": 16.936434412491334,
+    "three_inst_ratio_change_20": 0.017790743990229174
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.10935973520137224,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.749359735201374,
-    "three_inst_ratio_change_20": 17.749359735201374
+    "three_inst_ratio_change_20": 0.8117651471357981
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.107993306191709,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.74799330619171,
-    "three_inst_ratio_change_20": 17.74799330619171
+    "three_inst_ratio_change_20": 0.810785443317549
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.09964423158007078,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.759644231580072,
-    "three_inst_ratio_change_20": 17.759644231580072
+    "three_inst_ratio_change_20": 0.8228230938973233
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.11769086576412884,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.817690865764128,
-    "three_inst_ratio_change_20": 17.817690865764128
+    "three_inst_ratio_change_20": 0.881256453272794
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.67,
+    "trust_ratio": 0.03482558319066058,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.484528223165476
+    "three_inst_ratio": 17.70482558319066,
+    "three_inst_ratio_change_20": 0.22029736002518518
   },
   {
     "date": "2026-04-06",
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.67,
+    "trust_ratio": 0.03443885799924645,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.56432958376254
+    "three_inst_ratio": 17.704438857999246,
+    "three_inst_ratio_change_20": 0.14010927423670694
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.61,
+    "trust_ratio": -0.041459956976087675,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 17.568540043023912,
+    "three_inst_ratio_change_20": -0.13628554016674954
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.041814596867454146,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.538185403132545,
-    "three_inst_ratio_change_20": 17.538185403132545
+    "three_inst_ratio_change_20": -0.16625345486670184
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.23739693071903725,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.257396930719036,
-    "three_inst_ratio_change_20": 17.257396930719036
+    "three_inst_ratio_change_20": -0.311143112304876
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2412",
     "name": "中華電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.89,
+    "trust_ratio": 0.3945235822440334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.62297923759654
+    "three_inst_ratio": 17.284523582244034,
+    "three_inst_ratio_change_20": -0.33845565535250444
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.8410809487569597,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.121080948756962,
-    "three_inst_ratio_change_20": 17.121080948756962
+    "three_inst_ratio_change_20": -0.16344263348707244
   },
   {
     "date": "2026-07-21",

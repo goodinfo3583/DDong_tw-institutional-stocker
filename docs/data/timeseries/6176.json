@@ -785,11 +785,11 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.27,
+    "trust_ratio": -0.6177725971305041,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.139400465903435
+    "three_inst_ratio": 24.652227402869496,
+    "three_inst_ratio_change_20": -1.4871730630339393
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 27.28,
+    "trust_ratio": -2.767373017439625,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.734051376015774
+    "three_inst_ratio": 24.512626982560377,
+    "three_inst_ratio_change_20": -1.221424393455397
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -5.96605730619282,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.46394269380718,
-    "three_inst_ratio_change_20": 23.46394269380718
+    "three_inst_ratio_change_20": -1.1882847090623159
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -6.345342165454931,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.26465783454507,
-    "three_inst_ratio_change_20": 23.26465783454507
+    "three_inst_ratio_change_20": -1.247969148015308
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.0,
+    "trust_ratio": -6.718049990974401,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.794150376211384
+    "three_inst_ratio": 23.2819500090256,
+    "three_inst_ratio_change_20": -0.512200367185784
   },
   {
     "date": "2026-02-18",
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.0,
+    "trust_ratio": -6.690524723063388,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.74410083750294
+    "three_inst_ratio": 23.309475276936613,
+    "three_inst_ratio_change_20": -0.43462556056632806
   },
   {
     "date": "2026-02-19",
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.0,
+    "trust_ratio": -6.662999455152374,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.57373073128833
+    "three_inst_ratio": 23.337000544847626,
+    "three_inst_ratio_change_20": -0.23673018644070254
   },
   {
     "date": "2026-02-20",
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.0,
+    "trust_ratio": -6.635474187241362,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.528852891599175
+    "three_inst_ratio": 23.364525812758636,
+    "three_inst_ratio_change_20": -0.16432707884053954
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -7.274912825917477,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.935087174082526,
-    "three_inst_ratio_change_20": 21.935087174082526
+    "three_inst_ratio_change_20": -1.3468628349430745
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -7.308034539901803,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.831965460098196,
-    "three_inst_ratio_change_20": 21.831965460098196
+    "three_inst_ratio_change_20": -1.4775098168384169
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -7.422212146731706,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.047787853268293,
-    "three_inst_ratio_change_20": 22.047787853268293
+    "three_inst_ratio_change_20": -1.2892126915793334
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -7.451035618098804,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.198964381901195,
-    "three_inst_ratio_change_20": 22.198964381901195
+    "three_inst_ratio_change_20": -1.1655614308574407
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.41,
+    "trust_ratio": -7.469492600480071,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.389917704717455
+    "three_inst_ratio": 21.94050739951993,
+    "three_inst_ratio_change_20": -0.44941030519752445
   },
   {
     "date": "2026-04-06",
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.41,
+    "trust_ratio": -7.441967332569058,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.301312090426837
+    "three_inst_ratio": 21.968032667430943,
+    "three_inst_ratio_change_20": -0.3332794229958935
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.15,
+    "trust_ratio": -9.600160152330682,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 15.549839847669316,
+    "three_inst_ratio_change_20": -6.390667551850614
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -9.682901322712341,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.017098677287658,
-    "three_inst_ratio_change_20": 15.017098677287658
+    "three_inst_ratio_change_20": -6.950933990143286
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -10.19257681672741,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.067423183272592,
-    "three_inst_ratio_change_20": 14.067423183272592
+    "three_inst_ratio_change_20": -1.482416664396725
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6176",
     "name": "瑞儀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.66,
+    "trust_ratio": -19.53107037511476,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.8938424198798
+    "three_inst_ratio": 10.128929624885242,
+    "three_inst_ratio_change_20": -4.764912794994558
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -25.036549523764158,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.003450476235841,
-    "three_inst_ratio_change_20": 10.003450476235841
+    "three_inst_ratio_change_20": -0.12547914864940068
   },
   {
     "date": "2026-07-21",

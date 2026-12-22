@@ -785,11 +785,11 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.1,
+    "trust_ratio": -3.5380500586160393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.961780767782404
+    "three_inst_ratio": 22.56194994138396,
+    "three_inst_ratio_change_20": -1.3998308263984427
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.58,
+    "trust_ratio": -3.646387170224124,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.515263054487065
+    "three_inst_ratio": 22.933612829775875,
+    "three_inst_ratio_change_20": -0.5816502247111899
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -3.7060579008251464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.753942099174854,
-    "three_inst_ratio_change_20": 22.753942099174854
+    "three_inst_ratio_change_20": 0.1919921577908923
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -3.7308677049064674,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.60913229509353,
-    "three_inst_ratio_change_20": 22.60913229509353
+    "three_inst_ratio_change_20": -0.32448053468234406
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.37,
+    "trust_ratio": -3.7086079394178446,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.884467809872792
+    "three_inst_ratio": 22.661392060582155,
+    "three_inst_ratio_change_20": -0.22307574929063634
   },
   {
     "date": "2026-02-18",
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.37,
+    "trust_ratio": -3.7086079394178446,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.878011430832668
+    "three_inst_ratio": 22.661392060582155,
+    "three_inst_ratio_change_20": -0.2166193702505126
   },
   {
     "date": "2026-02-19",
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.37,
+    "trust_ratio": -3.7086079394178446,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.888513110461837
+    "three_inst_ratio": 22.661392060582155,
+    "three_inst_ratio_change_20": -0.22712104987968118
   },
   {
     "date": "2026-02-20",
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.37,
+    "trust_ratio": -3.7086079394178446,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.852163543435246
+    "three_inst_ratio": 22.661392060582155,
+    "three_inst_ratio_change_20": -0.19077148285309065
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -3.687802434897342,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.852197565102657,
-    "three_inst_ratio_change_20": 22.852197565102657
+    "three_inst_ratio_change_20": 0.19080550452050105
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -3.687746800018233,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.812253199981768,
-    "three_inst_ratio_change_20": 22.812253199981768
+    "three_inst_ratio_change_20": 0.15086113939961265
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -3.7003967737013705,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.839603226298628,
-    "three_inst_ratio_change_20": 22.839603226298628
+    "three_inst_ratio_change_20": 0.17821116571647266
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -3.698847954301844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.841152045698156,
-    "three_inst_ratio_change_20": 22.841152045698156
+    "three_inst_ratio_change_20": 0.1797599851160001
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.76,
+    "trust_ratio": -3.6936027465799297,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.878037134146815
+    "three_inst_ratio": 23.06639725342007,
+    "three_inst_ratio_change_20": 0.18836011927325558
   },
   {
     "date": "2026-04-06",
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.76,
+    "trust_ratio": -3.6936027465799297,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.891065104168504
+    "three_inst_ratio": 23.06639725342007,
+    "three_inst_ratio_change_20": 0.1753321492515667
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.69,
+    "trust_ratio": -3.7893895752538813,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.90061042474612,
+    "three_inst_ratio_change_20": -0.16578682867395145
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.789461267749974,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.790538732250024,
-    "three_inst_ratio_change_20": 22.790538732250024
+    "three_inst_ratio_change_20": -0.27585852117004706
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -3.6497674620264915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.06023253797351,
-    "three_inst_ratio_change_20": 21.06023253797351
+    "three_inst_ratio_change_20": -1.840377886772611
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2892",
     "name": "第一金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.823492221633657
+    "foreign_ratio": 26.19,
+    "trust_ratio": -3.1970710127734794,
+    "dealer_ratio": -0.00020353325086181121,
+    "three_inst_ratio": 22.99272545397566,
+    "three_inst_ratio_change_20": 1.1692332323420018
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.152875847050162,
     "dealer_ratio": -0.00020353325086181121,
     "three_inst_ratio": 24.056920619698978,
-    "three_inst_ratio_change_20": 24.056920619698978
+    "three_inst_ratio_change_20": 1.0641951657233193
   },
   {
     "date": "2026-07-21",

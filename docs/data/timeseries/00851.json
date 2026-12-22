@@ -763,11 +763,11 @@
     "code": "00851",
     "name": "台新全球AI",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.96,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.05
+    "three_inst_ratio": 0.96,
+    "three_inst_ratio_change_20": -0.09000000000000008
   },
   {
     "date": "2026-01-02",
@@ -987,7 +987,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8,
-    "three_inst_ratio_change_20": 0.8
+    "three_inst_ratio_change_20": -0.15999999999999992
   },
   {
     "date": "2026-01-30",
@@ -1599,11 +1599,11 @@
     "code": "00851",
     "name": "台新全球AI",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.79
+    "three_inst_ratio": 1.0,
+    "three_inst_ratio_change_20": 0.20999999999999996
   },
   {
     "date": "2026-05-04",
@@ -1823,7 +1823,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.99,
-    "three_inst_ratio_change_20": 0.99
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-06-01",

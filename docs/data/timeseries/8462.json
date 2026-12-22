@@ -785,11 +785,11 @@
     "code": "8462",
     "name": "柏文",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.01,
+    "trust_ratio": 0.005044641101089777,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.1150446411010897
+    "three_inst_ratio": 3.0150446411010896,
+    "three_inst_ratio_change_20": -0.10000000000000009
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8462",
     "name": "柏文",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.0,
+    "trust_ratio": 0.0037834808258173334,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0350446411010896
+    "three_inst_ratio": 3.0037834808258173,
+    "three_inst_ratio_change_20": -0.03126116027527237
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0025223205505448885,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.432522320550545,
-    "three_inst_ratio_change_20": 3.432522320550545
+    "three_inst_ratio_change_20": 0.41747767944945524
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0025223205505448885,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.2825223205505445,
-    "three_inst_ratio_change_20": 3.2825223205505445
+    "three_inst_ratio_change_20": 0.27873883972472724
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "8462",
     "name": "柏文",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.09,
+    "trust_ratio": -0.0025223205505448885,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.86
+    "three_inst_ratio": 4.087477679449455,
+    "three_inst_ratio_change_20": 0.22747767944945485
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.002487790669730165,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.68751220933027,
-    "three_inst_ratio_change_20": 3.68751220933027
+    "three_inst_ratio_change_20": -0.3999654701191848
   },
   {
     "date": "2026-06-01",

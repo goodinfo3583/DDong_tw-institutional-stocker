@@ -785,11 +785,11 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.47,
+    "trust_ratio": 3.3609758435873682,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.586620251815237
+    "three_inst_ratio": 17.830975843587368,
+    "three_inst_ratio_change_20": 0.2443555917721305
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.793222798981233
+    "foreign_ratio": 13.64,
+    "trust_ratio": 4.104289425853855,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 17.50437678534627,
+    "three_inst_ratio_change_20": 0.7111539863650371
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 4.3723090553189214,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 17.622396414811334,
-    "three_inst_ratio_change_20": 17.622396414811334
+    "three_inst_ratio_change_20": -0.20857942877603364
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 4.51379716392626,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 16.953884523418672,
-    "three_inst_ratio_change_20": 16.953884523418672
+    "three_inst_ratio_change_20": -0.550492261927598
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.020835679871407
+    "foreign_ratio": 12.65,
+    "trust_ratio": 4.52717134160027,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 16.937258701092684,
+    "three_inst_ratio_change_20": -1.0835769787787228
   },
   {
     "date": "2026-02-18",
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.970209467216524
+    "foreign_ratio": 12.65,
+    "trust_ratio": 4.522330489289787,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 16.9324178487822,
+    "three_inst_ratio_change_20": -1.0377916184343228
   },
   {
     "date": "2026-02-19",
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.92812714486588
+    "foreign_ratio": 12.65,
+    "trust_ratio": 4.5174896369793025,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 16.927576996471718,
+    "three_inst_ratio_change_20": -1.0005501483941615
   },
   {
     "date": "2026-02-20",
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.89522260120724
+    "foreign_ratio": 12.65,
+    "trust_ratio": 4.512648784668818,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 16.92273614416123,
+    "three_inst_ratio_change_20": -0.9724864570460099
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 4.0402867424777655,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 15.880374101970181,
-    "three_inst_ratio_change_20": 15.880374101970181
+    "three_inst_ratio_change_20": -1.0568845991225029
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 3.9493109913894036,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 14.999398350881817,
-    "three_inst_ratio_change_20": 14.999398350881817
+    "three_inst_ratio_change_20": -1.9330194979003839
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 3.835676146533779,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 13.875763506026194,
-    "three_inst_ratio_change_20": 13.875763506026194
+    "three_inst_ratio_change_20": -3.0518134904455234
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 3.6672270078002467,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 13.78731436729266,
-    "three_inst_ratio_change_20": 13.78731436729266
+    "three_inst_ratio_change_20": -3.1354217768685704
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.93461437266723
+    "foreign_ratio": 10.34,
+    "trust_ratio": 2.5674612674225155,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 12.66754862691493,
+    "three_inst_ratio_change_20": -4.2670657457523
   },
   {
     "date": "2026-04-06",
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.85833372858677
+    "foreign_ratio": 10.34,
+    "trust_ratio": 2.5626204151120313,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 12.662707774604446,
+    "three_inst_ratio_change_20": -4.195625953982326
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 9.27,
+    "trust_ratio": 2.049038902765393,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 11.079126262257807,
+    "three_inst_ratio_change_20": -1.5884223646571236
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 2.0549492607130064,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 12.115036620205421,
-    "three_inst_ratio_change_20": 12.115036620205421
+    "three_inst_ratio_change_20": -0.5476711543990245
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.6002762757030804,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 16.610363635195494,
-    "three_inst_ratio_change_20": 16.610363635195494
+    "three_inst_ratio_change_20": 5.531237372937687
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2408",
     "name": "南亞科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.086862450616021
+    "foreign_ratio": 15.8,
+    "trust_ratio": 3.5241964100126957,
+    "dealer_ratio": -0.23991264050758587,
+    "three_inst_ratio": 19.08428376950511,
+    "three_inst_ratio_change_20": 4.997421318889089
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 5.169533176609298,
     "dealer_ratio": -0.23991264050758587,
     "three_inst_ratio": 17.339620536101712,
-    "three_inst_ratio_change_20": 17.339620536101712
+    "three_inst_ratio_change_20": -1.7446632334033971
   },
   {
     "date": "2026-07-21",

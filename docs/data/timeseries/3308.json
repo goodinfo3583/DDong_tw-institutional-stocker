@@ -785,11 +785,11 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.65,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.68
+    "three_inst_ratio": 0.65,
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.69
+    "three_inst_ratio": 0.66,
+    "three_inst_ratio_change_20": -0.029999999999999916
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.4,
-    "three_inst_ratio_change_20": 0.4
+    "three_inst_ratio_change_20": -0.25
   },
   {
     "date": "2026-01-26",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.54,
-    "three_inst_ratio_change_20": 0.54
+    "three_inst_ratio_change_20": -0.12
   },
   {
     "date": "2026-02-02",
@@ -1159,44 +1159,44 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.45
+    "three_inst_ratio": 0.45,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-18",
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.45
+    "three_inst_ratio": 0.45,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-19",
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.45
+    "three_inst_ratio": 0.45,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-20",
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.43
+    "three_inst_ratio": 0.45,
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-02-23",
@@ -1383,7 +1383,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.97,
-    "three_inst_ratio_change_20": 0.97
+    "three_inst_ratio_change_20": 0.52
   },
   {
     "date": "2026-03-19",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.86,
-    "three_inst_ratio_change_20": 0.86
+    "three_inst_ratio_change_20": 0.41
   },
   {
     "date": "2026-03-20",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.94,
-    "three_inst_ratio_change_20": 0.94
+    "three_inst_ratio_change_20": 0.48999999999999994
   },
   {
     "date": "2026-03-23",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9,
-    "three_inst_ratio_change_20": 0.9
+    "three_inst_ratio_change_20": 0.45
   },
   {
     "date": "2026-03-24",
@@ -1511,22 +1511,22 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.87
+    "three_inst_ratio": 0.61,
+    "three_inst_ratio_change_20": -0.26
   },
   {
     "date": "2026-04-06",
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.08
+    "three_inst_ratio": 0.61,
+    "three_inst_ratio_change_20": -0.4700000000000001
   },
   {
     "date": "2026-04-07",
@@ -1731,11 +1731,11 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.64,
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-05-04",
@@ -1746,7 +1746,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.65,
-    "three_inst_ratio_change_20": 0.65
+    "three_inst_ratio_change_20": 0.040000000000000036
   },
   {
     "date": "2026-05-05",
@@ -1955,7 +1955,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.85,
-    "three_inst_ratio_change_20": 0.85
+    "three_inst_ratio_change_20": 0.20999999999999996
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "3308",
     "name": "聯德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.87
+    "three_inst_ratio": 1.18,
+    "three_inst_ratio_change_20": 0.30999999999999994
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.92,
-    "three_inst_ratio_change_20": 0.92
+    "three_inst_ratio_change_20": -0.2599999999999999
   },
   {
     "date": "2026-07-21",

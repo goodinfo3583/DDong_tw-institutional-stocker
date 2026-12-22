@@ -785,11 +785,11 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.3,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.67013571347628
+    "three_inst_ratio": 4.30013571347628,
+    "three_inst_ratio_change_20": -0.3700000000000001
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.28,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.38013571347628
+    "three_inst_ratio": 4.28013571347628,
+    "three_inst_ratio_change_20": -0.09999999999999964
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.14013571347628,
-    "three_inst_ratio_change_20": 4.14013571347628
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.09013571347628,
-    "three_inst_ratio_change_20": 4.09013571347628
+    "three_inst_ratio_change_20": -0.1900000000000004
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.06,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.17013571347628
+    "three_inst_ratio": 4.06013571347628,
+    "three_inst_ratio_change_20": -0.11000000000000032
   },
   {
     "date": "2026-02-18",
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.06,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.16013571347628
+    "three_inst_ratio": 4.06013571347628,
+    "three_inst_ratio_change_20": -0.10000000000000053
   },
   {
     "date": "2026-02-19",
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.06,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.17013571347628
+    "three_inst_ratio": 4.06013571347628,
+    "three_inst_ratio_change_20": -0.11000000000000032
   },
   {
     "date": "2026-02-20",
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.06,
+    "trust_ratio": 0.0001357134762803379,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.18013571347628
+    "three_inst_ratio": 4.06013571347628,
+    "three_inst_ratio_change_20": -0.1200000000000001
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.875885798466845,
-    "three_inst_ratio_change_20": 3.875885798466845
+    "three_inst_ratio_change_20": -0.18424991500943477
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.855885798466845,
-    "three_inst_ratio_change_20": 3.855885798466845
+    "three_inst_ratio_change_20": -0.2042499150094348
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.855885798466845,
-    "three_inst_ratio_change_20": 3.855885798466845
+    "three_inst_ratio_change_20": -0.2042499150094348
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.835885798466845,
-    "three_inst_ratio_change_20": 3.835885798466845
+    "three_inst_ratio_change_20": -0.2242499150094348
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.75,
+    "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.9501357134762807
+    "three_inst_ratio": 3.7358857984668448,
+    "three_inst_ratio_change_20": -0.2142499150094359
   },
   {
     "date": "2026-04-06",
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.75,
+    "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.9601357134762805
+    "three_inst_ratio": 3.7358857984668448,
+    "three_inst_ratio_change_20": -0.2242499150094357
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.79,
+    "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.775885798466845,
+    "three_inst_ratio_change_20": 0.040000000000000036
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.755885798466845,
-    "three_inst_ratio_change_20": 3.755885798466845
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.5358857984668446,
-    "three_inst_ratio_change_20": 3.5358857984668446
+    "three_inst_ratio_change_20": -0.2400000000000002
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9940",
     "name": "信義",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.47,
+    "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.5158857984668446
+    "three_inst_ratio": 3.455885798466845,
+    "three_inst_ratio_change_20": -0.05999999999999961
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.01411420153315514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.8458857984668446,
-    "three_inst_ratio_change_20": 3.8458857984668446
+    "three_inst_ratio_change_20": 0.3899999999999997
   },
   {
     "date": "2026-07-21",

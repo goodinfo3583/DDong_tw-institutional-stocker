@@ -785,11 +785,11 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.84,
+    "trust_ratio": 1.9529980199398906,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.728352935170548
+    "three_inst_ratio": 14.79299801993989,
+    "three_inst_ratio_change_20": -0.9353549152306577
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.03,
+    "trust_ratio": 1.9529980199398906,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.745754638544579
+    "three_inst_ratio": 14.98299801993989,
+    "three_inst_ratio_change_20": -0.7627566186046888
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.7677292377888474,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.777729237788847,
-    "three_inst_ratio_change_20": 14.777729237788847
+    "three_inst_ratio_change_20": -0.015268782151043325
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.7260691179338066,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.136069117933808,
-    "three_inst_ratio_change_20": 15.136069117933808
+    "three_inst_ratio_change_20": 0.1530710979939176
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.31,
+    "trust_ratio": 1.6503388128209715,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.936359826797354
+    "three_inst_ratio": 14.960338812820972,
+    "three_inst_ratio_change_20": 0.02397898602361792
   },
   {
     "date": "2026-02-18",
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.31,
+    "trust_ratio": 1.6232922752806733,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.86520313006198
+    "three_inst_ratio": 14.933292275280674,
+    "three_inst_ratio_change_20": 0.06808914521869447
   },
   {
     "date": "2026-02-19",
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.31,
+    "trust_ratio": 1.596245737740375,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.896270553783772
+    "three_inst_ratio": 14.906245737740376,
+    "three_inst_ratio_change_20": 0.009975183956603573
   },
   {
     "date": "2026-02-20",
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.31,
+    "trust_ratio": 1.5691992002000765,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.709313289257057
+    "three_inst_ratio": 14.879199200200077,
+    "three_inst_ratio_change_20": 0.16988591094301952
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.3893397255570932,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.439339725557094,
-    "three_inst_ratio_change_20": 15.439339725557094
+    "three_inst_ratio_change_20": 0.47900091273612233
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.3802115191372426,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.990211519137242,
-    "three_inst_ratio_change_20": 14.990211519137242
+    "three_inst_ratio_change_20": 0.05691924385656755
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.38096476520774,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.750964765207739,
-    "three_inst_ratio_change_20": 14.750964765207739
+    "three_inst_ratio_change_20": -0.15528097253263695
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.38096476520774,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.63096476520774,
-    "three_inst_ratio_change_20": 14.63096476520774
+    "three_inst_ratio_change_20": -0.24823443499233733
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.04,
+    "trust_ratio": 1.3092914407259495,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.507525875718287
+    "three_inst_ratio": 14.349291440725949,
+    "three_inst_ratio_change_20": -1.1582344349923375
   },
   {
     "date": "2026-04-06",
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.04,
+    "trust_ratio": 1.282244903185651,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.727525875718287
+    "three_inst_ratio": 14.32224490318565,
+    "three_inst_ratio_change_20": -1.405280972532637
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.07,
+    "trust_ratio": 1.0436734810136266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 15.113673481013628,
+    "three_inst_ratio_change_20": 0.7643820402876784
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.078281892368473,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.998281892368473,
-    "three_inst_ratio_change_20": 14.998281892368473
+    "three_inst_ratio_change_20": 0.6760369891828226
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.1450915732370792,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.27509157323708,
-    "three_inst_ratio_change_20": 15.27509157323708
+    "three_inst_ratio_change_20": 0.16141809222345316
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9939",
     "name": "宏全",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.14,
+    "trust_ratio": 1.118783406171631,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.474261482882206
+    "three_inst_ratio": 15.25878340617163,
+    "three_inst_ratio_change_20": -0.21547807671057484
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.3729329578034288,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.632932957803428,
-    "three_inst_ratio_change_20": 15.632932957803428
+    "three_inst_ratio_change_20": 0.3741495516317972
   },
   {
     "date": "2026-07-21",

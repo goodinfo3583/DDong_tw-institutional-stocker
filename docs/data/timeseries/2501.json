@@ -785,11 +785,11 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.16,
+    "trust_ratio": 0.22999927250920213,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.324397488506898
+    "three_inst_ratio": 9.389999272509202,
+    "three_inst_ratio_change_20": 0.06560178400230399
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.18,
+    "trust_ratio": 0.20395493464048794,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.256984674387896
+    "three_inst_ratio": 9.383954934640487,
+    "three_inst_ratio_change_20": 0.12697026025259106
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.057347734717262525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.517347734717264,
-    "three_inst_ratio_change_20": 9.517347734717264
+    "three_inst_ratio_change_20": 0.12734846220806162
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.02880245049691687,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.278802450496917,
-    "three_inst_ratio_change_20": 9.278802450496917
+    "three_inst_ratio_change_20": -0.10515248414357004
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": 0.0013782801583370522,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.600760286647398
+    "three_inst_ratio": 9.271378280158336,
+    "three_inst_ratio_change_20": -0.32938200648906246
   },
   {
     "date": "2026-02-18",
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": -0.023976141475444288,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.547655663590199
+    "three_inst_ratio": 9.246023858524556,
+    "three_inst_ratio_change_20": -0.301631805065643
   },
   {
     "date": "2026-02-19",
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": -0.04933056310922562,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.540486426433194
+    "three_inst_ratio": 9.220669436890773,
+    "three_inst_ratio_change_20": -0.31981698954242077
   },
   {
     "date": "2026-02-20",
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": -0.07468498474300697,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.519008998214384
+    "three_inst_ratio": 9.195315015256993,
+    "three_inst_ratio_change_20": -0.3236939829573906
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.08003183556373637,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.749968164436265,
-    "three_inst_ratio_change_20": 9.749968164436265
+    "three_inst_ratio_change_20": 0.4785898842779286
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.08003183556373637,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.789968164436264,
-    "three_inst_ratio_change_20": 9.789968164436264
+    "three_inst_ratio_change_20": 0.5439443059117082
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.08011652278157437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.959883477218424,
-    "three_inst_ratio_change_20": 9.959883477218424
+    "three_inst_ratio_change_20": 0.739214040327651
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.08011652278157437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.999883477218425,
-    "three_inst_ratio_change_20": 9.999883477218425
+    "three_inst_ratio_change_20": 0.8045684619614324
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.51,
+    "trust_ratio": -0.10383239335739025,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.65299033337062
+    "three_inst_ratio": 10.40616760664261,
+    "three_inst_ratio_change_20": 0.753177273271989
   },
   {
     "date": "2026-04-06",
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.51,
+    "trust_ratio": -0.1291868149911716,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.63299033337062
+    "three_inst_ratio": 10.380813185008828,
+    "three_inst_ratio_change_20": 0.7478228516382082
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.26,
+    "trust_ratio": -0.11504353217504867,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.14495646782495,
+    "three_inst_ratio_change_20": 0.738788861182341
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.10814436982572041,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.92185563017428,
-    "three_inst_ratio_change_20": 10.92185563017428
+    "three_inst_ratio_change_20": 0.5410424451654521
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.1052122258272559,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.904787774172744,
-    "three_inst_ratio_change_20": 10.904787774172744
+    "three_inst_ratio_change_20": -0.2401686936522065
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2501",
     "name": "國建",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.26,
+    "trust_ratio": -0.21430523047600894,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.884787774172745
+    "three_inst_ratio": 13.04569476952399,
+    "three_inst_ratio_change_20": 2.1609069953512456
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.08753312230710224,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.082466877692898,
-    "three_inst_ratio_change_20": 12.082466877692898
+    "three_inst_ratio_change_20": -0.9632278918310924
   },
   {
     "date": "2026-07-21",

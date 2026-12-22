@@ -785,11 +785,11 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.37,
+    "trust_ratio": 5.323947297534561,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.444418970435084
+    "three_inst_ratio": 14.69394729753456,
+    "three_inst_ratio_change_20": -3.750471672900524
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.67,
+    "trust_ratio": 5.401159634798082,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.1593175211641
+    "three_inst_ratio": 15.071159634798082,
+    "three_inst_ratio_change_20": -2.088157886366016
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 5.655138554355559,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.72513855435556,
-    "three_inst_ratio_change_20": 12.72513855435556
+    "three_inst_ratio_change_20": -1.9688087431790002
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 4.911735392515702,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.261735392515702,
-    "three_inst_ratio_change_20": 11.261735392515702
+    "three_inst_ratio_change_20": -3.8094242422823807
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 5.026369121072725,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.750301927256565
+    "three_inst_ratio": 11.756369121072726,
+    "three_inst_ratio_change_20": -0.9939328061838388
   },
   {
     "date": "2026-02-18",
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 5.095012072304476,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.094810491158025
+    "three_inst_ratio": 11.825012072304476,
+    "three_inst_ratio_change_20": -0.26979841885354894
   },
   {
     "date": "2026-02-19",
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 5.163655023536227,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.53303183504945
+    "three_inst_ratio": 11.893655023536226,
+    "three_inst_ratio_change_20": -0.6393768115132232
   },
   {
     "date": "2026-02-20",
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.73,
+    "trust_ratio": 5.232297974767977,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.546137236809024
+    "three_inst_ratio": 11.962297974767978,
+    "three_inst_ratio_change_20": -0.583839262041046
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 6.139757790051717,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.809757790051716,
-    "three_inst_ratio_change_20": 17.809757790051716
+    "three_inst_ratio_change_20": 6.0533886689789895
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 6.139757790051717,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.68975779005172,
-    "three_inst_ratio_change_20": 17.68975779005172
+    "three_inst_ratio_change_20": 5.864745717747242
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 6.140744189260918,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.910744189260917,
-    "three_inst_ratio_change_20": 20.910744189260917
+    "three_inst_ratio_change_20": 9.017089165724691
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 6.140744189260918,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.130744189260916,
-    "three_inst_ratio_change_20": 18.130744189260916
+    "three_inst_ratio_change_20": 6.168446214492938
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.89,
+    "trust_ratio": 6.026200382970008,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.984893494626515
+    "three_inst_ratio": 16.916200382970008,
+    "three_inst_ratio_change_20": -6.068693111656508
   },
   {
     "date": "2026-04-06",
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.89,
+    "trust_ratio": 6.094843334201759,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.12648374505398
+    "three_inst_ratio": 16.98484333420176,
+    "three_inst_ratio_change_20": -5.141640410852222
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.13,
+    "trust_ratio": 4.830282980154595,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 20.960282980154595,
+    "three_inst_ratio_change_20": 4.0440825971845875
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 5.303232914141356,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.213232914141358,
-    "three_inst_ratio_change_20": 23.213232914141358
+    "three_inst_ratio_change_20": 6.2283895799395985
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 7.742803400917765,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.692803400917764,
-    "three_inst_ratio_change_20": 29.692803400917764
+    "three_inst_ratio_change_20": 8.73252042076317
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3450",
     "name": "聯鈞",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 19.45,
+    "trust_ratio": 9.318159131686436,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.03315913244151
+    "three_inst_ratio": 28.768159131686435,
+    "three_inst_ratio_change_20": -3.2650000007550766
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 9.430047142194189,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.83004714219419,
-    "three_inst_ratio_change_20": 26.83004714219419
+    "three_inst_ratio_change_20": -1.9381119894922456
   },
   {
     "date": "2026-07-21",

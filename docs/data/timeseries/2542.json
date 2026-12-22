@@ -785,11 +785,11 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.47,
+    "trust_ratio": 0.6257162578414801,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.005148653054151
+    "three_inst_ratio": 9.095716257841481,
+    "three_inst_ratio_change_20": 0.09056760478732961
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.8,
+    "trust_ratio": 0.6280171357922195,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.959689822955307
+    "three_inst_ratio": 9.42801713579222,
+    "three_inst_ratio_change_20": 0.4683273128369141
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.29866946592337146,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.378669465923371,
-    "three_inst_ratio_change_20": 9.378669465923371
+    "three_inst_ratio_change_20": 0.2829532080818904
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.23461302377478457,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.334613023774784,
-    "three_inst_ratio_change_20": 9.334613023774784
+    "three_inst_ratio_change_20": -0.0934041120174367
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 0.25637932918878,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.560951914136238
+    "three_inst_ratio": 9.65637932918878,
+    "three_inst_ratio_change_20": 0.09542741505254249
   },
   {
     "date": "2026-02-18",
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 0.26958636862602453,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.380874068711998
+    "three_inst_ratio": 9.669586368626025,
+    "three_inst_ratio_change_20": 0.28871229991402636
   },
   {
     "date": "2026-02-19",
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 0.28279340806326914,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.412445958457006
+    "three_inst_ratio": 9.682793408063269,
+    "three_inst_ratio_change_20": 0.27034744960626256
   },
   {
     "date": "2026-02-20",
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.4,
+    "trust_ratio": 0.2960004475005137,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.367639045670394
+    "three_inst_ratio": 9.696000447500515,
+    "three_inst_ratio_change_20": 0.3283614018301204
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.22683605630128517,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.616836056301286,
-    "three_inst_ratio_change_20": 9.616836056301286
+    "three_inst_ratio_change_20": -0.03954327288749404
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.22416703787842737,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.574167037878427,
-    "three_inst_ratio_change_20": 9.574167037878427
+    "three_inst_ratio_change_20": -0.0954193307475979
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.2393615756895207,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.599361575689521,
-    "three_inst_ratio_change_20": 9.599361575689521
+    "three_inst_ratio_change_20": -0.08343183237374774
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.23977573372065383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.559775733720654,
-    "three_inst_ratio_change_20": 9.559775733720654
+    "three_inst_ratio_change_20": -0.13622471377986045
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.38,
+    "trust_ratio": 0.25091198300223283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.495873136039618
+    "three_inst_ratio": 9.630911983002234,
+    "three_inst_ratio_change_20": 0.13503884696261537
   },
   {
     "date": "2026-04-06",
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.38,
+    "trust_ratio": 0.26411902243947744,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.546977557455971
+    "three_inst_ratio": 9.644119022439478,
+    "three_inst_ratio_change_20": 0.09714146498350651
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.97,
+    "trust_ratio": -0.46700795518749727,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.502992044812503,
+    "three_inst_ratio_change_20": -0.1279199381897307
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.4671920254235564,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.542807974576444,
-    "three_inst_ratio_change_20": 9.542807974576444
+    "three_inst_ratio_change_20": -0.10131104786303347
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.2848428460715518,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.575157153928448,
-    "three_inst_ratio_change_20": 10.575157153928448
+    "three_inst_ratio_change_20": 1.0721651091159448
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2542",
     "name": "興富發",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.61,
+    "trust_ratio": 2.9151726964510405,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.785231946658264
+    "three_inst_ratio": 11.52517269645104,
+    "three_inst_ratio_change_20": 0.7399407497927761
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.394468969092796,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.744468969092797,
-    "three_inst_ratio_change_20": 12.744468969092797
+    "three_inst_ratio_change_20": 1.2192962726417562
   },
   {
     "date": "2026-07-21",

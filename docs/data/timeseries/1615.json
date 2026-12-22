@@ -785,11 +785,11 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.97,
+    "trust_ratio": 0.013729020518488969,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9437290205184891
+    "three_inst_ratio": 0.983729020518489,
+    "three_inst_ratio_change_20": 0.039999999999999925
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.05,
+    "trust_ratio": 0.013729020518488969,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9437290205184891
+    "three_inst_ratio": 1.063729020518489,
+    "three_inst_ratio_change_20": 0.12
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0914574983440515,
-    "three_inst_ratio_change_20": 1.0914574983440515
+    "three_inst_ratio_change_20": 0.1077284778255625
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1614574983440513,
-    "three_inst_ratio_change_20": 1.1614574983440513
+    "three_inst_ratio_change_20": 0.09772847782556227
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.06,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0176272336213827
+    "three_inst_ratio": 1.0514574983440514,
+    "three_inst_ratio_change_20": 0.0338302647226687
   },
   {
     "date": "2026-02-18",
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.06,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0161017868971063
+    "three_inst_ratio": 1.0514574983440514,
+    "three_inst_ratio_change_20": 0.03535571144694516
   },
   {
     "date": "2026-02-19",
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.06,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0214574983440514
+    "three_inst_ratio": 1.0514574983440514,
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-02-20",
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.06,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0414574983440514
+    "three_inst_ratio": 1.0514574983440514,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0214574983440514,
-    "three_inst_ratio_change_20": 1.0214574983440514
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9914574983440513,
-    "three_inst_ratio_change_20": 0.9914574983440513
+    "three_inst_ratio_change_20": -0.060000000000000164
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9914574983440513,
-    "three_inst_ratio_change_20": 0.9914574983440513
+    "three_inst_ratio_change_20": -0.060000000000000164
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9814574983440513,
-    "three_inst_ratio_change_20": 0.9814574983440513
+    "three_inst_ratio_change_20": -0.07000000000000017
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.0,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0914574983440515
+    "three_inst_ratio": 0.9914574983440513,
+    "three_inst_ratio_change_20": -0.1000000000000002
   },
   {
     "date": "2026-04-06",
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.0,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.0814574983440515
+    "three_inst_ratio": 0.9914574983440513,
+    "three_inst_ratio_change_20": -0.09000000000000019
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.11,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.1014574983440515,
+    "three_inst_ratio_change_20": 0.11000000000000021
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1214574983440513,
-    "three_inst_ratio_change_20": 1.1214574983440513
+    "three_inst_ratio_change_20": 0.13
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9814574983440513,
-    "three_inst_ratio_change_20": 0.9814574983440513
+    "three_inst_ratio_change_20": -0.12000000000000022
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": -0.00854250165594869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9414574983440512
+    "three_inst_ratio": 1.0114574983440514,
+    "three_inst_ratio_change_20": 0.07000000000000017
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.022474915071007868,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.062474915071008,
-    "three_inst_ratio_change_20": 1.062474915071008
+    "three_inst_ratio_change_20": 0.05101741672695659
   },
   {
     "date": "2026-07-21",

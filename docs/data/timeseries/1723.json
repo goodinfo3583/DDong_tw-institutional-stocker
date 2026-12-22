@@ -785,11 +785,11 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.24,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.808437081476889
+    "three_inst_ratio": 6.118437081476889,
+    "three_inst_ratio_change_20": -0.6899999999999995
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.14,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.368437081476889
+    "three_inst_ratio": 6.018437081476889,
+    "three_inst_ratio_change_20": -0.35000000000000053
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.218437081476889,
-    "three_inst_ratio_change_20": 6.218437081476889
+    "three_inst_ratio_change_20": 0.09999999999999964
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.328437081476889,
-    "three_inst_ratio_change_20": 6.328437081476889
+    "three_inst_ratio_change_20": 0.3100000000000005
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.168437081476889
+    "three_inst_ratio": 6.538437081476889,
+    "three_inst_ratio_change_20": 0.3700000000000001
   },
   {
     "date": "2026-02-18",
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.128437081476889
+    "three_inst_ratio": 6.538437081476889,
+    "three_inst_ratio_change_20": 0.41000000000000014
   },
   {
     "date": "2026-02-19",
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.218437081476889
+    "three_inst_ratio": 6.538437081476889,
+    "three_inst_ratio_change_20": 0.3200000000000003
   },
   {
     "date": "2026-02-20",
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.66,
+    "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.208437081476889
+    "three_inst_ratio": 6.538437081476889,
+    "three_inst_ratio_change_20": 0.33000000000000007
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.428437081476889,
-    "three_inst_ratio_change_20": 6.428437081476889
+    "three_inst_ratio_change_20": -0.11000000000000032
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.12156291852311107,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.438437081476889,
-    "three_inst_ratio_change_20": 6.438437081476889
+    "three_inst_ratio_change_20": -0.10000000000000053
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.12185248670687865,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.268147513293121,
-    "three_inst_ratio_change_20": 6.268147513293121
+    "three_inst_ratio_change_20": -0.2702895681837685
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.12185248670687865,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.268147513293121,
-    "three_inst_ratio_change_20": 6.268147513293121
+    "three_inst_ratio_change_20": -0.2702895681837685
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.26,
+    "trust_ratio": 0.0554341564161218,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.408437081476889
+    "three_inst_ratio": 7.315434156416122,
+    "three_inst_ratio_change_20": 0.9069970749392322
   },
   {
     "date": "2026-04-06",
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.26,
+    "trust_ratio": 0.0554341564161218,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.328437081476889
+    "three_inst_ratio": 7.315434156416122,
+    "three_inst_ratio_change_20": 0.9869970749392323
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.95,
+    "trust_ratio": -0.12185248670687865,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.828147513293121,
+    "three_inst_ratio_change_20": 0.5127133568769997
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.12185248670687865,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.828147513293121,
-    "three_inst_ratio_change_20": 7.828147513293121
+    "three_inst_ratio_change_20": 0.5127133568769997
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.05332360114084799,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.233323601140848,
-    "three_inst_ratio_change_20": 8.233323601140848
+    "three_inst_ratio_change_20": 0.4051760878477264
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1723",
     "name": "中碳",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.65,
+    "trust_ratio": 0.10777592724291242,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.062479379030739
+    "three_inst_ratio": 8.757775927242912,
+    "three_inst_ratio_change_20": 0.6952965482121733
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.10060003930698144,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.95060003930698,
-    "three_inst_ratio_change_20": 8.95060003930698
+    "three_inst_ratio_change_20": 0.19282411206406813
   },
   {
     "date": "2026-07-21",

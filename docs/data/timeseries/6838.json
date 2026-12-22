@@ -785,11 +785,11 @@
     "code": "6838",
     "name": "台新藥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.8,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.06
+    "three_inst_ratio": 1.8,
+    "three_inst_ratio_change_20": -0.26
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6838",
     "name": "台新藥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.81,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.94
+    "three_inst_ratio": 1.81,
+    "three_inst_ratio_change_20": -0.1299999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.64,
-    "three_inst_ratio_change_20": 1.64
+    "three_inst_ratio_change_20": -0.16000000000000014
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.75,
-    "three_inst_ratio_change_20": 1.75
+    "three_inst_ratio_change_20": -0.06000000000000005
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6838",
     "name": "台新藥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.18
+    "three_inst_ratio": 1.41,
+    "three_inst_ratio_change_20": 0.22999999999999998
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.32,
-    "three_inst_ratio_change_20": 1.32
+    "three_inst_ratio_change_20": -0.08999999999999986
   },
   {
     "date": "2026-06-01",

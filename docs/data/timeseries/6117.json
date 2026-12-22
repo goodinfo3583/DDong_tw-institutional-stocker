@@ -785,11 +785,11 @@
     "code": "6117",
     "name": "迎廣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.84
+    "three_inst_ratio": 1.46,
+    "three_inst_ratio_change_20": 0.62
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6117",
     "name": "迎廣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.5,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.99
+    "three_inst_ratio": 1.5,
+    "three_inst_ratio_change_20": 0.51
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.11,
-    "three_inst_ratio_change_20": 1.11
+    "three_inst_ratio_change_20": -0.34999999999999987
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.99,
-    "three_inst_ratio_change_20": 0.99
+    "three_inst_ratio_change_20": -0.51
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "6117",
     "name": "迎廣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.39,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.24
+    "three_inst_ratio": 2.39,
+    "three_inst_ratio_change_20": 1.1500000000000001
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.85,
-    "three_inst_ratio_change_20": 1.85
+    "three_inst_ratio_change_20": -0.54
   },
   {
     "date": "2026-06-01",

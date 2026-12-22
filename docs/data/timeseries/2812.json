@@ -785,11 +785,11 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.72,
+    "trust_ratio": 0.25696196015826867,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.9036310906543
+    "three_inst_ratio": 10.976961960158269,
+    "three_inst_ratio_change_20": 0.07333086950396783
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.6936310906543
+    "foreign_ratio": 10.55,
+    "trust_ratio": 0.27500826549600604,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 10.824858854022793,
+    "three_inst_ratio_change_20": 0.13122776336849284
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.23638172126169177,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 10.086232309788478,
-    "three_inst_ratio_change_20": 10.086232309788478
+    "three_inst_ratio_change_20": -0.8907296503697903
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.23506365532665577,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.754914243853442,
-    "three_inst_ratio_change_20": 9.754914243853442
+    "three_inst_ratio_change_20": -1.069944610169351
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.369802877381364
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.25011781199285826,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 9.739968400519645,
+    "three_inst_ratio_change_20": -0.6298344768617188
   },
   {
     "date": "2026-02-18",
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.348030050550197
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.2665751611042329,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 9.75642574963102,
+    "three_inst_ratio_change_20": -0.591604300919176
   },
   {
     "date": "2026-02-19",
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.307185059108225
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.2830325102156076,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 9.772883098742394,
+    "three_inst_ratio_change_20": -0.5343019603658306
   },
   {
     "date": "2026-02-20",
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.24674082692989
+    "foreign_ratio": 9.49,
+    "trust_ratio": 0.2994898593269823,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 9.78934044785377,
+    "three_inst_ratio_change_20": -0.4574003790761214
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3337082585937673,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.673558847120553,
-    "three_inst_ratio_change_20": 9.673558847120553
+    "three_inst_ratio_change_20": -0.06640955339909205
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.33375807902498233,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.63360866755177,
-    "three_inst_ratio_change_20": 9.63360866755177
+    "three_inst_ratio_change_20": -0.12281708207925135
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.3329260280032596,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.692776616530045,
-    "three_inst_ratio_change_20": 9.692776616530045
+    "three_inst_ratio_change_20": -0.08010648221234895
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.3329260280032596,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.642776616530046,
-    "three_inst_ratio_change_20": 9.642776616530046
+    "three_inst_ratio_change_20": -0.1465638313237232
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.766815266084013
+    "foreign_ratio": 9.74,
+    "trust_ratio": 0.3493169498730142,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 10.089167538399801,
+    "three_inst_ratio_change_20": 0.3223522723157881
   },
   {
     "date": "2026-04-06",
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.666815266084011
+    "foreign_ratio": 9.74,
+    "trust_ratio": 0.36577429898438885,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 10.105624887511176,
+    "three_inst_ratio_change_20": 0.43880962142716484
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 8.49,
+    "trust_ratio": 0.36527976477733776,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 8.855130353304125,
+    "three_inst_ratio_change_20": -1.2340371850956764
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.36527976477733776,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 8.775130353304124,
-    "three_inst_ratio_change_20": 8.775130353304124
+    "three_inst_ratio_change_20": -1.3304945342070518
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.36413590428345044,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 7.983986492810236,
-    "three_inst_ratio_change_20": 7.983986492810236
+    "three_inst_ratio_change_20": -0.8711438604938886
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2812",
     "name": "台中銀",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.12435523042847
+    "foreign_ratio": 7.78,
+    "trust_ratio": 0.4185588133613988,
+    "dealer_ratio": -0.00014941147321396355,
+    "three_inst_ratio": 8.198409401888187,
+    "three_inst_ratio_change_20": 0.07405417145971604
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.46416182882643064,
     "dealer_ratio": -0.00014941147321396355,
     "three_inst_ratio": 9.414012417353216,
-    "three_inst_ratio_change_20": 9.414012417353216
+    "three_inst_ratio_change_20": 1.21560301546503
   },
   {
     "date": "2026-07-21",

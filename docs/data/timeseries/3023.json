@@ -785,11 +785,11 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.38,
+    "trust_ratio": 4.325554900642029,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.892729040491666
+    "three_inst_ratio": 36.70555490064203,
+    "three_inst_ratio_change_20": -0.18717413984963827
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.23,
+    "trust_ratio": 4.292393186569258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -37.18797741411143
+    "three_inst_ratio": 36.52239318656925,
+    "three_inst_ratio_change_20": -0.6655842275421762
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 3.8219613798222203,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.93196137982222,
-    "three_inst_ratio_change_20": 34.93196137982222
+    "three_inst_ratio_change_20": -1.7735935208198086
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 3.7311104214390616,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.39111042143906,
-    "three_inst_ratio_change_20": 37.39111042143906
+    "three_inst_ratio_change_20": 0.8687172348698056
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 35.63,
+    "trust_ratio": 3.6009111946450534,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.59881119418435
+    "three_inst_ratio": 39.23091119464505,
+    "three_inst_ratio_change_20": 3.632100000460703
   },
   {
     "date": "2026-02-18",
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 35.63,
+    "trust_ratio": 3.5784176628475675,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.362902728879455
+    "three_inst_ratio": 39.20841766284757,
+    "three_inst_ratio_change_20": 3.8455149339681185
   },
   {
     "date": "2026-02-19",
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.18082861872378
+    "foreign_ratio": 35.63,
+    "trust_ratio": 3.5788342097327064,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 39.18634067793522,
+    "three_inst_ratio_change_20": 4.005512059211441
   },
   {
     "date": "2026-02-20",
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.871577071333334
+    "foreign_ratio": 35.63,
+    "trust_ratio": 3.5563406779352205,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 39.16384714613773,
+    "three_inst_ratio_change_20": 4.292270074804399
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.952172328245577,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 41.369678796448085,
-    "three_inst_ratio_change_20": 41.369678796448085
+    "three_inst_ratio_change_20": 2.138767601803032
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.9463406718536365,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 41.40384714005614,
-    "three_inst_ratio_change_20": 41.40384714005614
+    "three_inst_ratio_change_20": 2.1954294772085703
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.939633433909134,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 41.82713990211165,
-    "three_inst_ratio_change_20": 41.82713990211165
+    "three_inst_ratio_change_20": 2.640799224176426
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.9867032319297984,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 42.284209700132315,
-    "three_inst_ratio_change_20": 42.284209700132315
+    "three_inst_ratio_change_20": 3.120362553994582
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.44798098658413
+    "foreign_ratio": 39.11,
+    "trust_ratio": 3.224485272389214,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 42.31199174059173,
+    "three_inst_ratio_change_20": 1.8640107540076016
   },
   {
     "date": "2026-04-06",
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -40.58922775248288
+    "foreign_ratio": 39.11,
+    "trust_ratio": 3.201991740591728,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 42.28949820879424,
+    "three_inst_ratio_change_20": 1.7002704563113653
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 43.58,
+    "trust_ratio": 1.3189290642898213,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 44.87643553249233,
+    "three_inst_ratio_change_20": 2.564443791900601
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.3193456111749597,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 45.05685207937747,
-    "three_inst_ratio_change_20": 45.05685207937747
+    "three_inst_ratio_change_20": 2.7673538705832286
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.4249827343398844,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 46.982489202542396,
-    "three_inst_ratio_change_20": 46.982489202542396
+    "three_inst_ratio_change_20": 2.1060536700500663
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3023",
     "name": "信邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -46.30842086542664
+    "foreign_ratio": 45.94,
+    "trust_ratio": 1.4281205820256337,
+    "dealer_ratio": -0.022493531797485537,
+    "three_inst_ratio": 47.345627050228146,
+    "three_inst_ratio_change_20": 1.037206184801505
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.800629955517708,
     "dealer_ratio": -0.022493531797485537,
     "three_inst_ratio": 46.41813642372022,
-    "three_inst_ratio_change_20": 46.41813642372022
+    "three_inst_ratio_change_20": -0.9274906265079252
   },
   {
     "date": "2026-07-21",

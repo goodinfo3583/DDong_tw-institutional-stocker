@@ -785,11 +785,11 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.41,
+    "trust_ratio": 0.0063041400445307426,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -10.084649354632868
+    "three_inst_ratio": 9.41630414004453,
+    "three_inst_ratio_change_20": -0.6683452145883368
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.33,
+    "trust_ratio": 0.07052590643066652,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.806578006852149
+    "three_inst_ratio": 9.400525906430667,
+    "three_inst_ratio_change_20": -0.40605210042148165
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.07025203962304973,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.24025203962305,
-    "three_inst_ratio_change_20": 9.24025203962305
+    "three_inst_ratio_change_20": -0.17605210042148123
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.06997817281543293,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.219978172815432,
-    "three_inst_ratio_change_20": 9.219978172815432
+    "three_inst_ratio_change_20": -0.18054773361523502
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.18,
+    "trust_ratio": 0.13461073941299387,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.310525906430668
+    "three_inst_ratio": 9.314610739412993,
+    "three_inst_ratio_change_20": 0.004084832982325537
   },
   {
     "date": "2026-02-18",
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.18,
+    "trust_ratio": 0.1993802394143632,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.270525906430667
+    "three_inst_ratio": 9.379380239414363,
+    "three_inst_ratio_change_20": 0.10885433298369662
   },
   {
     "date": "2026-02-19",
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.18,
+    "trust_ratio": 0.26414973941573255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.25025203962305
+    "three_inst_ratio": 9.444149739415732,
+    "three_inst_ratio_change_20": 0.19389769979268223
   },
   {
     "date": "2026-02-20",
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.18,
+    "trust_ratio": 0.3289192394171019,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.22025203962305
+    "three_inst_ratio": 9.508919239417102,
+    "three_inst_ratio_change_20": 0.28866719979405175
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.30673602800014244,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.996736028000141,
-    "three_inst_ratio_change_20": 9.996736028000141
+    "three_inst_ratio_change_20": 0.682125288587148
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.30673602800014244,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.006736028000141,
-    "three_inst_ratio_change_20": 10.006736028000141
+    "three_inst_ratio_change_20": 0.6273557885857777
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.3068744676713927,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.916874467671391,
-    "three_inst_ratio_change_20": 9.916874467671391
+    "three_inst_ratio_change_20": 0.4727247282556597
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.3068744676713927,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.946874467671392,
-    "three_inst_ratio_change_20": 9.946874467671392
+    "three_inst_ratio_change_20": 0.4379552282542907
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.19,
+    "trust_ratio": 0.3790383714784152,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.988645372609485
+    "three_inst_ratio": 9.569038371478415,
+    "three_inst_ratio_change_20": -0.4196070011310695
   },
   {
     "date": "2026-04-06",
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.19,
+    "trust_ratio": 0.4438078714797845,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.718645372609485
+    "three_inst_ratio": 9.633807871479783,
+    "three_inst_ratio_change_20": -0.08483750112970156
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.26,
+    "trust_ratio": 0.4428493376531258,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.702849337653126,
+    "three_inst_ratio_change_20": 0.13381096617471044
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.4428493376531258,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.032849337653126,
-    "three_inst_ratio_change_20": 10.032849337653126
+    "three_inst_ratio_change_20": 0.39904146617334213
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5283198961316757,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.658319896131676,
-    "three_inst_ratio_change_20": 11.658319896131676
+    "three_inst_ratio_change_20": 1.9554705584785506
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8926",
     "name": "台汽電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.89,
+    "trust_ratio": 0.9728676521952782,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.66627579545263
+    "three_inst_ratio": 12.862867652195279,
+    "three_inst_ratio_change_20": 1.1965918567426481
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.158544566785743,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.868544566785744,
-    "three_inst_ratio_change_20": 10.868544566785744
+    "three_inst_ratio_change_20": -1.994323085409535
   },
   {
     "date": "2026-07-21",

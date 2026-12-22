@@ -785,11 +785,11 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.05,
+    "trust_ratio": 1.281754865083708,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.581820571954843
+    "three_inst_ratio": 22.33175486508371,
+    "three_inst_ratio_change_20": -0.2500657068711334
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.45,
+    "trust_ratio": 1.1357692107384716,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.427672564520563
+    "three_inst_ratio": 22.58576921073847,
+    "three_inst_ratio_change_20": 0.1580966462179063
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.2021855484970942,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.417814451502906,
-    "three_inst_ratio_change_20": 23.417814451502906
+    "three_inst_ratio_change_20": 1.0860595864191964
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.5160228542564915,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.91397714574351,
-    "three_inst_ratio_change_20": 22.91397714574351
+    "three_inst_ratio_change_20": 0.32820793500503953
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.65,
+    "trust_ratio": -0.6584547454649395,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.665770623779608
+    "three_inst_ratio": 23.99154525453506,
+    "three_inst_ratio_change_20": 1.3257746307554505
   },
   {
     "date": "2026-02-18",
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.65,
+    "trust_ratio": -0.659547248161757,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.477530765392103
+    "three_inst_ratio": 23.99045275183824,
+    "three_inst_ratio_change_20": 1.5129219864461376
   },
   {
     "date": "2026-02-19",
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.65,
+    "trust_ratio": -0.6606397508585745,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.352876847752935
+    "three_inst_ratio": 23.989360249141424,
+    "three_inst_ratio_change_20": 1.6364834013884888
   },
   {
     "date": "2026-02-20",
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.65,
+    "trust_ratio": -0.6617322535553919,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.84780187590805
+    "three_inst_ratio": 23.988267746444606,
+    "three_inst_ratio_change_20": 1.1404658705365556
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.3178733375464002,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.662126662453602,
-    "three_inst_ratio_change_20": 22.662126662453602
+    "three_inst_ratio_change_20": -1.3294185920814563
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.203556503281688,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.826443496718312,
-    "three_inst_ratio_change_20": 22.826443496718312
+    "three_inst_ratio_change_20": -1.1640092551199288
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.1602439931454271,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.029756006854573,
-    "three_inst_ratio_change_20": 23.029756006854573
+    "three_inst_ratio_change_20": -0.9596042422868507
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.0862011412622032,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.483798858737796,
-    "three_inst_ratio_change_20": 23.483798858737796
+    "three_inst_ratio_change_20": -0.5044688877068104
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.06,
+    "trust_ratio": -1.0107218890535976,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.92679201620731
+    "three_inst_ratio": 24.0492781109464,
+    "three_inst_ratio_change_20": 1.122486094739088
   },
   {
     "date": "2026-04-06",
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 25.06,
+    "trust_ratio": -1.011814391750415,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.644169914687215
+    "three_inst_ratio": 24.048185608249582,
+    "three_inst_ratio_change_20": 1.4040156935623678
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.75,
+    "trust_ratio": -0.8041496089228739,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 22.945850391077126,
+    "three_inst_ratio_change_20": -1.1034277198692735
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.8080536765684485,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.921946323431552,
-    "three_inst_ratio_change_20": 22.921946323431552
+    "three_inst_ratio_change_20": -1.1262392848180305
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.479803031799975,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.209803031799975,
-    "three_inst_ratio_change_20": 23.209803031799975
+    "three_inst_ratio_change_20": 0.26395264072284874
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2618",
     "name": "長榮航",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.76,
+    "trust_ratio": 2.3061338896292876,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.911836281764025
+    "three_inst_ratio": 25.06613388962929,
+    "three_inst_ratio_change_20": 2.1542976078652636
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 2.637677645833933,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.687677645833933,
-    "three_inst_ratio_change_20": 29.687677645833933
+    "three_inst_ratio_change_20": 4.621543756204645
   },
   {
     "date": "2026-07-21",

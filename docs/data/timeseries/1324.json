@@ -763,11 +763,11 @@
     "code": "1324",
     "name": "地球",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.65
+    "three_inst_ratio": 0.68,
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2025-12-26",
@@ -818,11 +818,11 @@
     "code": "1324",
     "name": "地球",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.66
+    "three_inst_ratio": 0.68,
+    "three_inst_ratio_change_20": 0.020000000000000018
   },
   {
     "date": "2026-01-02",
@@ -987,7 +987,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.64,
-    "three_inst_ratio_change_20": 0.64
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-01-23",
@@ -1042,7 +1042,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.63,
-    "three_inst_ratio_change_20": 0.63
+    "three_inst_ratio_change_20": -0.050000000000000044
   },
   {
     "date": "2026-01-30",
@@ -1643,11 +1643,11 @@
     "code": "1324",
     "name": "地球",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.47
+    "three_inst_ratio": 0.76,
+    "three_inst_ratio_change_20": 0.29000000000000004
   },
   {
     "date": "2026-05-04",
@@ -1867,7 +1867,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.84,
-    "three_inst_ratio_change_20": 0.84
+    "three_inst_ratio_change_20": 0.07999999999999996
   },
   {
     "date": "2026-06-01",

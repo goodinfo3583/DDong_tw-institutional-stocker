@@ -785,11 +785,11 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.46,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.5583229870663375
+    "three_inst_ratio": 6.328474046301338,
+    "three_inst_ratio_change_20": -1.2298489407649997
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.4,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.9324086782201295
+    "three_inst_ratio": 6.268474046301338,
+    "three_inst_ratio_change_20": -0.6639346319187913
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.948474046301338,
-    "three_inst_ratio_change_20": 5.948474046301338
+    "three_inst_ratio_change_20": -0.3799999999999999
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.108474046301338,
-    "three_inst_ratio_change_20": 5.108474046301338
+    "three_inst_ratio_change_20": -1.1600000000000001
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.3,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.238474046301338
+    "three_inst_ratio": 5.168474046301338,
+    "three_inst_ratio_change_20": -1.0700000000000003
   },
   {
     "date": "2026-02-18",
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.3,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.988474046301338
+    "three_inst_ratio": 5.168474046301338,
+    "three_inst_ratio_change_20": -0.8200000000000003
   },
   {
     "date": "2026-02-19",
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.3,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.9684740463013375
+    "three_inst_ratio": 5.168474046301338,
+    "three_inst_ratio_change_20": -0.7999999999999998
   },
   {
     "date": "2026-02-20",
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.3,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.018474046301338
+    "three_inst_ratio": 5.168474046301338,
+    "three_inst_ratio_change_20": -0.8500000000000005
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.5884740463013376,
-    "three_inst_ratio_change_20": 3.5884740463013376
+    "three_inst_ratio_change_20": -1.58
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.4384740463013372,
-    "three_inst_ratio_change_20": 3.4384740463013372
+    "three_inst_ratio_change_20": -1.7300000000000004
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.398474046301337,
-    "three_inst_ratio_change_20": 3.398474046301337
+    "three_inst_ratio_change_20": -1.7700000000000005
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.418474046301337,
-    "three_inst_ratio_change_20": 3.418474046301337
+    "three_inst_ratio_change_20": -1.7500000000000004
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.39,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.208474046301338
+    "three_inst_ratio": 3.2584740463013375,
+    "three_inst_ratio_change_20": -0.9500000000000002
   },
   {
     "date": "2026-04-06",
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.39,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.278474046301338
+    "three_inst_ratio": 3.2584740463013375,
+    "three_inst_ratio_change_20": -1.0200000000000005
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.56,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.4284740463013375,
+    "three_inst_ratio_change_20": 0.16999999999999993
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.418474046301337,
-    "three_inst_ratio_change_20": 3.418474046301337
+    "three_inst_ratio_change_20": 0.1599999999999997
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3184740463013374,
-    "three_inst_ratio_change_20": 1.3184740463013374
+    "three_inst_ratio_change_20": -2.1100000000000003
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3032",
     "name": "偉訓",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.59,
+    "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.2184740463013375
+    "three_inst_ratio": 1.4584740463013375,
+    "three_inst_ratio_change_20": -0.76
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.13152595369866255,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0584740463013373,
-    "three_inst_ratio_change_20": 1.0584740463013373
+    "three_inst_ratio_change_20": -0.40000000000000013
   },
   {
     "date": "2026-07-21",

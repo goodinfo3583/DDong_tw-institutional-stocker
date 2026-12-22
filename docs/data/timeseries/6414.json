@@ -785,11 +785,11 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.67,
+    "trust_ratio": 5.457336251666065,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.010833975814407
+    "three_inst_ratio": 29.127336251666065,
+    "three_inst_ratio_change_20": 1.1165022758516585
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.14,
+    "trust_ratio": 5.460971565159505,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.91479239015464
+    "three_inst_ratio": 28.600971565159504,
+    "three_inst_ratio_change_20": 0.6861791750048631
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 4.882956719702498,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.6829567197025,
-    "three_inst_ratio_change_20": 28.6829567197025
+    "three_inst_ratio_change_20": -0.44437953196356617
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 4.653204906917071,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.62320490691707,
-    "three_inst_ratio_change_20": 28.62320490691707
+    "three_inst_ratio_change_20": 0.022233341757566194
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.86,
+    "trust_ratio": 4.4888887370135695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.56484351429536
+    "three_inst_ratio": 27.348888737013567,
+    "three_inst_ratio_change_20": -1.2159547772817945
   },
   {
     "date": "2026-02-18",
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.86,
+    "trust_ratio": 4.4888887370135695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.06557057699405
+    "three_inst_ratio": 27.348888737013567,
+    "three_inst_ratio_change_20": -1.716681839980481
   },
   {
     "date": "2026-02-19",
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.86,
+    "trust_ratio": 4.4888887370135695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.735616783282676
+    "three_inst_ratio": 27.348888737013567,
+    "three_inst_ratio_change_20": -1.3867280462691092
   },
   {
     "date": "2026-02-20",
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.86,
+    "trust_ratio": 4.4888887370135695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -28.772350776924657
+    "three_inst_ratio": 27.348888737013567,
+    "three_inst_ratio_change_20": -1.4234620399110902
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 4.065738246377119,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.49573824637712,
-    "three_inst_ratio_change_20": 27.49573824637712
+    "three_inst_ratio_change_20": 0.1468495093635518
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 4.060648807486303,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.320648807486304,
-    "three_inst_ratio_change_20": 27.320648807486304
+    "three_inst_ratio_change_20": -0.028239929527263286
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 4.060607364912477,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.280607364912477,
-    "three_inst_ratio_change_20": 27.280607364912477
+    "three_inst_ratio_change_20": -0.0682813721010902
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 4.05988030221379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.20988030221379,
-    "three_inst_ratio_change_20": 27.20988030221379
+    "three_inst_ratio_change_20": -0.1390084347997771
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.57,
+    "trust_ratio": 4.163798646674575,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.202483791591256
+    "three_inst_ratio": 27.733798646674575,
+    "three_inst_ratio_change_20": 0.5313148550833198
   },
   {
     "date": "2026-04-06",
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.57,
+    "trust_ratio": 4.163798646674575,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.21737124955613
+    "three_inst_ratio": 27.733798646674575,
+    "three_inst_ratio_change_20": 0.516427397118445
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.88,
+    "trust_ratio": 3.2069841352010893,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 34.086984135201085,
+    "three_inst_ratio_change_20": 6.35318548852651
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 3.161179185183742,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.681179185183744,
-    "three_inst_ratio_change_20": 34.681179185183744
+    "three_inst_ratio_change_20": 6.947380538509169
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.9062867321344568,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 37.966286732134456,
-    "three_inst_ratio_change_20": 37.966286732134456
+    "three_inst_ratio_change_20": 3.879302596933371
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6414",
     "name": "樺漢",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 38.14,
+    "trust_ratio": 1.9061934883483345,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -38.61286994622353
+    "three_inst_ratio": 40.04619348834834,
+    "three_inst_ratio_change_20": 1.4333235421248034
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.20281328902790027,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 45.3228132890279,
-    "three_inst_ratio_change_20": 45.3228132890279
+    "three_inst_ratio_change_20": 5.276619800679562
   },
   {
     "date": "2026-07-21",

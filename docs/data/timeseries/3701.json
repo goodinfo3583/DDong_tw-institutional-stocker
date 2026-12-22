@@ -785,11 +785,11 @@
     "code": "3701",
     "name": "大眾控",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.05
+    "three_inst_ratio": 4.58,
+    "three_inst_ratio_change_20": 0.5300000000000002
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3701",
     "name": "大眾控",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.53,
+    "trust_ratio": -0.0008455708146701058,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.08
+    "three_inst_ratio": 4.52915442918533,
+    "three_inst_ratio_change_20": 0.44915442918533
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1344457595325468,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.044445759532547,
-    "three_inst_ratio_change_20": 4.044445759532547
+    "three_inst_ratio_change_20": -0.5355542404674534
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.16573187967534073,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.035731879675341,
-    "three_inst_ratio_change_20": 5.035731879675341
+    "three_inst_ratio_change_20": 0.5065774504900107
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "3701",
     "name": "大眾控",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.03,
+    "trust_ratio": -0.0008455708146701058,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.490787540642573
+    "three_inst_ratio": 5.02915442918533,
+    "three_inst_ratio_change_20": 0.5383668885427575
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.0008451741670690259,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.629154825832931,
-    "three_inst_ratio_change_20": 4.629154825832931
+    "three_inst_ratio_change_20": -0.39999960335239937
   },
   {
     "date": "2026-06-01",

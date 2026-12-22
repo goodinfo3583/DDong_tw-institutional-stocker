@@ -785,11 +785,11 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.07,
+    "trust_ratio": -0.03494617461856438,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.135266230188867
+    "three_inst_ratio": 13.035053825381436,
+    "three_inst_ratio_change_20": -0.1002124048074311
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.2,
+    "trust_ratio": -0.041586214210901425,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.300178888776362
+    "three_inst_ratio": 13.158413785789097,
+    "three_inst_ratio_change_20": -0.1417651029872644
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.057123923762108335,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.102876076237893,
-    "three_inst_ratio_change_20": 13.102876076237893
+    "three_inst_ratio_change_20": 0.06782225085645699
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.06252283386472678,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.647477166135275,
-    "three_inst_ratio_change_20": 13.647477166135275
+    "three_inst_ratio_change_20": 0.48906338034617747
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.33,
+    "trust_ratio": -0.00331671820996386,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.251112602764865
+    "three_inst_ratio": 14.326683281790036,
+    "three_inst_ratio_change_20": 1.0755706790251711
   },
   {
     "date": "2026-02-18",
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.33,
+    "trust_ratio": -0.00331671820996386,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.210270555288083
+    "three_inst_ratio": 14.326683281790036,
+    "three_inst_ratio_change_20": 1.1164127265019523
   },
   {
     "date": "2026-02-19",
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.33,
+    "trust_ratio": -0.00331671820996386,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.360858352028187
+    "three_inst_ratio": 14.326683281790036,
+    "three_inst_ratio_change_20": 0.9658249297618493
   },
   {
     "date": "2026-02-20",
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.33,
+    "trust_ratio": -0.00331671820996386,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.20040712465469
+    "three_inst_ratio": 14.326683281790036,
+    "three_inst_ratio_change_20": 1.1262761571353455
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.00684067689066475,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.873159323109336,
-    "three_inst_ratio_change_20": 13.873159323109336
+    "three_inst_ratio_change_20": -0.45352395868069983
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.00684067689066475,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.353159323109335,
-    "three_inst_ratio_change_20": 13.353159323109335
+    "three_inst_ratio_change_20": -0.9735239586807012
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.037522460485197,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.542477539514802,
-    "three_inst_ratio_change_20": 13.542477539514802
+    "three_inst_ratio_change_20": -0.7842057422752333
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.03751610517007734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.302483894829923,
-    "three_inst_ratio_change_20": 13.302483894829923
+    "three_inst_ratio_change_20": -1.0241993869601131
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.65,
+    "trust_ratio": -0.03610504726468922,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.349075157378717
+    "three_inst_ratio": 13.613894952735311,
+    "three_inst_ratio_change_20": -0.7351802046434059
   },
   {
     "date": "2026-04-06",
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.65,
+    "trust_ratio": -0.03610504726468922,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.16012702558417
+    "three_inst_ratio": 13.613894952735311,
+    "three_inst_ratio_change_20": -0.5462320728488592
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.39,
+    "trust_ratio": -0.0528084232938839,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 13.337191576706116,
+    "three_inst_ratio_change_20": -0.2767033760291948
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0528719764450805,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.237128023554918,
-    "three_inst_ratio_change_20": 13.237128023554918
+    "three_inst_ratio_change_20": -0.376766929180393
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.047710577179114054,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.422289422820887,
-    "three_inst_ratio_change_20": 12.422289422820887
+    "three_inst_ratio_change_20": -0.9149021538852296
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2002",
     "name": "中鋼",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.16,
+    "trust_ratio": -1.8543970808234782,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.532184401238533
+    "three_inst_ratio": 12.305602919176522,
+    "three_inst_ratio_change_20": -0.22658148206201112
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.8598742312105347,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.640125768789465,
-    "three_inst_ratio_change_20": 11.640125768789465
+    "three_inst_ratio_change_20": -0.6654771503870567
   },
   {
     "date": "2026-07-21",

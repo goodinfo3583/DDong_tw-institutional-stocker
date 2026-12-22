@@ -785,11 +785,11 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.13,
+    "trust_ratio": 0.406849054886828,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.950411688353237
+    "three_inst_ratio": 7.536849054886828,
+    "three_inst_ratio_change_20": -0.41356263346640976
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.22,
+    "trust_ratio": 0.3820601130034652,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.877494732371952
+    "three_inst_ratio": 7.602060113003465,
+    "three_inst_ratio_change_20": -0.2754346193684869
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.12582195936266508,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 7.13820745666596,
-    "three_inst_ratio_change_20": 7.13820745666596
+    "three_inst_ratio_change_20": -0.398641598220868
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.03130683139142354,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 6.933692328694719,
-    "three_inst_ratio_change_20": 6.933692328694719
+    "three_inst_ratio_change_20": -0.6683677843087459
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.4186530029586075
+    "foreign_ratio": 6.96,
+    "trust_ratio": -0.011061592265669152,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.941323905037626,
+    "three_inst_ratio_change_20": -0.47732909792098166
   },
   {
     "date": "2026-02-18",
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.339464507153396
+    "foreign_ratio": 6.96,
+    "trust_ratio": -0.011061592265669152,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.941323905037626,
+    "three_inst_ratio_change_20": -0.3981406021157703
   },
   {
     "date": "2026-02-19",
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.283598631098895
+    "foreign_ratio": 6.96,
+    "trust_ratio": -0.011061592265669152,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.941323905037626,
+    "three_inst_ratio_change_20": -0.3422747260612695
   },
   {
     "date": "2026-02-20",
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.251725917449894
+    "foreign_ratio": 6.96,
+    "trust_ratio": -0.011061592265669152,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.941323905037626,
+    "three_inst_ratio_change_20": -0.3104020124122684
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.19034010914546728,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 6.482045388157828,
-    "three_inst_ratio_change_20": 6.482045388157828
+    "three_inst_ratio_change_20": -0.4592785168797979
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.2281108395968391,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 6.394274657706456,
-    "three_inst_ratio_change_20": 6.394274657706456
+    "three_inst_ratio_change_20": -0.5470492473311701
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.2596620323018247,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 6.32272346500147,
-    "three_inst_ratio_change_20": 6.32272346500147
+    "three_inst_ratio_change_20": -0.6186004400361558
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.2604645327200973,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 6.261920964583198,
-    "three_inst_ratio_change_20": 6.261920964583198
+    "three_inst_ratio_change_20": -0.6794029404544277
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.791500233813582
+    "foreign_ratio": 6.57,
+    "trust_ratio": -0.3269461224672754,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.23543937483602,
+    "three_inst_ratio_change_20": -0.5560608589775615
   },
   {
     "date": "2026-04-06",
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.740946943653998
+    "foreign_ratio": 6.57,
+    "trust_ratio": -0.3269461224672754,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 6.23543937483602,
+    "three_inst_ratio_change_20": -0.5055075688179773
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 6.07,
+    "trust_ratio": -0.6006265827307801,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 5.461758914572515,
+    "three_inst_ratio_change_20": -0.7736804602635052
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.5913115039370296,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 5.421073993366265,
-    "three_inst_ratio_change_20": 5.421073993366265
+    "three_inst_ratio_change_20": -0.8143653814697558
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.6675774993245802,
     "dealer_ratio": -0.007614502696705103,
     "three_inst_ratio": 4.924807997978714,
-    "three_inst_ratio_change_20": 4.924807997978714
+    "three_inst_ratio_change_20": -0.5369509165938009
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2206",
     "name": "三陽工業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.229691140927746
+    "foreign_ratio": 5.6,
+    "trust_ratio": -0.4841186813313127,
+    "dealer_ratio": -0.007614502696705103,
+    "three_inst_ratio": 5.108266815971982,
+    "three_inst_ratio_change_20": -0.12142432495576383
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.2981168060716052,
     "dealer_ratio": -0.007712922533873771,
     "three_inst_ratio": 7.094170271394521,
-    "three_inst_ratio_change_20": 7.094170271394521
+    "three_inst_ratio_change_20": 1.9859034554225392
   },
   {
     "date": "2026-07-21",

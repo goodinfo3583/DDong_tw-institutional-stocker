@@ -785,11 +785,11 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.95,
+    "trust_ratio": 0.6374154746394534,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3
+    "three_inst_ratio": 1.5874154746394533,
+    "three_inst_ratio_change_20": -1.7125845253605465
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.85,
+    "trust_ratio": 0.6175244952890023,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.50657895950287
+    "three_inst_ratio": 2.4675244952890023,
+    "three_inst_ratio_change_20": -2.039054464213868
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8914775290702143,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.9114775290702144,
-    "three_inst_ratio_change_20": 3.9114775290702144
+    "three_inst_ratio_change_20": 2.324062054430761
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.9592876859467518,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.419287685946752,
-    "three_inst_ratio_change_20": 4.419287685946752
+    "three_inst_ratio_change_20": 1.9517631906577493
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.53,
+    "trust_ratio": 0.9547670088216492,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.5531128388134485
+    "three_inst_ratio": 2.4847670088216494,
+    "three_inst_ratio_change_20": -0.06834582999179917
   },
   {
     "date": "2026-02-18",
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.53,
+    "trust_ratio": 0.9547670088216492,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.8331128388134488
+    "three_inst_ratio": 2.4847670088216494,
+    "three_inst_ratio_change_20": -1.3483458299917994
   },
   {
     "date": "2026-02-19",
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.53,
+    "trust_ratio": 0.9547670088216492,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.012676756215253
+    "three_inst_ratio": 2.4847670088216494,
+    "three_inst_ratio_change_20": -1.5279097473936036
   },
   {
     "date": "2026-02-20",
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.53,
+    "trust_ratio": 0.9547670088216492,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.860432402767016
+    "three_inst_ratio": 2.4847670088216494,
+    "three_inst_ratio_change_20": -1.3756653939453667
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.8987106124703782,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.698710612470378,
-    "three_inst_ratio_change_20": 3.698710612470378
+    "three_inst_ratio_change_20": 1.2139436036487288
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.8941899353452758,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.664189935345275,
-    "three_inst_ratio_change_20": 5.664189935345275
+    "three_inst_ratio_change_20": 3.179422926523626
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.8923816644952348,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.032381664495235,
-    "three_inst_ratio_change_20": 4.032381664495235
+    "three_inst_ratio_change_20": 1.5476146556735855
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.8923816644952348,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.242381664495235,
-    "three_inst_ratio_change_20": 4.242381664495235
+    "three_inst_ratio_change_20": 1.7576146556735854
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.54,
+    "trust_ratio": 0.8851485810950707,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.5704098626708705
+    "three_inst_ratio": 4.425148581095071,
+    "three_inst_ratio_change_20": 0.8547387184242003
   },
   {
     "date": "2026-04-06",
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.54,
+    "trust_ratio": 0.8851485810950707,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.4804098626708706
+    "three_inst_ratio": 4.425148581095071,
+    "three_inst_ratio_change_20": 1.9447387184242002
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.18,
+    "trust_ratio": 0.5659887760628338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.745988776062834,
+    "three_inst_ratio_change_20": 7.320840194967763
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.5659887760628338,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.995988776062834,
-    "three_inst_ratio_change_20": 11.995988776062834
+    "three_inst_ratio_change_20": 7.570840194967763
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0018082708500410027,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.90819172914996,
-    "three_inst_ratio_change_20": 20.90819172914996
+    "three_inst_ratio_change_20": 9.162202953087125
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4916",
     "name": "事欣科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 16.39,
+    "trust_ratio": -0.0018082708500410027,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.4203045218525
+    "three_inst_ratio": 16.38819172914996,
+    "three_inst_ratio_change_20": -4.0321127927025415
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.032548875300738044,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.742548875300738,
-    "three_inst_ratio_change_20": 4.742548875300738
+    "three_inst_ratio_change_20": -11.645642853849221
   },
   {
     "date": "2026-07-21",

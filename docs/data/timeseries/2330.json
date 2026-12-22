@@ -785,11 +785,11 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.74,
+    "trust_ratio": 0.13577550836397415,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.89240930238239
+    "three_inst_ratio": 72.87577550836397,
+    "three_inst_ratio_change_20": -0.016633794018417802
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.76,
+    "trust_ratio": 0.13275768416654107,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.87547122775436
+    "three_inst_ratio": 72.89275768416654,
+    "three_inst_ratio_change_20": 0.01728645641217952
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.14979261648260875,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 72.44979261648261,
-    "three_inst_ratio_change_20": 72.44979261648261
+    "three_inst_ratio_change_20": -0.42598289188136107
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.16274738298549782,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 72.4427473829855,
-    "three_inst_ratio_change_20": 72.4427473829855
+    "three_inst_ratio_change_20": -0.45001030118103813
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.1,
+    "trust_ratio": 0.19246449361142012,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.57556270086714
+    "three_inst_ratio": 72.29246449361142,
+    "three_inst_ratio_change_20": -0.2830982072557191
   },
   {
     "date": "2026-02-18",
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.1,
+    "trust_ratio": 0.19030889939016593,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.61636563079334
+    "three_inst_ratio": 72.29030889939015,
+    "three_inst_ratio_change_20": -0.3260567314031846
   },
   {
     "date": "2026-02-19",
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.1,
+    "trust_ratio": 0.18815330516891174,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.58226406714057
+    "three_inst_ratio": 72.2881533051689,
+    "three_inst_ratio_change_20": -0.2941107619716661
   },
   {
     "date": "2026-02-20",
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 72.1,
+    "trust_ratio": 0.18599771094765757,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -72.56217913904196
+    "three_inst_ratio": 72.28599771094765,
+    "three_inst_ratio_change_20": -0.27618142809430424
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2531761608740908,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 71.4831761608741,
-    "three_inst_ratio_change_20": 71.4831761608741
+    "three_inst_ratio_change_20": -0.8092883327373244
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.25279194452091885,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 71.38279194452092,
-    "three_inst_ratio_change_20": 71.38279194452092
+    "three_inst_ratio_change_20": -0.9075169548692372
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.23725775309756622,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 71.33725775309756,
-    "three_inst_ratio_change_20": 71.33725775309756
+    "three_inst_ratio_change_20": -0.9508955520713442
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.24443362214376366,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 71.27443362214376,
-    "three_inst_ratio_change_20": 71.27443362214376
+    "three_inst_ratio_change_20": -1.011564088803894
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 70.74,
+    "trust_ratio": 0.25887664328876236,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -71.8060086635543
+    "three_inst_ratio": 70.99887664328875,
+    "three_inst_ratio_change_20": -0.8071320202655414
   },
   {
     "date": "2026-04-06",
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 70.74,
+    "trust_ratio": 0.25672104906750814,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -71.65627156332653
+    "three_inst_ratio": 70.9967210490675,
+    "three_inst_ratio_change_20": -0.6595505142590241
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 70.67,
+    "trust_ratio": 0.29943687486776793,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 70.96943687486777,
+    "three_inst_ratio_change_20": -0.0294397684209855
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.3025568449244618,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 71.00255684492447,
-    "three_inst_ratio_change_20": 71.00255684492447
+    "three_inst_ratio_change_20": 0.005835795856967252
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.4818203838568567,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 70.87182038385686,
-    "three_inst_ratio_change_20": 70.87182038385686
+    "three_inst_ratio_change_20": -0.09761649101091052
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 69.98,
+    "trust_ratio": 0.49579639141280346,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -70.83505573301335
+    "three_inst_ratio": 70.47579639141281,
+    "three_inst_ratio_change_20": -0.3592593416005343
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.5555119436742844,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 69.88551194367429,
-    "three_inst_ratio_change_20": 69.88551194367429
+    "three_inst_ratio_change_20": -0.5902844477385258
   },
   {
     "date": "2026-07-21",

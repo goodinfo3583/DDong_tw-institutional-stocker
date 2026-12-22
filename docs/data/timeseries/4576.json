@@ -785,11 +785,11 @@
     "code": "4576",
     "name": "大銀微系統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.3,
+    "trust_ratio": 0.21869445619903963,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.5786944561990397
+    "three_inst_ratio": 1.5186944561990396,
+    "three_inst_ratio_change_20": -0.06000000000000005
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4576",
     "name": "大銀微系統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.22,
+    "trust_ratio": 0.21869445619903963,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.3286944561990397
+    "three_inst_ratio": 1.4386944561990396,
+    "three_inst_ratio_change_20": 0.10999999999999988
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.21869445619903963,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2386944561990396,
-    "three_inst_ratio_change_20": 1.2386944561990396
+    "three_inst_ratio_change_20": -0.28
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.21869445619903963,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4686944561990396,
-    "three_inst_ratio_change_20": 1.4686944561990396
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "4576",
     "name": "大銀微系統",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.48,
+    "trust_ratio": 0.13355386638109287,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6735538663810927
+    "three_inst_ratio": 5.6135538663810935,
+    "three_inst_ratio_change_20": 2.940000000000001
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 1.1043235326386618,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.574323532638662,
-    "three_inst_ratio_change_20": 7.574323532638662
+    "three_inst_ratio_change_20": 1.9607696662575682
   },
   {
     "date": "2026-06-01",

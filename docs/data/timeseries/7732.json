@@ -675,11 +675,11 @@
     "code": "7732",
     "name": "金興精密",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.28,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.28
+    "three_inst_ratio": 0.28,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -730,11 +730,11 @@
     "code": "7732",
     "name": "金興精密",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.27,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.27
+    "three_inst_ratio": 0.27,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-02",
@@ -899,7 +899,7 @@
     "trust_ratio": 0.0015460729746444033,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.28154607297464446,
-    "three_inst_ratio_change_20": 0.28154607297464446
+    "three_inst_ratio_change_20": 0.0015460729746444302
   },
   {
     "date": "2026-01-30",
@@ -954,7 +954,7 @@
     "trust_ratio": 0.0015460729746444033,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.2915460729746444,
-    "three_inst_ratio_change_20": 0.2915460729746444
+    "three_inst_ratio_change_20": 0.021546072974644392
   },
   {
     "date": "2026-02-11",
@@ -1456,11 +1456,11 @@
     "code": "7732",
     "name": "金興精密",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.41,
+    "trust_ratio": 0.0015460729746444033,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.33154607297464445
+    "three_inst_ratio": 0.4115460729746444,
+    "three_inst_ratio_change_20": 0.07999999999999996
   },
   {
     "date": "2026-05-04",
@@ -1680,7 +1680,7 @@
     "trust_ratio": 0.0015460729746444033,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.2915460729746444,
-    "three_inst_ratio_change_20": 0.2915460729746444
+    "three_inst_ratio_change_20": -0.12
   },
   {
     "date": "2026-06-01",

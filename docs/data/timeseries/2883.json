@@ -785,11 +785,11 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.21,
+    "trust_ratio": 0.7804158107719491,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.423697776691174
+    "three_inst_ratio": 26.99041581077195,
+    "three_inst_ratio_change_20": 1.5667180340807754
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.12,
+    "trust_ratio": 0.8371407955472263,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -25.41865075646356
+    "three_inst_ratio": 26.95714079554723,
+    "three_inst_ratio_change_20": 1.538490039083669
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.6924210140040237,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.742421014004023,
-    "three_inst_ratio_change_20": 27.742421014004023
+    "three_inst_ratio_change_20": 0.7520052032320734
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.6976787638847555,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.157678763884757,
-    "three_inst_ratio_change_20": 28.157678763884757
+    "three_inst_ratio_change_20": 1.2005379683375281
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.67,
+    "trust_ratio": 0.7320861313634552,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.4197513463544
+    "three_inst_ratio": 29.402086131363458,
+    "three_inst_ratio_change_20": 1.9823347850090585
   },
   {
     "date": "2026-02-18",
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.67,
+    "trust_ratio": 0.7352496355690283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.506367062545266
+    "three_inst_ratio": 29.40524963556903,
+    "three_inst_ratio_change_20": 1.8988825730237657
   },
   {
     "date": "2026-02-19",
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.67,
+    "trust_ratio": 0.7384131397746014,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.701801760070527
+    "three_inst_ratio": 29.408413139774602,
+    "three_inst_ratio_change_20": 1.706611379704075
   },
   {
     "date": "2026-02-20",
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.67,
+    "trust_ratio": 0.7415766439801745,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -27.76322237964626
+    "three_inst_ratio": 29.411576643980176,
+    "three_inst_ratio_change_20": 1.6483542643339177
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.9420907983627993,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.342090798362797,
-    "three_inst_ratio_change_20": 30.342090798362797
+    "three_inst_ratio_change_20": 0.9400046669993394
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.9396342224713207,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.15963422247132,
-    "three_inst_ratio_change_20": 30.15963422247132
+    "three_inst_ratio_change_20": 0.7543845869022867
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.9532303273113912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.203230327311392,
-    "three_inst_ratio_change_20": 30.203230327311392
+    "three_inst_ratio_change_20": 0.7948171875367898
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.9585005544768667,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.238500554476868,
-    "three_inst_ratio_change_20": 30.238500554476868
+    "three_inst_ratio_change_20": 0.8269239104966921
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.07,
+    "trust_ratio": 0.9786902327221206,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.512773447836615
+    "three_inst_ratio": 30.04869023272212,
+    "three_inst_ratio_change_20": -0.4640832151144956
   },
   {
     "date": "2026-04-06",
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.07,
+    "trust_ratio": 0.9818537369276937,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.530808938776744
+    "three_inst_ratio": 30.051853736927693,
+    "three_inst_ratio_change_20": -0.4789552018490504
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 29.84,
+    "trust_ratio": 0.855743227951938,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 30.695743227951937,
+    "three_inst_ratio_change_20": 0.6470529952298172
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.7475725742975532,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.797572574297554,
-    "three_inst_ratio_change_20": 30.797572574297554
+    "three_inst_ratio_change_20": 0.7457188373698607
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.29016616104954307,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.690166161049543,
-    "three_inst_ratio_change_20": 30.690166161049543
+    "three_inst_ratio_change_20": -0.005577066902393568
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2883",
     "name": "凱基金",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.95,
+    "trust_ratio": 3.9759441606587753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.010080153370264
+    "three_inst_ratio": 28.925944160658773,
+    "three_inst_ratio_change_20": -2.0841359927114915
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.869590190412338,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.77959019041234,
-    "three_inst_ratio_change_20": 29.77959019041234
+    "three_inst_ratio_change_20": 0.8536460297535662
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.62,
+    "trust_ratio": 0.08459323562995338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.708086551073539
+    "three_inst_ratio": 5.704593235629954,
+    "three_inst_ratio_change_20": -0.003493315443584777
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.57,
+    "trust_ratio": 0.08437935917422369,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.6887994725926365
+    "three_inst_ratio": 5.654379359174224,
+    "three_inst_ratio_change_20": -0.034420113418412335
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08330997689557525,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.193309976895575,
-    "three_inst_ratio_change_20": 5.193309976895575
+    "three_inst_ratio_change_20": -0.5112832587343785
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.08259705537647628,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.172597055376476,
-    "three_inst_ratio_change_20": 5.172597055376476
+    "three_inst_ratio_change_20": -0.4817823037977478
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.304949696389502
+    "foreign_ratio": 5.58,
+    "trust_ratio": 0.07892550955311663,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 5.658604694869522,
+    "three_inst_ratio_change_20": 0.35365499848002013
   },
   {
     "date": "2026-02-18",
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.264308067022314
+    "foreign_ratio": 5.58,
+    "trust_ratio": 0.07892550955311663,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 5.658604694869522,
+    "three_inst_ratio_change_20": 0.39429662784720865
   },
   {
     "date": "2026-02-19",
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.264308067022314
+    "foreign_ratio": 5.58,
+    "trust_ratio": 0.07903244778098148,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 5.658711633097387,
+    "three_inst_ratio_change_20": 0.39440356607507354
   },
   {
     "date": "2026-02-20",
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.243987252338719
+    "foreign_ratio": 5.58,
+    "trust_ratio": 0.07903244778098148,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 5.658711633097387,
+    "three_inst_ratio_change_20": 0.4147243807586678
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.07250921588122598,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 6.022188401197631,
-    "three_inst_ratio_change_20": 6.022188401197631
+    "three_inst_ratio_change_20": 0.3635837063281091
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.07250921588122598,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 5.952188401197631,
-    "three_inst_ratio_change_20": 5.952188401197631
+    "three_inst_ratio_change_20": 0.2935837063281088
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.07370261085812169,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 5.923381796174526,
-    "three_inst_ratio_change_20": 5.923381796174526
+    "three_inst_ratio_change_20": 0.2646701630771391
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.07352438047834693,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 5.903203565794752,
-    "three_inst_ratio_change_20": 5.903203565794752
+    "three_inst_ratio_change_20": 0.2444919326973647
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.040921689806593
+    "foreign_ratio": 6.24,
+    "trust_ratio": 0.07356002655430188,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 6.313239211870707,
+    "three_inst_ratio_change_20": 0.27231752206411386
   },
   {
     "date": "2026-04-06",
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.050921689806593
+    "foreign_ratio": 6.24,
+    "trust_ratio": 0.07356002655430188,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 6.313239211870707,
+    "three_inst_ratio_change_20": 0.2623175220641141
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 6.74,
+    "trust_ratio": 0.08375480427741704,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 6.8234339895938225,
+    "three_inst_ratio_change_20": 0.5101947777231155
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.09095531162031656,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 6.820634496936722,
-    "three_inst_ratio_change_20": 6.820634496936722
+    "three_inst_ratio_change_20": 0.5073952850660151
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.07356002655430188,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 6.843239211870706,
-    "three_inst_ratio_change_20": 6.843239211870706
+    "three_inst_ratio_change_20": 0.01980522227688386
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2897",
     "name": "王道銀行",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.013239211870707
+    "foreign_ratio": 8.19,
+    "trust_ratio": 0.01823731667222245,
+    "dealer_ratio": -0.0003208146835945328,
+    "three_inst_ratio": 8.207916501988628,
+    "three_inst_ratio_change_20": 1.1946772901179203
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.10753073693936742,
     "dealer_ratio": -0.0003208146835945328,
     "three_inst_ratio": 8.127209922255773,
-    "three_inst_ratio_change_20": 8.127209922255773
+    "three_inst_ratio_change_20": -0.08070657973285478
   },
   {
     "date": "2026-07-21",

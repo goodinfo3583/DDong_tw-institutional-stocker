@@ -785,11 +785,11 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.73,
+    "trust_ratio": 0.04785174704167194,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.39
+    "three_inst_ratio": 4.777851747041672,
+    "three_inst_ratio_change_20": 0.38785174704167247
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.83,
+    "trust_ratio": 0.04785174704167194,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.508601382765562
+    "three_inst_ratio": 4.877851747041672,
+    "three_inst_ratio_change_20": 0.3692503642761098
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08658292610934373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.336582926109344,
-    "three_inst_ratio_change_20": 5.336582926109344
+    "three_inst_ratio_change_20": 0.5587311790676717
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.08658292610934373,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.216582926109344,
-    "three_inst_ratio_change_20": 5.216582926109344
+    "three_inst_ratio_change_20": 0.3387311790676719
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.4,
+    "trust_ratio": 0.08071077960553544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.2730991971089045
+    "three_inst_ratio": 5.480710779605536,
+    "three_inst_ratio_change_20": 0.20761158249663136
   },
   {
     "date": "2026-02-18",
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.4,
+    "trust_ratio": 0.08071077960553544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.243099197108905
+    "three_inst_ratio": 5.480710779605536,
+    "three_inst_ratio_change_20": 0.23761158249663072
   },
   {
     "date": "2026-02-19",
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.4,
+    "trust_ratio": 0.08071077960553544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.376582926109344
+    "three_inst_ratio": 5.480710779605536,
+    "three_inst_ratio_change_20": 0.10412785349619202
   },
   {
     "date": "2026-02-20",
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.4,
+    "trust_ratio": 0.08071077960553544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.276582926109344
+    "three_inst_ratio": 5.480710779605536,
+    "three_inst_ratio_change_20": 0.20412785349619167
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.08820713684443965,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.2982071368444394,
-    "three_inst_ratio_change_20": 6.2982071368444394
+    "three_inst_ratio_change_20": 0.8174963572389036
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.08820713684443965,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.31820713684444,
-    "three_inst_ratio_change_20": 6.31820713684444
+    "three_inst_ratio_change_20": 0.837496357238904
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.08808219755712458,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.398082197557124,
-    "three_inst_ratio_change_20": 6.398082197557124
+    "three_inst_ratio_change_20": 0.9173714179515882
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.08808219755712458,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.608082197557124,
-    "three_inst_ratio_change_20": 6.608082197557124
+    "three_inst_ratio_change_20": 1.1273714179515881
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.19,
+    "trust_ratio": 0.08520859394887796,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.628581954706385
+    "three_inst_ratio": 7.275208593948879,
+    "three_inst_ratio_change_20": 1.646626639242494
   },
   {
     "date": "2026-04-06",
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.19,
+    "trust_ratio": 0.08520859394887796,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.568581954706385
+    "three_inst_ratio": 7.275208593948879,
+    "three_inst_ratio_change_20": 1.7066266392424936
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.08,
+    "trust_ratio": 0.09620325123260415,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.176203251232605,
+    "three_inst_ratio_change_20": -0.09900534271627404
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.1060734549304947,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.1860734549304945,
-    "three_inst_ratio_change_20": 7.1860734549304945
+    "three_inst_ratio_change_20": -0.0891351390183841
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.11032139069920711,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.760321390699207,
-    "three_inst_ratio_change_20": 8.760321390699207
+    "three_inst_ratio_change_20": 1.5841181394666028
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2851",
     "name": "中再保",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.06,
+    "trust_ratio": 0.04947595777676785,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.330321390699208
+    "three_inst_ratio": 9.109475957776768,
+    "three_inst_ratio_change_20": 0.7791545670775601
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.209648124114688,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.079648124114687,
-    "three_inst_ratio_change_20": 9.079648124114687
+    "three_inst_ratio_change_20": -0.02982783366208075
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 8.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.73
+    "three_inst_ratio": 8.85,
+    "three_inst_ratio_change_20": -0.8800000000000008
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.9,
+    "trust_ratio": -0.0402181411501293,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.24
+    "three_inst_ratio": 8.859781858849871,
+    "three_inst_ratio_change_20": -0.3802181411501291
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.0402181411501293,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.48978185884987,
-    "three_inst_ratio_change_20": 8.48978185884987
+    "three_inst_ratio_change_20": -0.3602181411501295
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.0402181411501293,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.439781858849871,
-    "three_inst_ratio_change_20": 9.439781858849871
+    "three_inst_ratio_change_20": 0.5800000000000001
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": -0.0804362823002586,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.82978185884987
+    "three_inst_ratio": 10.269563717699741,
+    "three_inst_ratio_change_20": 1.4397818588498712
   },
   {
     "date": "2026-02-18",
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": -0.12065442345038789,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.369781858849871
+    "three_inst_ratio": 10.229345576549612,
+    "three_inst_ratio_change_20": 1.859563717699741
   },
   {
     "date": "2026-02-19",
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": -0.1608725646005172,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.699781858849871
+    "three_inst_ratio": 10.189127435399483,
+    "three_inst_ratio_change_20": 1.4893455765496117
   },
   {
     "date": "2026-02-20",
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.35,
+    "trust_ratio": -0.2010907057506465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.679781858849871
+    "three_inst_ratio": 10.148909294249354,
+    "three_inst_ratio_change_20": 1.469127435399482
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.2010907057506465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.978909294249354,
-    "three_inst_ratio_change_20": 13.978909294249354
+    "three_inst_ratio_change_20": 3.7093455765496124
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.2010907057506465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.228909294249354,
-    "three_inst_ratio_change_20": 13.228909294249354
+    "three_inst_ratio_change_20": 2.9995637176997416
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.2010907057506465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.318909294249353,
-    "three_inst_ratio_change_20": 14.318909294249353
+    "three_inst_ratio_change_20": 4.129781858849871
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.2010907057506465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.358909294249354,
-    "three_inst_ratio_change_20": 14.358909294249354
+    "three_inst_ratio_change_20": 4.210000000000001
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.68,
+    "trust_ratio": -0.24130884690077578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.048909294249354
+    "three_inst_ratio": 13.438691153099224,
+    "three_inst_ratio_change_20": 4.3897818588498705
   },
   {
     "date": "2026-04-06",
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.68,
+    "trust_ratio": -0.2815269880509051,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.108909294249354
+    "three_inst_ratio": 13.398473011949095,
+    "three_inst_ratio_change_20": 4.289563717699741
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.82,
+    "trust_ratio": -0.10822336164034792,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 12.711776638359652,
+    "three_inst_ratio_change_20": -0.7269145147395726
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.1133420341503644,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.606657965849637,
-    "three_inst_ratio_change_20": 12.606657965849637
+    "three_inst_ratio_change_20": -0.7918150460994582
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.12723557382040904,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.81276442617959,
-    "three_inst_ratio_change_20": 13.81276442617959
+    "three_inst_ratio_change_20": 1.100987787819939
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3645",
     "name": "達邁",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.5,
+    "trust_ratio": -0.2127905286306841,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -14.98276442617959
+    "three_inst_ratio": 13.287209471369316,
+    "three_inst_ratio_change_20": -1.6955549548102749
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.2807957491209027,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.729204250879096,
-    "three_inst_ratio_change_20": 13.729204250879096
+    "three_inst_ratio_change_20": 0.4419947795097805
   },
   {
     "date": "2026-07-21",

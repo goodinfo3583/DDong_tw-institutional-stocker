@@ -785,11 +785,11 @@
     "code": "2440",
     "name": "太空梭",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.34,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.45
+    "three_inst_ratio": 0.34,
+    "three_inst_ratio_change_20": -0.10999999999999999
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2440",
     "name": "太空梭",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.38,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.45
+    "three_inst_ratio": 0.38,
+    "three_inst_ratio_change_20": -0.07
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.61,
-    "three_inst_ratio_change_20": 0.61
+    "three_inst_ratio_change_20": 0.26999999999999996
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.66,
-    "three_inst_ratio_change_20": 0.66
+    "three_inst_ratio_change_20": 0.28
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "2440",
     "name": "太空梭",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.51,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.76
+    "three_inst_ratio": 1.51,
+    "three_inst_ratio_change_20": 0.75
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.4,
-    "three_inst_ratio_change_20": 2.4
+    "three_inst_ratio_change_20": 0.8899999999999999
   },
   {
     "date": "2026-06-01",

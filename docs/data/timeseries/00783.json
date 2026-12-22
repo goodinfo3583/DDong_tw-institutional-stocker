@@ -785,11 +785,11 @@
     "code": "00783",
     "name": "富邦中証500",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.71
+    "three_inst_ratio": 3.01,
+    "three_inst_ratio_change_20": 0.2999999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00783",
     "name": "富邦中証500",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.03,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.73
+    "three_inst_ratio": 3.03,
+    "three_inst_ratio_change_20": 0.2999999999999998
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.28,
-    "three_inst_ratio_change_20": 3.28
+    "three_inst_ratio_change_20": 0.27
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.23,
-    "three_inst_ratio_change_20": 3.23
+    "three_inst_ratio_change_20": 0.20000000000000018
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00783",
     "name": "富邦中証500",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 8.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.51
+    "three_inst_ratio": 8.26,
+    "three_inst_ratio_change_20": -5.25
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.81,
-    "three_inst_ratio_change_20": 4.81
+    "three_inst_ratio_change_20": -3.45
   },
   {
     "date": "2026-06-01",

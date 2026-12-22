@@ -785,11 +785,11 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.1,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.44
+    "three_inst_ratio": 2.1,
+    "three_inst_ratio_change_20": -1.3399999999999999
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.58,
+    "trust_ratio": -0.001045308914917081,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.83
+    "three_inst_ratio": 3.578954691085083,
+    "three_inst_ratio_change_20": -0.25104530891491716
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.2273546889944651,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.237354688994465,
-    "three_inst_ratio_change_20": 5.237354688994465
+    "three_inst_ratio_change_20": 3.137354688994465
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.2790974802828606,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.87909748028286,
-    "three_inst_ratio_change_20": 4.87909748028286
+    "three_inst_ratio_change_20": 1.3001427891977775
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.06,
+    "trust_ratio": 0.2754388990806508,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.3889546910850825
+    "three_inst_ratio": 3.3354388990806507,
+    "three_inst_ratio_change_20": -1.0535157920044318
   },
   {
     "date": "2026-02-18",
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.06,
+    "trust_ratio": 0.2754388990806508,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.3089546910850824
+    "three_inst_ratio": 3.3354388990806507,
+    "three_inst_ratio_change_20": -0.9735157920044317
   },
   {
     "date": "2026-02-19",
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.06,
+    "trust_ratio": 0.2754388990806508,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.978954691085083
+    "three_inst_ratio": 3.3354388990806507,
+    "three_inst_ratio_change_20": -2.6435157920044325
   },
   {
     "date": "2026-02-20",
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.06,
+    "trust_ratio": 0.2754388990806508,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.119165216300547
+    "three_inst_ratio": 3.3354388990806507,
+    "three_inst_ratio_change_20": -0.7837263172198963
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.24669290392043108,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.826692903920431,
-    "three_inst_ratio_change_20": 4.826692903920431
+    "three_inst_ratio_change_20": 1.4912540048397807
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.24303432271822129,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.323034322718222,
-    "three_inst_ratio_change_20": 4.323034322718222
+    "three_inst_ratio_change_20": 0.987595423637571
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.2419890138033042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.521989013803305,
-    "three_inst_ratio_change_20": 4.521989013803305
+    "three_inst_ratio_change_20": 1.186550114722654
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.2419890138033042,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.641989013803305,
-    "three_inst_ratio_change_20": 4.641989013803305
+    "three_inst_ratio_change_20": 1.3065501147226541
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.23571716031380174,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.3687835217502653
+    "three_inst_ratio": 2.6557171603138015,
+    "three_inst_ratio_change_20": -0.7130663614364638
   },
   {
     "date": "2026-04-06",
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.23571716031380174,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.898783521750265
+    "three_inst_ratio": 2.6557171603138015,
+    "three_inst_ratio_change_20": -1.2430663614364637
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.91,
+    "trust_ratio": 0.14163935797126445,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.0516393579712644,
+    "three_inst_ratio_change_20": 0.39592219765746295
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.13745812231159615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.817458122311596,
-    "three_inst_ratio_change_20": 4.817458122311596
+    "three_inst_ratio_change_20": 2.1617409619977943
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.12595972424750823,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9959597242475082,
-    "three_inst_ratio_change_20": 1.9959597242475082
+    "three_inst_ratio_change_20": -1.0556796337237562
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1528",
     "name": "恩德",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.95,
+    "trust_ratio": 0.12177848858783992,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.915959724247508
+    "three_inst_ratio": 2.07177848858784,
+    "three_inst_ratio_change_20": -1.844181235659668
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.0658544616397761,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.945854461639776,
-    "three_inst_ratio_change_20": 1.945854461639776
+    "three_inst_ratio_change_20": -0.12592402694806415
   },
   {
     "date": "2026-07-21",

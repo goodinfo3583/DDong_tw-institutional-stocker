@@ -565,11 +565,11 @@
     "code": "00983D",
     "name": "主動富邦複合收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 4.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.49
+    "three_inst_ratio": 4.0,
+    "three_inst_ratio_change_20": -1.4900000000000002
   },
   {
     "date": "2025-12-26",
@@ -620,11 +620,11 @@
     "code": "00983D",
     "name": "主動富邦複合收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.75,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.49
+    "three_inst_ratio": 2.75,
+    "three_inst_ratio_change_20": -2.74
   },
   {
     "date": "2026-01-02",
@@ -789,7 +789,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.52,
-    "three_inst_ratio_change_20": 3.52
+    "three_inst_ratio_change_20": -0.48
   },
   {
     "date": "2026-01-23",
@@ -844,7 +844,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.46,
-    "three_inst_ratio_change_20": 2.46
+    "three_inst_ratio_change_20": -0.29000000000000004
   },
   {
     "date": "2026-01-30",
@@ -1456,11 +1456,11 @@
     "code": "00983D",
     "name": "主動富邦複合收益",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.91,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.34
+    "three_inst_ratio": 2.91,
+    "three_inst_ratio_change_20": -0.4299999999999997
   },
   {
     "date": "2026-05-04",
@@ -1680,7 +1680,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.86,
-    "three_inst_ratio_change_20": 1.86
+    "three_inst_ratio_change_20": -1.05
   },
   {
     "date": "2026-06-01",

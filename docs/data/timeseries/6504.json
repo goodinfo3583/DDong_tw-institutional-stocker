@@ -785,11 +785,11 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.32,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4
+    "three_inst_ratio": 1.32,
+    "three_inst_ratio_change_20": -0.07999999999999985
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.31,
+    "trust_ratio": -0.008264462809917356,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.39
+    "three_inst_ratio": 1.3017355371900827,
+    "three_inst_ratio_change_20": -0.08826446280991718
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.008264462809917356,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2317355371900827,
-    "three_inst_ratio_change_20": 1.2317355371900827
+    "three_inst_ratio_change_20": -0.0882644628099174
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.008264462809917356,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.0417355371900827,
-    "three_inst_ratio_change_20": 1.0417355371900827
+    "three_inst_ratio_change_20": -0.26
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": -0.01652892561983471,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.3117355371900827
+    "three_inst_ratio": 1.0034710743801654,
+    "three_inst_ratio_change_20": -0.3082644628099174
   },
   {
     "date": "2026-02-18",
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": -0.024793388429752067,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2917355371900827
+    "three_inst_ratio": 0.9952066115702479,
+    "three_inst_ratio_change_20": -0.2965289256198348
   },
   {
     "date": "2026-02-19",
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": -0.03305785123966942,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2917355371900827
+    "three_inst_ratio": 0.9869421487603306,
+    "three_inst_ratio_change_20": -0.3047933884297521
   },
   {
     "date": "2026-02-20",
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.02,
+    "trust_ratio": -0.04132231404958678,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.2717355371900827
+    "three_inst_ratio": 0.9786776859504133,
+    "three_inst_ratio_change_20": -0.29305785123966943
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.04132231404958678,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9386776859504132,
-    "three_inst_ratio_change_20": 0.9386776859504132
+    "three_inst_ratio_change_20": -0.06479338842975213
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.04132231404958678,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9386776859504132,
-    "three_inst_ratio_change_20": 0.9386776859504132
+    "three_inst_ratio_change_20": -0.05652892561983469
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.04132231404958678,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9286776859504132,
-    "three_inst_ratio_change_20": 0.9286776859504132
+    "three_inst_ratio_change_20": -0.05826446280991737
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.04132231404958678,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9086776859504132,
-    "three_inst_ratio_change_20": 0.9086776859504132
+    "three_inst_ratio_change_20": -0.07000000000000006
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.97,
+    "trust_ratio": -0.049586776859504134,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9686776859504133
+    "three_inst_ratio": 0.9204132231404958,
+    "three_inst_ratio_change_20": -0.048264462809917474
   },
   {
     "date": "2026-04-06",
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.97,
+    "trust_ratio": -0.05785123966942149,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9586776859504132
+    "three_inst_ratio": 0.9121487603305785,
+    "three_inst_ratio_change_20": -0.04652892561983479
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.03,
+    "trust_ratio": -0.05785123966942149,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 0.9721487603305785,
+    "three_inst_ratio_change_20": 0.051735537190082725
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.05785123966942149,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.9721487603305785,
-    "three_inst_ratio_change_20": 0.9721487603305785
+    "three_inst_ratio_change_20": 0.06000000000000005
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.05785123966942149,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.8721487603305785,
-    "three_inst_ratio_change_20": 0.8721487603305785
+    "three_inst_ratio_change_20": -0.09999999999999998
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6504",
     "name": "南六",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.9221487603305785
+    "foreign_ratio": 0.85,
+    "trust_ratio": -0.06611570247933884,
+    "dealer_ratio": -0.008264462809917356,
+    "three_inst_ratio": 0.7756198347107438,
+    "three_inst_ratio_change_20": -0.14652892561983466
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.06611570247933884,
     "dealer_ratio": -0.008264462809917356,
     "three_inst_ratio": 0.8656198347107438,
-    "three_inst_ratio_change_20": 0.8656198347107438
+    "three_inst_ratio_change_20": 0.08999999999999997
   },
   {
     "date": "2026-07-21",

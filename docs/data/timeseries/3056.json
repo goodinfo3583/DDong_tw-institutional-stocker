@@ -785,11 +785,11 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.82,
+    "trust_ratio": 0.0842775451339497,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.7942775451339497
+    "three_inst_ratio": 3.9042775451339495,
+    "three_inst_ratio_change_20": 0.10999999999999988
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.78,
+    "trust_ratio": 0.08386135972588081,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.6142775451339495
+    "three_inst_ratio": 3.8638613597258806,
+    "three_inst_ratio_change_20": 0.24958381459193113
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.08198852538957081,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.781988525389571,
-    "three_inst_ratio_change_20": 3.781988525389571
+    "three_inst_ratio_change_20": -0.12228901974437845
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.08198852538957081,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.771988525389571,
-    "three_inst_ratio_change_20": 3.771988525389571
+    "three_inst_ratio_change_20": -0.09187283433630977
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.08178043268553638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.8236532670218466
+    "three_inst_ratio": 4.111780432685537,
+    "three_inst_ratio_change_20": 0.2881271656636901
   },
   {
     "date": "2026-02-18",
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.08178043268553638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.6632370816137776
+    "three_inst_ratio": 4.111780432685537,
+    "three_inst_ratio_change_20": 0.44854335107175913
   },
   {
     "date": "2026-02-19",
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.08178043268553638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.721988525389571
+    "three_inst_ratio": 4.111780432685537,
+    "three_inst_ratio_change_20": 0.3897919072959657
   },
   {
     "date": "2026-02-20",
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.03,
+    "trust_ratio": 0.08178043268553638,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.781988525389571
+    "three_inst_ratio": 4.111780432685537,
+    "three_inst_ratio_change_20": 0.32979190729596564
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.08053187646132971,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.83053187646133,
-    "three_inst_ratio_change_20": 4.83053187646133
+    "three_inst_ratio_change_20": 0.7187514437757931
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.08032378375729526,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.7003237837572955,
-    "three_inst_ratio_change_20": 4.7003237837572955
+    "three_inst_ratio_change_20": 0.5885433510717588
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.08032378375729526,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.590323783757295,
-    "three_inst_ratio_change_20": 4.590323783757295
+    "three_inst_ratio_change_20": 0.4785433510717585
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.08032378375729526,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.400323783757296,
-    "three_inst_ratio_change_20": 4.400323783757296
+    "three_inst_ratio_change_20": 0.288543351071759
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.08032378375729526,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.141364247277467
+    "three_inst_ratio": 4.6203237837572955,
+    "three_inst_ratio_change_20": 0.47895953647982825
   },
   {
     "date": "2026-04-06",
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.54,
+    "trust_ratio": 0.08032378375729526,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.1713642472774675
+    "three_inst_ratio": 4.6203237837572955,
+    "three_inst_ratio_change_20": 0.448959536479828
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.11,
+    "trust_ratio": 0.04844398149921849,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.158443981499219,
+    "three_inst_ratio_change_20": -0.46187980225807657
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.04844398149921849,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.038443981499219,
-    "three_inst_ratio_change_20": 4.038443981499219
+    "three_inst_ratio_change_20": -0.5818798022580767
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.04844398149921849,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.7984439814992186,
-    "three_inst_ratio_change_20": 3.7984439814992186
+    "three_inst_ratio_change_20": -0.3600000000000003
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3056",
     "name": "富華新",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.77,
+    "trust_ratio": 0.04844398149921849,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.7384439814992185
+    "three_inst_ratio": 3.8184439814992186,
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.04844398149921849,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.4084439814992185,
-    "three_inst_ratio_change_20": 3.4084439814992185
+    "three_inst_ratio_change_20": -0.41000000000000014
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.41,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.38000170064726
+    "three_inst_ratio": 21.41000170064726,
+    "three_inst_ratio_change_20": 0.030000000000001137
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.32,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.40000170064726
+    "three_inst_ratio": 21.32000170064726,
+    "three_inst_ratio_change_20": -0.0799999999999983
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.41000170064726,
-    "three_inst_ratio_change_20": 21.41000170064726
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.37000170064726,
-    "three_inst_ratio_change_20": 21.37000170064726
+    "three_inst_ratio_change_20": 0.05000000000000071
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.35,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.38000170064726
+    "three_inst_ratio": 21.35000170064726,
+    "three_inst_ratio_change_20": -0.029999999999997584
   },
   {
     "date": "2026-02-18",
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.35,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.37000170064726
+    "three_inst_ratio": 21.35000170064726,
+    "three_inst_ratio_change_20": -0.019999999999999574
   },
   {
     "date": "2026-02-19",
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.35,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.38000170064726
+    "three_inst_ratio": 21.35000170064726,
+    "three_inst_ratio_change_20": -0.029999999999997584
   },
   {
     "date": "2026-02-20",
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.35,
+    "trust_ratio": 1.7006472590583094e-06,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.38000170064726
+    "three_inst_ratio": 21.35000170064726,
+    "three_inst_ratio_change_20": -0.029999999999997584
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.012149181069104125,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.052149181069105,
-    "three_inst_ratio_change_20": 21.052149181069105
+    "three_inst_ratio_change_20": -0.29785251957815717
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.012270655873322578,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.062270655873323,
-    "three_inst_ratio_change_20": 21.062270655873323
+    "three_inst_ratio_change_20": -0.2877310447739383
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.012175176677206873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.11217517667721,
-    "three_inst_ratio_change_20": 21.11217517667721
+    "three_inst_ratio_change_20": -0.23782652397005322
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.012175176677206873,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 21.18217517667721,
-    "three_inst_ratio_change_20": 21.18217517667721
+    "three_inst_ratio_change_20": -0.16782652397005293
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.2,
+    "trust_ratio": 0.012296651481425325,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.04000170064726
+    "three_inst_ratio": 21.212296651481424,
+    "three_inst_ratio_change_20": 0.17229495083416424
   },
   {
     "date": "2026-04-06",
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.2,
+    "trust_ratio": 0.012296651481425325,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -21.05000170064726
+    "three_inst_ratio": 21.212296651481424,
+    "three_inst_ratio_change_20": 0.16229495083416268
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.62,
+    "trust_ratio": 0.012418126285643774,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 20.632418126285646,
+    "three_inst_ratio_change_20": -0.5798785251957774
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.012418126285643774,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.562418126285646,
-    "three_inst_ratio_change_20": 20.562418126285646
+    "three_inst_ratio_change_20": -0.6498785251957777
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.012053701872988423,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.16205370187299,
-    "three_inst_ratio_change_20": 20.16205370187299
+    "three_inst_ratio_change_20": -0.4703644244126579
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3703",
     "name": "欣陸",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.45,
+    "trust_ratio": 0.01156780265611462,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -20.142175176677206
+    "three_inst_ratio": 20.461567802656113,
+    "three_inst_ratio_change_20": 0.3193926259789066
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.05882150149709193,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.398821501497093,
-    "three_inst_ratio_change_20": 20.398821501497093
+    "three_inst_ratio_change_20": -0.06274630115902013
   },
   {
     "date": "2026-07-21",

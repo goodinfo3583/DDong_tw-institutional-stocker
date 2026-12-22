@@ -785,11 +785,11 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.46,
+    "trust_ratio": 0.08393508735951365,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6539350873595138
+    "three_inst_ratio": 1.5439350873595137,
+    "three_inst_ratio_change_20": -0.1100000000000001
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.6,
+    "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6439350873595138
+    "three_inst_ratio": 1.6826823248616105,
+    "three_inst_ratio_change_20": 0.03874723750209674
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.3044212869904749,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.344421286990475,
-    "three_inst_ratio_change_20": 3.344421286990475
+    "three_inst_ratio_change_20": 1.8004861996309613
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.3545317869066024,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.2445317869066024,
-    "three_inst_ratio_change_20": 2.2445317869066024
+    "three_inst_ratio_change_20": 0.5618494620449919
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": 0.3507734994128929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0026823248616106
+    "three_inst_ratio": 1.4807734994128927,
+    "three_inst_ratio_change_20": -0.5219088254487179
   },
   {
     "date": "2026-02-18",
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": 0.3507734994128929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9126823248616105
+    "three_inst_ratio": 1.4807734994128927,
+    "three_inst_ratio_change_20": -0.4319088254487178
   },
   {
     "date": "2026-02-19",
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": 0.3507734994128929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.02156216226306
+    "three_inst_ratio": 1.4807734994128927,
+    "three_inst_ratio_change_20": -0.5407886628501675
   },
   {
     "date": "2026-02-20",
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.13,
+    "trust_ratio": 0.3507734994128929,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.169189237166607
+    "three_inst_ratio": 1.4807734994128927,
+    "three_inst_ratio_change_20": -0.6884157377537143
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3232127244590227,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3532127244590226,
-    "three_inst_ratio_change_20": 1.3532127244590226
+    "three_inst_ratio_change_20": -0.12756077495387008
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.31945443696531317,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2894544369653131,
-    "three_inst_ratio_change_20": 1.2894544369653131
+    "three_inst_ratio_change_20": -0.19131906244757957
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.31820167446740993,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.33820167446741,
-    "three_inst_ratio_change_20": 1.33820167446741
+    "three_inst_ratio_change_20": -0.14257182494548282
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.31820167446740993,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.2982016744674099,
-    "three_inst_ratio_change_20": 1.2982016744674099
+    "three_inst_ratio_change_20": -0.18257182494548285
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.01,
+    "trust_ratio": 0.3131906244757972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.3957182494548293
+    "three_inst_ratio": 1.3231906244757972,
+    "three_inst_ratio_change_20": -0.07252762497903209
   },
   {
     "date": "2026-04-06",
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.01,
+    "trust_ratio": 0.3131906244757972,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4157182494548293
+    "three_inst_ratio": 1.3231906244757972,
+    "three_inst_ratio_change_20": -0.09252762497903211
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.99,
+    "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.0726823248616104,
+    "three_inst_ratio_change_20": -0.25050829961418675
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.1726823248616105,
-    "three_inst_ratio_change_20": 1.1726823248616105
+    "three_inst_ratio_change_20": -0.15050829961418666
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.7226823248616104,
-    "three_inst_ratio_change_20": 0.7226823248616104
+    "three_inst_ratio_change_20": -0.35
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3257",
     "name": "虹冠電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.43,
+    "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.7626823248616105
+    "three_inst_ratio": 1.5126823248616104,
+    "three_inst_ratio_change_20": 0.7499999999999999
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.08268232486161045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4726823248616103,
-    "three_inst_ratio_change_20": 1.4726823248616103
+    "three_inst_ratio_change_20": -0.040000000000000036
   },
   {
     "date": "2026-07-21",

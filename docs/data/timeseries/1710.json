@@ -785,11 +785,11 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 5.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.64
+    "three_inst_ratio": 5.64,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.62,
+    "trust_ratio": -0.0667266544935797,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.09
+    "three_inst_ratio": 5.553273345506421,
+    "three_inst_ratio_change_20": -0.5367266544935791
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.0667266544935797,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.583273345506421,
-    "three_inst_ratio_change_20": 5.583273345506421
+    "three_inst_ratio_change_20": -0.05672665449357872
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.0667266544935797,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.333273345506421,
-    "three_inst_ratio_change_20": 5.333273345506421
+    "three_inst_ratio_change_20": -0.21999999999999975
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.11,
+    "trust_ratio": -0.1334533089871594,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.73327334550642
+    "three_inst_ratio": 4.976546691012841,
+    "three_inst_ratio_change_20": -0.7567266544935798
   },
   {
     "date": "2026-02-18",
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.11,
+    "trust_ratio": -0.2001799634807391,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.683273345506421
+    "three_inst_ratio": 4.909820036519261,
+    "three_inst_ratio_change_20": -0.7734533089871594
   },
   {
     "date": "2026-02-19",
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.11,
+    "trust_ratio": -0.2669066179743188,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.73327334550642
+    "three_inst_ratio": 4.843093382025682,
+    "three_inst_ratio_change_20": -0.8901799634807386
   },
   {
     "date": "2026-02-20",
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.11,
+    "trust_ratio": -0.3336332724678985,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.673273345506421
+    "three_inst_ratio": 4.776366727532102,
+    "three_inst_ratio_change_20": -0.8969066179743193
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.3336332724678985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.576366727532101,
-    "three_inst_ratio_change_20": 4.576366727532101
+    "three_inst_ratio_change_20": -0.40017996348073925
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.3336332724678985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.806366727532101,
-    "three_inst_ratio_change_20": 4.806366727532101
+    "three_inst_ratio_change_20": -0.10345330898716032
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.3336332724678985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.506366727532101,
-    "three_inst_ratio_change_20": 4.506366727532101
+    "three_inst_ratio_change_20": -0.33672665449358075
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.3336332724678985,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.226366727532101,
-    "three_inst_ratio_change_20": 4.226366727532101
+    "three_inst_ratio_change_20": -0.5500000000000007
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.12,
+    "trust_ratio": -0.4003599269614782,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.056366727532101
+    "three_inst_ratio": 3.719640073038522,
+    "three_inst_ratio_change_20": -1.336726654493579
   },
   {
     "date": "2026-04-06",
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.12,
+    "trust_ratio": -0.4670865814550579,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.976366727532101
+    "three_inst_ratio": 3.652913418544942,
+    "three_inst_ratio_change_20": -1.3234533089871587
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.49,
+    "trust_ratio": -0.4670865814550579,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.022913418544943,
+    "three_inst_ratio_change_20": 0.3032733455064207
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.4670865814550579,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.042913418544942,
-    "three_inst_ratio_change_20": 4.042913418544942
+    "three_inst_ratio_change_20": 0.3900000000000001
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.4670865814550579,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.992913418544942,
-    "three_inst_ratio_change_20": 3.992913418544942
+    "three_inst_ratio_change_20": -0.030000000000000693
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1710",
     "name": "東聯",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.27,
+    "trust_ratio": -0.6005398904422173,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.6429134185449423
+    "three_inst_ratio": 4.669460109557782,
+    "three_inst_ratio_change_20": 1.02654669101284
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.6005398904422173,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.309460109557783,
-    "three_inst_ratio_change_20": 5.309460109557783
+    "three_inst_ratio_change_20": 0.6400000000000006
   },
   {
     "date": "2026-07-21",

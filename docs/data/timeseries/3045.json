@@ -785,11 +785,11 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.12,
+    "trust_ratio": 3.5203787875662766,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.358415014989664
+    "three_inst_ratio": 15.640378787566275,
+    "three_inst_ratio_change_20": -0.7180362274233882
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.77,
+    "trust_ratio": 3.7529342843196583,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.07383978911388
+    "three_inst_ratio": 15.522934284319657,
+    "three_inst_ratio_change_20": -0.5509055047942226
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 3.497244153373882,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.217244153373883,
-    "three_inst_ratio_change_20": 15.217244153373883
+    "three_inst_ratio_change_20": -0.42313463419239206
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 3.407590345249562,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.047590345249564,
-    "three_inst_ratio_change_20": 15.047590345249564
+    "three_inst_ratio_change_20": -0.4753439390700933
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.53,
+    "trust_ratio": 3.402718326863316,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.256426595744438
+    "three_inst_ratio": 14.932718326863316,
+    "three_inst_ratio_change_20": -0.3237082688811217
   },
   {
     "date": "2026-02-18",
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.53,
+    "trust_ratio": 3.413864467561075,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.21431394179226
+    "three_inst_ratio": 14.943864467561074,
+    "three_inst_ratio_change_20": -0.2704494742311869
   },
   {
     "date": "2026-02-19",
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.53,
+    "trust_ratio": 3.4250106082588347,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.263082912146036
+    "three_inst_ratio": 14.955010608258835,
+    "three_inst_ratio_change_20": -0.30807230388720086
   },
   {
     "date": "2026-02-20",
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 11.53,
+    "trust_ratio": 3.436156748956594,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.248705352676044
+    "three_inst_ratio": 14.966156748956593,
+    "three_inst_ratio_change_20": -0.28254860371945156
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 3.1860677820058894,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.57606778200589,
-    "three_inst_ratio_change_20": 15.57606778200589
+    "three_inst_ratio_change_20": 0.6433494551425731
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 3.1776611746844465,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.587661174684447,
-    "three_inst_ratio_change_20": 15.587661174684447
+    "three_inst_ratio_change_20": 0.6437967071233732
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 3.1640261410561332,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.614026141056133,
-    "three_inst_ratio_change_20": 15.614026141056133
+    "three_inst_ratio_change_20": 0.659015532797298
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 3.165685197097196,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.705685197097196,
-    "three_inst_ratio_change_20": 15.705685197097196
+    "three_inst_ratio_change_20": 0.7395284481406037
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.92,
+    "trust_ratio": 3.1772846499942253,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.312237230837592
+    "three_inst_ratio": 16.097284649994226,
+    "three_inst_ratio_change_20": 0.7850474191566335
   },
   {
     "date": "2026-04-06",
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 12.92,
+    "trust_ratio": 3.1884307906919847,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -15.417001145088156
+    "three_inst_ratio": 16.108430790691983,
+    "three_inst_ratio_change_20": 0.6914296456038276
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.67,
+    "trust_ratio": 3.152101919163159,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 16.82210191916316,
+    "three_inst_ratio_change_20": 0.7248172691689341
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 3.1317337839501183,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.741733783950117,
-    "three_inst_ratio_change_20": 16.741733783950117
+    "three_inst_ratio_change_20": 0.633302993258134
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 3.977556925018508,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.70755692501851,
-    "three_inst_ratio_change_20": 17.70755692501851
+    "three_inst_ratio_change_20": 0.8854550058553485
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3045",
     "name": "台灣大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.74,
+    "trust_ratio": 4.225390557688074,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.960618982509686
+    "three_inst_ratio": 18.965390557688075,
+    "three_inst_ratio_change_20": 1.0047715751783883
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 5.027752129784354,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 20.017752129784355,
-    "three_inst_ratio_change_20": 20.017752129784355
+    "three_inst_ratio_change_20": 1.052361572096281
   },
   {
     "date": "2026-07-21",

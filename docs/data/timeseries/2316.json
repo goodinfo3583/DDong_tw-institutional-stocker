@@ -785,11 +785,11 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.51,
+    "trust_ratio": 1.0238560315922463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.73917830250865
+    "three_inst_ratio": 31.533856031592247,
+    "three_inst_ratio_change_20": -4.205322270916401
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.23,
+    "trust_ratio": 1.0025142971015473,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.58793388588944
+    "three_inst_ratio": 31.23251429710155,
+    "three_inst_ratio_change_20": -1.3554195887878926
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8137220304530571,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.493722030453057,
-    "three_inst_ratio_change_20": 29.493722030453057
+    "three_inst_ratio_change_20": -2.04013400113919
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.8137220304530571,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.68372203045306,
-    "three_inst_ratio_change_20": 28.68372203045306
+    "three_inst_ratio_change_20": -2.5487922666484906
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.5,
+    "trust_ratio": 1.0161948961340466,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.634913796247154
+    "three_inst_ratio": 29.516194896134046,
+    "three_inst_ratio_change_20": -0.11871890011310882
   },
   {
     "date": "2026-02-18",
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.5,
+    "trust_ratio": 1.0161948961340466,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.938497077408154
+    "three_inst_ratio": 29.516194896134046,
+    "three_inst_ratio_change_20": -0.4223021812741088
   },
   {
     "date": "2026-02-19",
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.5,
+    "trust_ratio": 1.0161948961340466,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.547402629485557
+    "three_inst_ratio": 29.516194896134046,
+    "three_inst_ratio_change_20": -0.03120773335151128
   },
   {
     "date": "2026-02-20",
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.5,
+    "trust_ratio": 1.0161948961340466,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.55740262948556
+    "three_inst_ratio": 29.516194896134046,
+    "three_inst_ratio_change_20": -0.04120773335151284
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.9702280833848489,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.35022808338485,
-    "three_inst_ratio_change_20": 29.35022808338485
+    "three_inst_ratio_change_20": -0.1659668127491969
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.969680859423549,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.81968085942355,
-    "three_inst_ratio_change_20": 30.81968085942355
+    "three_inst_ratio_change_20": 1.3034859632895035
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.969680859423549,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.459680859423546,
-    "three_inst_ratio_change_20": 30.459680859423546
+    "three_inst_ratio_change_20": 0.9434859632895005
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.969680859423549,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.719680859423548,
-    "three_inst_ratio_change_20": 29.719680859423548
+    "three_inst_ratio_change_20": 0.20348596328950208
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.81,
+    "trust_ratio": 0.969680859423549,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.795894958740845
+    "three_inst_ratio": 29.779680859423546,
+    "three_inst_ratio_change_20": -0.016214099317299002
   },
   {
     "date": "2026-04-06",
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 28.81,
+    "trust_ratio": 0.969680859423549,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.465894958740847
+    "three_inst_ratio": 29.779680859423546,
+    "three_inst_ratio_change_20": 0.3137859006826993
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.75,
+    "trust_ratio": -1.3193569706942307,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 30.43064302930577,
+    "three_inst_ratio_change_20": 0.6509621698822237
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.3193569706942307,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.690643029305768,
-    "three_inst_ratio_change_20": 30.690643029305768
+    "three_inst_ratio_change_20": 0.9109621698822217
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5532434248742709,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.54324342487427,
-    "three_inst_ratio_change_20": 34.54324342487427
+    "three_inst_ratio_change_20": 4.112600395568499
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 36.5,
+    "trust_ratio": 0.5532434248742709,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.568265758397466
+    "three_inst_ratio": 37.05324342487427,
+    "three_inst_ratio_change_20": 2.4849776664768015
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.7776052490072591,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 36.647605249007256,
-    "three_inst_ratio_change_20": 36.647605249007256
+    "three_inst_ratio_change_20": -0.40563817586701134
   },
   {
     "date": "2026-07-21",

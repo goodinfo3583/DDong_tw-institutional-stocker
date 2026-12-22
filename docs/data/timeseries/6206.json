@@ -785,11 +785,11 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.4,
+    "trust_ratio": 0.6279941321238427,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.236498078417908
+    "three_inst_ratio": 9.027994132123844,
+    "three_inst_ratio_change_20": -0.20850394629406388
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.99,
+    "trust_ratio": -0.8231209776796301,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.286757583219464
+    "three_inst_ratio": 9.16687902232037,
+    "three_inst_ratio_change_20": -0.11987856089909421
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.802887670131795,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.707112329868204,
-    "three_inst_ratio_change_20": 7.707112329868204
+    "three_inst_ratio_change_20": -1.3208818022556397
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.8112903017009567,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.328709698299043,
-    "three_inst_ratio_change_20": 7.328709698299043
+    "three_inst_ratio_change_20": -1.838169324021326
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.2,
+    "trust_ratio": -1.838626639393891,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.962921523629101
+    "three_inst_ratio": 7.361373360606108,
+    "three_inst_ratio_change_20": -0.6015481630229926
   },
   {
     "date": "2026-02-18",
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.2,
+    "trust_ratio": -1.8679844736759623,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.059902559670427
+    "three_inst_ratio": 7.332015526324037,
+    "three_inst_ratio_change_20": -0.7278870333463896
   },
   {
     "date": "2026-02-19",
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.2,
+    "trust_ratio": -1.8973423079580338,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.8112419985572155
+    "three_inst_ratio": 7.302657692041965,
+    "three_inst_ratio_change_20": -0.5085843065152504
   },
   {
     "date": "2026-02-20",
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.2,
+    "trust_ratio": -1.926700142240105,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.859507090350357
+    "three_inst_ratio": 7.273299857759894,
+    "three_inst_ratio_change_20": -0.5862072325904633
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.831063502085986,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.778936497914014,
-    "three_inst_ratio_change_20": 7.778936497914014
+    "three_inst_ratio_change_20": 0.41756313730790584
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.8328627179298445,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.947137282070155,
-    "three_inst_ratio_change_20": 7.947137282070155
+    "three_inst_ratio_change_20": 0.6151217557461184
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.832233621480943,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.857766378519057,
-    "three_inst_ratio_change_20": 7.857766378519057
+    "three_inst_ratio_change_20": 0.5551086864770918
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.8317163644007348,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.898283635599266,
-    "three_inst_ratio_change_20": 7.898283635599266
+    "three_inst_ratio_change_20": 0.6249837778393719
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.66,
+    "trust_ratio": -1.8597223403137224,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.452427835577451
+    "three_inst_ratio": 7.8002776596862775,
+    "three_inst_ratio_change_20": 0.3478498241088266
   },
   {
     "date": "2026-04-06",
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.66,
+    "trust_ratio": -1.8890801745957937,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.541527528659468
+    "three_inst_ratio": 7.7709198254042064,
+    "three_inst_ratio_change_20": 0.22939229674473882
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 10.0,
+    "trust_ratio": -1.9454024806698933,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 8.054597519330107,
+    "three_inst_ratio_change_20": 0.25431985964382964
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -1.924138321700967,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.125861678299033,
-    "three_inst_ratio_change_20": 8.125861678299033
+    "three_inst_ratio_change_20": 0.35494185289482694
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.0485274655541037,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 13.171472534445897,
-    "three_inst_ratio_change_20": 13.171472534445897
+    "three_inst_ratio_change_20": 5.11687501511579
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6206",
     "name": "飛捷",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.52,
+    "trust_ratio": -2.036938809969283,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.361195407115014
+    "three_inst_ratio": 13.483061190030718,
+    "three_inst_ratio_change_20": 1.1218657829157035
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.7054021854139598,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.98459781458604,
-    "three_inst_ratio_change_20": 12.98459781458604
+    "three_inst_ratio_change_20": -0.4984633754446772
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.35,
+    "trust_ratio": 0.03979207299587372,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.39609848010741
+    "three_inst_ratio": 9.389792072995874,
+    "three_inst_ratio_change_20": -0.006306407111535961
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.27,
+    "trust_ratio": 0.03915246753386456,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.43939646549384
+    "three_inst_ratio": 9.309152467533863,
+    "three_inst_ratio_change_20": -0.1302439979599761
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.09143352931234337,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.568566470687657,
-    "three_inst_ratio_change_20": 8.568566470687657
+    "three_inst_ratio_change_20": -0.8212256023082176
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1057495228201326,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.484250477179867,
-    "three_inst_ratio_change_20": 8.484250477179867
+    "three_inst_ratio_change_20": -0.8249019903539967
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.11567346417092883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.893098744617278
+    "three_inst_ratio": 8.25432653582907,
+    "three_inst_ratio_change_20": -0.6387722087882075
   },
   {
     "date": "2026-02-18",
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.11567346417092883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.844489609453094
+    "three_inst_ratio": 8.25432653582907,
+    "three_inst_ratio_change_20": -0.5901630736240229
   },
   {
     "date": "2026-02-19",
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.11567346417092883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.870668235011756
+    "three_inst_ratio": 8.25432653582907,
+    "three_inst_ratio_change_20": -0.6163416991826853
   },
   {
     "date": "2026-02-20",
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.11567346417092883,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.704753109534947
+    "three_inst_ratio": 8.25432653582907,
+    "three_inst_ratio_change_20": -0.4504265737058759
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.1684258889092013,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.811574111090799,
-    "three_inst_ratio_change_20": 7.811574111090799
+    "three_inst_ratio_change_20": -0.4427524247382717
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.17084848628990784,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.689151513710092,
-    "three_inst_ratio_change_20": 7.689151513710092
+    "three_inst_ratio_change_20": -0.5651750221189786
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.17084848628990784,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.699151513710092,
-    "three_inst_ratio_change_20": 7.699151513710092
+    "three_inst_ratio_change_20": -0.5551750221189788
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.17448190910498396,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.575518090895016,
-    "three_inst_ratio_change_20": 7.575518090895016
+    "three_inst_ratio_change_20": -0.678808444934055
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -0.17632618767357416,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.026530419944573
+    "three_inst_ratio": 7.433673812326426,
+    "three_inst_ratio_change_20": -0.5928566076181463
   },
   {
     "date": "2026-04-06",
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.61,
+    "trust_ratio": -0.17632618767357416,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.985318411370244
+    "three_inst_ratio": 7.433673812326426,
+    "three_inst_ratio_change_20": -0.5516445990438177
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.42,
+    "trust_ratio": -0.4435823602928045,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.976417639707195,
+    "three_inst_ratio_change_20": -0.457256172619231
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.5055807871851821,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.864419212814818,
-    "three_inst_ratio_change_20": 6.864419212814818
+    "three_inst_ratio_change_20": -0.5692545995116083
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.7186723392106938,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.461327660789306,
-    "three_inst_ratio_change_20": 6.461327660789306
+    "three_inst_ratio_change_20": -0.5150899789178895
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1532",
     "name": "勤美",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.19,
+    "trust_ratio": -0.7215196838367968,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.373462755159897
+    "three_inst_ratio": 6.468480316163204,
+    "three_inst_ratio_change_20": 0.09501756100330638
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.8088777692452617,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.461122230754738,
-    "three_inst_ratio_change_20": 6.461122230754738
+    "three_inst_ratio_change_20": -0.007358085408466053
   },
   {
     "date": "2026-07-21",

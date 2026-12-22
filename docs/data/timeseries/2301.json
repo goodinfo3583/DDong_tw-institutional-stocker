@@ -785,11 +785,11 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.56,
+    "trust_ratio": -1.133194391070639,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.21907091449489
+    "three_inst_ratio": 30.42680560892936,
+    "three_inst_ratio_change_20": 0.20773469443447112
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.58,
+    "trust_ratio": -1.795383250476451,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.1484108160838
+    "three_inst_ratio": 30.784616749523547,
+    "three_inst_ratio_change_20": 0.6362059334397472
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -2.9290440224620045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.470955977537994,
-    "three_inst_ratio_change_20": 30.470955977537994
+    "three_inst_ratio_change_20": 0.04415036860863353
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -2.9554565052655897,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.334543494734408,
-    "three_inst_ratio_change_20": 30.334543494734408
+    "three_inst_ratio_change_20": -0.45007325478913884
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.56,
+    "trust_ratio": -2.9465866783586514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.21542856313971
+    "three_inst_ratio": 31.61341332164135,
+    "three_inst_ratio_change_20": 1.3979847585016394
   },
   {
     "date": "2026-02-18",
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.56,
+    "trust_ratio": -2.9398963459373864,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.09314869537937
+    "three_inst_ratio": 31.620103654062618,
+    "three_inst_ratio_change_20": 1.5269549586832483
   },
   {
     "date": "2026-02-19",
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.56,
+    "trust_ratio": -2.9332060135161213,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.981708523968187
+    "three_inst_ratio": 31.626793986483882,
+    "three_inst_ratio_change_20": 1.645085462515695
   },
   {
     "date": "2026-02-20",
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 34.56,
+    "trust_ratio": -2.9265156810948563,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.97261229972993
+    "three_inst_ratio": 31.633484318905147,
+    "three_inst_ratio_change_20": 1.6608720191752155
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -3.0890402577126754,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 29.07095974228732,
-    "three_inst_ratio_change_20": 29.07095974228732
+    "three_inst_ratio_change_20": -2.542453579354028
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -3.0893424017575066,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.950657598242493,
-    "three_inst_ratio_change_20": 28.950657598242493
+    "three_inst_ratio_change_20": -2.6694460558201243
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -3.1326066665175136,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.947393333482484,
-    "three_inst_ratio_change_20": 28.947393333482484
+    "three_inst_ratio_change_20": -2.679400653001398
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -3.1365694151557815,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 28.88343058484422,
-    "three_inst_ratio_change_20": 28.88343058484422
+    "three_inst_ratio_change_20": -2.750053734060927
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.63,
+    "trust_ratio": -3.265848435069286,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.59965025805564
+    "three_inst_ratio": 29.364151564930715,
+    "three_inst_ratio_change_20": -0.23549869312492433
   },
   {
     "date": "2026-04-06",
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.63,
+    "trust_ratio": -3.259158102648021,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -29.47135502132323
+    "three_inst_ratio": 29.37084189735198,
+    "three_inst_ratio_change_20": -0.10051312397125045
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 36.47,
+    "trust_ratio": -3.8956028650408494,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 32.57439713495915,
+    "three_inst_ratio_change_20": 3.210245570028434
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.91616558015589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.02383441984411,
-    "three_inst_ratio_change_20": 33.02383441984411
+    "three_inst_ratio_change_20": 3.652992522492127
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -4.713986963135963,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.51601303686403,
-    "three_inst_ratio_change_20": 35.51601303686403
+    "three_inst_ratio_change_20": 2.941615901904882
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2301",
     "name": "光寶科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 40.02,
+    "trust_ratio": -5.200317443087815,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.53146370195776
+    "three_inst_ratio": 34.819682556912184,
+    "three_inst_ratio_change_20": -0.7117811450455775
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -6.548712431391303,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.3312875686087,
-    "three_inst_ratio_change_20": 34.3312875686087
+    "three_inst_ratio_change_20": -0.48839498830348305
   },
   {
     "date": "2026-07-21",

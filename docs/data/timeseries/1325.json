@@ -785,11 +785,11 @@
     "code": "1325",
     "name": "恆大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.81
+    "three_inst_ratio": 2.58,
+    "three_inst_ratio_change_20": -0.22999999999999998
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1325",
     "name": "恆大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.1
+    "three_inst_ratio": 2.44,
+    "three_inst_ratio_change_20": -0.6600000000000001
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.58,
-    "three_inst_ratio_change_20": 1.58
+    "three_inst_ratio_change_20": -1.0
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.12,
-    "three_inst_ratio_change_20": 2.12
+    "three_inst_ratio_change_20": -0.31999999999999984
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "1325",
     "name": "恆大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.23,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.03
+    "three_inst_ratio": 1.23,
+    "three_inst_ratio_change_20": 0.19999999999999996
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.24,
-    "three_inst_ratio_change_20": 1.24
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-06-01",

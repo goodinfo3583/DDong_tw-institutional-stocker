@@ -785,11 +785,11 @@
     "code": "3557",
     "name": "嘉威",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6
+    "three_inst_ratio": 1.61,
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3557",
     "name": "嘉威",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.65,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.62
+    "three_inst_ratio": 1.65,
+    "three_inst_ratio_change_20": 0.029999999999999805
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.84,
-    "three_inst_ratio_change_20": 1.84
+    "three_inst_ratio_change_20": 0.22999999999999998
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.79,
-    "three_inst_ratio_change_20": 1.79
+    "three_inst_ratio_change_20": 0.14000000000000012
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "3557",
     "name": "嘉威",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.69
+    "three_inst_ratio": 1.74,
+    "three_inst_ratio_change_20": 0.050000000000000044
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.73,
-    "three_inst_ratio_change_20": 1.73
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-06-01",

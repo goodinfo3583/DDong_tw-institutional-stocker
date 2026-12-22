@@ -785,11 +785,11 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.82,
+    "trust_ratio": 0.051312652622335586,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.84782480884199
+    "three_inst_ratio": 6.871312652622336,
+    "three_inst_ratio_change_20": 0.023487843780346296
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.85,
+    "trust_ratio": 0.04997883749300882,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.89782480884199
+    "three_inst_ratio": 6.899978837493008,
+    "three_inst_ratio_change_20": 0.002154028651018436
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.04919424035811072,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.959194240358111,
-    "three_inst_ratio_change_20": 7.959194240358111
+    "three_inst_ratio_change_20": 1.087881587735775
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.04919424035811072,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.72919424035811,
-    "three_inst_ratio_change_20": 8.72919424035811
+    "three_inst_ratio_change_20": 1.8292154028651018
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": 0.04833118350972281,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.839272700071601
+    "three_inst_ratio": 9.028331183509723,
+    "three_inst_ratio_change_20": 1.1890584834381217
   },
   {
     "date": "2026-02-18",
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": 0.04833118350972281,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.869429619498581
+    "three_inst_ratio": 9.028331183509723,
+    "three_inst_ratio_change_20": 1.158901564011142
   },
   {
     "date": "2026-02-19",
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": 0.04833118350972281,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.92942961949858
+    "three_inst_ratio": 9.028331183509723,
+    "three_inst_ratio_change_20": 1.0989015640111424
   },
   {
     "date": "2026-02-20",
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.98,
+    "trust_ratio": 0.04833118350972281,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.00942961949858
+    "three_inst_ratio": 9.028331183509723,
+    "three_inst_ratio_change_20": 1.0189015640111432
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.047546586374824715,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.257546586374826,
-    "three_inst_ratio_change_20": 9.257546586374826
+    "three_inst_ratio_change_20": 0.229215402865103
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.044722036689191565,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.324722036689192,
-    "three_inst_ratio_change_20": 9.324722036689192
+    "three_inst_ratio_change_20": 0.296390853179469
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.04561969427122848,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.35561969427123,
-    "three_inst_ratio_change_20": 9.35561969427123
+    "three_inst_ratio_change_20": 0.3272885107615071
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.045462774844248856,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.235462774844247,
-    "three_inst_ratio_change_20": 9.235462774844247
+    "three_inst_ratio_change_20": 0.20713159133452486
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.44,
+    "trust_ratio": 0.04452125828237114,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.619115780644622
+    "three_inst_ratio": 9.48452125828237,
+    "three_inst_ratio_change_20": -0.1345945223622511
   },
   {
     "date": "2026-04-06",
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.44,
+    "trust_ratio": 0.04452125828237114,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.389115780644621
+    "three_inst_ratio": 9.48452125828237,
+    "three_inst_ratio_change_20": 0.09540547763774931
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.85,
+    "trust_ratio": 0.032360002691450625,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.88236000269145,
+    "three_inst_ratio_change_20": 0.3978387444090803
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.03220308326447101,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 10.022203083264472,
-    "three_inst_ratio_change_20": 10.022203083264472
+    "three_inst_ratio_change_20": 0.5376818249821014
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.024906329909918697,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.544906329909919,
-    "three_inst_ratio_change_20": 8.544906329909919
+    "three_inst_ratio_change_20": -1.3374536727815318
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2208",
     "name": "台船",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.67,
+    "trust_ratio": 0.022081780224285547,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.076553983893206
+    "three_inst_ratio": 7.692081780224285,
+    "three_inst_ratio_change_20": -1.3844722036689205
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.025072507583090115,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.48492749241691,
-    "three_inst_ratio_change_20": 7.48492749241691
+    "three_inst_ratio_change_20": -0.20715428780737533
   },
   {
     "date": "2026-07-21",

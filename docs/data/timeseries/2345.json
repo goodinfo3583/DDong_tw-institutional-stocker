@@ -785,11 +785,11 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 57.57,
+    "trust_ratio": 2.7454296293814346,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -59.09873415475821
+    "three_inst_ratio": 60.315429629381434,
+    "three_inst_ratio_change_20": 1.2166954746232221
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 57.72,
+    "trust_ratio": 2.7126953321896985,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -58.83686485063227
+    "three_inst_ratio": 60.432695332189695,
+    "three_inst_ratio_change_20": 1.595830481557428
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.1980672985021545,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.24806729850215,
-    "three_inst_ratio_change_20": 60.24806729850215
+    "three_inst_ratio_change_20": -0.06736233087928412
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.9250596100662247,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.24505961006623,
-    "three_inst_ratio_change_20": 60.24505961006623
+    "three_inst_ratio_change_20": -0.18763572212346702
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.8,
+    "trust_ratio": 2.251275902539961,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -60.4526622131427
+    "three_inst_ratio": 61.051275902539956,
+    "three_inst_ratio_change_20": 0.5986136893972542
   },
   {
     "date": "2026-02-18",
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.8,
+    "trust_ratio": 2.273196429519695,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -60.36581003646013
+    "three_inst_ratio": 61.07319642951969,
+    "three_inst_ratio_change_20": 0.7073863930595579
   },
   {
     "date": "2026-02-19",
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.8,
+    "trust_ratio": 2.2951169564994287,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -60.27414676876721
+    "three_inst_ratio": 61.095116956499425,
+    "three_inst_ratio_change_20": 0.8209701877322146
   },
   {
     "date": "2026-02-20",
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 58.8,
+    "trust_ratio": 2.3170374834791625,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -60.374600853107346
+    "three_inst_ratio": 61.11703748347916,
+    "three_inst_ratio_change_20": 0.7424366303718131
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.3369281340174397,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.50692813401744,
-    "three_inst_ratio_change_20": 60.50692813401744
+    "three_inst_ratio_change_20": -0.5443477685225133
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.3807160797082902,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.53071607970829,
-    "three_inst_ratio_change_20": 60.53071607970829
+    "three_inst_ratio_change_20": -0.5424803498113988
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.3884948371197647,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.47849483711977,
-    "three_inst_ratio_change_20": 60.47849483711977
+    "three_inst_ratio_change_20": -0.6166221193796559
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.4089491838111874,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 60.48894918381119,
-    "three_inst_ratio_change_20": 60.48894918381119
+    "three_inst_ratio_change_20": -0.6280882996679722
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 57.8,
+    "trust_ratio": 2.8778436913766807,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -61.01594121313511
+    "three_inst_ratio": 60.67784369137668,
+    "three_inst_ratio_change_20": -0.3380975217584279
   },
   {
     "date": "2026-04-06",
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 57.8,
+    "trust_ratio": 2.8997642183564145,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -60.935682021776614
+    "three_inst_ratio": 60.699764218356414,
+    "three_inst_ratio_change_20": -0.2359178034202003
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "foreign_ratio": 57.84,
+    "trust_ratio": 3.4345965621552796,
+    "dealer_ratio": 0.0724981331329733,
+    "three_inst_ratio": 61.347094695288256,
+    "three_inst_ratio_change_20": 0.669251003911576
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 3.439764816483834,
     "dealer_ratio": 0.0724981331329733,
     "three_inst_ratio": 61.572262949616814,
-    "three_inst_ratio_change_20": 61.572262949616814
+    "three_inst_ratio_change_20": 0.8724987312604
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 3.8760791834091153,
     "dealer_ratio": 0.0724981331329733,
     "three_inst_ratio": 62.10857731654209,
-    "three_inst_ratio_change_20": 62.10857731654209
+    "three_inst_ratio_change_20": 0.7614826212538333
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -62.080272691355624
+    "foreign_ratio": 58.27,
+    "trust_ratio": 3.862258736687559,
+    "dealer_ratio": 0.0724981331329733,
+    "three_inst_ratio": 62.204756869820535,
+    "three_inst_ratio_change_20": 0.12448417846491111
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.04755544626658,
     "dealer_ratio": 0.0724981331329733,
     "three_inst_ratio": 61.99005357939955,
-    "three_inst_ratio_change_20": 61.99005357939955
+    "three_inst_ratio_change_20": -0.21470329042098513
   },
   {
     "date": "2026-07-21",

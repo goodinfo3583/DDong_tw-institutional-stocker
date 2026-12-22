@@ -785,11 +785,11 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.77,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.753690170392048
+    "three_inst_ratio": 17.94369017039205,
+    "three_inst_ratio_change_20": -0.8099999999999987
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.66,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.58369017039205
+    "three_inst_ratio": 17.83369017039205,
+    "three_inst_ratio_change_20": -0.75
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.40369017039205,
-    "three_inst_ratio_change_20": 17.40369017039205
+    "three_inst_ratio_change_20": -0.5399999999999991
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.81369017039205,
-    "three_inst_ratio_change_20": 17.81369017039205
+    "three_inst_ratio_change_20": -0.019999999999999574
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.74,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.913690170392048
+    "three_inst_ratio": 17.913690170392048,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-02-18",
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.74,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.04369017039205
+    "three_inst_ratio": 17.913690170392048,
+    "three_inst_ratio_change_20": -0.13000000000000256
   },
   {
     "date": "2026-02-19",
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.74,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.26369017039205
+    "three_inst_ratio": 17.913690170392048,
+    "three_inst_ratio_change_20": -0.3500000000000014
   },
   {
     "date": "2026-02-20",
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.74,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.08369017039205
+    "three_inst_ratio": 17.913690170392048,
+    "three_inst_ratio_change_20": 0.8299999999999983
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.46369017039205,
-    "three_inst_ratio_change_20": 18.46369017039205
+    "three_inst_ratio_change_20": 0.5500000000000007
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.44369017039205,
-    "three_inst_ratio_change_20": 18.44369017039205
+    "three_inst_ratio_change_20": 0.5300000000000011
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.44369017039205,
-    "three_inst_ratio_change_20": 18.44369017039205
+    "three_inst_ratio_change_20": 0.5300000000000011
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.52369017039205,
-    "three_inst_ratio_change_20": 18.52369017039205
+    "three_inst_ratio_change_20": 0.610000000000003
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.25,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.53369017039205
+    "three_inst_ratio": 18.42369017039205,
+    "three_inst_ratio_change_20": -0.10999999999999943
   },
   {
     "date": "2026-04-06",
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.25,
+    "trust_ratio": 0.1736901703920503,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.40369017039205
+    "three_inst_ratio": 18.42369017039205,
+    "three_inst_ratio_change_20": 0.019999999999999574
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.93,
+    "trust_ratio": 0.37791532583945353,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.307915325839453,
+    "three_inst_ratio_change_20": -0.11577484455259679
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.4570092103531377,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.61700921035314,
-    "three_inst_ratio_change_20": 18.61700921035314
+    "three_inst_ratio_change_20": 0.19331903996108935
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5814732452770993,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 19.2414732452771,
-    "three_inst_ratio_change_20": 19.2414732452771
+    "three_inst_ratio_change_20": 0.9335579194376464
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1612",
     "name": "宏泰",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.19,
+    "trust_ratio": 0.5408113956241524,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.998075366018895
+    "three_inst_ratio": 18.730811395624155,
+    "three_inst_ratio_change_20": -0.26726397039474037
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.6075824529306045,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 15.987582452930605,
-    "three_inst_ratio_change_20": 15.987582452930605
+    "three_inst_ratio_change_20": -2.74322894269355
   },
   {
     "date": "2026-07-21",

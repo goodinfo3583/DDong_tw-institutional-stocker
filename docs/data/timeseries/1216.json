@@ -785,11 +785,11 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.61,
+    "trust_ratio": 3.22994200828305,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.000713092329
+    "three_inst_ratio": 36.839942008283046,
+    "three_inst_ratio_change_20": 0.8392289159540454
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 33.23,
+    "trust_ratio": 3.359284670269465,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.822419714626115
+    "three_inst_ratio": 36.589284670269464,
+    "three_inst_ratio_change_20": 0.7668649556433493
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 2.9059646404644983,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.8559646404645,
-    "three_inst_ratio_change_20": 35.8559646404645
+    "three_inst_ratio_change_20": -0.9839773678185466
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 2.7816286878746928,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.65162868787469,
-    "three_inst_ratio_change_20": 35.65162868787469
+    "three_inst_ratio_change_20": -0.937655982394773
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.82,
+    "trust_ratio": 2.7453874099578934,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.17911781657236
+    "three_inst_ratio": 35.56538740995789,
+    "three_inst_ratio_change_20": -0.6137304066144651
   },
   {
     "date": "2026-02-18",
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.82,
+    "trust_ratio": 2.7555950556087025,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -36.02774342090615
+    "three_inst_ratio": 35.5755950556087,
+    "three_inst_ratio_change_20": -0.45214836529744673
   },
   {
     "date": "2026-02-19",
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.82,
+    "trust_ratio": 2.765802701259511,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.95900131306243
+    "three_inst_ratio": 35.58580270125951,
+    "three_inst_ratio_change_20": -0.3731986118029198
   },
   {
     "date": "2026-02-20",
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.82,
+    "trust_ratio": 2.7760103469103203,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.93517035799154
+    "three_inst_ratio": 35.59601034691032,
+    "three_inst_ratio_change_20": -0.3391600110812192
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 2.564579452942671,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.00457945294267,
-    "three_inst_ratio_change_20": 35.00457945294267
+    "three_inst_ratio_change_20": -0.5608079570152213
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 2.5436889781366188,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.783688978136624,
-    "three_inst_ratio_change_20": 34.783688978136624
+    "three_inst_ratio_change_20": -0.7919060774720776
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 2.5293310797580815,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.68933107975808,
-    "three_inst_ratio_change_20": 34.68933107975808
+    "three_inst_ratio_change_20": -0.8964716215014334
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 2.5350245173155437,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.625024517315545,
-    "three_inst_ratio_change_20": 34.625024517315545
+    "three_inst_ratio_change_20": -0.970985829594774
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.15,
+    "trust_ratio": 2.5161441743295825,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.4467354858293
+    "three_inst_ratio": 34.66614417432958,
+    "three_inst_ratio_change_20": -0.7805913114997196
   },
   {
     "date": "2026-04-06",
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.15,
+    "trust_ratio": 2.5263518199803916,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -35.41276424454639
+    "three_inst_ratio": 34.67635181998039,
+    "three_inst_ratio_change_20": -0.736412424565998
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.03,
+    "trust_ratio": 1.7561145932694224,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 33.786114593269424,
+    "three_inst_ratio_change_20": -0.8800295810601568
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.7589656942960274,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 33.77896569429603,
-    "three_inst_ratio_change_20": 33.77896569429603
+    "three_inst_ratio_change_20": -0.8973861256843563
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.360078424011021,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 34.14007842401102,
-    "three_inst_ratio_change_20": 34.14007842401102
+    "three_inst_ratio_change_20": 0.35396383074159843
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1216",
     "name": "統一",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.49,
+    "trust_ratio": 2.749671910825319,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -34.29203816108756
+    "three_inst_ratio": 34.239671910825315,
+    "three_inst_ratio_change_20": -0.05236625026224573
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 3.840294294055208,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 35.18029429405521,
-    "three_inst_ratio_change_20": 35.18029429405521
+    "three_inst_ratio_change_20": 0.9406223832298934
   },
   {
     "date": "2026-07-21",

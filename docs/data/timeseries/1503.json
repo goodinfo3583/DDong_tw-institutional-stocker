@@ -785,11 +785,11 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.33,
+    "trust_ratio": 0.18848931989988266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.606921865889962
+    "three_inst_ratio": 30.51848931989988,
+    "three_inst_ratio_change_20": -0.08843254599008077
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.4,
+    "trust_ratio": 0.18821061022287938,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.495160351629725
+    "three_inst_ratio": 30.588210610222877,
+    "three_inst_ratio_change_20": 0.09305025859315208
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.17909803225727833,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.67909803225728,
-    "three_inst_ratio_change_20": 32.67909803225728
+    "three_inst_ratio_change_20": 2.160608712357398
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.17772463849766515,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 32.68772463849766,
-    "three_inst_ratio_change_20": 32.68772463849766
+    "three_inst_ratio_change_20": 2.099514028274786
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.4,
+    "trust_ratio": 0.1763193812350337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.200784494531487
+    "three_inst_ratio": 32.57631938123503,
+    "three_inst_ratio_change_20": 1.3755348867035444
   },
   {
     "date": "2026-02-18",
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.4,
+    "trust_ratio": 0.1763193812350337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.219956811248263
+    "three_inst_ratio": 32.57631938123503,
+    "three_inst_ratio_change_20": 1.3563625699867679
   },
   {
     "date": "2026-02-19",
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.4,
+    "trust_ratio": 0.1763193812350337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.559956811248263
+    "three_inst_ratio": 32.57631938123503,
+    "three_inst_ratio_change_20": 1.016362569986768
   },
   {
     "date": "2026-02-20",
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 32.4,
+    "trust_ratio": 0.1763193812350337,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.789703630763437
+    "three_inst_ratio": 32.57631938123503,
+    "three_inst_ratio_change_20": 0.7866157504715936
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.07293229527901338,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.732932295279014,
-    "three_inst_ratio_change_20": 31.732932295279014
+    "three_inst_ratio_change_20": -0.8433870859560173
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.0731242440923765,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.653124244092375,
-    "three_inst_ratio_change_20": 31.653124244092375
+    "three_inst_ratio_change_20": -0.9231951371426561
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.07291713132275768,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.69291713132276,
-    "three_inst_ratio_change_20": 31.69291713132276
+    "three_inst_ratio_change_20": -0.8834022499122725
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.07291713132275768,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.592917131322757,
-    "three_inst_ratio_change_20": 31.592917131322757
+    "three_inst_ratio_change_20": -0.9834022499122739
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.31,
+    "trust_ratio": 0.07308969330597113,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -32.02389737110802
+    "three_inst_ratio": 31.38308969330597,
+    "three_inst_ratio_change_20": -0.6408076778020515
   },
   {
     "date": "2026-04-06",
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.31,
+    "trust_ratio": 0.07308969330597113,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.89332152466793
+    "three_inst_ratio": 31.38308969330597,
+    "three_inst_ratio_change_20": -0.5102318313619598
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 31.37,
+    "trust_ratio": 0.07259139418648046,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 31.442591394186483,
+    "three_inst_ratio_change_20": 0.05950170088051365
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.07239944537311734,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.452399445373118,
-    "three_inst_ratio_change_20": 31.452399445373118
+    "three_inst_ratio_change_20": 0.06930975206714862
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.08946331098347253,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.71946331098347,
-    "three_inst_ratio_change_20": 30.71946331098347
+    "three_inst_ratio_change_20": -0.7231280832030116
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1503",
     "name": "士電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.43,
+    "trust_ratio": 0.10996210060896087,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -31.299168669554962
+    "three_inst_ratio": 30.53996210060896,
+    "three_inst_ratio_change_20": -0.7592065689460021
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.20096503302441904,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.25096503302442,
-    "three_inst_ratio_change_20": 30.25096503302442
+    "three_inst_ratio_change_20": -0.288997067584539
   },
   {
     "date": "2026-07-21",

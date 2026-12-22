@@ -785,11 +785,11 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.11,
+    "trust_ratio": -0.0016093965065666917,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.1587929526200753
+    "three_inst_ratio": 2.108390603493433,
+    "three_inst_ratio_change_20": -0.05040234912664232
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.11,
+    "trust_ratio": -0.0016093965065666917,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.148792952620075
+    "three_inst_ratio": 2.108390603493433,
+    "three_inst_ratio_change_20": -0.04040234912664209
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.0275859052401497,
-    "three_inst_ratio_change_20": 2.0275859052401497
+    "three_inst_ratio_change_20": -0.08080469825328329
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.0075859052401497,
-    "three_inst_ratio_change_20": 2.0075859052401497
+    "three_inst_ratio_change_20": -0.10080469825328331
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.97,
+    "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0579882543667916
+    "three_inst_ratio": 1.9675859052401499,
+    "three_inst_ratio_change_20": -0.09040234912664169
   },
   {
     "date": "2026-02-18",
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.97,
+    "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0479882543667913
+    "three_inst_ratio": 1.9675859052401499,
+    "three_inst_ratio_change_20": -0.08040234912664146
   },
   {
     "date": "2026-02-19",
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.97,
+    "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0679882543667913
+    "three_inst_ratio": 1.9675859052401499,
+    "three_inst_ratio_change_20": -0.10040234912664148
   },
   {
     "date": "2026-02-20",
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.97,
+    "trust_ratio": -0.002414094759850038,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.03758590524015
+    "three_inst_ratio": 1.9675859052401499,
+    "three_inst_ratio_change_20": -0.07000000000000006
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9567812069868666,
-    "three_inst_ratio_change_20": 1.9567812069868666
+    "three_inst_ratio_change_20": -0.01080469825328323
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9467812069868666,
-    "three_inst_ratio_change_20": 1.9467812069868666
+    "three_inst_ratio_change_20": -0.020804698253283238
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9467812069868666,
-    "three_inst_ratio_change_20": 1.9467812069868666
+    "three_inst_ratio_change_20": -0.020804698253283238
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9467812069868666,
-    "three_inst_ratio_change_20": 1.9467812069868666
+    "three_inst_ratio_change_20": -0.020804698253283238
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.95,
+    "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0367812069868667
+    "three_inst_ratio": 1.9467812069868666,
+    "three_inst_ratio_change_20": -0.09000000000000008
   },
   {
     "date": "2026-04-06",
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.95,
+    "trust_ratio": -0.0032187930131333834,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0167812069868667
+    "three_inst_ratio": 1.9467812069868666,
+    "three_inst_ratio_change_20": -0.07000000000000006
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.02,
+    "trust_ratio": -0.006035236899625094,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.013964763100375,
+    "three_inst_ratio_change_20": 0.06718355611350835
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.006035236899625094,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.013964763100375,
-    "three_inst_ratio_change_20": 2.013964763100375
+    "three_inst_ratio_change_20": 0.06718355611350835
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.007242284279550113,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.9127577157204498,
-    "three_inst_ratio_change_20": 1.9127577157204498
+    "three_inst_ratio_change_20": -0.10120704737992514
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9930",
     "name": "中聯資源",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.94,
+    "trust_ratio": -0.0076446334061917864,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.8927577157204498
+    "three_inst_ratio": 1.9323553665938082,
+    "three_inst_ratio_change_20": 0.039597650873358425
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.0,
-    "three_inst_ratio_change_20": 2.0
+    "three_inst_ratio_change_20": 0.06764463340619176
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.16,
+    "trust_ratio": 0.5216139918622823,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.92230343667872
+    "three_inst_ratio": 47.68161399186228,
+    "three_inst_ratio_change_20": -0.2406894448164394
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.35,
+    "trust_ratio": 0.5739806001470162,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.59230343667872
+    "three_inst_ratio": 47.92398060014702,
+    "three_inst_ratio_change_20": 0.33167716346829934
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.8604328032377607,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.27043280323776,
-    "three_inst_ratio_change_20": 48.27043280323776
+    "three_inst_ratio_change_20": 0.5888188113754822
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 1.143017514837631,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.40301751483763,
-    "three_inst_ratio_change_20": 48.40301751483763
+    "three_inst_ratio_change_20": 0.47903691469061016
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.12,
+    "trust_ratio": 1.6700276886607472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.69043280323776
+    "three_inst_ratio": 48.79002768866074,
+    "three_inst_ratio_change_20": 0.0995948854229809
   },
   {
     "date": "2026-02-18",
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.12,
+    "trust_ratio": 1.6700276886607472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.48043280323776
+    "three_inst_ratio": 48.79002768866074,
+    "three_inst_ratio_change_20": 0.30959488542298175
   },
   {
     "date": "2026-02-19",
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.12,
+    "trust_ratio": 1.6700276886607472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.37043280323776
+    "three_inst_ratio": 48.79002768866074,
+    "three_inst_ratio_change_20": 0.4195948854229812
   },
   {
     "date": "2026-02-20",
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 47.12,
+    "trust_ratio": 1.6700276886607472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -48.19043280323776
+    "three_inst_ratio": 48.79002768866074,
+    "three_inst_ratio_change_20": 0.5995948854229809
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 1.035243418625272,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.18524341862527,
-    "three_inst_ratio_change_20": 48.18524341862527
+    "three_inst_ratio_change_20": -0.6047842700354735
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 1.0355012513913302,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.49550125139133,
-    "three_inst_ratio_change_20": 48.49550125139133
+    "three_inst_ratio_change_20": -0.2945264372694112
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 1.0361130885451864,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.396113088545185,
-    "three_inst_ratio_change_20": 48.396113088545185
+    "three_inst_ratio_change_20": -0.3939146001155578
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 1.0361130885451864,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 48.56611308854519,
-    "three_inst_ratio_change_20": 48.56611308854519
+    "three_inst_ratio_change_20": -0.22391460011555608
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.53,
+    "trust_ratio": 1.1383950890077383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.78568085769617
+    "three_inst_ratio": 50.66839508900774,
+    "three_inst_ratio_change_20": 2.8827142313115672
   },
   {
     "date": "2026-04-06",
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.53,
+    "trust_ratio": 1.1383950890077383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -47.79568085769617
+    "three_inst_ratio": 50.66839508900774,
+    "three_inst_ratio_change_20": 2.872714231311569
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 49.34,
+    "trust_ratio": 1.7337309458362975,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 51.0737309458363,
+    "three_inst_ratio_change_20": 0.40533585682856454
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 1.7337309458362975,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.9837309458363,
-    "three_inst_ratio_change_20": 50.9837309458363
+    "three_inst_ratio_change_20": 0.31533585682856113
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 1.9166705126720938,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 45.99667051267209,
-    "three_inst_ratio_change_20": 45.99667051267209
+    "three_inst_ratio_change_20": -5.077060433164213
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3532",
     "name": "台勝科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 43.67,
+    "trust_ratio": 2.200286555336197,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -46.37330232206767
+    "three_inst_ratio": 45.8702865553362,
+    "three_inst_ratio_change_20": -0.5030157667314725
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 4.454956744686002,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 47.674956744686,
-    "three_inst_ratio_change_20": 47.674956744686
+    "three_inst_ratio_change_20": 1.8046701893497996
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.86,
+    "trust_ratio": -2.530613153770463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.83724105964339
+    "three_inst_ratio": 11.329386846229536,
+    "three_inst_ratio_change_20": -0.5078542134138537
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.17,
+    "trust_ratio": -2.5458022477662157,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.449394787630439
+    "three_inst_ratio": 11.624197752233783,
+    "three_inst_ratio_change_20": 0.17480296460334444
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -2.810555711155784,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.719444288844215,
-    "three_inst_ratio_change_20": 11.719444288844215
+    "three_inst_ratio_change_20": 0.3900574426146797
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -2.821890968335834,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.738109031664166,
-    "three_inst_ratio_change_20": 11.738109031664166
+    "three_inst_ratio_change_20": 0.1139112794303827
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.71,
+    "trust_ratio": -2.8386988284287398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.786830642402325
+    "three_inst_ratio": 11.871301171571261,
+    "three_inst_ratio_change_20": 0.08447052916893583
   },
   {
     "date": "2026-02-18",
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.71,
+    "trust_ratio": -2.8386988284287398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.554484234802072
+    "three_inst_ratio": 11.871301171571261,
+    "three_inst_ratio_change_20": 0.31681693676918954
   },
   {
     "date": "2026-02-19",
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.71,
+    "trust_ratio": -2.8386988284287398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.502811845019737
+    "three_inst_ratio": 11.871301171571261,
+    "three_inst_ratio_change_20": 0.3684893265515239
   },
   {
     "date": "2026-02-20",
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 14.71,
+    "trust_ratio": -2.8386988284287398,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.526009041276422
+    "three_inst_ratio": 11.871301171571261,
+    "three_inst_ratio_change_20": 0.34529213029483863
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -2.8655664110510655,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.884433588948934,
-    "three_inst_ratio_change_20": 12.884433588948934
+    "three_inst_ratio_change_20": 1.0131324173776726
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -2.867084120601015,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.702915879398985,
-    "three_inst_ratio_change_20": 12.702915879398985
+    "three_inst_ratio_change_20": 0.8316147078277236
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -2.869263981055182,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.610736018944818,
-    "three_inst_ratio_change_20": 12.610736018944818
+    "three_inst_ratio_change_20": 0.7394348473735572
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -2.868077275367267,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 12.461922724632732,
-    "three_inst_ratio_change_20": 12.461922724632732
+    "three_inst_ratio_change_20": 0.5906215530614709
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.12,
+    "trust_ratio": -2.866532819766003,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -13.348939418925196
+    "three_inst_ratio": 12.253467180233997,
+    "three_inst_ratio_change_20": -1.0954722386911993
   },
   {
     "date": "2026-04-06",
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 15.12,
+    "trust_ratio": -2.866532819766003,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -12.970142132153459
+    "three_inst_ratio": 12.253467180233997,
+    "three_inst_ratio_change_20": -0.7166749519194617
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 13.99,
+    "trust_ratio": -2.9354281566168696,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 11.05457184338313,
+    "three_inst_ratio_change_20": -1.1988953368508675
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -2.9357997663683735,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.184200233631625,
-    "three_inst_ratio_change_20": 11.184200233631625
+    "three_inst_ratio_change_20": -1.0692669466023723
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.9971776587301044,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 11.712822341269897,
-    "three_inst_ratio_change_20": 11.712822341269897
+    "three_inst_ratio_change_20": 0.6582504978867671
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2609",
     "name": "陽明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.22,
+    "trust_ratio": -9.013734146031098,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -11.384803664267448
+    "three_inst_ratio": 9.206265853968901,
+    "three_inst_ratio_change_20": -2.178537810298547
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -9.007832031315607,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.932167968684395,
-    "three_inst_ratio_change_20": 9.932167968684395
+    "three_inst_ratio_change_20": 0.7259021147154936
   },
   {
     "date": "2026-07-21",

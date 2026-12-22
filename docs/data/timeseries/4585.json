@@ -664,11 +664,11 @@
     "code": "4585",
     "name": "達明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.3,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.81
+    "three_inst_ratio": 0.3,
+    "three_inst_ratio_change_20": -0.51
   },
   {
     "date": "2025-12-26",
@@ -719,11 +719,11 @@
     "code": "4585",
     "name": "達明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.34,
+    "trust_ratio": 0.0009173151750972763,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.86
+    "three_inst_ratio": 0.3409173151750973,
+    "three_inst_ratio_change_20": -0.5190826848249026
   },
   {
     "date": "2026-01-02",
@@ -888,7 +888,7 @@
     "trust_ratio": 0.0009173151750972763,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.19091731517509727,
-    "three_inst_ratio_change_20": 0.19091731517509727
+    "three_inst_ratio_change_20": -0.10908268482490271
   },
   {
     "date": "2026-01-23",
@@ -943,7 +943,7 @@
     "trust_ratio": 0.0009173151750972763,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.16091731517509728,
-    "three_inst_ratio_change_20": 0.16091731517509728
+    "three_inst_ratio_change_20": -0.18000000000000005
   },
   {
     "date": "2026-01-30",
@@ -1555,11 +1555,11 @@
     "code": "4585",
     "name": "達明",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 0.48,
+    "trust_ratio": 0.028451662858836237,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.06895233463035019
+    "three_inst_ratio": 0.5084516628588363,
+    "three_inst_ratio_change_20": 0.43949932822848603
   },
   {
     "date": "2026-05-04",
@@ -1779,7 +1779,7 @@
     "trust_ratio": 0.026133506677245743,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.46613350667724573,
-    "three_inst_ratio_change_20": 0.46613350667724573
+    "three_inst_ratio_change_20": -0.042318156181590516
   },
   {
     "date": "2026-06-01",

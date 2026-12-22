@@ -785,11 +785,11 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.8,
+    "trust_ratio": -0.6097907142857143,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.544903163265305
+    "three_inst_ratio": 8.190209285714287,
+    "three_inst_ratio_change_20": -1.3546938775510178
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.24,
+    "trust_ratio": -0.6106070408163266,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.249290918367347
+    "three_inst_ratio": 8.629392959183674,
+    "three_inst_ratio_change_20": -0.6198979591836729
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.6286682653061224,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.161331734693876,
-    "three_inst_ratio_change_20": 8.161331734693876
+    "three_inst_ratio_change_20": -0.02887755102041112
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.6288723469387755,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.291127653061224,
-    "three_inst_ratio_change_20": 8.291127653061224
+    "three_inst_ratio_change_20": -0.33826530612244987
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": -0.6300968367346939,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.122250102040816
+    "three_inst_ratio": 8.069903163265305,
+    "three_inst_ratio_change_20": -0.052346938775510665
   },
   {
     "date": "2026-02-18",
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": -0.6300968367346939,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.132250102040816
+    "three_inst_ratio": 8.069903163265305,
+    "three_inst_ratio_change_20": -0.06234693877551045
   },
   {
     "date": "2026-02-19",
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": -0.6300968367346939,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.26214806122449
+    "three_inst_ratio": 8.069903163265305,
+    "three_inst_ratio_change_20": -0.19224489795918487
   },
   {
     "date": "2026-02-20",
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.7,
+    "trust_ratio": -0.6300968367346939,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.171637857142859
+    "three_inst_ratio": 8.069903163265305,
+    "three_inst_ratio_change_20": -0.10173469387755318
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.6519335714285714,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.878066428571428,
-    "three_inst_ratio_change_20": 7.878066428571428
+    "three_inst_ratio_change_20": -0.19183673469387763
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.6504758163265306,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.929524183673469,
-    "three_inst_ratio_change_20": 7.929524183673469
+    "three_inst_ratio_change_20": -0.1403789795918362
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.6811290816326531,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.938870918367346,
-    "three_inst_ratio_change_20": 7.938870918367346
+    "three_inst_ratio_change_20": -0.13103224489795906
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.6811290816326531,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.668870918367347,
-    "three_inst_ratio_change_20": 7.668870918367347
+    "three_inst_ratio_change_20": -0.40103224489795863
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.6808229591836735,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.07245418367347
+    "three_inst_ratio": 7.689177040816325,
+    "three_inst_ratio_change_20": -0.3832771428571444
   },
   {
     "date": "2026-04-06",
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.37,
+    "trust_ratio": -0.6808229591836735,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.932454183673469
+    "three_inst_ratio": 7.689177040816325,
+    "three_inst_ratio_change_20": -0.24327714285714386
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.77,
+    "trust_ratio": -0.6843943877551021,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.085605612244898,
+    "three_inst_ratio_change_20": -0.6035714285714278
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.6843943877551021,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.935605612244898,
-    "three_inst_ratio_change_20": 6.935605612244898
+    "three_inst_ratio_change_20": -0.7535714285714272
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.6555168367346939,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.834483163265307,
-    "three_inst_ratio_change_20": 6.834483163265307
+    "three_inst_ratio_change_20": -0.2511224489795909
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1722",
     "name": "台肥",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.29,
+    "trust_ratio": -0.6580678571428572,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.534993367346939
+    "three_inst_ratio": 7.631932142857142,
+    "three_inst_ratio_change_20": 1.0969387755102034
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.6605168367346939,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.009483163265307,
-    "three_inst_ratio_change_20": 8.009483163265307
+    "three_inst_ratio_change_20": 0.37755102040816446
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.71,
+    "trust_ratio": 0.05949544290224578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.94986775481027
+    "three_inst_ratio": 8.769495442902247,
+    "three_inst_ratio_change_20": -0.18037231190802316
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.73,
+    "trust_ratio": 0.05949544290224578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.941729314350392
+    "three_inst_ratio": 8.789495442902247,
+    "three_inst_ratio_change_20": -0.1522338714481446
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.053910764281884786,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.493910764281884,
-    "three_inst_ratio_change_20": 8.493910764281884
+    "three_inst_ratio_change_20": -0.27558467862036373
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.053910764281884786,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.403910764281884,
-    "three_inst_ratio_change_20": 8.403910764281884
+    "three_inst_ratio_change_20": -0.38558467862036316
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.74,
+    "trust_ratio": 0.06143146482397093,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.583910764281883
+    "three_inst_ratio": 8.80143146482397,
+    "three_inst_ratio_change_20": 0.21752070054208694
   },
   {
     "date": "2026-02-18",
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.74,
+    "trust_ratio": 0.06143146482397093,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.543910764281884
+    "three_inst_ratio": 8.80143146482397,
+    "three_inst_ratio_change_20": 0.2575207005420861
   },
   {
     "date": "2026-02-19",
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.74,
+    "trust_ratio": 0.06143146482397093,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.543910764281884
+    "three_inst_ratio": 8.80143146482397,
+    "three_inst_ratio_change_20": 0.2575207005420861
   },
   {
     "date": "2026-02-20",
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.74,
+    "trust_ratio": 0.06143146482397093,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.533910764281885
+    "three_inst_ratio": 8.80143146482397,
+    "three_inst_ratio_change_20": 0.2675207005420859
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.06925001489247633,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.869250014892478,
-    "three_inst_ratio_change_20": 8.869250014892478
+    "three_inst_ratio_change_20": 0.06781855006850712
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.06925001489247633,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.859250014892476,
-    "three_inst_ratio_change_20": 8.859250014892476
+    "three_inst_ratio_change_20": 0.05781855006850556
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.06925001489247633,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.859250014892476,
-    "three_inst_ratio_change_20": 8.859250014892476
+    "three_inst_ratio_change_20": 0.05781855006850556
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.06925001489247633,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.829250014892477,
-    "three_inst_ratio_change_20": 8.829250014892477
+    "three_inst_ratio_change_20": 0.027818550068506198
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.83,
+    "trust_ratio": 0.07207958539345923,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.928579853458032
+    "three_inst_ratio": 8.902079585393459,
+    "three_inst_ratio_change_20": -0.026500268064573618
   },
   {
     "date": "2026-04-06",
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.83,
+    "trust_ratio": 0.07207958539345923,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.798579853458033
+    "three_inst_ratio": 8.902079585393459,
+    "three_inst_ratio_change_20": 0.10349973193542539
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.94,
+    "trust_ratio": 0.08853577172812295,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 9.028535771728123,
+    "three_inst_ratio_change_20": 0.12645618633466427
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.09196104128194436,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.041961041281944,
-    "three_inst_ratio_change_20": 9.041961041281944
+    "three_inst_ratio_change_20": 0.1398814558884851
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.0927056650979925,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.632705665097992,
-    "three_inst_ratio_change_20": 8.632705665097992
+    "three_inst_ratio_change_20": -0.39583010663013063
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2820",
     "name": "華票",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.92,
+    "trust_ratio": 0.03067850122118306,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.732705665097994
+    "three_inst_ratio": 9.950678501221184,
+    "three_inst_ratio_change_20": 1.2179728361231899
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 0.03067850122118306,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.900678501221183,
-    "three_inst_ratio_change_20": 9.900678501221183
+    "three_inst_ratio_change_20": -0.05000000000000071
   },
   {
     "date": "2026-07-21",

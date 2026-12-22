@@ -785,11 +785,11 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.07,
+    "trust_ratio": 0.7267313867634063,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.794736737870961
+    "three_inst_ratio": 6.7967313867634065,
+    "three_inst_ratio_change_20": 0.001994648892445383
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.54,
+    "trust_ratio": 0.40780659809135816,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.659589861929948
+    "three_inst_ratio": 5.947806598091359,
+    "three_inst_ratio_change_20": -0.7117832638385897
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.015377243048513132,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.354622756951487,
-    "three_inst_ratio_change_20": 5.354622756951487
+    "three_inst_ratio_change_20": -1.4421086298119192
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1896191940597163,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.380380805940284,
-    "three_inst_ratio_change_20": 5.380380805940284
+    "three_inst_ratio_change_20": -0.5674257921510746
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.43,
+    "trust_ratio": -0.3140032787297277,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.492850808277489
+    "three_inst_ratio": 5.115996721270272,
+    "three_inst_ratio_change_20": -0.37685408700721723
   },
   {
     "date": "2026-02-18",
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.43,
+    "trust_ratio": -0.36038672929801413,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.352155925122907
+    "three_inst_ratio": 5.069613270701986,
+    "three_inst_ratio_change_20": -0.2825426544209213
   },
   {
     "date": "2026-02-19",
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.43,
+    "trust_ratio": -0.40677017986630054,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.3191489752803065
+    "three_inst_ratio": 5.023229820133699,
+    "three_inst_ratio_change_20": -0.29591915514660716
   },
   {
     "date": "2026-02-20",
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.43,
+    "trust_ratio": -0.4531536304345869,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -5.30901947310325
+    "three_inst_ratio": 4.976846369565413,
+    "three_inst_ratio_change_20": -0.332173103537837
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.7318017754215957,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.748198224578404,
-    "three_inst_ratio_change_20": 4.748198224578404
+    "three_inst_ratio_change_20": -0.3677984966918677
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.79295149302473,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.59704850697527,
-    "three_inst_ratio_change_20": 4.59704850697527
+    "three_inst_ratio_change_20": -0.47256476372671585
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.2644086931925596,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.70559130680744,
-    "three_inst_ratio_change_20": 4.70559130680744
+    "three_inst_ratio_change_20": -0.31763851332625936
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.7258111078343896,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.6441888921656105,
-    "three_inst_ratio_change_20": 4.6441888921656105
+    "three_inst_ratio_change_20": -0.33265747739980256
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.08,
+    "trust_ratio": -3.1722011868930875,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.644006816345124
+    "three_inst_ratio": 3.9077988131069126,
+    "three_inst_ratio_change_20": -0.7362080032382115
   },
   {
     "date": "2026-04-06",
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.08,
+    "trust_ratio": -3.218584637461374,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -4.704006816345124
+    "three_inst_ratio": 3.8614153625386263,
+    "three_inst_ratio_change_20": -0.8425914538064974
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.78,
+    "trust_ratio": -3.1780408112033984,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 4.601959188796602,
+    "three_inst_ratio_change_20": 0.6941603756896897
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -3.0511587953134565,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.5988412046865434,
-    "three_inst_ratio_change_20": 4.5988412046865434
+    "three_inst_ratio_change_20": 0.7374258421479172
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -2.862285558320183,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.677714441679817,
-    "three_inst_ratio_change_20": 3.677714441679817
+    "three_inst_ratio_change_20": -0.9242447471167852
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "9941",
     "name": "裕融",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 4.56,
+    "trust_ratio": 1.4810251401324823,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.933506072286825
+    "three_inst_ratio": 6.041025140132482,
+    "three_inst_ratio_change_20": 2.107519067845657
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 1.2869048404389671,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.336904840438967,
-    "three_inst_ratio_change_20": 6.336904840438967
+    "three_inst_ratio_change_20": 0.295879700306485
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 3.54,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.27
+    "three_inst_ratio": 3.54,
+    "three_inst_ratio_change_20": 0.27
   },
   {
     "date": "2025-12-26",
@@ -829,11 +829,11 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.78,
+    "trust_ratio": -0.0008468284192501173,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.26
+    "three_inst_ratio": 2.7791531715807496,
+    "three_inst_ratio_change_20": -0.4808468284192502
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.3014709172530417,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.0614709172530414,
-    "three_inst_ratio_change_20": 3.0614709172530414
+    "three_inst_ratio_change_20": -0.4785290827469586
   },
   {
     "date": "2026-01-26",
@@ -1053,7 +1053,7 @@
     "trust_ratio": 0.2997772604145415,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.9897772604145416,
-    "three_inst_ratio_change_20": 2.9897772604145416
+    "three_inst_ratio_change_20": 0.21062408883379202
   },
   {
     "date": "2026-01-30",
@@ -1159,44 +1159,44 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": 0.2955431183182909,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.0091531715807496
+    "three_inst_ratio": 2.835543118318291,
+    "three_inst_ratio_change_20": -0.17361005326245849
   },
   {
     "date": "2026-02-18",
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": 0.2955431183182909,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.17915317158075
+    "three_inst_ratio": 2.835543118318291,
+    "three_inst_ratio_change_20": -0.34361005326245886
   },
   {
     "date": "2026-02-19",
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": 0.2955431183182909,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.984358959863009
+    "three_inst_ratio": 2.835543118318291,
+    "three_inst_ratio_change_20": -0.14881584154471783
   },
   {
     "date": "2026-02-20",
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.54,
+    "trust_ratio": 0.2955431183182909,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8578710913067678
+    "three_inst_ratio": 2.835543118318291,
+    "three_inst_ratio_change_20": -0.022327972988476663
   },
   {
     "date": "2026-02-23",
@@ -1383,7 +1383,7 @@
     "trust_ratio": 0.23837232773542405,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.548372327735424,
-    "three_inst_ratio_change_20": 2.548372327735424
+    "three_inst_ratio_change_20": -0.2871707905828669
   },
   {
     "date": "2026-03-19",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.2353162722516366,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3653162722516363,
-    "three_inst_ratio_change_20": 2.3653162722516363
+    "three_inst_ratio_change_20": -0.47022684606665477
   },
   {
     "date": "2026-03-20",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.23378824450974284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.3437882445097427,
-    "three_inst_ratio_change_20": 2.3437882445097427
+    "three_inst_ratio_change_20": -0.49175487380854843
   },
   {
     "date": "2026-03-23",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.23378824450974284,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.253788244509743,
-    "three_inst_ratio_change_20": 2.253788244509743
+    "three_inst_ratio_change_20": -0.5817548738085483
   },
   {
     "date": "2026-03-24",
@@ -1511,22 +1511,22 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.05,
+    "trust_ratio": 0.22844014741311472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8275977804830372
+    "three_inst_ratio": 2.2784401474131144,
+    "three_inst_ratio_change_20": -0.5491576330699228
   },
   {
     "date": "2026-04-06",
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.05,
+    "trust_ratio": 0.22844014741311472,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.807597780483037
+    "three_inst_ratio": 2.2784401474131144,
+    "three_inst_ratio_change_20": -0.5291576330699228
   },
   {
     "date": "2026-04-07",
@@ -1731,11 +1731,11 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.01,
+    "trust_ratio": -0.000764013870946872,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.009235986129053,
+    "three_inst_ratio_change_20": 0.7307958387159386
   },
   {
     "date": "2026-05-04",
@@ -1746,7 +1746,7 @@
     "trust_ratio": -0.000764013870946872,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.109235986129053,
-    "three_inst_ratio_change_20": 3.109235986129053
+    "three_inst_ratio_change_20": 0.8307958387159387
   },
   {
     "date": "2026-05-05",
@@ -1955,7 +1955,7 @@
     "trust_ratio": 0.012988235806096825,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.132988235806097,
-    "three_inst_ratio_change_20": 3.132988235806097
+    "three_inst_ratio_change_20": 0.12375224967704401
   },
   {
     "date": "2026-06-01",
@@ -2116,11 +2116,11 @@
     "code": "2497",
     "name": "怡利電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.76,
+    "trust_ratio": 0.01528027741893744,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.8929882358060968
+    "three_inst_ratio": 3.775280277418937,
+    "three_inst_ratio_change_20": 0.8822920416128404
   },
   {
     "date": "2026-06-22",
@@ -2340,7 +2340,7 @@
     "trust_ratio": 0.01528027741893744,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 4.375280277418938,
-    "three_inst_ratio_change_20": 4.375280277418938
+    "three_inst_ratio_change_20": 0.6000000000000005
   },
   {
     "date": "2026-07-21",

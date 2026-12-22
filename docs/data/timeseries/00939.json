@@ -785,11 +785,11 @@
     "code": "00939",
     "name": "統一台灣高息動能",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.18
+    "three_inst_ratio": 0.66,
+    "three_inst_ratio_change_20": 0.48000000000000004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00939",
     "name": "統一台灣高息動能",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.42,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.33
+    "three_inst_ratio": 0.42,
+    "three_inst_ratio_change_20": 0.08999999999999997
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.63,
-    "three_inst_ratio_change_20": 0.63
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.43,
-    "three_inst_ratio_change_20": 1.43
+    "three_inst_ratio_change_20": 1.01
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00939",
     "name": "統一台灣高息動能",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.71,
+    "trust_ratio": -0.0007460036584019408,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.18
+    "three_inst_ratio": 1.709253996341598,
+    "three_inst_ratio_change_20": 1.529253996341598
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.0008117041241063138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.3791882958758936,
-    "three_inst_ratio_change_20": 1.3791882958758936
+    "three_inst_ratio_change_20": -0.3300657004657044
   },
   {
     "date": "2026-06-01",

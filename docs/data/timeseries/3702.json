@@ -785,11 +785,11 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.84,
+    "trust_ratio": -0.29347440200673663,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.864079436493974
+    "three_inst_ratio": 23.546525597993263,
+    "three_inst_ratio_change_20": -3.317553838500711
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 22.87,
+    "trust_ratio": -0.7091600930937637,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.369113716146618
+    "three_inst_ratio": 22.160839906906237,
+    "three_inst_ratio_change_20": -4.2082738092403815
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -1.58754626264637,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.25245373735363,
-    "three_inst_ratio_change_20": 22.25245373735363
+    "three_inst_ratio_change_20": -1.294071860639633
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -1.8576209206850596,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.282379079314943,
-    "three_inst_ratio_change_20": 22.282379079314943
+    "three_inst_ratio_change_20": 0.12153917240870626
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.98,
+    "trust_ratio": -1.9244653525078148,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.578624536153505
+    "three_inst_ratio": 22.055534647492184,
+    "three_inst_ratio_change_20": -0.5230898886613211
   },
   {
     "date": "2026-02-18",
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.98,
+    "trust_ratio": -1.9839034835100189,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.45029552384425
+    "three_inst_ratio": 21.99609651648998,
+    "three_inst_ratio_change_20": -0.4541990073542692
   },
   {
     "date": "2026-02-19",
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.98,
+    "trust_ratio": -2.043341614512223,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.369796457902268
+    "three_inst_ratio": 21.936658385487778,
+    "three_inst_ratio_change_20": -0.43313807241449
   },
   {
     "date": "2026-02-20",
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.98,
+    "trust_ratio": -2.102779745514427,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.291023211070787
+    "three_inst_ratio": 21.87722025448557,
+    "three_inst_ratio_change_20": -0.41380295658521504
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -1.714785672177423,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.175214327822577,
-    "three_inst_ratio_change_20": 25.175214327822577
+    "three_inst_ratio_change_20": 3.1196796803303926
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -1.8850002797969616,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 25.78499972020304,
-    "three_inst_ratio_change_20": 25.78499972020304
+    "three_inst_ratio_change_20": 3.7889032037130583
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -1.7172453268590464,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.442754673140954,
-    "three_inst_ratio_change_20": 26.442754673140954
+    "three_inst_ratio_change_20": 4.506096287653175
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -1.714684365302839,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.03531563469716,
-    "three_inst_ratio_change_20": 27.03531563469716
+    "three_inst_ratio_change_20": 5.158095380211588
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.63,
+    "trust_ratio": -0.8401076558437137,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.031536321427183
+    "three_inst_ratio": 29.789892344156286,
+    "three_inst_ratio_change_20": 6.758356022729103
   },
   {
     "date": "2026-04-06",
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 30.63,
+    "trust_ratio": -0.899545786845918,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.98474341062403
+    "three_inst_ratio": 29.730454213154083,
+    "three_inst_ratio_change_20": 6.745710802530052
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 35.38,
+    "trust_ratio": -4.4967978758107945,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 30.883202124189207,
+    "three_inst_ratio_change_20": 1.0933097800329215
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -4.538652425039216,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 31.021347574960785,
-    "three_inst_ratio_change_20": 31.021347574960785
+    "three_inst_ratio_change_20": 1.2908933618067024
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -5.031010678468369,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.14898932153163,
-    "three_inst_ratio_change_20": 30.14898932153163
+    "three_inst_ratio_change_20": -0.7342128026575772
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3702",
     "name": "大聯大",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 39.55,
+    "trust_ratio": -7.875294052460973,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -30.22506053571148
+    "three_inst_ratio": 31.674705947539024,
+    "three_inst_ratio_change_20": 1.449645411827543
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -4.874927343943893,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 30.445072656056105,
-    "three_inst_ratio_change_20": 30.445072656056105
+    "three_inst_ratio_change_20": -1.2296332914829193
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.93,
+    "trust_ratio": 0.19161138707513845,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.173536506090862
+    "three_inst_ratio": 22.121611387075138,
+    "three_inst_ratio_change_20": -1.0519251190157242
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 21.59,
+    "trust_ratio": 0.21908004716930202,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -23.729306432761852
+    "three_inst_ratio": 21.809080047169303,
+    "three_inst_ratio_change_20": -1.9202263855925494
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.22238647530011124,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 22.662386475300114,
-    "three_inst_ratio_change_20": 22.662386475300114
+    "three_inst_ratio_change_20": 0.5407750882249758
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.18743542128916357,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 23.147435421289163,
-    "three_inst_ratio_change_20": 23.147435421289163
+    "three_inst_ratio_change_20": 1.3383553741198604
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.62,
+    "trust_ratio": 0.10244081443679862,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.463972928342212
+    "three_inst_ratio": 23.7224408144368,
+    "three_inst_ratio_change_20": 1.2584678860945893
   },
   {
     "date": "2026-02-18",
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.62,
+    "trust_ratio": 0.10438249794939064,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.73835267993302
+    "three_inst_ratio": 23.724382497949392,
+    "three_inst_ratio_change_20": 0.9860298180163731
   },
   {
     "date": "2026-02-19",
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.62,
+    "trust_ratio": 0.10632418146198264,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.61384132732996
+    "three_inst_ratio": 23.726324181461983,
+    "three_inst_ratio_change_20": 1.112482854132022
   },
   {
     "date": "2026-02-20",
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 23.62,
+    "trust_ratio": 0.10826586497457463,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -22.558639893758205
+    "three_inst_ratio": 23.728265864974574,
+    "three_inst_ratio_change_20": 1.1696259712163695
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.14465581002480699,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.62465581002481,
-    "three_inst_ratio_change_20": 24.62465581002481
+    "three_inst_ratio_change_20": 0.9022149955880074
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.14473347736531064,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.55473347736531,
-    "three_inst_ratio_change_20": 24.55473347736531
+    "three_inst_ratio_change_20": 0.8303509794159183
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.13329419134099912,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.533294191340996,
-    "three_inst_ratio_change_20": 24.533294191340996
+    "three_inst_ratio_change_20": 0.8069700098790129
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.13343888559635747,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 24.583438885596358,
-    "three_inst_ratio_change_20": 24.583438885596358
+    "three_inst_ratio_change_20": 0.855173020621784
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.54,
+    "trust_ratio": 0.18982418390280825,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.687778153261974
+    "three_inst_ratio": 24.729824183902807,
+    "three_inst_ratio_change_20": 0.04204603064083301
   },
   {
     "date": "2026-04-06",
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 24.54,
+    "trust_ratio": 0.19176586741540025,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -24.562536501304486
+    "three_inst_ratio": 24.7317658674154,
+    "three_inst_ratio_change_20": 0.16922936611091544
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 26.27,
+    "trust_ratio": 0.008789250477212475,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 26.278789250477214,
+    "three_inst_ratio_change_20": 1.5489650665744072
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.007804998160122837,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.327804998160122,
-    "three_inst_ratio_change_20": 26.327804998160122
+    "three_inst_ratio_change_20": 1.596039130744721
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 2.113360851831697,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 26.153360851831696,
-    "three_inst_ratio_change_20": 26.153360851831696
+    "three_inst_ratio_change_20": -0.1254283986455178
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2382",
     "name": "廣達",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.5,
+    "trust_ratio": 6.565923544655239,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -26.3284855663294
+    "three_inst_ratio": 27.065923544655238,
+    "three_inst_ratio_change_20": 0.7374379783258362
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": 7.486151436828506,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 27.236151436828507,
-    "three_inst_ratio_change_20": 27.236151436828507
+    "three_inst_ratio_change_20": 0.17022789217326917
   },
   {
     "date": "2026-07-21",

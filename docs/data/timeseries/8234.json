@@ -3251,9 +3251,9 @@
     "market": "TPEX",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.01996509549569432
+    "dealer_ratio": -0.031632171622895174,
+    "three_inst_ratio": -0.031632171622895174,
+    "three_inst_ratio_change_20": -0.011667076127200852
   },
   {
     "date": "2026-12-03",
@@ -3349,10 +3349,10 @@
     "name": "新漢",
     "market": "TPEX",
     "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.02787579371096943
+    "trust_ratio": 0.5983297522294545,
+    "dealer_ratio": 0.0007902201224710904,
+    "three_inst_ratio": 0.5991199723519256,
+    "three_inst_ratio_change_20": 0.626995766062895
   },
   {
     "date": "2026-12-16",

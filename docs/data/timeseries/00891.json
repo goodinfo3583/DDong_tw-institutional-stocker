@@ -785,11 +785,11 @@
     "code": "00891",
     "name": "中信關鍵半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.15
+    "three_inst_ratio": 1.02,
+    "three_inst_ratio_change_20": -0.1299999999999999
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "00891",
     "name": "中信關鍵半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.97,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.11
+    "three_inst_ratio": 1.97,
+    "three_inst_ratio_change_20": 0.8599999999999999
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.27,
-    "three_inst_ratio_change_20": 0.27
+    "three_inst_ratio_change_20": -0.75
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.27,
-    "three_inst_ratio_change_20": 0.27
+    "three_inst_ratio_change_20": -1.7
   },
   {
     "date": "2026-01-30",
@@ -1676,11 +1676,11 @@
     "code": "00891",
     "name": "中信關鍵半導體",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -0.41393609178959045
+    "three_inst_ratio": 0.31,
+    "three_inst_ratio_change_20": -0.10393609178959046
   },
   {
     "date": "2026-05-04",
@@ -1900,7 +1900,7 @@
     "trust_ratio": -0.04514443397344379,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.714855566026556,
-    "three_inst_ratio_change_20": 3.714855566026556
+    "three_inst_ratio_change_20": 3.404855566026556
   },
   {
     "date": "2026-06-01",

@@ -807,11 +807,11 @@
     "code": "6792",
     "name": "詠業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.51
+    "three_inst_ratio": 1.4,
+    "three_inst_ratio_change_20": -0.1100000000000001
   },
   {
     "date": "2026-01-02",
@@ -1031,7 +1031,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.09,
-    "three_inst_ratio_change_20": 1.09
+    "three_inst_ratio_change_20": -0.30999999999999983
   },
   {
     "date": "2026-01-30",
@@ -1643,11 +1643,11 @@
     "code": "6792",
     "name": "詠業",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.19
+    "three_inst_ratio": 1.41,
+    "three_inst_ratio_change_20": 0.21999999999999997
   },
   {
     "date": "2026-05-04",
@@ -1867,7 +1867,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.79,
-    "three_inst_ratio_change_20": 1.79
+    "three_inst_ratio_change_20": 0.3800000000000001
   },
   {
     "date": "2026-06-01",

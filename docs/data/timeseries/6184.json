@@ -785,11 +785,11 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.81,
+    "trust_ratio": 0.018956012642169225,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.6989560126421694
+    "three_inst_ratio": 2.8289560126421693,
+    "three_inst_ratio_change_20": 0.1299999999999999
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.83,
+    "trust_ratio": 0.018956012642169225,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7389560126421695
+    "three_inst_ratio": 2.8489560126421694,
+    "three_inst_ratio_change_20": 0.10999999999999988
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.827362658238554,
-    "three_inst_ratio_change_20": 2.827362658238554
+    "three_inst_ratio_change_20": -0.0015933544036155212
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.777362658238554,
-    "three_inst_ratio_change_20": 2.777362658238554
+    "three_inst_ratio_change_20": -0.07159335440361536
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.84,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.851895601264217
+    "three_inst_ratio": 2.827362658238554,
+    "three_inst_ratio_change_20": -0.024532943025663112
   },
   {
     "date": "2026-02-18",
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.84,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.9
+    "three_inst_ratio": 2.827362658238554,
+    "three_inst_ratio_change_20": -0.0726373417614461
   },
   {
     "date": "2026-02-19",
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.84,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.877362658238554
+    "three_inst_ratio": 2.827362658238554,
+    "three_inst_ratio_change_20": -0.050000000000000266
   },
   {
     "date": "2026-02-20",
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.84,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.837362658238554
+    "three_inst_ratio": 2.827362658238554,
+    "three_inst_ratio_change_20": -0.010000000000000231
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.897362658238554,
-    "three_inst_ratio_change_20": 2.897362658238554
+    "three_inst_ratio_change_20": 0.07000000000000028
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.877362658238554,
-    "three_inst_ratio_change_20": 2.877362658238554
+    "three_inst_ratio_change_20": 0.050000000000000266
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.837362658238554,
-    "three_inst_ratio_change_20": 2.837362658238554
+    "three_inst_ratio_change_20": 0.010000000000000231
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.827362658238554,
-    "three_inst_ratio_change_20": 2.827362658238554
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.917362658238554
+    "three_inst_ratio": 2.847362658238554,
+    "three_inst_ratio_change_20": -0.07000000000000028
   },
   {
     "date": "2026-04-06",
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.86,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.907362658238554
+    "three_inst_ratio": 2.847362658238554,
+    "three_inst_ratio_change_20": -0.06000000000000005
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.94,
+    "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 2.927362658238554,
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.01263734176144615,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.927362658238554,
-    "three_inst_ratio_change_20": 2.927362658238554
+    "three_inst_ratio_change_20": 0.08000000000000007
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.012335960331597768,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7476640396684022,
-    "three_inst_ratio_change_20": 2.7476640396684022
+    "three_inst_ratio_change_20": -0.17969861857015168
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6184",
     "name": "大豐電",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.69,
+    "trust_ratio": -0.012335960331597768,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.7976640396684025
+    "three_inst_ratio": 2.6776640396684024,
+    "three_inst_ratio_change_20": -0.1200000000000001
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.012335960331597768,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.6876640396684026,
-    "three_inst_ratio_change_20": 2.6876640396684026
+    "three_inst_ratio_change_20": 0.010000000000000231
   },
   {
     "date": "2026-07-21",

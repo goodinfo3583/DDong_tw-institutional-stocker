@@ -785,11 +785,11 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.75,
+    "trust_ratio": -0.17712664249956578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.012802913423921
+    "three_inst_ratio": 1.572873357500434,
+    "three_inst_ratio_change_20": -0.43992955592348704
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.81,
+    "trust_ratio": -0.17712664249956578,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0301435688774445
+    "three_inst_ratio": 1.6328733575004342,
+    "three_inst_ratio_change_20": -0.39727021137701035
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1331568245551313,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5868431754448686,
-    "three_inst_ratio_change_20": 1.5868431754448686
+    "three_inst_ratio_change_20": 0.013969817944434526
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.13346866723558828,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.7865313327644117,
-    "three_inst_ratio_change_20": 1.7865313327644117
+    "three_inst_ratio_change_20": 0.1536579752639775
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": -0.13783446476198605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.4615208156517234
+    "three_inst_ratio": 1.5021655352380139,
+    "three_inst_ratio_change_20": 0.040644719586290456
   },
   {
     "date": "2026-02-18",
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": -0.13783446476198605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.5596497595689816
+    "three_inst_ratio": 1.5021655352380139,
+    "three_inst_ratio_change_20": -0.05748422433096767
   },
   {
     "date": "2026-02-19",
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": -0.13783446476198605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6084023888471535
+    "three_inst_ratio": 1.5021655352380139,
+    "three_inst_ratio_change_20": -0.10623685360913959
   },
   {
     "date": "2026-02-20",
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.64,
+    "trust_ratio": -0.13783446476198605,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.5674668608057827
+    "three_inst_ratio": 1.5021655352380139,
+    "three_inst_ratio_change_20": -0.0653013255677688
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.070501150708846,
-    "three_inst_ratio_change_20": 1.070501150708846
+    "three_inst_ratio_change_20": -0.4316643845291679
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.130501150708846,
-    "three_inst_ratio_change_20": 1.130501150708846
+    "three_inst_ratio_change_20": -0.37166438452916783
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.340501150708846,
-    "three_inst_ratio_change_20": 1.340501150708846
+    "three_inst_ratio_change_20": -0.16166438452916787
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.130501150708846,
-    "three_inst_ratio_change_20": 1.130501150708846
+    "three_inst_ratio_change_20": -0.37166438452916783
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.15,
+    "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.453973488644626
+    "three_inst_ratio": 1.060501150708846,
+    "three_inst_ratio_change_20": -0.39347233793578007
   },
   {
     "date": "2026-04-06",
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.15,
+    "trust_ratio": -0.08949884929115383,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.3620813983365077
+    "three_inst_ratio": 1.060501150708846,
+    "three_inst_ratio_change_20": -0.30158024762766167
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.7,
+    "trust_ratio": -0.1281673416678196,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 1.5718326583321804,
+    "three_inst_ratio_change_20": 0.5113315076233345
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.12910286970919055,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5608971302908095,
-    "three_inst_ratio_change_20": 1.5608971302908095
+    "three_inst_ratio_change_20": 0.5003959795819635
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.10789756743811577,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8021024325618842,
-    "three_inst_ratio_change_20": 1.8021024325618842
+    "three_inst_ratio_change_20": 0.23026977422970374
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "8215",
     "name": "明基材",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.05,
+    "trust_ratio": 0.014344763301021171,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.9402313764791421
+    "three_inst_ratio": 2.064344763301021,
+    "three_inst_ratio_change_20": 0.12411338682187867
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0018710560827418922,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.708128943917258,
-    "three_inst_ratio_change_20": 1.708128943917258
+    "three_inst_ratio_change_20": -0.3562158193837628
   },
   {
     "date": "2026-07-21",

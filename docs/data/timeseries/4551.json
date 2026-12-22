@@ -785,11 +785,11 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.27,
+    "trust_ratio": 0.031243898218557976,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.71586171218055
+    "three_inst_ratio": 50.30124389821856,
+    "three_inst_ratio_change_20": -0.41461781396198916
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.36,
+    "trust_ratio": 0.10154266921031342,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.63586171218055
+    "three_inst_ratio": 50.46154266921031,
+    "three_inst_ratio_change_20": -0.17431904297023948
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.10935364376495292,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.429353643764955,
-    "three_inst_ratio_change_20": 50.429353643764955
+    "three_inst_ratio_change_20": 0.12810974554639643
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.10935364376495292,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.219353643764954,
-    "three_inst_ratio_change_20": 50.219353643764954
+    "three_inst_ratio_change_20": -0.2421890254453558
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.5,
+    "trust_ratio": 0.0737703152382619,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.085506087361516
+    "three_inst_ratio": 50.573770315238264,
+    "three_inst_ratio_change_20": 0.4882642278767477
   },
   {
     "date": "2026-02-18",
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.5,
+    "trust_ratio": 0.039054872773197476,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -49.95550608736152
+    "three_inst_ratio": 50.5390548727732,
+    "three_inst_ratio_change_20": 0.5835487854116792
   },
   {
     "date": "2026-02-19",
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.5,
+    "trust_ratio": 0.004339430308133052,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.12935364376496
+    "three_inst_ratio": 50.504339430308136,
+    "three_inst_ratio_change_20": 0.3749857865431778
   },
   {
     "date": "2026-02-20",
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.5,
+    "trust_ratio": -0.030376012156931368,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.23935364376496
+    "three_inst_ratio": 50.46962398784307,
+    "three_inst_ratio_change_20": 0.23027034407811442
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.08158128979290138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.1684187102071,
-    "three_inst_ratio_change_20": 50.1684187102071
+    "three_inst_ratio_change_20": -0.4053516050311643
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.08158128979290138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.328418710207096,
-    "three_inst_ratio_change_20": 50.328418710207096
+    "three_inst_ratio_change_20": -0.21063616256610374
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.08158128979290138,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.398418710207096,
-    "three_inst_ratio_change_20": 50.398418710207096
+    "three_inst_ratio_change_20": -0.10592072010103948
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.06335568249874257,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 50.51664431750125,
-    "three_inst_ratio_change_20": 50.51664431750125
+    "three_inst_ratio_change_20": 0.04702032965818148
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.74,
+    "trust_ratio": 0.20916054085201313,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.49962398784307
+    "three_inst_ratio": 50.94916054085201,
+    "three_inst_ratio_change_20": 0.44953655300894013
   },
   {
     "date": "2026-04-06",
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 50.74,
+    "trust_ratio": 0.1744450983869487,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -50.21962398784307
+    "three_inst_ratio": 50.91444509838695,
+    "three_inst_ratio_change_20": 0.6948211105438773
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 51.65,
+    "trust_ratio": 0.14233331410676411,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 51.79233331410676,
+    "three_inst_ratio_change_20": 0.84317277325475
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.14233331410676411,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 51.84233331410677,
-    "three_inst_ratio_change_20": 51.84233331410677
+    "three_inst_ratio_change_20": 0.9278882157198183
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.5432966745782581,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 52.96329667457826,
-    "three_inst_ratio_change_20": 52.96329667457826
+    "three_inst_ratio_change_20": 1.1709633604714966
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "4551",
     "name": "智伸科",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 56.28,
+    "trust_ratio": -1.4493697229164393,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -52.81156090245501
+    "three_inst_ratio": 54.830630277083564,
+    "three_inst_ratio_change_20": 2.0190693746285575
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -2.3294061894058227,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 56.530593810594176,
-    "three_inst_ratio_change_20": 56.530593810594176
+    "three_inst_ratio_change_20": 1.699963533510612
   },
   {
     "date": "2026-07-21",

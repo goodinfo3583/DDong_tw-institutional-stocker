@@ -785,11 +785,11 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 2.77,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.14
+    "three_inst_ratio": 2.77,
+    "three_inst_ratio_change_20": -0.3700000000000001
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.95,
+    "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -3.15
+    "three_inst_ratio": 1.9487839861728526,
+    "three_inst_ratio_change_20": -1.2012160138271473
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.25657891752808176,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8565789175280818,
-    "three_inst_ratio_change_20": 1.8565789175280818
+    "three_inst_ratio_change_20": -0.9134210824719182
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.31494758123115246,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8549475812311524,
-    "three_inst_ratio_change_20": 1.8549475812311524
+    "three_inst_ratio_change_20": -0.0938364049417002
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.31129953974971053,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.7587839861728527
+    "three_inst_ratio": 2.7312995397497106,
+    "three_inst_ratio_change_20": 0.9725155535768579
   },
   {
     "date": "2026-02-18",
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.31129953974971053,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6187839861728528
+    "three_inst_ratio": 2.7312995397497106,
+    "three_inst_ratio_change_20": 1.1125155535768578
   },
   {
     "date": "2026-02-19",
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.31129953974971053,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -1.6380967743202492
+    "three_inst_ratio": 2.7312995397497106,
+    "three_inst_ratio_change_20": 1.0932027654294614
   },
   {
     "date": "2026-02-20",
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 2.42,
+    "trust_ratio": 0.31129953974971053,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.224977534813351
+    "three_inst_ratio": 2.7312995397497106,
+    "three_inst_ratio_change_20": 0.5063220049363597
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.27846716641673325,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8384671664167334,
-    "three_inst_ratio_change_20": 1.8384671664167334
+    "three_inst_ratio_change_20": -0.8928323733329773
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.2748191249352913,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.4548191249352913,
-    "three_inst_ratio_change_20": 1.4548191249352913
+    "three_inst_ratio_change_20": -1.2764804148144193
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.27360311110814406,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.573603111108144,
-    "three_inst_ratio_change_20": 1.573603111108144
+    "three_inst_ratio_change_20": -1.1576964286415665
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.27360311110814406,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.8636031111081441,
-    "three_inst_ratio_change_20": 1.8636031111081441
+    "three_inst_ratio_change_20": -0.8676964286415665
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.85,
+    "trust_ratio": 0.2663070281452602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0208991940710277
+    "three_inst_ratio": 2.1163070281452603,
+    "three_inst_ratio_change_20": 0.09540783407423259
   },
   {
     "date": "2026-04-06",
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.85,
+    "trust_ratio": 0.2663070281452602,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.0608991940710277
+    "three_inst_ratio": 2.1163070281452603,
+    "three_inst_ratio_change_20": 0.055407834074232554
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 3.28,
+    "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 3.2787839861728525,
+    "three_inst_ratio_change_20": 1.1624769580275922
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 3.5787839861728528,
-    "three_inst_ratio_change_20": 3.5787839861728528
+    "three_inst_ratio_change_20": 1.4624769580275925
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 1.5487839861728527,
-    "three_inst_ratio_change_20": 1.5487839861728527
+    "three_inst_ratio_change_20": -1.7299999999999998
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6205",
     "name": "詮欣",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 1.31,
+    "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -2.4387839861728526
+    "three_inst_ratio": 1.3087839861728527,
+    "three_inst_ratio_change_20": -1.13
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.0012160138271473068,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 2.7987839861728525,
-    "three_inst_ratio_change_20": 2.7987839861728525
+    "three_inst_ratio_change_20": 1.4899999999999998
   },
   {
     "date": "2026-07-21",

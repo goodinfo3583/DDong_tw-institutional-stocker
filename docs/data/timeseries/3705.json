@@ -785,11 +785,11 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.7,
+    "trust_ratio": 0.003378086942296566,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.791876714967943
+    "three_inst_ratio": 7.703378086942297,
+    "three_inst_ratio_change_20": -0.08849862802564612
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.72,
+    "trust_ratio": 0.0026274009551195514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.781876714967943
+    "three_inst_ratio": 7.722627400955119,
+    "three_inst_ratio_change_20": -0.05924931401282407
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.540750685987177,
-    "three_inst_ratio_change_20": 7.540750685987177
+    "three_inst_ratio_change_20": -0.1626274009551194
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.430750685987177,
-    "three_inst_ratio_change_20": 7.430750685987177
+    "three_inst_ratio_change_20": -0.291876714967942
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.01,
+    "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.712627400955119
+    "three_inst_ratio": 7.010750685987177,
+    "three_inst_ratio_change_20": -0.7018767149679421
   },
   {
     "date": "2026-02-18",
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.01,
+    "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.661876714967943
+    "three_inst_ratio": 7.010750685987177,
+    "three_inst_ratio_change_20": -0.6511260289807659
   },
   {
     "date": "2026-02-19",
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.01,
+    "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.6607506859871775
+    "three_inst_ratio": 7.010750685987177,
+    "three_inst_ratio_change_20": -0.6500000000000004
   },
   {
     "date": "2026-02-20",
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.01,
+    "trust_ratio": 0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.590750685987177
+    "three_inst_ratio": 7.010750685987177,
+    "three_inst_ratio_change_20": -0.5800000000000001
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.7992493140128225,
-    "three_inst_ratio_change_20": 6.7992493140128225
+    "three_inst_ratio_change_20": -0.2115013719743546
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.779249314012823,
-    "three_inst_ratio_change_20": 6.779249314012823
+    "three_inst_ratio_change_20": -0.23150137197435416
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.719249314012822,
-    "three_inst_ratio_change_20": 6.719249314012822
+    "three_inst_ratio_change_20": -0.29150137197435466
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.709249314012823,
-    "three_inst_ratio_change_20": 6.709249314012823
+    "three_inst_ratio_change_20": -0.30150137197435445
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.85,
+    "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.970375342993588
+    "three_inst_ratio": 6.849249314012822,
+    "three_inst_ratio_change_20": -0.12112602898076563
   },
   {
     "date": "2026-04-06",
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.85,
+    "trust_ratio": -0.0007506859871770147,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.960375342993588
+    "three_inst_ratio": 6.849249314012822,
+    "three_inst_ratio_change_20": -0.11112602898076585
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.68,
+    "trust_ratio": -0.0026274009551195514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 6.6773725990448805,
+    "three_inst_ratio_change_20": -0.17187671496794188
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.0026274009551195514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.627372599044881,
-    "three_inst_ratio_change_20": 6.627372599044881
+    "three_inst_ratio_change_20": -0.2218767149679417
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.0026274009551195514,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.167372599044881,
-    "three_inst_ratio_change_20": 7.167372599044881
+    "three_inst_ratio_change_20": 0.4900000000000002
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "3705",
     "name": "永信",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.24,
+    "trust_ratio": -0.0026274009551195514,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.147372599044881
+    "three_inst_ratio": 7.237372599044881,
+    "three_inst_ratio_change_20": 0.08999999999999986
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.03265484044220014,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.3273451595578,
-    "three_inst_ratio_change_20": 7.3273451595578
+    "three_inst_ratio_change_20": 0.08997256051291913
   },
   {
     "date": "2026-07-21",

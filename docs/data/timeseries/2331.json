@@ -785,11 +785,11 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 8.51,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.16
+    "three_inst_ratio": 8.51,
+    "three_inst_ratio_change_20": -0.6500000000000004
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.39,
+    "trust_ratio": 0.035880684438694986,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.52
+    "three_inst_ratio": 8.425880684438695,
+    "three_inst_ratio_change_20": -1.0941193155613043
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.4483291520614939,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.008329152061494,
-    "three_inst_ratio_change_20": 7.008329152061494
+    "three_inst_ratio_change_20": -1.501670847938506
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.4235714797987943,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.143571479798794,
-    "three_inst_ratio_change_20": 6.143571479798794
+    "three_inst_ratio_change_20": -2.282309204639901
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.41226906420060544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.874389239922382
+    "three_inst_ratio": 6.692269064200605,
+    "three_inst_ratio_change_20": -1.182120175721777
   },
   {
     "date": "2026-02-18",
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.41226906420060544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.405419068812709
+    "three_inst_ratio": 6.692269064200605,
+    "three_inst_ratio_change_20": -0.7131500046121033
   },
   {
     "date": "2026-02-19",
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.41226906420060544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.068242931924969
+    "three_inst_ratio": 6.692269064200605,
+    "three_inst_ratio_change_20": -1.3759738677243636
   },
   {
     "date": "2026-02-20",
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.28,
+    "trust_ratio": 0.41226906420060544,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.5001697779262635
+    "three_inst_ratio": 6.692269064200605,
+    "three_inst_ratio_change_20": -0.8079007137256582
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": 0.3586274409647564,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.3986274409647566,
-    "three_inst_ratio_change_20": 7.3986274409647566
+    "three_inst_ratio_change_20": 0.7063583767641513
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": 0.35342474172114563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.363424741721145,
-    "three_inst_ratio_change_20": 7.363424741721145
+    "three_inst_ratio_change_20": 0.6711556775205398
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": 0.35342474172114563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.393424741721145,
-    "three_inst_ratio_change_20": 7.393424741721145
+    "three_inst_ratio_change_20": 0.7011556775205401
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": 0.35342474172114563,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.353424741721145,
-    "three_inst_ratio_change_20": 7.353424741721145
+    "three_inst_ratio_change_20": 0.66115567752054
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.04,
+    "trust_ratio": 0.3535914075003634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.030288663407332
+    "three_inst_ratio": 7.393591407500363,
+    "three_inst_ratio_change_20": 0.36330274409303076
   },
   {
     "date": "2026-04-06",
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 7.04,
+    "trust_ratio": 0.3535914075003634,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -7.340288663407332
+    "three_inst_ratio": 7.393591407500363,
+    "three_inst_ratio_change_20": 0.05330274409303115
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 6.79,
+    "trust_ratio": 0.27285986751329966,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.0628598675133,
+    "three_inst_ratio_change_20": -0.3307315399870632
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": 0.26496611693678673,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.174966116936787,
-    "three_inst_ratio_change_20": 7.174966116936787
+    "three_inst_ratio_change_20": -0.21862529056357616
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": 0.21545077241138766,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.745450772411388,
-    "three_inst_ratio_change_20": 6.745450772411388
+    "three_inst_ratio_change_20": -0.31740909510191173
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "2331",
     "name": "精英",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 5.89,
+    "trust_ratio": 0.19912506099178146,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.741012278499385
+    "three_inst_ratio": 6.0891250609917815,
+    "three_inst_ratio_change_20": -0.6518872175076034
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.003241999242458286,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 5.526758000757542,
-    "three_inst_ratio_change_20": 5.526758000757542
+    "three_inst_ratio_change_20": -0.5623670602342399
   },
   {
     "date": "2026-07-21",

@@ -785,11 +785,11 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.87,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -16.19348581207369
+    "three_inst_ratio": 18.023503149388283,
+    "three_inst_ratio_change_20": 1.8300173373145938
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.37,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.28350314938828
+    "three_inst_ratio": 17.523503149388283,
+    "three_inst_ratio_change_20": 0.240000000000002
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.85350314938828,
-    "three_inst_ratio_change_20": 17.85350314938828
+    "three_inst_ratio_change_20": -0.1700000000000017
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.10350314938828,
-    "three_inst_ratio_change_20": 18.10350314938828
+    "three_inst_ratio_change_20": 0.5799999999999983
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.14,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.48350314938828
+    "three_inst_ratio": 18.293503149388282,
+    "three_inst_ratio_change_20": 0.8100000000000023
   },
   {
     "date": "2026-02-18",
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.14,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.62350314938828
+    "three_inst_ratio": 18.293503149388282,
+    "three_inst_ratio_change_20": 0.6700000000000017
   },
   {
     "date": "2026-02-19",
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.14,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.703503149388283
+    "three_inst_ratio": 18.293503149388282,
+    "three_inst_ratio_change_20": 0.5899999999999999
   },
   {
     "date": "2026-02-20",
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.14,
+    "trust_ratio": 0.1535031493882826,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.473503149388282
+    "three_inst_ratio": 18.293503149388282,
+    "three_inst_ratio_change_20": 0.8200000000000003
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.019128745923706517,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.970871254076293,
-    "three_inst_ratio_change_20": 16.970871254076293
+    "three_inst_ratio_change_20": -1.3226318953119893
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.01881927437456953,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 16.991180725625433,
-    "three_inst_ratio_change_20": 16.991180725625433
+    "three_inst_ratio_change_20": -1.302322423762849
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.019108320801463477,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.560891679198534,
-    "three_inst_ratio_change_20": 17.560891679198534
+    "three_inst_ratio_change_20": -0.7326114701897488
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.019108320801463477,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.870891679198536,
-    "three_inst_ratio_change_20": 17.870891679198536
+    "three_inst_ratio_change_20": -0.42261147018974654
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.78,
+    "trust_ratio": -0.2089806086518191,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -18.163503149388283
+    "three_inst_ratio": 17.57101939134818,
+    "three_inst_ratio_change_20": -0.5924837580401032
   },
   {
     "date": "2026-04-06",
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 17.78,
+    "trust_ratio": -0.2089806086518191,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.98350314938828
+    "three_inst_ratio": 17.57101939134818,
+    "three_inst_ratio_change_20": -0.41248375804009996
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 18.73,
+    "trust_ratio": -0.2086718060619931,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 18.521328193938007,
+    "three_inst_ratio_change_20": 0.9503088025898272
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.2086718060619931,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 18.901328193938006,
-    "three_inst_ratio_change_20": 18.901328193938006
+    "three_inst_ratio_change_20": 1.3303088025898262
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.20959821383147118,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 17.58040178616853,
-    "three_inst_ratio_change_20": 17.58040178616853
+    "three_inst_ratio_change_20": -0.9409264077694779
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "6269",
     "name": "台郡",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 20.51,
+    "trust_ratio": -0.21052462160094926,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -17.190710588758353
+    "three_inst_ratio": 20.299475378399052,
+    "three_inst_ratio_change_20": 3.1087647896406985
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -0.21175983196025341,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 14.078240168039745,
-    "three_inst_ratio_change_20": 14.078240168039745
+    "three_inst_ratio_change_20": -6.221235210359307
   },
   {
     "date": "2026-07-21",

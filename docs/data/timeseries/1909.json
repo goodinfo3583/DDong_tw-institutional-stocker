@@ -785,11 +785,11 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 9.59,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.88
+    "three_inst_ratio": 9.59,
+    "three_inst_ratio_change_20": -0.2900000000000009
   },
   {
     "date": "2025-12-26",
@@ -840,11 +840,11 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.46,
+    "trust_ratio": -0.1281929876466918,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.7
+    "three_inst_ratio": 9.331807012353309,
+    "three_inst_ratio_change_20": -0.3681929876466903
   },
   {
     "date": "2026-01-02",
@@ -1009,7 +1009,7 @@
     "trust_ratio": -0.1281929876466918,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.931807012353309,
-    "three_inst_ratio_change_20": 8.931807012353309
+    "three_inst_ratio_change_20": -0.6581929876466912
   },
   {
     "date": "2026-01-23",
@@ -1064,7 +1064,7 @@
     "trust_ratio": -0.1281929876466918,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 9.041807012353308,
-    "three_inst_ratio_change_20": 9.041807012353308
+    "three_inst_ratio_change_20": -0.2900000000000009
   },
   {
     "date": "2026-01-30",
@@ -1170,44 +1170,44 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.12,
+    "trust_ratio": -0.2563859752933836,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.131807012353308
+    "three_inst_ratio": 8.863614024706616,
+    "three_inst_ratio_change_20": -0.2681929876466924
   },
   {
     "date": "2026-02-18",
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.12,
+    "trust_ratio": -0.3845789629400753,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.061807012353308
+    "three_inst_ratio": 8.735421037059924,
+    "three_inst_ratio_change_20": -0.326385975293384
   },
   {
     "date": "2026-02-19",
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.12,
+    "trust_ratio": -0.5127719505867672,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.151807012353308
+    "three_inst_ratio": 8.607228049413232,
+    "three_inst_ratio_change_20": -0.5445789629400757
   },
   {
     "date": "2026-02-20",
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 9.12,
+    "trust_ratio": -0.6409649382334589,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -9.071807012353307
+    "three_inst_ratio": 8.47903506176654,
+    "three_inst_ratio_change_20": -0.5927719505867675
   },
   {
     "date": "2026-02-23",
@@ -1394,7 +1394,7 @@
     "trust_ratio": -0.6409649382334589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.169035061766541,
-    "three_inst_ratio_change_20": 8.169035061766541
+    "three_inst_ratio_change_20": -0.6945789629400743
   },
   {
     "date": "2026-03-19",
@@ -1405,7 +1405,7 @@
     "trust_ratio": -0.6409649382334589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.169035061766541,
-    "three_inst_ratio_change_20": 8.169035061766541
+    "three_inst_ratio_change_20": -0.5663859752933824
   },
   {
     "date": "2026-03-20",
@@ -1416,7 +1416,7 @@
     "trust_ratio": -0.6409649382334589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.179035061766541,
-    "three_inst_ratio_change_20": 8.179035061766541
+    "three_inst_ratio_change_20": -0.4281929876466908
   },
   {
     "date": "2026-03-23",
@@ -1427,7 +1427,7 @@
     "trust_ratio": -0.6409649382334589,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 8.179035061766541,
-    "three_inst_ratio_change_20": 8.179035061766541
+    "three_inst_ratio_change_20": -0.29999999999999893
   },
   {
     "date": "2026-03-24",
@@ -1522,22 +1522,22 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.82,
+    "trust_ratio": -0.7691579258801506,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.44903506176654
+    "three_inst_ratio": 8.05084207411985,
+    "three_inst_ratio_change_20": -0.3981929876466914
   },
   {
     "date": "2026-04-06",
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.82,
+    "trust_ratio": -0.8973509135268424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -8.35903506176654
+    "three_inst_ratio": 7.922649086473158,
+    "three_inst_ratio_change_20": -0.4363859752933825
   },
   {
     "date": "2026-04-07",
@@ -1742,11 +1742,11 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.25,
+    "trust_ratio": -0.8973509135268424,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio": 7.352649086473158,
+    "three_inst_ratio_change_20": -0.6981929876466912
   },
   {
     "date": "2026-05-04",
@@ -1757,7 +1757,7 @@
     "trust_ratio": -0.8973509135268424,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.272649086473158,
-    "three_inst_ratio_change_20": 7.272649086473158
+    "three_inst_ratio_change_20": -0.6500000000000004
   },
   {
     "date": "2026-05-05",
@@ -1966,7 +1966,7 @@
     "trust_ratio": -0.8973509135268424,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 6.702649086473158,
-    "three_inst_ratio_change_20": 6.702649086473158
+    "three_inst_ratio_change_20": -0.6500000000000004
   },
   {
     "date": "2026-06-01",
@@ -2127,11 +2127,11 @@
     "code": "1909",
     "name": "榮成",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
+    "foreign_ratio": 8.43,
+    "trust_ratio": -1.1537368888202262,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "three_inst_ratio_change_20": -6.942649086473158
+    "three_inst_ratio": 7.276263111179773,
+    "three_inst_ratio_change_20": 0.3336140247066153
   },
   {
     "date": "2026-06-22",
@@ -2351,7 +2351,7 @@
     "trust_ratio": -1.1537368888202262,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 7.986263111179774,
-    "three_inst_ratio_change_20": 7.986263111179774
+    "three_inst_ratio_change_20": 0.7100000000000009
   },
   {
     "date": "2026-07-21",
