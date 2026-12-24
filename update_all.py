@@ -139,8 +139,12 @@ def normalize_code_series(series: pd.Series) -> pd.Series:
 def numeric_series(series: pd.Series, to_float: bool = False) -> pd.Series:
     s = series.astype(str)
 
-    # 1. 去掉千分位
-    s = s.str.replace(",", "", regex=False)
+    # 1. 去掉千分位與百分比符號（修正 TPEX QFII 持股比率帶 % 導致歸零）
+    s = (
+        s.str.replace(",", "", regex=False)
+         .str.replace("%", "", regex=False)
+         .str.replace("％", "", regex=False)
+    )
 
     # 2. 統一各種 minus / plus 符號
     s = (
@@ -162,7 +166,6 @@ def numeric_series(series: pd.Series, to_float: bool = False) -> pd.Series:
         return pd.to_numeric(s, errors="coerce").fillna(0.0)
 
     return pd.to_numeric(s, errors="coerce").fillna(0).astype("Int64")
-
 
 def empty_flows_df() -> pd.DataFrame:
     return pd.DataFrame(columns=FLOW_COLUMNS)
@@ -346,10 +349,19 @@ def get_existing_dates(
     if not os.path.exists(path):
         return set()
     try:
-        cols = ["date", "total_shares"] if require_valid_shares else ["date"]
-        df = pd.read_csv(path, usecols=cols)
+        if require_valid_shares:
+            try:
+                df = pd.read_csv(
+                    path,
+                    usecols=["date", "total_shares", "foreign_shares", "foreign_ratio"],
+                )
+            except Exception:  # noqa: BLE001
+                df = pd.read_csv(path, usecols=["date", "total_shares", "foreign_ratio"])
+                df["foreign_shares"] = 0.0
+        else:
+            df = pd.read_csv(path, usecols=["date"])
     except Exception as e:  # noqa: BLE001
-        print(f"[WARN] failed reading {cols} from {path}: {e}")
+        print(f"[WARN] failed reading {path}: {e}")
         return set()
 
     if df.empty:
@@ -362,11 +374,13 @@ def get_existing_dates(
 
     if require_valid_shares and "total_shares" in df.columns:
         ts = pd.to_numeric(df["total_shares"], errors="coerce").fillna(0.0)
-        valid_counts = df.loc[ts > 0].groupby("date").size()
+        fs = pd.to_numeric(df.get("foreign_shares", 0.0), errors="coerce").fillna(0.0)
+        fr = pd.to_numeric(df.get("foreign_ratio", 0.0), errors="coerce").fillna(0.0)
+        valid_mask = (ts > 0) & ((fr > 0) | (fs > 0))
+        valid_counts = df.loc[valid_mask].groupby("date").size()
         return set(valid_counts[valid_counts >= min_valid_rows].index.tolist())
 
     return set(df["date"].tolist())
-
 
 def calc_fetch_dates(
     path: str,
@@ -419,10 +433,10 @@ def assert_inst_holding_valid(
     latest[code_col] = normalize_code_series(latest[code_col])
     latest["market"] = latest["market"].astype(str).str.strip().str.upper()
 
-    # ======================== 替換區塊 2 開始 ========================
+# ======================== 替換區塊 2 開始 ========================
     ts_col = "_raw_total_shares" if "_raw_total_shares" in latest.columns else "total_shares"
 
-    # 1. 分市場檢查最新一日是否缺漏、total_shares 與 total_inst 歸零比例是否異常
+    # 1. 分市場檢查最新一日是否缺漏、total_shares、foreign_ratio 與 total_inst 歸零比例是否異常
     for mkt in ("TWSE", "TPEX"):
         sub = latest[latest["market"] == mkt]
         if sub.empty:
@@ -436,6 +450,17 @@ def assert_inst_holding_valid(
             print(
                 f"[ABORT] {latest_date} {mkt} total_shares <= 0 比例過高："
                 f"{total_zero_ratio:.1%}（外資持股檔可能漏抓或合併失配）"
+            )
+            sys.exit(1)
+
+        # 新增：檢查外資持股比率是否異常歸零（防堵 TPEX QFII 帶 % 解析失敗）
+        fr_zero_ratio = (
+            pd.to_numeric(sub["foreign_ratio"], errors="coerce").fillna(0.0) <= 0
+        ).mean()
+        if fr_zero_ratio > 0.50:
+            print(
+                f"[ABORT] {latest_date} {mkt} foreign_ratio <= 0 比例過高："
+                f"{fr_zero_ratio:.1%}（外資持股比率欄位可能解析失敗）"
             )
             sys.exit(1)
 
@@ -748,6 +773,16 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     out["total_shares"] = numeric_series(df.loc[mask, shares_col])
     out["foreign_shares"] = numeric_series(df.loc[mask, foreign_shares_col])
     out["foreign_ratio"] = numeric_series(df.loc[mask, foreign_ratio_col], to_float=True)
+
+    # 備援：若外資持股比率為 0 但持有股數與發行股數皆大於 0，直接回算百分比
+    need_calc = (out["foreign_ratio"] <= 0) & (out["foreign_shares"] > 0) & (out["total_shares"] > 0)
+    if need_calc.any():
+        out.loc[need_calc, "foreign_ratio"] = (
+            out.loc[need_calc, "foreign_shares"].astype(float)
+            / out.loc[need_calc, "total_shares"].astype(float)
+            * 100.0
+        )
+
     out["date"] = trade_date
     out["market"] = "TPEX"
     return out[FOREIGN_COLUMNS]
@@ -797,7 +832,9 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
     if all_df.empty:
         return all_df
     all_df = restore_column_from_index(all_df, "code")
-    all_df = ensure_columns(all_df, ["code", "date", "market", "total_shares", "foreign_ratio"])
+    all_df = ensure_columns(
+        all_df, ["code", "date", "market", "total_shares", "foreign_shares", "foreign_ratio"]
+    )
     all_df["date"] = pd.to_datetime(all_df["date"], errors="coerce").dt.date
     all_df["code"] = normalize_code_series(all_df["code"])
     all_df["market"] = all_df["market"].astype(str).str.strip().str.upper()
@@ -808,9 +845,17 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
         all_df.drop_duplicates(subset=["code", "date", "market"], keep="last")
         .sort_values(["code", "date"])
     )
-    # 將 <= 0 的無效總股數與對應外資比先清為 NaN，避免 0 擋住 ffill
+
     ts = pd.to_numeric(all_df["total_shares"], errors="coerce")
-    fr = pd.to_numeric(all_df["foreign_ratio"], errors="coerce")
+    fs = pd.to_numeric(all_df["foreign_shares"], errors="coerce").fillna(0.0)
+    fr = pd.to_numeric(all_df["foreign_ratio"], errors="coerce").fillna(0.0)
+
+    # 自動修復歷史檔中「有外資持有股數，但 foreign_ratio 被誤寫為 0」的紀錄
+    need_repair = (fr <= 0) & (fs > 0) & (ts > 0)
+    if need_repair.any():
+        fr = fr.where(~need_repair, (fs / ts) * 100.0)
+        print(f"[INFO] 已從 foreign_shares/total_shares 自動修復 {int(need_repair.sum())} 筆外資持股比率")
+
     invalid = ts.isna() | (ts <= 0)
     all_df["total_shares"] = ts.where(~invalid)
     all_df["foreign_ratio"] = fr.where(~invalid)
@@ -823,7 +868,6 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
         .reset_index()
     )
     return all_df
-
 
 def build_estimated_holdings(
     flows: pd.DataFrame,
