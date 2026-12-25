@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:33:36.075449",
+  "updated": "2026-12-25T17:47:04.743873",
   "brokers": {
     "元大-三民": [
       {
@@ -130,15 +130,6 @@
         "rank": 12
       }
     ],
-    "元大-大灣": [
-      {
-        "stock_code": "2882",
-        "net_vol": 21,
-        "side": "buy",
-        "pct": 0.12,
-        "rank": 11
-      }
-    ],
     "元大-崇德": [
       {
         "stock_code": "2345",
@@ -250,15 +241,6 @@
         "rank": 15
       }
     ],
-    "元大-竹山": [
-      {
-        "stock_code": "2882",
-        "net_vol": 16,
-        "side": "buy",
-        "pct": 0.09,
-        "rank": 13
-      }
-    ],
     "元大-竹科": [
       {
         "stock_code": "3034",
@@ -366,13 +348,6 @@
         "rank": 15
       },
       {
-        "stock_code": "2882",
-        "net_vol": 455,
-        "side": "buy",
-        "pct": 2.69,
-        "rank": 4
-      },
-      {
         "stock_code": "2303",
         "net_vol": 256,
         "side": "buy",
@@ -473,13 +448,6 @@
         "rank": 4
       },
       {
-        "stock_code": "2882",
-        "net_vol": 6001,
-        "side": "buy",
-        "pct": 35.53,
-        "rank": 1
-      },
-      {
         "stock_code": "2303",
         "net_vol": -345,
         "side": "sell",
@@ -547,15 +515,6 @@
         "net_vol": 70,
         "side": "buy",
         "pct": 1.26,
-        "rank": 10
-      }
-    ],
-    "凱基-三多": [
-      {
-        "stock_code": "2882",
-        "net_vol": 23,
-        "side": "buy",
-        "pct": 0.14,
         "rank": 10
       }
     ],
@@ -667,13 +626,6 @@
         "rank": 7
       },
       {
-        "stock_code": "2882",
-        "net_vol": -647,
-        "side": "sell",
-        "pct": 3.83,
-        "rank": 5
-      },
-      {
         "stock_code": "2303",
         "net_vol": 308,
         "side": "buy",
@@ -781,13 +733,6 @@
         "side": "sell",
         "pct": 0.43,
         "rank": 4
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": -125,
-        "side": "sell",
-        "pct": 0.74,
-        "rank": 10
       }
     ],
     "凱基-大里": [
@@ -952,13 +897,6 @@
         "side": "buy",
         "pct": 4.43,
         "rank": 5
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": -3381,
-        "side": "sell",
-        "pct": 20.02,
-        "rank": 1
       },
       {
         "stock_code": "2303",
@@ -1370,13 +1308,6 @@
         "rank": 2
       },
       {
-        "stock_code": "2882",
-        "net_vol": 1006,
-        "side": "buy",
-        "pct": 5.96,
-        "rank": 3
-      },
-      {
         "stock_code": "2303",
         "net_vol": -648,
         "side": "sell",
@@ -1468,13 +1399,6 @@
         "side": "buy",
         "pct": 7.0,
         "rank": 1
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": -326,
-        "side": "sell",
-        "pct": 1.93,
-        "rank": 7
       },
       {
         "stock_code": "2303",
@@ -1595,13 +1519,6 @@
         "net_vol": 1213,
         "side": "buy",
         "pct": 4.6,
-        "rank": 3
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": -1130,
-        "side": "sell",
-        "pct": 6.69,
         "rank": 3
       },
       {
@@ -1738,13 +1655,6 @@
         "side": "sell",
         "pct": 0.74,
         "rank": 3
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": 13,
-        "side": "buy",
-        "pct": 0.08,
-        "rank": 15
       },
       {
         "stock_code": "2303",
@@ -1912,13 +1822,6 @@
         "rank": 2
       },
       {
-        "stock_code": "2882",
-        "net_vol": -1626,
-        "side": "sell",
-        "pct": 9.63,
-        "rank": 2
-      },
-      {
         "stock_code": "2303",
         "net_vol": -6265,
         "side": "sell",
@@ -2052,13 +1955,6 @@
         "side": "buy",
         "pct": 4.54,
         "rank": 4
-      },
-      {
-        "stock_code": "2882",
-        "net_vol": -361,
-        "side": "sell",
-        "pct": 2.14,
-        "rank": 6
       },
       {
         "stock_code": "2303",
